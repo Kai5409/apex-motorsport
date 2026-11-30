@@ -852,5 +852,52 @@
       [17, "Jake Dixon", "Honda HRC Castrol"],
       [18, "Augusto Fernández", "Prima Pramac Yamaha MotoGP"]
     ]}
+  ],
+  "mgp-22": [
+    {"n": "Sprint", "quelle": "motogp.com · en.wikipedia.org", "zeilen": [
+      [1, "Marco Bezzecchi", "Aprilia Racing"],
+      [2, "Jorge Martín", "Aprilia Racing"],
+      [3, "Enea Bastianini", "Red Bull KTM Tech3"],
+      [4, "Ai Ogura", "SuperFile Trackhouse MotoGP Team"],
+      [5, "Fabio Di Giannantonio", "Pertamina Enduro VR46 Racing Team"],
+      [6, "Álex Márquez", "BK8 Gresini Racing MotoGP"],
+      [7, "Pedro Acosta", "Red Bull KTM Factory Racing"],
+      [8, "Brad Binder", "Red Bull KTM Factory Racing"],
+      [9, "Pol Espargaró", "Red Bull KTM Tech3"],
+      [10, "Joan Mir", "Honda HRC Castrol"],
+      [11, "Fabio Quartararo", "Monster Energy Yamaha MotoGP Team"],
+      [12, "Diogo Moreira", "Pro Honda LCR"],
+      [13, "Marc Márquez", "Ducati Lenovo Team"],
+      [14, "Luca Marini", "Honda HRC Castrol"],
+      [15, "Johann Zarco", "Castrol Honda LCR"],
+      [16, "Jack Miller", "Prima Pramac Yamaha MotoGP"],
+      [17, "Álex Rins", "Monster Energy Yamaha MotoGP Team"],
+      [18, "Iker Lecuona", "Ducati Lenovo Team"],
+      [19, "Franco Morbidelli", "Pertamina Enduro VR46 Racing Team"],
+      [20, "Augusto Fernández", "Prima Pramac Yamaha MotoGP"],
+      [21, "Raúl Fernández", "SuperFile Trackhouse MotoGP Team"]
+    ]},
+    {"n": "Rennen", "quelle": "motogp.com · en.wikipedia.org", "zeilen": [
+      [1, "Raúl Fernández", "SuperFile Trackhouse MotoGP Team"],
+      [2, "Marc Márquez", "Ducati Lenovo Team"],
+      [3, "Pedro Acosta", "Red Bull KTM Factory Racing"],
+      [4, "Marco Bezzecchi", "Aprilia Racing"],
+      [5, "Jorge Martín", "Aprilia Racing"],
+      [6, "Ai Ogura", "SuperFile Trackhouse MotoGP Team"],
+      [7, "Fermín Aldeguer", "BK8 Gresini Racing MotoGP"],
+      [8, "Enea Bastianini", "Red Bull KTM Tech3"],
+      [9, "Fabio Di Giannantonio", "Pertamina Enduro VR46 Racing Team"],
+      [10, "Joan Mir", "Honda HRC Castrol"],
+      [11, "Pol Espargaró", "Red Bull KTM Tech3"],
+      [12, "Diogo Moreira", "Pro Honda LCR"],
+      [13, "Johann Zarco", "Castrol Honda LCR"],
+      [14, "Fabio Quartararo", "Monster Energy Yamaha MotoGP Team"],
+      [15, "Luca Marini", "Honda HRC Castrol"],
+      [16, "Franco Morbidelli", "Pertamina Enduro VR46 Racing Team"],
+      [17, "Brad Binder", "Red Bull KTM Factory Racing"],
+      [18, "Álex Rins", "Monster Energy Yamaha MotoGP Team"],
+      [19, "Augusto Fernández", "Prima Pramac Yamaha MotoGP"],
+      [20, "Jack Miller", "Prima Pramac Yamaha MotoGP"]
+    ]}
   ]
 }

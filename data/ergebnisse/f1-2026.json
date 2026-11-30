@@ -587,5 +587,28 @@
       [18, "Valtteri Bottas", "Cadillac"],
       [19, "Fernando Alonso", "Aston Martin"]
     ]}
+  ],
+  "f1-22": [
+    {"n": "Rennen", "quelle": "formula1.com · en.wikipedia.org", "zeilen": [
+      [1, "Kimi Antonelli", "Mercedes"],
+      [2, "George Russell", "Mercedes"],
+      [3, "Oscar Piastri", "McLaren"],
+      [4, "Max Verstappen", "Red Bull"],
+      [5, "Lando Norris", "McLaren"],
+      [6, "Lewis Hamilton", "Ferrari"],
+      [7, "Charles Leclerc", "Ferrari"],
+      [8, "Isack Hadjar", "Red Bull"],
+      [9, "Liam Lawson", "Racing Bulls"],
+      [10, "Gabriel Bortoleto", "Audi"],
+      [11, "Oliver Bearman", "Haas"],
+      [12, "Nico Hülkenberg", "Audi"],
+      [13, "Franco Colapinto", "Alpine"],
+      [14, "Pierre Gasly", "Alpine"],
+      [15, "Carlos Sainz", "Williams"],
+      [16, "Rafael Câmara", "Haas"],
+      [17, "Alexander Albon", "Williams"],
+      [18, "Sergio Perez", "Cadillac"],
+      [19, "Valtteri Bottas", "Cadillac"]
+    ]}
   ]
 }

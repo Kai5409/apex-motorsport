@@ -500,5 +500,31 @@
       [23, "Ruché Moodley", "CODE Motorsports"],
       [24, "Kiattisak Singhapong", "Rivacold Snipers Team"]
     ]}
+  ],
+  "moto3-22": [
+    {"n": "Rennen", "quelle": "motogp.com · en.wikipedia.org", "zeilen": [
+      [1, "David Almansa", "Liqui Moly Dynavolt Intact GP"],
+      [2, "Álvaro Carpe", "Red Bull KTM Ajo"],
+      [3, "Máximo Quiles", "CFMOTO Valresa Aspar Team"],
+      [4, "Brian Uriarte", "Red Bull KTM Ajo"],
+      [5, "Rico Salmela", "Red Bull KTM Tech3"],
+      [6, "Marco Morelli", "CFMOTO Valresa Aspar Team"],
+      [7, "Adrián Fernández", "Leopard Racing"],
+      [8, "Jesús Ríos", "Rivacold Snipers Team"],
+      [9, "Adrián Cruces", "CIP Green Power"],
+      [10, "Joel Esteban", "LEVEL UP - MTA"],
+      [11, "Casey O'Gorman", "SIC58 Squadra Corse"],
+      [12, "Veda Pratama", "Honda Team Asia"],
+      [13, "Hakim Danish", "AEON Credit - MT Helmets - MSI"],
+      [14, "Matteo Bertelle", "LEVEL UP - MTA"],
+      [15, "Scott Ogden", "CIP Green Power"],
+      [16, "Valentín Perrone", "Red Bull KTM Tech3"],
+      [17, "Zen Mitani", "Honda Team Asia"],
+      [18, "Kiattisak Singhapong", "Rivacold Snipers Team"],
+      [19, "Eddie O'Shea", "GRYD Racing"],
+      [20, "Leo Rammerstorfer", "SIC58 Squadra Corse"],
+      [21, "Cormac Buchanan", "CODE Motorsports"],
+      [22, "Ruché Moodley", "CODE Motorsports"]
+    ]}
   ]
 }

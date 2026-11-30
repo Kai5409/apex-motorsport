@@ -1,0 +1,40 @@
+{
+  "gtwcau-6": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Heinrich / Shahin", "The Bend EMB #92", "Pro-Am"],
+      [2, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [3, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [4, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [5, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [6, "Vervisch / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [7, "Andrews / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [8, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [9, "Patterson / Drake", "Team BRM #666", "Pro-Am"],
+      [10, "Hobson / Sheargold", "RAM Motorsport / GWR Australia #45", "Am"],
+      [11, "Fitzsimmons / Stokell", "KFC Team MPC #24", "Trophy"],
+      [12, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [13, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [14, "J. Koundouris / T. Koundouris", "Supabarn Supermarkets Tigani #47", "Am"],
+      [15, "McBride / Cini", "Hallmarc Team MPC #9", "Pro-Am"],
+      [16, "J. Wallis / A. Wallis", "Wallis Motorsport #62", "Trophy"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [2, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [3, "Vervisch / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [4, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [5, "Fitzsimmons / Stokell", "KFC Team MPC #24", "Trophy"],
+      [6, "Heinrich / Shahin", "The Bend EMB #92", "Pro-Am"],
+      [7, "Patterson / Drake", "Team BRM #666", "Pro-Am"],
+      [8, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [9, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [10, "Andrews / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [11, "J. Koundouris / T. Koundouris", "Supabarn Supermarkets Tigani #47", "Am"],
+      [12, "Hobson / Sheargold", "RAM Motorsport / GWR Australia #45", "Am"],
+      [13, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [14, "McBride / Cini", "Hallmarc Team MPC #9", "Pro-Am"],
+      [15, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [16, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"]
+    ]}
+  ]
+}
