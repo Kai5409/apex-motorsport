@@ -542,5 +542,29 @@
       [23, "Luca Lunetta", "BETA Tools SpeedRS Team"],
       [24, "Taiyo Furusato", "Idemitsu Honda Team Asia"]
     ]}
+  ],
+  "moto2-22": [
+    {"n": "Rennen", "quelle": "motogp.com · en.wikipedia.org", "zeilen": [
+      [1, "Senna Agius", "LIQUI MOLY Dynavolt Intact GP"],
+      [2, "Izan Guevara", "BLU CRU Pramac Yamaha Moto2"],
+      [3, "Manuel González", "LIQUI MOLY Dynavolt Intact GP"],
+      [4, "Luca Lunetta", "BETA Tools SpeedRS Team"],
+      [5, "Adrián Huertas", "Italtrans Racing Team"],
+      [6, "Celestino Vietti", "BETA Tools SpeedRS Team"],
+      [7, "Daniel Muñoz", "Italtrans Racing Team"],
+      [8, "Filip Salač", "OnlyFans American Racing Team"],
+      [9, "Barry Baltus", "REDS Fantic Racing"],
+      [10, "Tony Arbolino", "REDS Fantic Racing"],
+      [11, "Álex Escrig", "KLINT Racing Team"],
+      [12, "Deniz Öncü", "ELF Marc VDS Racing Team"],
+      [13, "Ángel Piqueras", "QJMOTOR - MSI"],
+      [14, "Collin Veijer", "Red Bull KTM Ajo"],
+      [15, "Arón Canet", "ELF Marc VDS Racing Team"],
+      [16, "Zonta Vd Goorbergh", "Momoven Idrofoglia RW Racing Team"],
+      [17, "Mario Aji", "Idemitsu Honda Team Asia"],
+      [18, "Ayumu Sasaki", "Momoven Idrofoglia RW Racing Team"],
+      [19, "Matteo Ferrari", "ITALJET Gresini Moto2"],
+      [20, "Alberto Ferrandez", "BLU CRU Pramac Yamaha Moto2"]
+    ]}
   ]
 }
