@@ -610,5 +610,28 @@
       [18, "Sergio Perez", "Cadillac"],
       [19, "Valtteri Bottas", "Cadillac"]
     ]}
+  ],
+  "f1-23": [
+    {"n": "Rennen", "quelle": "formula1.com · en.wikipedia.org", "vorlaeufig": true, "zeilen": [
+      [1, "Max Verstappen", "Red Bull"],
+      [2, "Oscar Piastri", "McLaren"],
+      [3, "Kimi Antonelli", "Mercedes"],
+      [4, "George Russell", "Mercedes"],
+      [5, "Lando Norris", "McLaren"],
+      [6, "Lewis Hamilton", "Ferrari"],
+      [7, "Charles Leclerc", "Ferrari"],
+      [8, "Isack Hadjar", "Red Bull"],
+      [9, "Pierre Gasly", "Alpine"],
+      [10, "Oliver Bearman", "Haas"],
+      [11, "Franco Colapinto", "Alpine"],
+      [12, "Nico Hülkenberg", "Audi"],
+      [13, "Liam Lawson", "Racing Bulls"],
+      [14, "Carlos Sainz", "Williams"],
+      [15, "Rafael Câmara", "Haas"],
+      [16, "Fernando Alonso", "Aston Martin"],
+      [17, "Alexander Albon", "Williams"],
+      [18, "Lance Stroll", "Aston Martin"],
+      [19, "Sergio Perez", "Cadillac"]
+    ]}
   ]
 }
