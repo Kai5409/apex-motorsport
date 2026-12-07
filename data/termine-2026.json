@@ -295,7 +295,7 @@
       {"n": "Qualifying", "day": "Sa", "t": "19:00"},
       {"n": "Rennen", "day": "So", "t": "17:00"}
     ]},
-  {"s": "f1", "rd": 23, "name": "Großer Preis von Abu Dhabi", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "up",
+  {"s": "f1", "rd": 23, "name": "Großer Preis von Abu Dhabi", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "done", "result": "Max Verstappen (Red Bull)", "vorlaeufig": true,
     "sessions": [
       {"n": "FP1", "day": "Fr", "t": "10:30"},
       {"n": "FP2", "day": "Fr", "t": "14:00"},
@@ -1053,7 +1053,7 @@
       {"n": "Sprint", "day": "Sa", "t": "17:40"},
       {"n": "Rennen", "day": "So", "t": "13:00"}
     ]},
-  {"s": "f2", "rd": 14, "name": "Großer Preis von Abu Dhabi · Finale", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "up",
+  {"s": "f2", "rd": 14, "name": "Großer Preis von Abu Dhabi · Finale", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "done", "result": "Alex Dunne (Rodin Motorsport)",
     "sessions": [
       {"n": "Freies Training", "day": "Fr", "t": "08:05"},
       {"n": "Qualifying", "day": "Fr", "t": "12:00"},
