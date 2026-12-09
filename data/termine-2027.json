@@ -1,4 +1,6 @@
 [
+  {"s": "f1", "rd": 90, "sz": "2027", "sonder": "test", "name": "Bahrain-Test", "loc": "Sakhir", "d0": "2027-02-24", "d1": "2027-02-27", "status": "up",
+    "sessions": []},
   {"s": "f1", "rd": 1, "sz": "2027", "prov": true, "name": "Großer Preis von Bahrain · Sprint", "loc": "Sakhir", "d0": "2027-03-12", "d1": "2027-03-14", "status": "up",
     "sessions": [
       {"n": "FP1", "day": "Fr", "t": "12:30"},
@@ -191,6 +193,8 @@
       {"n": "Qualifying", "day": "Sa", "t": "15:00"},
       {"n": "Rennen", "day": "So", "t": "14:00"}
     ]},
+  {"s": "wec", "rd": 90, "sz": "2027", "sonder": "test", "name": "Lusail-Test", "loc": "Lusail", "d0": "2027-03-21", "d1": "2027-03-22", "status": "up",
+    "sessions": []},
   {"s": "wec", "rd": 1, "sz": "2027", "prov": true, "name": "Qatar 1812 km", "loc": "Lusail", "d0": "2027-03-25", "d1": "2027-03-27", "status": "up",
     "sessions": [
       {"n": "Rennen", "day": "Sa", "t": "11:00"}
@@ -266,6 +270,12 @@
   {"s": "wrc", "rd": 15, "sz": "2027", "prov": true, "name": "Rallye Saudi-Arabien · Finale", "loc": "Saudi-Arabien", "d0": "2027-11-25", "d1": "2027-11-28", "status": "up",
     "sessions": []},
   {"s": "mgp", "rd": 90, "sz": "2027", "sonder": "test", "name": "Valencia-Test", "loc": "Valencia", "d0": "2026-12-01", "d1": "2026-12-01", "status": "done",
+    "sessions": []},
+  {"s": "mgp", "rd": 91, "sz": "2027", "sonder": "test", "name": "Sepang-Shakedown", "loc": "Sepang", "d0": "2027-01-29", "d1": "2027-01-30", "status": "up",
+    "sessions": []},
+  {"s": "mgp", "rd": 92, "sz": "2027", "sonder": "test", "name": "Sepang-Test", "loc": "Sepang", "d0": "2027-01-31", "d1": "2027-02-01", "status": "up",
+    "sessions": []},
+  {"s": "mgp", "rd": 93, "sz": "2027", "sonder": "test", "name": "Buriram-Test", "loc": "Buriram", "d0": "2027-02-06", "d1": "2027-02-07", "status": "up",
     "sessions": []},
   {"s": "mgp", "rd": 1, "sz": "2027", "prov": true, "name": "Großer Preis von Thailand", "loc": "Buriram", "d0": "2027-03-05", "d1": "2027-03-07", "status": "up",
     "sessions": []},
