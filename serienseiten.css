@@ -871,3 +871,73 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .aend-mehr{flex:none;font:500 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--faint);border-radius:999px;padding:4px 10px;white-space:nowrap}
 .aend-mehr:hover{color:var(--paper);border-color:var(--paper)}
 @media (max-width:640px){.aend-mw{display:none}.aend-mehr{padding:4px 8px}.aend-ev{gap:8px}}
+
+/* Seite „Saison“: Saisonstart und Neuerungen aller Serien */
+.sz-leiste{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 4px}
+.sz-leiste[hidden]{display:none}
+.sz-leiste button{font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--paper);background:none;border:1px solid var(--rule);border-left:3px solid var(--gf,var(--gold-fl));border-radius:999px;padding:10px 14px;cursor:pointer;min-height:40px}
+.sz-leiste button[aria-pressed="true"]{background:var(--bg2);border-color:var(--gf,var(--gold-fl))}
+.sz-hinweis{font:400 12px/1.6 var(--mono);color:var(--muted);margin:10px 0 0;max-width:70ch}
+.sz-monat{margin-top:34px}
+.sz-monat[hidden]{display:none}
+.sz-monat h2 span{color:var(--muted)}
+.sz-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.sz{border:1px solid var(--rule);border-top:4px solid var(--sf);border-radius:4px;padding:14px 16px 12px;background:var(--bg);scroll-margin-top:16px}
+.sz[hidden]{display:none}
+.sz-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sz h3{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.05;text-transform:uppercase;margin:0}
+.sz h3 a{color:inherit;text-decoration:none}
+.sz h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.sz-cd{font:500 11px/1 var(--mono);color:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:5px 9px;white-space:nowrap}
+.sz-cd:empty{display:none}
+.sz-cd.live{color:var(--live,#ff3000);border-color:currentColor}
+.sz-lab{display:block;font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+.sz-neu-k{margin-top:14px}
+.sz-neu{margin:0;padding-left:18px;font-size:14px;line-height:1.5}
+.sz-neu li{margin:3px 0}
+.sz-neu li.leer{list-style:none;margin-left:-18px;color:var(--muted)}
+.sz-ueber{margin-top:22px}
+.sz-ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule);columns:2 420px;column-gap:28px}
+.sz-ul li{break-inside:avoid;border-bottom:1px solid var(--rule)}
+.sz-ul li[hidden]{display:none}
+.sz-ul a{display:grid;grid-template-columns:11.5ch 3px minmax(0,auto) 1fr auto;gap:10px;align-items:center;padding:9px 0;color:inherit;text-decoration:none;min-height:44px}
+.sz-ul a::before{content:"";grid-column:2;grid-row:1;align-self:stretch;background:var(--sf);border-radius:2px}
+.sz-ul time{grid-column:1;grid-row:1;font:500 12px var(--mono);color:var(--muted);white-space:nowrap}
+.sz-ul .u-s{grid-column:3;grid-row:1;font-weight:600;font-size:14px;white-space:nowrap}
+.sz-ul .u-e{grid-column:4;grid-row:1;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sz-ul .u-cd{grid-column:5;grid-row:1}
+.sz-ul a:hover .u-s{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:520px){.sz-ul .u-e{display:none}.sz-ul a{grid-template-columns:11.5ch 3px 1fr auto}.sz-ul .u-cd{grid-column:4}}
+.sz-start{display:flex;gap:14px;align-items:center;margin:12px 0 0;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sz-dat{display:flex;flex-direction:column;align-items:center;min-width:58px;padding:6px 8px;border-left:4px solid var(--sf);background:var(--bg2)}
+.sz-dat .t{font-family:var(--display);font-size:34px;line-height:1}
+.sz-dat .m{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.sz-ev{min-width:0}
+.sz-ev .sz-lab{margin-bottom:3px}
+.sz-ev b{display:block;font-size:16px;line-height:1.3}
+.sz-wo,.sz-auch{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.sz-ohne{margin:12px 0 0;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:14px;color:var(--muted)}
+.sz-fakten{margin:10px 0 0;display:grid;gap:4px}
+.sz-f{display:grid;grid-template-columns:11.5em 1fr;gap:8px;font-size:13.5px;line-height:1.45}
+.sz-f dt{font:500 11px/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sz-f dd{margin:0}
+.sz-f dd i{font-style:normal;color:var(--muted)}
+.sz-tv .tvr{display:none;font:500 11px var(--mono);background:none;border:1px solid var(--rule);border-radius:999px;color:var(--paper);padding:3px 9px;cursor:pointer}
+.sp .sz-tv:not(.auf) .tvn{display:none}
+.sp .sz-tv:not(.auf) .tvr{display:inline-block}
+@media (max-width:420px){.sz-f{grid-template-columns:1fr;gap:0}}
+.sz-q{margin:10px 0 0;font:400 11px/1.6 var(--mono);color:var(--muted)}
+.sz-q a{color:var(--muted);text-underline-offset:2px}
+.sz-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--rule);font:500 12px/1.4 var(--mono)}
+.sz-links a{color:var(--paper);text-decoration:none}
+.sz-links a span{color:var(--gold)}
+.sz-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.sz-links .sz-abo{color:var(--gold)}
+/* Links zur Seite „Saison“ auf Serienseiten (über dem Saison-Umschalter) und auf „Dieses Wochenende“ (Leerzustand) */
+.szlink{margin:0 0 12px;font:500 12px/1.4 var(--mono);letter-spacing:.04em}
+.szlink a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--gold-fl);padding-bottom:1px}
+.szlink a span{color:var(--gold)}
+.szlink a:hover{color:var(--gold)}
+.wleer .wsaison{margin-top:8px}
+.wleer .wsaison a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--gold-fl);font-weight:600}
+.wleer .wsaison a span{color:var(--gold)}

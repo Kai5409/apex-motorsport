@@ -245,6 +245,16 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .aend-x{flex:none;width:34px;height:34px;border-radius:50%;color:var(--muted);font-size:20px;line-height:1}
 .aend-x:hover{color:var(--paper);background:rgba(var(--paper-rgb),.06)}
 .aend+.heute{margin-top:26px}
+/* Leiste „Saison“ (Winterpause, bis zum Datum aus a.st-saison): direkt vor der Leiste „Änderungen“, Gold, ganz ein Link */
+.szl{gap:10px;min-height:34px;padding:7px 12px 7px 12px;color:inherit;text-decoration:none;border-color:var(--gold-fl)}
+.szl .aend-bar{background:var(--gold)}
+.szl .aend-tit{font-weight:400;color:var(--muted)}
+.szl .aend-tit b{color:var(--paper);font-weight:600}
+.szl:hover .aend-tit{text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
+.szl:hover .aend-pf,.szl:focus-visible .aend-pf{color:var(--gold);transform:translateX(2px)}
+.szl:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
+.szl+.aend{margin-top:22px}
+.szl+.heute{margin-top:26px}
 @media(max-width:640px){.aend-mw{display:none}.aend-mehr{padding:4px 8px}.aend-ev{gap:8px}}
 .tl-heute::before{top:-8px;bottom:0}
 /* Live-Info („Als Nächstes“ / „Jetzt live“): steht nicht mehr im Kopf, sondern auf allen Bildschirmen in der Zeitleiste –
@@ -637,7 +647,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
       <li style="--c:var(--s-erc,#c8ea4a)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Rallye Sierra Morena (Andalusien)</b><span class="st-s"><a href="erc/">ERC</a> · Córdoba</span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-supercup,#8b79ae)"><time class="st-d" datetime="2027-06-03">03.–06.06.2027</time><span class="st-e"><b>Großer Preis von Monaco</b><span class="st-s"><a href="porsche-supercup/">Porsche Supercup</a></span></span><span class="st-z">Zeiten folgen</span></li>
     </ol>
-    <p class="st-mehr"><a href="serien/">Alle Serien</a> · <a href="strecken/">Alle Strecken</a> · <a href="dieses-wochenende/">Dieses Wochenende</a></p>
+    <p class="st-mehr"><a href="serien/">Alle Serien</a> · <a href="strecken/">Alle Strecken</a> · <a href="dieses-wochenende/">Dieses Wochenende</a> · <a class="st-saison" href="saison-2027/" data-bis="2027-03-14">Saison 2027</a></p>
     <noscript><p class="st-stand">Die vollständige Zeitleiste mit Serienfilter, Wertungen und Regeln benötigt JavaScript.</p></noscript>
   </div>
   <!-- statisch:ende -->
@@ -652,7 +662,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 APEX · Saison <span id="fuss-saison">2026</span> · 26 Serien<span id="datenstand"></span><br>
     Alle Zeiten in deutscher Zeit (MEZ/MESZ), ohne Gewähr — Startzeiten künftiger Rennen können sich noch verschieben.<br>
     <a class="legal-link ordner" href="serien/">Alle Serien</a> · <a class="legal-link ordner" href="strecken/">Alle Strecken</a> · <a class="legal-link ordner" href="dieses-wochenende/">Dieses Wochenende</a> · <a class="legal-link ordner" href="in-der-naehe/">In der Nähe</a> · <a class="legal-link ordner" href="aenderungen/">Änderungen</a> ·
-    <a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a>
+    <span id="fuss-sz" hidden><a class="legal-link"></a> · </span><a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a>
   </footer>
 </div>
 
@@ -1318,6 +1328,28 @@ function nextSessOf(e){
   return best;
 }
 
+/* Seite „Saison“ (Saisonstart und Neuerungen aller Serien): Adresse, Jahr und letzter Tag der Winterpause-Hinweise
+   stehen nur in a.st-saison der festen Terminliste (erzeugt aus data/saisonstart.json). Gelesen beim Laden, weil die
+   Zeitleiste den Block ersetzt. Fehlt das Element, gibt es keinen der Verweise (Leiste, Live-Info-Zeile, Fußzeile). */
+const SAISON_SZ=(()=>{
+  try{
+    const a=document.querySelector(".statisch a.st-saison"); if(!a)return null;
+    const href=a.getAttribute("href")||"", jahr=(/(\d{4})/.exec(a.textContent)||[])[1], bis=a.getAttribute("data-bis")||"";
+    return /^saison-\d{4}\/$/.test(href)&&jahr&&/^\d{4}-\d{2}-\d{2}$/.test(bis)?{href,jahr,bis}:null;
+  }catch(err){return null;}
+})();
+/* Winterpause: solange heute (deutsche Zeit) ≤ bis */
+function saisonWinter(){ try{return !!SAISON_SZ&&NOW().toLocaleDateString("sv-SE",{timeZone:"Europe/Berlin"})<=SAISON_SZ.bis;}catch(err){return false;} }
+function saisonZeile(){
+  return saisonWinter()?`<a class="onair-we onair-sz" href="${ordnerHref(SAISON_SZ.href)}">Alle Saisonstarts ${SAISON_SZ.jahr} <span aria-hidden="true">→</span></a>`:"";
+}
+function saisonLeisteHTML(){
+  return saisonWinter()?`<a class="aend szl" id="szl" href="${ordnerHref(SAISON_SZ.href)}"><i class="aend-bar"></i><span class="aend-tit"><b>Saison ${SAISON_SZ.jahr}</b> – alle Saisonstarts und Neuerungen</span><span class="aend-pf" aria-hidden="true">→</span></a>`:"";
+}
+function saisonFuss(){
+  const s=document.getElementById("fuss-sz"); if(!s||!SAISON_SZ)return;
+  const a=s.querySelector("a"); a.setAttribute("href",ordnerHref(SAISON_SZ.href)); a.textContent="Saison "+SAISON_SZ.jahr; s.hidden=false;
+}
 /* Verweis auf die Seite „Dieses Wochenende“ (alle Sessions aller Serien); Vorschau ohne Ordneradressen mit index.html */
 function wochenendLink(){
   return `<a class="onair-we" href="${ordnerHref("dieses-wochenende/")}">Ganzes Wochenende ansehen <span aria-hidden="true">→</span></a>`;
@@ -1440,10 +1472,10 @@ function onAirHTML(schmal,ohneLink,frei){
     const nurEv=o.liste.every(x=>x.ev), breit=!!frei||o.liste.some(x=>x.ev);
     let html=`<span class="onair-lab soon${frei?" mit-abstand":""}">${o.liste.length>1?"Als Nächstes":nurEv?"Nächstes Event":"Nächste Session"}${frei?abstandHTML(o.liste[0].inst):""}</span>`;
     o.liste.forEach(x=>{ html+=onAirEintrag(x.e,x.s,false,schmal,breit,frei); });
-    return html+(o.wochenende&&!ohneLink?wochenendLink():"");
+    return html+(o.wochenende&&!ohneLink?wochenendLink():"")+(frei&&!o.wochenende?saisonZeile():"");
   } else {
     const fehlt=DATEN.some(n=>n.startsWith("termine-")&&DATEN_FEHLT.has(n));
-    return `<span class="onair-lab idle">${fehlt?"Termine gerade nicht verfügbar":"Saison beendet"}</span>`;
+    return `<span class="onair-lab idle">${fehlt?"Termine gerade nicht verfügbar":"Saison beendet"}</span>`+(frei?saisonZeile():"");
   }
 }
 /* „Als Nächstes“ / „Jetzt live“: zum Event in der Zeitleiste springen – vorher Tab „Aktuell“ und die Saison
@@ -1465,8 +1497,8 @@ function scrollen(y,sanft){
   ohneAnimation(()=>{try{window.scrollTo({top:y,behavior:"instant"});}catch(err){window.scrollTo(0,y);}});
 }
 function springeZuHeute(sanft){
-  /* Mit Leiste „Änderungen“ beginnt der Bereich an der Leiste (sie steht direkt über der Heute-Linie) */
-  const el=document.getElementById("aend")||document.getElementById("heute");
+  /* Mit Leiste „Saison“ bzw. „Änderungen“ beginnt der Bereich an der obersten Leiste (direkt über der Heute-Linie) */
+  const el=document.getElementById("szl")||document.getElementById("aend")||document.getElementById("heute");
   if(!el||currentView!=="upcoming"||!el.getBoundingClientRect)return false;
   const y=el.getBoundingClientRect().top+(window.scrollY||0)-(KOPF.fest||0)-18;
   if(!isFinite(y))return false;
@@ -1787,10 +1819,10 @@ if(typeof window!=="undefined"&&window.addEventListener){
   window.addEventListener("pageshow",ev=>{if(ev.persisted&&BEREIT&&currentView==="upcoming")aendNeu();});
 }
 
-/* mitJetzt=false: die Live-Info steht im Block „Dieses Wochenende“. Darüber die Leiste „Änderungen“ (falls vorhanden) */
+/* mitJetzt=false: die Live-Info steht im Block „Dieses Wochenende“. Darüber die Leisten „Saison“ und „Änderungen“ (falls vorhanden) */
 function heuteHTML(mitJetzt){
   const lab=NOW().toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"}).replace(".,",",");
-  return aendLeisteHTML()+`<div class="heute" id="heute"><span class="heute-lab">Heute · ${lab}</span></div>`+(mitJetzt===false?"":`<div class="jetzt" id="jetzt">${onAirHTML(true,false,true)}</div>`);
+  return saisonLeisteHTML()+aendLeisteHTML()+`<div class="heute" id="heute"><span class="heute-lab">Heute · ${lab}</span></div>`+(mitJetzt===false?"":`<div class="jetzt" id="jetzt">${onAirHTML(true,false,true)}</div>`);
 }
 /* Unter der Woche: ein Event, das nicht zum Wochenende gehört. Zum Wochenende gehört ein Event, das den Samstag oder
    Sonntag berührt oder den Freitag berührt und frühestens am Donnerstag beginnt (dieselbe Regel hat die Seite
@@ -2540,7 +2572,7 @@ function ordnerLinks(){document.querySelectorAll("a.ordner").forEach(a=>a.setAtt
 function start(){
   BEREIT=true;
   filterLaden(); nurSerieLaden(); spoilerLaden();
-  [ordnerLinks,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,rerender,kopfMessen,()=>applyHash(true),startPosition]
+  [ordnerLinks,saisonFuss,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,rerender,kopfMessen,()=>applyHash(true),startPosition]
     .forEach(f=>{try{f();}catch(err){console.error(err);}});
   window.addEventListener("scroll",updateJumpBtn,{passive:true});
   window.addEventListener("resize",updateJumpBtn,{passive:true});
