@@ -130,6 +130,33 @@
   /* abgeschlossen: alle Termine der Saison liegen vor heute */
   saisons.forEach((s) => { const a = $(".abg", s); if (a && s.dataset.bis && s.dataset.bis < heute) a.hidden = false; });
 
+  /* Seite „Saison“: Countdown je Karte und Übersichtszeile nach Kalendertagen (deutsche Zeit) – in N Tagen, morgen, heute,
+     läuft (zwischen d0 und d1), gestartet (nach d1); ohne JavaScript bleibt das Feld leer */
+  const tagNr = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5;
+  $$(".sz-cd[data-d0]").forEach((el) => {
+    const t = tagNr(el.dataset.d0) - tagNr(heute), d1 = el.dataset.d1 || el.dataset.d0;
+    el.classList.remove("live");
+    if (t > 1) el.textContent = "in " + t + " Tagen";
+    else if (t === 1) el.textContent = "morgen";
+    else if (t === 0) { el.textContent = "heute"; el.classList.add("live"); }
+    else if (heute <= d1) { el.textContent = "läuft"; el.classList.add("live"); }
+    else el.textContent = "gestartet";
+  });
+  /* Titelverteidiger (bei „Ergebnisse verbergen“ verdeckt): nur diese Karte aufdecken, nichts gespeichert */
+  $$(".sz-tv .tvr").forEach((b) => b.addEventListener("click", () => b.closest(".sz-tv").classList.add("auf")));
+  /* Gruppenauswahl: blendet Übersicht und Karten nach Gruppe aus, nichts gespeichert; ohne JavaScript ausgeblendet */
+  const szLeiste = $(".sz-leiste");
+  if (szLeiste) {
+    const kn = $$("button", szLeiste);
+    szLeiste.hidden = false;
+    kn.forEach((k) => k.addEventListener("click", () => {
+      const g = k.dataset.g;
+      kn.forEach((x) => x.setAttribute("aria-pressed", String(x === k)));
+      $$(".sz[data-gruppe], .sz-ul li[data-gruppe]").forEach((c) => { c.hidden = !!g && c.dataset.gruppe !== g; });
+      $$(".sz-monat").forEach((m) => { m.hidden = !$$(".sz", m).some((c) => !c.hidden); });
+    }));
+  }
+
   /* Abschnittsnavigation markieren */
   const links = $$(".subnav a");
   if (links.length && "IntersectionObserver" in window) {
@@ -158,9 +185,24 @@
       ev.preventDefault(); const ziel = umKnoepfe.find((x) => x !== b); if (ziel) { umfang(ziel.dataset.um === "ohne"); ziel.focus(); }
     });
   });
-  function aboAuf(von) { aboVon = von; if (umKnoepfe.length) umfang(false); veil.classList.add("on"); const o = $(".opt", veil); if (o) o.focus(); }
-  if (veil && abo) {
-    abo.addEventListener("click", (ev) => { ev.preventDefault(); aboAuf(abo); });
+  /* Seite „Saison“: ein Fenster für alle Serien (data-mehrere) – Ziele und Text der Serie des Knopfs (data-abo) aus #apex-abo */
+  const mehrere = !!veil && veil.hasAttribute("data-mehrere");
+  let aboDaten = {};
+  if (mehrere) { try { aboDaten = JSON.parse($("#apex-abo").textContent); } catch (e) {} }
+  function aboFuellen(sk) {
+    const d = aboDaten[sk]; if (!d) return;
+    const ziele = [d.w, d.g, d.o], ohne = [d.w2, d.g2, d.o2];
+    $$("a.opt", veil).forEach((a, i) => { a.dataset.alle = ziele[i]; a.dataset.ohne = ohne[i] || ""; a.setAttribute("href", ziele[i]); });
+    const text = $("#abotext"), kopie = $("#copyabo");
+    if (text) { text.dataset.alle = d.t; text.dataset.ohne = d.t2 || ""; text.textContent = d.t; }
+    if (kopie) { kopie.dataset.alle = d.u; kopie.dataset.ohne = d.u2 || ""; kopie.dataset.url = d.u; }
+    const um = $(".um", veil), hw = $(".umhinweis", veil);
+    if (um) um.hidden = !d.w2;
+    if (hw) hw.hidden = !d.w2;
+  }
+  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); const o = $(".opt", veil); if (o) o.focus(); }
+  if (veil && (abo || mehrere)) {
+    if (abo) abo.addEventListener("click", (ev) => { ev.preventDefault(); aboAuf(abo); });
     /* Textlink im Hinweis „Kalender … noch nicht veröffentlicht“ (auch in nachgeladenen Karten): dieselbe Auswahl */
     document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.target.closest("a.abolink"); if (a) { ev.preventDefault(); aboAuf(a); } });
     $("#closeabo").addEventListener("click", aboZu);
@@ -589,7 +631,11 @@
         if (zr) zr.textContent = spanneText(plus(k, 1), plus(k, 3));
         leer.innerHTML = "<p><b>An diesem Wochenende finden keine Rennen statt.</b></p>" + (ziel
           ? "<p>Nächstes Rennwochenende: <b>" + ziel.titel + "</b></p>"
-          : "<p>Weitere Termine folgen, sobald die Kalender veröffentlicht sind.</p>");
+          : "<p>Weitere Termine folgen, sobald die Kalender veröffentlicht sind.</p>")
+          /* Winterpause: Link zur Seite „Saison“, solange heute ≤ bis (data-saison… schreibt der Generator) */
+          + (leer.dataset.saison && wand().datum <= leer.dataset.saisonBis
+            ? '<p class="wsaison"><a href="' + leer.dataset.saison + '">Alle Saisonstarts ' + leer.dataset.saisonJahr + ' <span aria-hidden="true">→</span></a></p>' : "");
+        ordnerLinks(leer);
         leer.hidden = false;
       }
     }
