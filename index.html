@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#141210">
-<script>/* Design vor dem ersten Zeichnen: eigene Wahl (apex_design), sonst wie Gerät bzw. Browser */(function(){var d=null;try{d=localStorage.getItem("apex_design")}catch(e){}var h=d==="hell"||d!=="dunkel"&&!!window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches;document.documentElement.setAttribute("data-design",h?"hell":"dunkel");if(h){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f3ec")}})();</script>
+<script>/* Design vor dem ersten Zeichnen: eigene Wahl (apex_design), sonst wie Gerät bzw. Browser */(function(){document.documentElement.classList.add("js");var d=null;try{d=localStorage.getItem("apex_design")}catch(e){}var h=d==="hell"||d!=="dunkel"&&!!window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches;document.documentElement.setAttribute("data-design",h?"hell":"dunkel");if(h){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f3ec")}})();</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -492,12 +492,6 @@ a.calbtn{line-height:normal;text-decoration:none}
 .rl-seite{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 0 0;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;color:var(--muted)}
 .legal-link{background:none;border:0;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
 .legal-link:hover{color:var(--paper)}
-.legal{display:none;margin:22px auto 0;max-width:74ch;text-align:left;border-top:1px solid var(--rule);padding-top:20px}
-.legal.on{display:block}
-.legal h3{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:20px;text-transform:uppercase;margin:0 0 14px;letter-spacing:.02em}
-.legal h4{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:18px 0 5px;font-weight:400}
-.legal p{font-size:12.5px;line-height:1.72;color:var(--muted);margin:0 0 6px}
-.legal a{color:var(--muted)}
 .tv-open{display:block;color:var(--muted);font-style:italic}
 
 footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);letter-spacing:.05em;line-height:1.9}
@@ -565,6 +559,32 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 @keyframes evflash{0%{background:rgba(255,48,0,.16)}100%{background:transparent}}
 </style>
 <style id="serienfarben"></style>
+<style>
+/* Feste Terminliste (ohne JavaScript sichtbar; mit JavaScript übernimmt die Zeitleiste) */
+.js .statisch{display:none}
+.statisch{padding:30px 0 10px;max-width:980px}
+.st-intro{font-size:15px;line-height:1.65;color:var(--paper);max-width:66ch;margin:0 0 30px}
+.st-h{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(28px,5vw,44px);line-height:1;text-transform:uppercase;margin:0}
+.st-stand{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.05em;color:var(--muted);margin:8px 0 14px}
+.st-liste{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.st-liste li{display:grid;grid-template-columns:minmax(10.5ch,auto) 3px 1fr auto;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule)}
+.st-liste li::before{content:"";grid-column:2;grid-row:1;align-self:stretch;background:var(--c);border-radius:2px}
+.st-d{grid-column:1;grid-row:1;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);white-space:nowrap}
+.st-e{grid-column:3;grid-row:1;min-width:0}
+.st-e b{display:block;font-weight:600;font-size:14.5px;line-height:1.3}
+.st-s{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);margin-top:2px}
+.st-s a{color:var(--paper);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
+.st-z{grid-column:4;grid-row:1;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.st-mehr{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.05em;margin:18px 0 0}
+.st-mehr a{color:var(--paper);text-underline-offset:3px}
+@media(max-width:640px){
+  .st-liste li{grid-template-columns:3px 1fr;gap:4px 12px}
+  .st-liste li::before{grid-column:1;grid-row:1/4}
+  .st-d{grid-column:2;grid-row:1}
+  .st-e{grid-column:2;grid-row:2}
+  .st-z{grid-column:2;grid-row:3;text-align:left}
+}
+</style>
 </head>
 <body>
 <div id="app">
@@ -583,7 +603,45 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   </nav>
   <div class="filterbar" id="filterbar"></div>
   </div>
-  <section class="view on" id="view-upcoming"></section>
+  <section class="view on" id="view-upcoming">
+  <!-- statisch:anfang -->
+  <div class="statisch">
+    <p class="st-intro">APEX ist ein Motorsport-Kalender für 26 Serien – Formel 1, MotoGP, WEC, DTM, WRC, Formel E, GT World Challenge und weitere. Termine und Sessionzeiten stehen in deutscher Zeit (MEZ/MESZ), dazu Wertungen, Regeln und die TV-Sender für Deutschland, Österreich und die Schweiz.</p>
+    <h2 class="st-h">Als Nächstes in jeder Serie</h2>
+    <p class="st-stand">Zeiten in MEZ/MESZ, ohne Gewähr</p>
+    <ol class="st-liste">
+      <li style="--c:var(--s-dakar,#3fdcae)"><time class="st-d" datetime="2027-01-09">09.–23.01.2027</time><span class="st-e"><b>49. Rallye Dakar</b><span class="st-s"><a href="rallye-dakar/">Rallye Dakar</a> · Portugal / Marokko</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-fe,#ff8fb8)"><time class="st-d" datetime="2027-01-16">Sa 16.01.2027</time><span class="st-e"><b>Mexiko-Stadt E-Prix</b><span class="st-s"><a href="formel-e/">Formel E</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-wrc,#37b24d)"><time class="st-d" datetime="2027-01-21">21.–24.01.2027</time><span class="st-e"><b>Rallye Monte-Carlo</b><span class="st-s"><a href="wrc/">WRC</a> · Gap</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-imsa,#a9bcf2)"><time class="st-d" datetime="2027-01-28">28.–31.01.2027</time><span class="st-e"><b>24 Stunden von Daytona</b><span class="st-s"><a href="imsa/">IMSA</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-igtc,#2ab4d6)"><time class="st-d" datetime="2027-02-11">11.–14.02.2027</time><span class="st-e"><b>Bathurst 12 Hour</b><span class="st-s"><a href="intercontinental-gt-challenge/">Intercontinental GT Challenge</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-wsbk,#9b82ff)"><time class="st-d" datetime="2027-02-19">19.–21.02.2027</time><span class="st-e"><b>WM-Lauf Australien</b><span class="st-s"><a href="superbike-wm/">Superbike-WM</a> · Phillip Island</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-mgp,#e172db)"><time class="st-d" datetime="2027-03-05">05.–07.03.2027</time><span class="st-e"><b>Großer Preis von Thailand</b><span class="st-s"><a href="motogp/">MotoGP</a> · Buriram</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-moto2,#ff3f9e)"><time class="st-d" datetime="2027-03-05">05.–07.03.2027</time><span class="st-e"><b>Großer Preis von Thailand</b><span class="st-s"><a href="moto2/">Moto2</a> · Buriram</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-moto3,#f7cbff)"><time class="st-d" datetime="2027-03-05">05.–07.03.2027</time><span class="st-e"><b>Großer Preis von Thailand</b><span class="st-s"><a href="moto3/">Moto3</a> · Buriram</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-indycar,#ffc93c)"><time class="st-d" datetime="2027-03-07">So 07.03.2027</time><span class="st-e"><b>Grand Prix von St. Petersburg</b><span class="st-s"><a href="indycar/">IndyCar</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-f1,#ff3000)"><time class="st-d" datetime="2027-03-12">12.–14.03.2027</time><span class="st-e"><b>Großer Preis von Bahrain · Sprint</b><span class="st-s"><a href="formel-1/">Formel 1</a> · Sakhir</span></span><span class="st-z">Rennen So 14.03. 16:00</span></li>
+      <li style="--c:var(--s-f2,#e2477c)"><time class="st-d" datetime="2027-03-12">12.–14.03.2027</time><span class="st-e"><b>Großer Preis von Bahrain</b><span class="st-s"><a href="formel-2/">Formel 2</a> · Sakhir</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-f3,#ffb070)"><time class="st-d" datetime="2027-03-12">12.–14.03.2027</time><span class="st-e"><b>Großer Preis von Bahrain</b><span class="st-s"><a href="formel-3/">Formel 3</a> · Sakhir</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-elms,#788ba1)"><time class="st-d" datetime="2027-03-12">12.–14.03.2027</time><span class="st-e"><b>4 Stunden von Barcelona</b><span class="st-s"><a href="european-le-mans-series/">European Le Mans Series</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-f1academy,#d9875e)"><time class="st-d" datetime="2027-03-19">19.–21.03.2027</time><span class="st-e"><b>Großer Preis von Saudi-Arabien</b><span class="st-s"><a href="f1-academy/">F1 Academy</a> · Dschidda</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-nls,#02a9f7)"><time class="st-d" datetime="2027-03-20">Sa 20.03.2027</time><span class="st-e"><b>NLS1</b><span class="st-s"><a href="nls/">Nürburgring Langstrecken-Serie</a> · Nürburgring</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-wec,#3a86ff)"><time class="st-d" datetime="2027-03-25">25.–27.03.2027</time><span class="st-e"><b>Qatar 1812 km</b><span class="st-s"><a href="wec/">WEC</a> · Lusail</span></span><span class="st-z">Rennen Sa 27.03. 11:00</span></li>
+      <li style="--c:var(--s-gtwcas,#00a3ab)"><time class="st-d" datetime="2027-04-02">02.–04.04.2027</time><span class="st-e"><b>Sepang</b><span class="st-s"><a href="gt-world-challenge-asia/">GT World Challenge Asia</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-carreracup,#9a73b8)"><time class="st-d" datetime="2027-04-09">09.–11.04.2027</time><span class="st-e"><b>Imola</b><span class="st-s"><a href="porsche-carrera-cup-deutschland/">Porsche Carrera Cup Deutschland</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-gtwc,#00c2b8)"><time class="st-d" datetime="2027-04-15">15.–18.04.2027</time><span class="st-e"><b>Paul Ricard · Endurance</b><span class="st-s"><a href="gt-world-challenge/">GT World Challenge Europe</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-gtwcau,#9eeee6)"><time class="st-d" datetime="2027-04-16">16.–18.04.2027</time><span class="st-e"><b>Phillip Island</b><span class="st-s"><a href="gt-world-challenge-australia/">GT World Challenge Australia</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-dtm,#4493a1)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>DTM Spielberg</b><span class="st-s"><a href="dtm/">DTM</a> · Red Bull Ring</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-gtmasters,#a0d8f8)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Red Bull Ring</b><span class="st-s"><a href="adac-gt-masters/">ADAC GT Masters</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-erc,#c8ea4a)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Rallye Sierra Morena (Andalusien)</b><span class="st-s"><a href="erc/">ERC</a> · Córdoba</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-gtwcam,#5fe0d4)"><time class="st-d" datetime="2027-05-07">07.–08.05.2027</time><span class="st-e"><b>Texas 8 Hour</b><span class="st-s"><a href="gt-world-challenge-america/">GT World Challenge America</a> · COTA</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-supercup,#8b79ae)"><time class="st-d" datetime="2027-06-03">03.–06.06.2027</time><span class="st-e"><b>Großer Preis von Monaco</b><span class="st-s"><a href="porsche-supercup/">Porsche Supercup</a></span></span><span class="st-z">Zeiten folgen</span></li>
+    </ol>
+    <p class="st-mehr"><a href="serien/">Alle Serien</a> · <a href="strecken/">Alle Strecken</a> · <a href="dieses-wochenende/">Dieses Wochenende</a></p>
+    <noscript><p class="st-stand">Die vollständige Zeitleiste mit Serienfilter, Wertungen und Regeln benötigt JavaScript.</p></noscript>
+  </div>
+  <!-- statisch:ende -->
+  </section>
   <section class="view" id="view-series"></section>
   <section class="view" id="view-standings"></section>
   <section class="view" id="view-tv"></section>
@@ -594,56 +652,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 APEX · Saison <span id="fuss-saison">2026</span> · 26 Serien<span id="datenstand"></span><br>
     Alle Zeiten in deutscher Zeit (MEZ/MESZ), ohne Gewähr — Startzeiten künftiger Rennen können sich noch verschieben.<br>
     <a class="legal-link ordner" href="serien/">Alle Serien</a> · <a class="legal-link ordner" href="strecken/">Alle Strecken</a> · <a class="legal-link ordner" href="dieses-wochenende/">Dieses Wochenende</a> · <a class="legal-link ordner" href="in-der-naehe/">In der Nähe</a> · <a class="legal-link ordner" href="aenderungen/">Änderungen</a> ·
-    <button class="legal-link" onclick="toggleLegal()" aria-expanded="false" aria-controls="legal">Datenschutz</button>
-    <div class="legal" id="legal">
-      <h3>Datenschutzerklärung</h3>
-
-      <h4>Grundsatz</h4>
-      <p>APEX ist ein privates, nicht-kommerzielles Projekt. Es werden keine Nutzerkonten geführt,
-      keine Cookies gesetzt, keine Reichweitenmessung durchgeführt und keine Daten an Dritte
-      weitergegeben. Es findet kein Tracking statt.</p>
-
-      <h4>Kontakt</h4>
-      <p>Fragen, Hinweise auf Fehler und Anliegen zum Datenschutz: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#107;&#111;&#110;&#116;&#97;&#107;&#116;&#46;&#97;&#112;&#101;&#120;&#46;&#109;&#111;&#116;&#111;&#114;&#115;&#112;&#111;&#114;&#116;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#107;&#111;&#110;&#116;&#97;&#107;&#116;&#46;&#97;&#112;&#101;&#120;&#46;&#109;&#111;&#116;&#111;&#114;&#115;&#112;&#111;&#114;&#116;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></p>
-
-      <h4>Hosting</h4>
-      <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst der GitHub Inc., USA.
-      Beim Aufruf überträgt Ihr Browser technisch notwendige Daten wie IP-Adresse, Datum, Uhrzeit
-      und aufgerufene Datei an GitHub. Diese Verarbeitung ist für die Auslieferung der Seite
-      erforderlich und erfolgt auf Grundlage eines berechtigten Interesses an einem sicheren und
-      funktionsfähigen Angebot (Art. 6 Abs. 1 lit. f DSGVO). Auf Umfang und Speicherdauer dieser
-      Server-Protokolle besteht kein Einfluss. Verbinden Sie einen APEX-Kalender mit Ihrer Kalender-App, ruft diese die
-      Kalenderdatei regelmäßig auf dieselbe Weise von GitHub ab.</p>
-
-      <h4>Kalenderdienste</h4>
-      <p>Wählen Sie auf einer Serienseite unter „Mit Kalender verbinden“ Google Kalender oder Outlook,
-      werden Sie auf die Seite des jeweiligen Anbieters weitergeleitet. APEX überträgt dabei keine
-      Daten an den Anbieter; für die Nutzung dort gelten die Datenschutzbestimmungen des Anbieters.</p>
-
-      <h4>Routenplanung</h4>
-      <p>Wählen Sie auf der Seite „In der Nähe“ oder auf den Streckenseiten „Route planen“, öffnet sich Google Maps. Dabei übergibt der Link
-      den gewählten Startort und das Ziel an Google. APEX selbst speichert oder überträgt diese Angaben nicht; für die
-      Nutzung von Google Maps gelten die Datenschutzbestimmungen von Google.</p>
-
-      <h4>Kontakt per E-Mail</h4>
-      <p>Schreiben Sie an die oben genannte Adresse, werden Ihre E-Mail-Adresse, der Inhalt Ihrer Nachricht und weitere Angaben aus der E-Mail (z. B. Datum und – falls angegeben – Ihr Name) gespeichert, um Ihre Anfrage zu beantworten. Rechtsgrundlage ist das berechtigte Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO). Die E-Mails werden über Gmail empfangen und gespeichert, einen Dienst der Google Ireland Limited; dabei kann eine Übermittlung an die Google LLC in den USA erfolgen, die nach dem EU-US Data Privacy Framework zertifiziert ist. Die Angaben werden nicht weitergegeben und gelöscht, sobald die Anfrage erledigt ist und keine Gründe für eine weitere Aufbewahrung bestehen. Die Kontaktaufnahme ist freiwillig; alle Inhalte dieser Seite sind ohne sie nutzbar.</p>
-
-      <h4>Schriftarten</h4>
-      <p>Alle Schriftarten werden direkt von dieser Seite ausgeliefert. Es erfolgt kein Abruf von
-      Google Fonts oder anderen externen Anbietern; dabei werden keine Daten an Dritte übertragen.</p>
-
-      <h4>Speicherung auf Ihrem Gerät</h4>
-      <p>Ihre Serienauswahl im Filter, die Einstellung „Ergebnisse verbergen“, das gewählte Design (hell oder dunkel), nur wenn es
-      von der Einstellung des Geräts abweicht, der gewählte Startort der Seite „In der Nähe“, den auch die Streckenseiten für die Entfernung nutzen, und welche Meldungen unter „Änderungen“ ausgeblendet wurden, werden ausschließlich lokal in Ihrem Browser gespeichert und nicht an uns oder Dritte übertragen. Sie können diese Daten jederzeit über
-      die Einstellungen Ihres Browsers löschen.</p>
-
-      <h4>Ihre Rechte</h4>
-      <p>Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. APEX selbst erhebt über diese Seite keine personenbezogenen Daten. Betrifft Ihr Anliegen eine E-Mail an uns, genügt eine Nachricht an die oben genannte Adresse.</p>
-
-      <h4>Hinweis</h4>
-      <p>APEX ist ein privates, nicht-kommerzielles Projekt ohne Verbindung zu den dargestellten
-      Rennserien oder deren Rechteinhabern. Alle Angaben ohne Gewähr.</p>
-    </div>
+    <a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a>
   </footer>
 </div>
 
@@ -2018,14 +2027,6 @@ function renderSeries(){
 /* ═══════ TV ═══════ */
 /* ═══════ REGELN ═══════ */
 
-/* aria-expanded des Knopfs „Datenschutz“ = Zustand der Erklärung */
-function legalAria(){const el=document.getElementById("legal"),b=document.querySelector(".legal-link");if(el&&b)b.setAttribute("aria-expanded",String(el.classList.contains("on")));}
-function toggleLegal(){
-  const el=document.getElementById("legal"); if(!el)return;
-  el.classList.toggle("on"); legalAria();
-  if(el.classList.contains("on")) el.scrollIntoView({behavior:"smooth",block:"nearest"});
-}
-
 let RULES_OPEN = null;   /* welche Serie ist aufgeklappt */
 
 function toggleRule(sk){
@@ -2430,11 +2431,9 @@ function kurzerHinweis(txt){
   el.textContent=txt; el.classList.add("on");
   clearTimeout(HINWEIS_UHR); HINWEIS_UHR=setTimeout(()=>el.classList.remove("on"),1800);
 }
-/* #datenschutz (Link aus den Serienseiten): Datenschutzerklärung aufklappen und hinspringen */
+/* #datenschutz (alte Links und Lesezeichen): weiter zur Seite „Datenschutz“ */
 function zeigeDatenschutz(){
-  const el=document.getElementById("legal"); if(!el||!el.classList)return;
-  el.classList.add("on"); legalAria();
-  ohneAnimation(()=>{try{el.scrollIntoView({behavior:"instant",block:"start"});}catch(err){el.scrollIntoView(true);}});
+  try{location.replace("datenschutz/");}catch(err){location.href="datenschutz/";}
 }
 function applyHash(sofort){
   const h=location.hash.replace(/^#/,""); if(!h)return;
