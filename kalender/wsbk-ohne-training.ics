@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · Superbike-WM (ohne Trainings)
 X-WR-CALDESC:Superbike-WM — Rennen\, Sprints und Qualifying in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-wsbk11-Superpole@apex-motorsport
 DTSTAMP:20261005T195900Z

@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · MotoGP (ohne Trainings)
 X-WR-CALDESC:MotoGP — Rennen\, Sprints und Qualifying in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-mgp1-Sprint@apex-motorsport
 DTSTAMP:20260925T230300Z

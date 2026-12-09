@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · Intercontinental GT Challenge
 X-WR-CALDESC:Intercontinental GT Challenge — alle Sessions in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-nls0-Rennen24h@apex-motorsport
 DTSTAMP:20260927T231300Z

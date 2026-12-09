@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · GT World Challenge Asia (ohne Trainings)
 X-WR-CALDESC:GT World Challenge Asia — Rennen\, Sprints und Qualifying in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-gtwcas1-ganztag@apex-motorsport
 DTSTAMP:20261120T161855Z
