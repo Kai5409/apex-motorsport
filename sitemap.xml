@@ -666,6 +666,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://apexkalender.de/strecken/kansas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://apexkalender.de/strecken/road-america/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
