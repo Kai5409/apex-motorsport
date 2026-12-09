@@ -1,52 +1,196 @@
 [
   {"s": "f1", "rd": 1, "sz": "2027", "prov": true, "name": "Großer Preis von Bahrain · Sprint", "loc": "Sakhir", "d0": "2027-03-12", "d1": "2027-03-14", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "12:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "16:30"},
+      {"n": "Sprint", "day": "Sa", "t": "13:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "17:00"},
+      {"n": "Rennen", "day": "So", "t": "16:00"}
+    ]},
   {"s": "f1", "rd": 2, "sz": "2027", "prov": true, "name": "Großer Preis von Saudi-Arabien", "loc": "Dschidda", "d0": "2027-03-19", "d1": "2027-03-21", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "14:30"},
+      {"n": "FP2", "day": "Fr", "t": "18:00"},
+      {"n": "FP3", "day": "Sa", "t": "14:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "18:00"},
+      {"n": "Rennen", "day": "So", "t": "19:00"}
+    ]},
   {"s": "f1", "rd": 3, "sz": "2027", "prov": true, "name": "Großer Preis von Australien · Sprint", "loc": "Albert Park", "d0": "2027-04-02", "d1": "2027-04-04", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "03:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "07:30"},
+      {"n": "Sprint", "day": "Sa", "t": "03:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "07:00"},
+      {"n": "Rennen", "day": "So", "t": "07:00"}
+    ]},
   {"s": "f1", "rd": 4, "sz": "2027", "prov": true, "name": "Großer Preis von Japan · Sprint", "loc": "Suzuka", "d0": "2027-04-09", "d1": "2027-04-11", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "04:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "08:30"},
+      {"n": "Sprint", "day": "Sa", "t": "04:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "08:00"},
+      {"n": "Rennen", "day": "So", "t": "08:00"}
+    ]},
   {"s": "f1", "rd": 5, "sz": "2027", "prov": true, "name": "Großer Preis von China", "loc": "Shanghai", "d0": "2027-04-16", "d1": "2027-04-18", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "07:30"},
+      {"n": "FP2", "day": "Fr", "t": "11:00"},
+      {"n": "FP3", "day": "Sa", "t": "06:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "10:00"},
+      {"n": "Rennen", "day": "So", "t": "09:00"}
+    ]},
   {"s": "f1", "rd": 6, "sz": "2027", "prov": true, "name": "Großer Preis von Miami", "loc": "Miami", "d0": "2027-04-30", "d1": "2027-05-02", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "19:30"},
+      {"n": "FP2", "day": "Fr", "t": "23:00"},
+      {"n": "FP3", "day": "Sa", "t": "18:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "22:00"},
+      {"n": "Rennen", "day": "So", "t": "22:00"}
+    ]},
   {"s": "f1", "rd": 7, "sz": "2027", "prov": true, "name": "Großer Preis von Kanada · Sprint", "loc": "Montréal", "d0": "2027-05-21", "d1": "2027-05-23", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "18:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "22:30"},
+      {"n": "Sprint", "day": "Sa", "t": "18:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "22:00"},
+      {"n": "Rennen", "day": "So", "t": "21:00"}
+    ]},
   {"s": "f1", "rd": 8, "sz": "2027", "prov": true, "name": "Großer Preis von Monaco · Sprint", "loc": "Monaco", "d0": "2027-06-04", "d1": "2027-06-06", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "12:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "16:30"},
+      {"n": "Sprint", "day": "Sa", "t": "12:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 9, "sz": "2027", "prov": true, "name": "Großer Preis von Portugal", "loc": "Portimão", "d0": "2027-06-18", "d1": "2027-06-20", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "14:30"},
+      {"n": "FP2", "day": "Fr", "t": "18:00"},
+      {"n": "FP3", "day": "Sa", "t": "13:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "17:00"},
+      {"n": "Rennen", "day": "So", "t": "16:00"}
+    ]},
   {"s": "f1", "rd": 10, "sz": "2027", "prov": true, "name": "Großer Preis von Großbritannien · Sprint", "loc": "Silverstone", "d0": "2027-07-02", "d1": "2027-07-04", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "13:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "17:30"},
+      {"n": "Sprint", "day": "Sa", "t": "13:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "17:00"},
+      {"n": "Rennen", "day": "So", "t": "16:00"}
+    ]},
   {"s": "f1", "rd": 11, "sz": "2027", "prov": true, "name": "Großer Preis von Österreich", "loc": "Red Bull Ring", "d0": "2027-07-09", "d1": "2027-07-11", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "13:30"},
+      {"n": "FP2", "day": "Fr", "t": "17:00"},
+      {"n": "FP3", "day": "Sa", "t": "12:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 12, "sz": "2027", "prov": true, "name": "Großer Preis von Belgien", "loc": "Spa-Francorchamps", "d0": "2027-07-23", "d1": "2027-07-25", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "13:30"},
+      {"n": "FP2", "day": "Fr", "t": "17:00"},
+      {"n": "FP3", "day": "Sa", "t": "12:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 13, "sz": "2027", "prov": true, "name": "Großer Preis von Ungarn", "loc": "Hungaroring", "d0": "2027-07-30", "d1": "2027-08-01", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "13:30"},
+      {"n": "FP2", "day": "Fr", "t": "17:00"},
+      {"n": "FP3", "day": "Sa", "t": "12:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 14, "sz": "2027", "prov": true, "name": "Großer Preis von Italien · Sprint", "loc": "Monza", "d0": "2027-09-03", "d1": "2027-09-05", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "12:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "16:30"},
+      {"n": "Sprint", "day": "Sa", "t": "12:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 15, "sz": "2027", "prov": true, "name": "Großer Preis von Spanien", "loc": "Madring", "d0": "2027-09-10", "d1": "2027-09-12", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "13:30"},
+      {"n": "FP2", "day": "Fr", "t": "17:00"},
+      {"n": "FP3", "day": "Sa", "t": "12:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "16:00"},
+      {"n": "Rennen", "day": "So", "t": "15:00"}
+    ]},
   {"s": "f1", "rd": 16, "sz": "2027", "prov": true, "name": "Großer Preis von Aserbaidschan", "loc": "Baku", "d0": "2027-09-24", "d1": "2027-09-26", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "10:30"},
+      {"n": "FP2", "day": "Fr", "t": "14:00"},
+      {"n": "FP3", "day": "Sa", "t": "10:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "14:00"},
+      {"n": "Rennen", "day": "So", "t": "13:00"}
+    ]},
   {"s": "f1", "rd": 17, "sz": "2027", "prov": true, "name": "Großer Preis der Türkei", "loc": "Istanbul Park", "d0": "2027-10-01", "d1": "2027-10-03", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "12:30"},
+      {"n": "FP2", "day": "Fr", "t": "16:00"},
+      {"n": "FP3", "day": "Sa", "t": "11:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "15:00"},
+      {"n": "Rennen", "day": "So", "t": "14:00"}
+    ]},
   {"s": "f1", "rd": 18, "sz": "2027", "prov": true, "name": "Großer Preis von Singapur", "loc": "Singapur", "d0": "2027-10-08", "d1": "2027-10-10", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "11:30"},
+      {"n": "FP2", "day": "Fr", "t": "15:00"},
+      {"n": "FP3", "day": "Sa", "t": "11:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "15:00"},
+      {"n": "Rennen", "day": "So", "t": "14:00"}
+    ]},
   {"s": "f1", "rd": 19, "sz": "2027", "prov": true, "name": "Großer Preis der USA", "loc": "COTA", "d0": "2027-10-22", "d1": "2027-10-24", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "19:30"},
+      {"n": "FP2", "day": "Fr", "t": "23:00"},
+      {"n": "FP3", "day": "Sa", "t": "19:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "23:00"},
+      {"n": "Rennen", "day": "So", "t": "22:00"}
+    ]},
   {"s": "f1", "rd": 20, "sz": "2027", "prov": true, "name": "Großer Preis von Mexiko", "loc": "Mexiko-Stadt", "d0": "2027-10-29", "d1": "2027-10-31", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "19:30"},
+      {"n": "FP2", "day": "Fr", "t": "23:00"},
+      {"n": "FP3", "day": "Sa", "t": "19:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "23:00"},
+      {"n": "Rennen", "day": "So", "t": "21:00"}
+    ]},
   {"s": "f1", "rd": 21, "sz": "2027", "prov": true, "name": "Großer Preis von São Paulo · Sprint", "loc": "Interlagos", "d0": "2027-11-05", "d1": "2027-11-07", "status": "up",
-    "sessions": []},
-  {"s": "f1", "rd": 22, "sz": "2027", "prov": true, "name": "Großer Preis von Las Vegas", "loc": "Las Vegas", "d0": "2027-11-18", "d1": "2027-11-20", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "15:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "19:30"},
+      {"n": "Sprint", "day": "Sa", "t": "15:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "19:00"},
+      {"n": "Rennen", "day": "So", "t": "18:00"}
+    ]},
+  {"s": "f1", "rd": 22, "sz": "2027", "prov": true, "name": "Großer Preis von Las Vegas", "loc": "Las Vegas", "d0": "2027-11-19", "d1": "2027-11-21", "status": "up",
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "01:30"},
+      {"n": "FP2", "day": "Fr", "t": "05:00"},
+      {"n": "FP3", "day": "Sa", "t": "01:30"},
+      {"n": "Qualifying", "day": "Sa", "t": "05:00"},
+      {"n": "Rennen", "day": "So", "t": "05:00"}
+    ]},
   {"s": "f1", "rd": 23, "sz": "2027", "prov": true, "name": "Großer Preis von Katar · Sprint", "loc": "Lusail", "d0": "2027-12-03", "d1": "2027-12-05", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "14:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "18:30"},
+      {"n": "Sprint", "day": "Sa", "t": "15:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "19:00"},
+      {"n": "Rennen", "day": "So", "t": "17:00"}
+    ]},
   {"s": "f1", "rd": 24, "sz": "2027", "prov": true, "name": "Großer Preis von Abu Dhabi · Sprint", "loc": "Yas Marina", "d0": "2027-12-10", "d1": "2027-12-12", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Fr", "t": "10:30"},
+      {"n": "Sprint-Quali", "day": "Fr", "t": "14:30"},
+      {"n": "Sprint", "day": "Sa", "t": "11:00"},
+      {"n": "Qualifying", "day": "Sa", "t": "15:00"},
+      {"n": "Rennen", "day": "So", "t": "14:00"}
+    ]},
   {"s": "wec", "rd": 1, "sz": "2027", "prov": true, "name": "Qatar 1812 km", "loc": "Lusail", "d0": "2027-03-25", "d1": "2027-03-27", "status": "up",
     "sessions": [
       {"n": "Rennen", "day": "Sa", "t": "11:00"}
