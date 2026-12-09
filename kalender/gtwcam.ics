@@ -77,6 +77,16 @@ LOCATION:Indianapolis
 DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
 END:VEVENT
 BEGIN:VEVENT
+UID:apex-gtwcam1-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Sonoma
+LOCATION:Sonoma
+DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
 UID:apex-gtwcam2-2027-ganztag@apex-motorsport
 DTSTAMP:20261120T161855Z
 DTSTART;VALUE=DATE:20270507
@@ -85,5 +95,55 @@ TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Texas 8 Hour
 LOCATION:COTA
 DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam3-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Watkins Glen
+LOCATION:Watkins Glen
+DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Watkins Glen — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam4-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road Atlanta
+LOCATION:Road Atlanta
+DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam5-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road America
+LOCATION:Road America
+DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam6-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Barber
+LOCATION:Barber
+DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam7-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Indianapolis · Finale
+LOCATION:Indianapolis
+DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
 END:VEVENT
 END:VCALENDAR
