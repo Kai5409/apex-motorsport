@@ -934,7 +934,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .sz-links a:hover{text-decoration:underline;text-underline-offset:3px}
 .sz-links .sz-abo{color:var(--gold)}
 /* Links zur Seite „Saison“ auf Serienseiten (über dem Saison-Umschalter) und auf „Dieses Wochenende“ (Leerzustand) */
-.szlink{margin:0 0 12px;font:500 12px/1.4 var(--mono);letter-spacing:.04em}
+.szlink{margin:28px 0 12px;font:500 12px/1.4 var(--mono);letter-spacing:.04em}
 .szlink a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--gold-fl);padding-bottom:1px}
 .szlink a span{color:var(--gold)}
 .szlink a:hover{color:var(--gold)}

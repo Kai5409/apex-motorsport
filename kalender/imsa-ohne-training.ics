@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · IMSA (ohne Trainings)
 X-WR-CALDESC:IMSA — Rennen\, Sprints und Qualifying in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-imsa1-ganztag@apex-motorsport
 DTSTAMP:20261010T105258Z

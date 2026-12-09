@@ -30,6 +30,7 @@
 <meta name="twitter:title" content="APEX — Motorsport-Kalender 2027">
 <meta name="twitter:description" content="Motorsport-Kalender 2027 für 26 Serien: Formel 1, MotoGP, WEC, DTM, WRC und mehr – Zeitplan in MEZ/MESZ, Wertungen und TV-Sender für DE, AT und CH.">
 <meta name="twitter:image" content="https://apexkalender.de/logo-apex.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"APEX","url":"https://apexkalender.de/","inLanguage":"de"}</script>
 <style>
 /* Schriften lokal ausgeliefert - kein Abruf von Google-Servern, keine Datenuebertragung an Dritte. */
 @font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/anton-latin-400-normal.woff2") format("woff2")}
@@ -255,6 +256,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .szl:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
 .szl+.aend{margin-top:22px}
 .szl+.heute{margin-top:26px}
+@media(max-width:640px){.szl{gap:7px}.szl .aend-tit{font-size:13px;white-space:normal;overflow:visible;text-overflow:clip}}
 @media(max-width:640px){.aend-mw{display:none}.aend-mehr{padding:4px 8px}.aend-ev{gap:8px}}
 .tl-heute::before{top:-8px;bottom:0}
 /* Live-Info („Als Nächstes“ / „Jetzt live“): steht nicht mehr im Kopf, sondern auf allen Bildschirmen in der Zeitleiste –
@@ -1344,7 +1346,7 @@ function saisonZeile(){
   return saisonWinter()?`<a class="onair-we onair-sz" href="${ordnerHref(SAISON_SZ.href)}">Alle Saisonstarts ${SAISON_SZ.jahr} <span aria-hidden="true">→</span></a>`:"";
 }
 function saisonLeisteHTML(){
-  return saisonWinter()?`<a class="aend szl" id="szl" href="${ordnerHref(SAISON_SZ.href)}"><i class="aend-bar"></i><span class="aend-tit"><b>Saison ${SAISON_SZ.jahr}</b> – alle Saisonstarts und Neuerungen</span><span class="aend-pf" aria-hidden="true">→</span></a>`:"";
+  return saisonWinter()?`<a class="aend szl" id="szl" href="${ordnerHref(SAISON_SZ.href)}"><i class="aend-bar"></i><span class="aend-tit"><b>Saison ${SAISON_SZ.jahr}:</b> Saisonstarts &amp; Neuerungen</span><span class="aend-pf" aria-hidden="true">→</span></a>`:"";
 }
 function saisonFuss(){
   const s=document.getElementById("fuss-sz"); if(!s||!SAISON_SZ)return;

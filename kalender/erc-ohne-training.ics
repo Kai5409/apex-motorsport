@@ -6,6 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:APEX · ERC (ohne Trainings)
 X-WR-CALDESC:ERC — Rennen\, Sprints und Qualifying in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:apex-erc7-Etappe1@apex-motorsport
 DTSTAMP:20261014T210800Z
