@@ -11,10 +11,11 @@
   --rule:#302e2b; --gold:#d8a84b; --serie:#ff3000;
   /* Gold zweigeteilt: --gold für Schrift, --gold-fl für Flächen, Balken, Ringe, Abzeichen, Schalter und Punkte in Grafiken
      (--auf-gold: Schrift auf --gold-fl) */
-  --gold-fl:#d8a84b; --auf-gold:#141210;
+  --gold-fl:#d8a84b; --auf-gold:#141210; --gold-kante:#d8a84b;
+  /* Auszeichnung (Pokal, Titel, Platz 1): bleibt auch auf Serienseiten gold */
+  --auszeichnung:#d8a84b; --auszeichnung-fl:#d8a84b;
   /* Nebentext, vergangene Termine, „live“, Punkt „gefahren“ der Saisonkarte, Legende „In der Nähe“, nächstes Rennen */
-  --paper2:#cfc8bb; --vergangen:#b8b1a4; --live:#ff5a36; --punkt-d:#6f685d; --lg-titel:#7a7366; --lg-text:#b3ac9f;
-  --next-flaeche:rgba(216,168,75,.08);
+  --paper2:#cfc8bb; --vergangen:#b8b1a4; --live:#ff1f4b; --auf-live:#fff; --punkt-d:#6f685d; --lg-titel:#7a7366; --lg-text:#b3ac9f;
   /* Knopf „＋ Ganzes Wochenende in Kalender“: Grund, Rand, Grund beim Darüberfahren */
   --gknopf:transparent; --gknopf-rand:#302e2b; --gknopf-hover:transparent;
   /* Karten: Meer, Land, Land DACH, Küste, Grenzen, Gradnetz; Felder und Schatten über der Karte */
@@ -29,14 +30,19 @@
 /* Helles Design (Knopf ☀/☾, sonst wie Gerät bzw. Browser) – Schrift mindestens 4,5:1 auf --bg, --bg2 und --bg3 */
 :root[data-design="hell"]{
   --bg:#f6f3ec; --bg2:#ece7dd; --bg3:#e3ddd1; --paper:#1b1916; --muted:#5e584f; --faint:#b3ab9e;
-  --rule:#d8d1c4; --gold:#875800; --gold-fl:#e0a82e; --auf-gold:#241a06;
-  --paper2:#3d3832; --vergangen:#676157; --live:#b92c01; --punkt-d:#9b9488; --lg-titel:#676157; --lg-text:#4a453e;
-  --next-flaeche:rgba(224,168,46,.17);
-  --gknopf:rgba(224,168,46,.13); --gknopf-rand:rgba(192,138,18,.5); --gknopf-hover:rgba(224,168,46,.22);
+  --rule:#d8d1c4; --gold:#875800; --gold-fl:#e0a82e; --auf-gold:#241a06; --gold-kante:#c08a12;
+  --auszeichnung:#875800; --auszeichnung-fl:#e0a82e;
+  --paper2:#3d3832; --vergangen:#676157; --live:#c0002a; --punkt-d:#9b9488; --lg-titel:#676157; --lg-text:#4a453e;
   --meer:#dde5ea; --land:#f3f0e9; --land-dach:#e6dfd1; --kueste:#b4ab9c; --grenze:#cdc5b7; --netz:#e9e4da;
   --karte-feld:rgba(246,243,236,.97); --karte-knopf:rgba(246,243,236,.94); --feld-schatten:0 10px 28px rgba(27,25,22,.18);
   color-scheme:light;
 }
+/* Akzent: Gold (APEX). Was zu einer Serie gehört (Serien- und Archivseite ganz, auf Sammelseiten der einzelne Eintrag), trägt
+   die Klasse sc und sc-<serie>; die Farben --sc (Flächen), --sct (Schrift) und --sca (Schrift darauf) setzt jede Seite */
+.sc{--gold:var(--sct);--gold-fl:var(--sc);--gold-kante:var(--sc);--auf-gold:var(--sca);--serie:var(--sc)}
+/* Tönungen aus --gold-fl (nächstes Rennen, Knopf „Ganzes Wochenende“): folgen so in .sc der Serienfarbe */
+:root,.sc{--next-flaeche:color-mix(in srgb,var(--gold-fl) 8%,transparent)}
+:root[data-design="hell"],:root[data-design="hell"] .sc{--next-flaeche:color-mix(in srgb,var(--gold-fl) 17%,transparent);--gknopf:color-mix(in srgb,var(--gold-fl) 13%,transparent);--gknopf-rand:color-mix(in srgb,var(--gold-kante) 50%,transparent);--gknopf-hover:color-mix(in srgb,var(--gold-fl) 22%,transparent)}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
@@ -229,7 +235,7 @@ h2.sec .abg[hidden]{display:none}
 .races{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .race{border-bottom:1px solid var(--rule)}
 .race.hl{animation:hl 1.6s ease-out}
-@keyframes hl{0%{background:rgba(216,168,75,.18)}100%{background:transparent}}
+@keyframes hl{0%{background:color-mix(in srgb,var(--gold-fl) 18%,transparent)}100%{background:transparent}}
 .rh{position:relative;width:100%;display:grid;grid-template-columns:30px 74px minmax(0,1fr) auto 16px;align-items:center;gap:12px;padding:14px 2px;text-align:left;cursor:pointer}
 .gp{display:block;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer;font-weight:600;font-size:15px;line-height:1.3;color:inherit}
 .gp::after{content:"";position:absolute;inset:0}
@@ -300,10 +306,10 @@ h2.sec .abg[hidden]{display:none}
 .tbl .nm{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tbl .tm{display:block;font-size:12.5px;color:var(--muted);font-weight:400;overflow:hidden;text-overflow:ellipsis}
 .tbl .pt{font:500 14px var(--mono)}
-.tbl li:first-child .p{color:var(--gold)}
+.tbl li:first-child .p{color:var(--auszeichnung)}
 /* Titel entschieden: Pokal und Text neben dem Namen an Platz 1 (rutscht bei wenig Platz unter den Namen) */
 .tbl li.champz .nm{white-space:normal}
-.champ{display:inline-flex;align-items:center;gap:5px;margin-left:8px;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--gold);white-space:nowrap;vertical-align:1px}
+.champ{display:inline-flex;align-items:center;gap:5px;margin-left:8px;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--auszeichnung);white-space:nowrap;vertical-align:1px}
 .champ .pokal{width:13px;height:13px;flex:none}
 .more{background:none;border:0;color:var(--paper);padding:12px 2px;cursor:pointer;font-size:13.5px;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .wreveal{font-size:13.5px}
@@ -439,7 +445,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wf-pf{display:inline-block;flex:none;margin-left:-2px;font-size:12px;color:var(--muted);transition:transform .2s,color .15s}
 .wf-an:hover .wf-pf{color:var(--paper)}
 .wf-grp.offen{border-color:var(--paper)}
-.wf-grp.offen .wf-pf{color:var(--gold);transform:rotate(180deg)}
+.wf-grp.offen .wf-pf{color:var(--paper);transform:rotate(180deg)}
 .wf-grp.aus{border-color:var(--rule)}
 .wf-grp.aus .wf-an{color:var(--muted)}
 .wf-grp.aus .wf-an::before{background:none;box-shadow:inset 0 0 0 1.5px var(--gf,var(--muted))}
@@ -449,7 +455,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wf-fam{position:relative}
 .wf-fam .wf-pf{margin-left:0;transition:transform .2s}
 .wf-fam.offen{border-color:var(--paper)}
-.wf-fam.offen .wf-pf{color:var(--gold);transform:rotate(180deg)}
+.wf-fam.offen .wf-pf{color:var(--paper);transform:rotate(180deg)}
 .wf-fz{font:600 9.5px/1 var(--mono);color:var(--gold)}
 .wf-fpanel{display:flex;flex-direction:column;align-items:flex-start;gap:10px;align-self:stretch;margin:-2px 0 0 12px;padding:10px 0 2px 12px;border-left:2px solid var(--rule)}
 .wsk-plus{color:var(--muted)}
@@ -488,9 +494,11 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wel a:hover .wpf,.wel a:focus-visible .wpf{color:var(--gold);transform:translateX(2px)}
 /* im Zeitplan ausgeblendete Serie (Serienfilter): gedämpft */
 .wel li.gedaempft a{opacity:.55}
+/* jeder Eintrag mit der Kante seiner Serie */
+.wel li.sc>a{box-shadow:inset 3px 0 0 var(--sc);padding-left:12px}
 .wtag h3{display:flex;align-items:baseline;gap:10px;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.1;text-transform:uppercase;letter-spacing:.01em;margin:26px 0 8px}
 .wplan .sechead+.wtag h3,.wplan .wnix+.wtag h3{margin-top:4px}
-.wheute{font:600 11px var(--mono);color:var(--auf-gold);background:var(--gold-fl);border-radius:3px;padding:2px 6px;letter-spacing:.06em;text-transform:uppercase}
+.wheute{font:600 11px var(--mono);color:var(--auf-live);background:var(--live);border-radius:3px;padding:2px 6px;letter-spacing:.06em;text-transform:uppercase}
 .wsl{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .wsl li{border-bottom:1px solid var(--rule)}
 .wsl a{display:grid;grid-template-columns:78px 92px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 2px;text-decoration:none;color:inherit}
@@ -501,7 +509,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wsi{min-width:0}
 .wsi b{font-weight:500}
 .wsi>span{display:block;font-size:13px;color:var(--muted);margin-top:1px}
-.wsl li.race a{background:linear-gradient(90deg,rgba(216,168,75,.08),transparent 60%);box-shadow:inset 3px 0 0 var(--gold-fl)}
+.wsl li.race a{background:linear-gradient(90deg,color-mix(in srgb,var(--gold-fl) 8%,transparent),transparent 60%);box-shadow:inset 3px 0 0 var(--gold-fl)}
 /* Uhrzeit nicht direkt am goldenen Balken (wie am Handy); Spalten bleiben mit den übrigen Zeilen bündig */
 .wsl li.race a{padding-left:8px;grid-template-columns:72px 92px minmax(0,1fr)}
 .wsl li.race .wsi b{font-weight:700}
@@ -523,7 +531,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wtagwahl .seg button b{font-weight:600;font-size:14.5px}
 .wtagwahl .seg button span{font:12px var(--mono);color:var(--muted)}
 .wtagwahl .seg button[aria-pressed="true"] span{color:var(--paper)}
-.wtagwahl .seg button.heute b::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold-fl);margin-left:5px;vertical-align:2px}
+.wtagwahl .seg button.heute b::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-left:5px;vertical-align:2px}
 .wplan .wtagwahl~.wtag h3{margin-top:14px}
 /* Breit genug für alle Tage nebeneinander: „Auf dem Programm“ oben über die ganze Breite, darunter der Zeitplan als Raster */
 .wk.raster{display:block}
@@ -534,12 +542,12 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wr-zelle{list-style:none;margin:0;padding:6px 6px 8px;border-top:1px solid var(--rule);border-left:1px solid var(--rule);min-width:0;display:flex;flex-direction:column;gap:4px}
 .wr-zeile.luecke .wr-std,.wr-zeile.luecke .wr-zelle{border-top-color:var(--faint);border-top-style:dashed}
 .wr-spalt{grid-column:1/-1;height:9px;border-top:1px dashed var(--faint)}
-.wr-zelle.heute,.wr-tag.heute{background:rgba(216,168,75,.045)}
+.wr-zelle.heute,.wr-tag.heute{background:color-mix(in srgb,var(--gold-fl) 4.5%,transparent)}
 /* Kopf der Spalten bleibt beim Scrollen oben stehen */
 .wr-kopfzeile>*{position:sticky;top:0;z-index:3;background:var(--bg)}
 .wr-kopfzeile .wr-std{border-top:0}
 .wr-tag{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:10px 10px 10px 12px;border-left:1px solid var(--rule);border-bottom:2px solid var(--paper)}
-.wr-tag.heute{background:linear-gradient(rgba(216,168,75,.08),rgba(216,168,75,.08)),var(--bg)}
+.wr-tag.heute{background:linear-gradient(color-mix(in srgb,var(--gold-fl) 8%,transparent),color-mix(in srgb,var(--gold-fl) 8%,transparent)),var(--bg)}
 .wr-tag b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .wr-tag span{font:12px var(--mono);color:var(--muted);white-space:nowrap}
 .wr-tag .wheute{font-style:normal;margin-left:6px}
@@ -554,7 +562,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wr-zelle .wsi{grid-area:si}
 .wr-zelle .wsi b{font-size:14px}
 .wr-zelle .wsi>span{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.wr-zelle li.race a{background:linear-gradient(90deg,rgba(216,168,75,.12),rgba(216,168,75,.03));box-shadow:inset 3px 0 0 var(--gold-fl);padding-left:10px}
+.wr-zelle li.race a{background:linear-gradient(90deg,color-mix(in srgb,var(--gold-fl) 12%,transparent),color-mix(in srgb,var(--gold-fl) 3%,transparent));box-shadow:inset 3px 0 0 var(--gold-fl);padding-left:10px}
 .wr-zelle li.race .wsi b{font-weight:700}
 .wr-zelle li.race .wzt{font-weight:600}
 .wr-zelle li.ohne .wzt small{display:inline;font:12px var(--text);color:var(--muted)}
@@ -664,7 +672,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .nah .band{margin:22px 0 0;padding:0 0 7px;border-bottom:1px solid var(--rule);font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:12px}
 .nah .band b{color:var(--paper);font-weight:500}
 .nah .ort{border-bottom:1px solid var(--rule);padding:13px 2px 14px;transition:background .2s}
-.nah .ort.aktiv{background:linear-gradient(90deg,rgba(216,168,75,.10),transparent 70%)}
+.nah .ort.aktiv{background:linear-gradient(90deg,color-mix(in srgb,var(--gold-fl) 10%,transparent),transparent 70%)}
 .nah .ort-kopf{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:10px;width:100%;border:0;background:none;padding:0;text-align:left;cursor:pointer}
 .nah .ort-kopf .p{width:10px;height:10px;border-radius:50%;background:var(--pc);box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--pr,transparent);transform:translateY(1px)}
 .nah .ort-kopf b{font-weight:600;font-size:16px;line-height:1.3}
@@ -694,8 +702,8 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 
 /* Streckenseiten (strecken/<slug>/): Aufbau wie die Serienseiten; Serienkürzel statt Rundennummer, Farbbalken in
    Abschnitten (je Serie an der Strecke), Faktenleiste, Variantenkacheln, Entfernung, Kartenausschnitt mit Infokarte */
-.strecke-seite h1 .bar.serien{display:flex;gap:4px;width:auto;background:none}
-.strecke-seite h1 .bar.serien i{display:block;width:30px;height:6px}
+h1 .bar.serien{display:flex;gap:4px;width:auto;background:none}
+h1 .bar.serien i{display:block;width:30px;height:6px}
 .strecke-seite .subnav a.on{border-bottom-color:var(--gold-fl)}
 .strort{margin:12px 0 0;font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .stroff{margin:8px 0 0;font:500 17px/1.3 var(--text);color:var(--paper)}
@@ -714,10 +722,15 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
   .fakten div:nth-child(n+3){border-top:1px solid var(--rule)}
 }
 /* Terminliste: statt Rundennummer das Serienkürzel in Serienfarbe */
-.strecke-seite .rh{grid-template-columns:46px 74px minmax(0,1fr) auto 16px}
-.strecke-seite .rb{padding-left:132px}
-.rd.sk{font:600 12px var(--mono);letter-spacing:.02em;text-align:left;white-space:nowrap}
+.strecke-seite .rh{grid-template-columns:80px 74px minmax(0,1fr) auto 16px}
+.strecke-seite .rb{padding-left:166px}
+.rd.sk{font:600 12px/1.25 var(--mono);letter-spacing:.02em;text-align:left;white-space:normal}
 .race.past .rd.sk{opacity:.7}
+/* jeder Termin mit der Kante seiner Serie */
+.strecke-seite li.race.sc>.rh{box-shadow:inset 3px 0 0 var(--sc);padding-left:12px}
+.strecke-seite li.race.sc>.rb{padding-left:176px}
+@media (max-width:560px){.strecke-seite li.race.sc>.rb{padding-left:75px}}
+@media (max-width:420px){.strecke-seite li.race.sc>.rb{padding-left:42px}}
 .rlinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0}
 .rb .rlinks:first-child{margin-top:0}
 .rlinks .allres{margin:0}
@@ -725,6 +738,8 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 @media (max-width:420px){.strecke-seite .rb{padding-left:32px}}
 /* Karte „Nächster Termin“ */
 .nextcard .where b{font:600 12.5px var(--mono);letter-spacing:.02em}
+/* weitere Serien am selben Wochenende, Kürzel in ihrer Farbe */
+.nextcard .auch{margin-top:6px;font-size:13px}
 .nextcard .zur{display:inline-block;margin-top:12px;font-size:14px;color:var(--muted);text-decoration-color:var(--faint);text-underline-offset:3px}
 .nextcard .zur:hover{color:var(--paper)}
 .nextcard .evcal+.zur{display:block;width:fit-content}
@@ -890,7 +905,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .sz h3 a:hover{text-decoration:underline;text-underline-offset:3px}
 .sz-cd{font:500 11px/1 var(--mono);color:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:5px 9px;white-space:nowrap}
 .sz-cd:empty{display:none}
-.sz-cd.live{color:var(--live,#ff3000);border-color:currentColor}
+.sz-cd.live{color:var(--live);border-color:currentColor}
 .sz-lab{display:block;font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
 .sz-neu-k{margin-top:14px}
 .sz-neu{margin:0;padding-left:18px;font-size:14px;line-height:1.5}
@@ -1011,7 +1026,7 @@ header.top .jahrnav{margin-right:14px}
 .jn-jahr{font-family:var(--display);font-size:23px;line-height:1;font-weight:400;letter-spacing:.03em;color:var(--gold);padding:0 3px}
 .jn-p{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;background:none;border:0;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
 .jn-z{font-size:21px;line-height:1}
-a.jn-p:hover,button.jn-p:hover{color:var(--gold)}
+a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
 .jn-p[aria-disabled]{color:var(--faint);opacity:.3;cursor:default}
 @media (max-width:419px){header.top.mitpfeil .toplink{display:none}header.top.mitpfeil .jahrnav{margin-right:4px}}
 /* Wertung einer archivierten Saison: Link auf ihre Archivseite */
@@ -1034,7 +1049,7 @@ a.jn-p:hover,button.jn-p:hover{color:var(--gold)}
 .az li{background:var(--bg2);border:1px solid var(--rule);border-radius:10px;padding:12px 14px 11px;min-width:0}
 .az li>b{display:block;font-family:var(--display);font-weight:400;font-size:34px;line-height:1;color:var(--paper)}
 .az li>span:not(.champ){display:block;font-size:13px;color:var(--muted);margin-top:5px}
-.az .aztitel{grid-column:span 2;border-left:3px solid var(--gold-fl)}
+.az .aztitel{grid-column:span 2;border-left:3px solid var(--auszeichnung-fl)}
 .az .aztitel .champ{margin:0}
 .az .aztitel .azname{display:block;font:600 16px/1.3 var(--text);color:var(--paper);margin-top:6px;overflow-wrap:anywhere}
 .az li small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
@@ -1049,7 +1064,7 @@ a.jn-p:hover,button.jn-p:hover{color:var(--gold)}
 .ar details.erg{border:0;margin-top:8px}
 .erg summary{padding:6px 0;font-weight:500;font-size:13.5px;color:var(--gold);justify-content:flex-start;gap:10px}
 .erg summary small{font:400 12px var(--mono);color:var(--muted)}
-.erg summary::after{order:-1;font-size:16px;width:12px;color:var(--gold)}
+.erg summary::after{order:-1;font-size:16px;width:12px;color:var(--paper)}
 .erg .tbl{margin-top:6px}
 .erg .tbl li{padding:7px 2px}
 .erg .tbl .nm{white-space:normal}
