@@ -268,13 +268,14 @@
     else alt();
   }
 
-  /* Nächstes Rennen nach dem heutigen Datum: erstes Event, das noch nicht vorbei ist */
+  /* Nächstes Rennen nach dem heutigen Datum: erstes Event, das noch nicht vorbei ist; bei gleichem Start nach data-rang
+     (Hauptserie vor Rahmenserie, sonst Reihenfolge der Serien – wie der Generator) */
   const karte = $("#next .nextcard");
   let NEXT = karte ? karte.dataset.id || "" : "";
   if (karte) {
-    const kand = $$("template.naechst").map((t) => ({ id: t.dataset.id, von: t.dataset.von, bis: t.dataset.bis, t }));
-    if (NEXT) kand.push({ id: NEXT, von: karte.dataset.von, bis: karte.dataset.bis, t: null });
-    kand.sort((a, b) => (a.von < b.von ? -1 : a.von > b.von ? 1 : 0));
+    const kand = $$("template.naechst").map((t) => ({ id: t.dataset.id, von: t.dataset.von, bis: t.dataset.bis, rang: +t.dataset.rang || 0, t }));
+    if (NEXT) kand.push({ id: NEXT, von: karte.dataset.von, bis: karte.dataset.bis, rang: +karte.dataset.rang || 0, t: null });
+    kand.sort((a, b) => (a.von < b.von ? -1 : a.von > b.von ? 1 : a.rang - b.rang));
     const x = kand.find((k) => k.bis >= heute), ende = $("#naechst-ende");
     const neu = x ? x.id : ende ? "" : NEXT;
     if (neu !== NEXT) {
@@ -666,6 +667,9 @@
         woche.replaceChildren(...(ziel ? [ziel.el] : []));
         if (ziel) ordnerLinks(ziel.el);
         gezeigt = ziel;
+        /* Balken im Titel: Streifen der Serien des gezeigten Wochenendes (data-balken, Rangfolge), sonst gold */
+        const bar = $("#h1 .bar"), ks = ziel ? (ziel.el.dataset.balken || "").split(" ").filter(Boolean) : [];
+        if (bar) { bar.className = ks.length ? "bar serien" : "bar"; bar.innerHTML = ks.map((x) => `<i style="background:var(--s-${x})"></i>`).join(""); }
       }
       const leer = $("#wleer"), zr = $("#wzr");
       if (ziel && ziel.k === k) { leer.hidden = true; leer.innerHTML = ""; if (zr) zr.textContent = ziel.titel; }
@@ -1237,7 +1241,7 @@
         `<li class="race ae-r ae-w"><div class="rh"><span class="rd"></span><span class="when ae-wn">${escH(w.jetzt)}</span>` +
         `<span class="what"><span class="gp">${escH(w.was)}</span>${w.vorher ? `<span class="loc">bisher <s>${escH(w.vorher)}</s></span>` : ""}</span><span class="start"><span class="ae-k ae-neu">umbenannt</span></span></div></li>`).join("");
       const text = textVon(a);
-      return `<section class="ae" id="a-${escH(a.id)}" style="--ae-c:${SER[haupt].color}">` +
+      return `<section class="ae sc sc-${escH(haupt)}" id="a-${escH(a.id)}" style="--ae-c:${SER[haupt].color}">` +
         `<div class="ae-kopf"><p class="ae-ser">${serienZeile(a, sks)}</p><h2 class="sec">${escH(a.titel)}</h2>` +
         `<p class="ae-meta">${datumWort(a.datum)} · ${ART[a.art] || ""}</p></div>` +
         (text ? `<p class="ae-text">${escH(text)}</p>` : "") +
