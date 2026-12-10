@@ -1,4 +1,168 @@
 {
+  "gtmasters-1": [
+    {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [2, "Blum / Kalus", "Haupt Racing Team #2", "Silver"],
+      [3, "Valente / Cuccarese", "Haupt Racing Team #74", "Silver"],
+      [4, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [5, "Reis / Gjerdrum", "Haupt Racing Team #1", "Silver"],
+      [6, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [7, "Kirchmayr / Jefferies", "Baron Motorsport #69", "Pro-Am"],
+      [8, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [9, "Lefterov / Kastelic", "razoon - more than racing #14", "Silver"],
+      [10, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [11, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [12, "Brown / Hütter", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"],
+      [13, "Karklys / Southern", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [14, "Duran / Ellerine", "FK Performance Motorsport #12", "Silver"]
+    ]},
+    {"n": "Rennen 2", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Bönighausen / Pichler", "razoon - more than racing #41", "Silver"],
+      [2, "Lefterov / Kastelic", "razoon - more than racing #14", "Silver"],
+      [3, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [4, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [5, "Blum / Kalus", "Haupt Racing Team #2", "Silver"],
+      [6, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [7, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [8, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [9, "Valente / Cuccarese", "Haupt Racing Team #74", "Silver"],
+      [10, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [11, "Duran / Ellerine", "FK Performance Motorsport #12", "Silver"],
+      [12, "Kirchmayr / Jefferies", "Baron Motorsport #69", "Pro-Am"],
+      [13, "Karklys / Southern", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [14, "Brown / Hütter", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"]
+    ]}
+  ],
+  "gtmasters-2": [
+    {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Zimmermann / Fourie", "FK Performance Motorsport #11", "Silver"],
+      [2, "S. Holzem / J. Holzem", "Schubert Motorsport #56", "Silver"],
+      [3, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [4, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [5, "Bönighausen / Pichler", "razoon - more than racing #41", "Silver"],
+      [6, "Nesov / Malykhin", "Pure Rxing #9", "Silver"],
+      [7, "Kastelic / Lefterov", "razoon - more than racing #14", "Silver"],
+      [8, "Ellerine / Duran", "FK Performance Motorsport #12", "Silver"],
+      [9, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [10, "Cuccarese / Valente", "Haupt Racing Team #74", "Silver"],
+      [11, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [12, "Gjerdrum / Reis", "Haupt Racing Team #1", "Silver"],
+      [13, "Primm / Rogalski", "HGL Racing #77", "Silver"],
+      [14, "Brown / Hütter", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"]
+    ]},
+    {"n": "Rennen 2", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [2, "Zimmermann / Fourie", "FK Performance Motorsport #11", "Silver"],
+      [3, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [4, "Kastelic / Lefterov", "razoon - more than racing #14", "Silver"],
+      [5, "Bönighausen / Pichler", "razoon - more than racing #41", "Silver"],
+      [6, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [7, "Southern / Karklys", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [8, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [9, "S. Holzem / J. Holzem", "Schubert Motorsport #56", "Silver"],
+      [10, "Brown / Hütter", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"],
+      [11, "Gjerdrum / Reis", "Haupt Racing Team #1", "Silver"],
+      [12, "Ellerine / Duran", "FK Performance Motorsport #12", "Silver"]
+    ]}
+  ],
+  "gtmasters-3": [
+    {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "S. Holzem / J. Holzem", "Schubert Motorsport #56", "Silver"],
+      [2, "Zimmermann / Fourie", "FK Performance Motorsport #11", "Silver"],
+      [3, "Reis / Gjerdrum", "Haupt Racing Team #1", "Silver"],
+      [4, "Hirsiger / Zulauf", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [5, "Gjerdrum / Rauer", "FK Performance Motorsport #10", "Silver"],
+      [6, "Kastelic / Lefterov", "razoon - more than racing #14", "Silver"],
+      [7, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [8, "Ellerine / Valente", "FK Performance Motorsport #12", "Silver"],
+      [9, "Detout / Day", "Comtoyou Racing #39", "Silver"],
+      [10, "Southern / Karklys", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [11, "Hütter / Brown", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"],
+      [12, "Bönighausen / Pichler", "razoon - more than racing #41", "Silver"]
+    ]},
+    {"n": "Rennen 2", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Zimmermann / Fourie", "FK Performance Motorsport #11", "Silver"],
+      [2, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [3, "Reis / Gjerdrum", "Haupt Racing Team #1", "Silver"],
+      [4, "Kastelic / Lefterov", "razoon - more than racing #14", "Silver"],
+      [5, "Hirsiger / Zulauf", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [6, "Detout / Day", "Comtoyou Racing #39", "Silver"],
+      [7, "Bönighausen / Pichler", "razoon - more than racing #41", "Silver"],
+      [8, "Gjerdrum / Rauer", "FK Performance Motorsport #10", "Silver"],
+      [9, "S. Holzem / J. Holzem", "Schubert Motorsport #56", "Silver"],
+      [10, "Southern / Karklys", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [11, "Blum / Kalus", "Haupt Racing Team #2", "Silver"],
+      [12, "Ellerine / Valente", "FK Performance Motorsport #12", "Silver"]
+    ]}
+  ],
+  "gtmasters-4": [
+    {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Hirsiger / Zulauf", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [2, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [3, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [4, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [5, "Förderer / Härtling", "SR Motorsport by Schnitzelalm #21", "Silver"],
+      [6, "Gjerdrum / Rauer", "FK Performance Motorsport #10", "Silver"],
+      [7, "Pichler / Tauscher", "razoon - more than racing #41", "Silver"],
+      [8, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [9, "Grasser / Tweraser", "GRT Grasser-Racing-Team #22", "Pro-Am"],
+      [10, "Lefterov / Kastelic", "razoon - more than racing #14", "Silver"],
+      [11, "Nielsen / Ellerine", "FK Performance Motorsport #12", "Silver"],
+      [12, "Detout / Day", "Comtoyou Racing #39", "Silver"],
+      [13, "Karklys / Southern", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [14, "Gjerdrum / Reis", "Haupt Racing Team #1", "Silver"],
+      [15, "Hütter / Brown", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"],
+      [16, "Hantke / Jelmini", "PROsport Racing #26", "Silver"]
+    ]},
+    {"n": "Rennen 2", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Detout / Day", "Comtoyou Racing #39", "Silver"],
+      [2, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [3, "Förderer / Härtling", "SR Motorsport by Schnitzelalm #21", "Silver"],
+      [4, "Pichler / Tauscher", "razoon - more than racing #41", "Silver"],
+      [5, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [6, "Grasser / Tweraser", "GRT Grasser-Racing-Team #22", "Pro-Am"],
+      [7, "Gjerdrum / Reis", "Haupt Racing Team #1", "Silver"],
+      [8, "Gjerdrum / Rauer", "FK Performance Motorsport #10", "Silver"],
+      [9, "Hirsiger / Zulauf", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [10, "Rogalski / Primm", "HGL Racing #77", "Silver"],
+      [11, "Lefterov / Kastelic", "razoon - more than racing #14", "Silver"],
+      [12, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [13, "Nielsen / Ellerine", "FK Performance Motorsport #12", "Silver"],
+      [14, "Karklys / Southern", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [15, "Hantke / Jelmini", "PROsport Racing #26", "Silver"],
+      [16, "Hütter / Brown", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"]
+    ]}
+  ],
+  "gtmasters-5": [
+    {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [2, "Gjerdrum / Dybionka", "Haupt Racing Team #1", "Silver"],
+      [3, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [4, "Pichler / Bönighausen", "razoon - more than racing #41", "Silver"],
+      [5, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [6, "Primm / Rogalski", "HGL Racing #77", "Silver"],
+      [7, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [8, "Southern / Karklys", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [9, "Hütter / Brown", "LIQUI MOLY Team Engstler Motorsport #19", "Silver"],
+      [10, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [11, "Ellerine / Link", "FK Performance Motorsport #12", "Silver"],
+      [12, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"]
+    ]},
+    {"n": "Rennen 2", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
+      [1, "Zulauf / Hirsiger", "LIQUI MOLY Team Engstler Motorsport #63", "Silver"],
+      [2, "Pichler / Bönighausen", "razoon - more than racing #41", "Silver"],
+      [3, "Day / Detout", "Comtoyou Racing #39", "Silver"],
+      [4, "Fourie / Zimmermann", "FK Performance Motorsport #11", "Silver"],
+      [5, "Rauer / Gjerdrum", "FK Performance Motorsport #10", "Silver"],
+      [6, "Gjerdrum / Dybionka", "Haupt Racing Team #1", "Silver"],
+      [7, "Primm / Rogalski", "HGL Racing #77", "Silver"],
+      [8, "Lefterov / Kastelic", "razoon - more than racing #14", "Silver"],
+      [9, "Southern / Karklys", "LIQUI MOLY Team Engstler Motorsport #163", "Silver"],
+      [10, "J. Holzem / S. Holzem", "Schubert Motorsport #56", "Silver"],
+      [11, "Kalus / Blum", "Haupt Racing Team #2", "Silver"],
+      [12, "Ellerine / Link", "FK Performance Motorsport #12", "Silver"]
+    ]}
+  ],
   "gtmasters-6": [
     {"n": "Rennen 1", "quelle": "adac-motorsport.de · en.wikipedia.org", "zeilen": [
       [1, "Blum / Kalus", "Haupt Racing Team #2", "Silver"],

@@ -1,0 +1,34 @@
+{
+  "supercup-3": [
+    {"n": "Rennen", "quelle": "racing.porsche.com", "zeilen": [
+      [1, "Robert de Haan", "BWT Lechner Racing"],
+      [2, "Flynt Schuring", "Schumacher CLRT"],
+      [3, "Keagan Masters", "Proton Competition"],
+      [4, "Gustav Burton", "Team GP Elite"],
+      [5, "Andrea Bristot", "Dinamic Motorsport"],
+      [6, "Theo Oeverhaus", "Martinet by Alméras"],
+      [7, "Chester Kieffer", "Schumacher CLRT"],
+      [8, "Dirk Schouten", "Looping by CarTech"],
+      [9, "Paul Cauhaupé", "Martinet by Alméras"],
+      [10, "Matheus Ferreira", "Team GP Elite"],
+      [11, "Wouter Boerekamps", "Team GP Elite"],
+      [12, "Marcus Amand", "BWT Lechner Racing"],
+      [13, "Liam McNeilly", "Ombra Racing"],
+      [14, "Caleb Sumich", "BWT Lechner Racing"],
+      [15, "Jaap van Lagen", "Martinet by Alméras"],
+      [16, "Aldo Festante", "Target SRL"],
+      [17, "William Mezzetti", "Dinamic Motorsport"],
+      [18, "Jonas Greif", "GP Elite"],
+      [19, "Filip Ugran", "Ombra Racing"],
+      [20, "Gianmarco Quaresmini", "Dinamic Motorsport"],
+      [21, "Samer Shahin", "GP Elite"],
+      [22, "Luciano Martinez", "Ombra Racing"],
+      [23, "Juan Pablo Vega Dieppa", "RGB Racing Team"],
+      [24, "Jacques Villeneuve", "Dr. Ing. h.c. F. Porsche AG"],
+      [25, "Jorge Ramírez", "RGB Racing Team"],
+      [26, "Kai Pfister", "Proton Competition"],
+      [27, "Bert de Heus", "Looping by CarTech"],
+      [28, "Rodin Younessi", "Proton Competition"]
+    ]}
+  ]
+}

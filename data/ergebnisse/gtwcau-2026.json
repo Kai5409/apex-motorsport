@@ -1,4 +1,173 @@
 {
+  "gtwcau-1": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Feeney / Schumacher", "Kelso Electrical MPC #1", "Pro-Am"],
+      [2, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [3, "Randle / Rosser", "Castrol Team BRM #268", "Pro-Am"],
+      [4, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [5, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [6, "Wood / Brooks", "Wolfbrook Motorsport #88", "Pro-Am"],
+      [7, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [8, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [9, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [10, "Gardner / Stibbs", "Volante Rosso Motorsport #14", "Trophy"],
+      [11, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [12, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [13, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [14, "Hunt / Emery", "Volante Rosso Motorsport #15", "Pro-Am"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [2, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [3, "Wood / Brooks", "Wolfbrook Motorsport #88", "Pro-Am"],
+      [4, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [5, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [6, "Hunt / Emery", "Volante Rosso Motorsport #15", "Pro-Am"],
+      [7, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [8, "Gardner / Stibbs", "Volante Rosso Motorsport #14", "Trophy"],
+      [9, "Feeney / Schumacher", "Kelso Electrical MPC #1", "Pro-Am"],
+      [10, "Randle / Rosser", "Castrol Team BRM #268", "Pro-Am"],
+      [11, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [12, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"]
+    ]}
+  ],
+  "gtwcau-2": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [2, "Randle / Rosser", "Castrol Team BRM #268", "Pro-Am"],
+      [3, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [4, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [5, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [6, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"],
+      [7, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [8, "Patterson / Drake", "Team BRM #666", "Pro-Am"],
+      [9, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [10, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [11, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [12, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [13, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [14, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [15, "Gardner / Porter", "Volante Rosso Motorsport #14", "Trophy"],
+      [16, "Hunt / Emery", "Volante Rosso Motorsport #15", "Pro-Am"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [2, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [3, "Randle / Rosser", "Castrol Team BRM #268", "Pro-Am"],
+      [4, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"],
+      [5, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [6, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [7, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [8, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [9, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [10, "Hunt / Emery", "Volante Rosso Motorsport #15", "Pro-Am"],
+      [11, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [12, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [13, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [14, "Gardner / Porter", "Volante Rosso Motorsport #14", "Trophy"],
+      [15, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [16, "Patterson / Drake", "Team BRM #666", "Pro-Am"]
+    ]}
+  ],
+  "gtwcau-3": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [2, "Targett / Tigani", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [3, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [4, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [5, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [6, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [7, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [8, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [9, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [10, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [11, "Stokell / Higgon", "KFC Team MPC #24", "Trophy"],
+      [12, "Rees", "Volante Rosso Motorsport #14", "Trophy"],
+      [13, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [14, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [2, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"],
+      [3, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [4, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [5, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [6, "Targett / Tigani", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [7, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [8, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [9, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [10, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [11, "Stokell / Higgon", "KFC Team MPC #24", "Trophy"],
+      [12, "Rees", "Volante Rosso Motorsport #14", "Trophy"],
+      [13, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [14, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"]
+    ]}
+  ],
+  "gtwcau-4": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [2, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [3, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [4, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [5, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [6, "Patterson / Drake", "Team BRM #666", "Pro-Am"],
+      [7, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [8, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [9, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [10, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [11, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [12, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [2, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"],
+      [3, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [4, "Astuti / Currie", "Team MPC #2", "Pro-Am"],
+      [5, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [6, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [7, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [8, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [9, "Patterson / Drake", "Team BRM #666", "Pro-Am"],
+      [10, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [11, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [12, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [13, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"]
+    ]}
+  ],
+  "gtwcau-5": [
+    {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [2, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [3, "Wood / Brooks", "Team BRM Wolfbrook Motorsport #88", "Pro-Am"],
+      [4, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [5, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [6, "McLennan / Georgiadis", "Earl Bamber Motorsport #81", "Pro-Am"],
+      [7, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [8, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [9, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [10, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [11, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [12, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [13, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"],
+      [14, "Hobson / Sheargold", "RAM Motorsport GWR Australia #45", "Am"]
+    ]},
+    {"n": "Rennen 2", "quelle": "gt-world-challenge-australia.com", "zeilen": [
+      [1, "Feeney / Schumacher", "Kelso Electrical Team MPC #1", "Pro-Am"],
+      [2, "Leitch / Pires", "Geyer Valmont Racing by Tigani #44", "Pro-Am"],
+      [3, "Astuti / Currie", "Trading Garage Team MPC #2", "Pro-Am"],
+      [4, "Peroni / Rosser", "Team BRM #268", "Pro-Am"],
+      [5, "Davison / Gracie", "OnlyFans Racing #181", "Pro-Am"],
+      [6, "Evans / Schutte", "ARGT #26", "Pro-Am"],
+      [7, "McLennan / Georgiadis", "Earl Bamber Motorsport #81", "Pro-Am"],
+      [8, "Targett / Smollen", "Kollosche AMG by Tigani #56", "Pro-Am"],
+      [9, "Ojeda / Lucchitti", "Move My Wheels by Tigani #66", "Pro-Am"],
+      [10, "Stokell / Stoupas", "KFC Team MPC #24", "Trophy"],
+      [11, "Buchan / Campbell", "Zagame Autosport #23", "Pro-Am"],
+      [12, "D'Alberto / Deitz", "Wall Racing #93", "Pro-Am"],
+      [13, "Hobson / Sheargold", "RAM Motorsport GWR Australia #45", "Am"],
+      [14, "Youlden / Halstead", "AED Consulting by Tigani #71", "Trophy"]
+    ]}
+  ],
   "gtwcau-6": [
     {"n": "Rennen 1", "quelle": "gt-world-challenge-australia.com", "zeilen": [
       [1, "Heinrich / Shahin", "The Bend EMB #92", "Pro-Am"],
