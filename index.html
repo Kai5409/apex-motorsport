@@ -1689,19 +1689,30 @@ function buildSessions(e,evId,status){
   });
   return out+extra;
 }
+/* Oberkante einer Zeile im Fenster (null, wenn nicht messbar) */
+function zeileOben(el){return el&&el.getBoundingClientRect?el.getBoundingClientRect().top:null;}
+/* Die angetippte Ergebniszeile bleibt an ihrer Stelle: klappt darüber eine andere Liste zu (z. B. „Sprint“ beim
+   Öffnen von „Rennen“) oder wird die Liste neu gezeichnet, rückt die Seite ohne Animation um den Unterschied nach –
+   Platz 1 steht dann direkt unter der Zeile */
+function zeileHalten(el,oben){
+  const jetzt=zeileOben(el); if(jetzt==null||oben==null)return;
+  const d=jetzt-oben; if(Math.abs(d)<1)return;
+  ohneAnimation(()=>{try{window.scrollBy({top:d,behavior:"instant"});}catch(err){window.scrollBy(0,d);}});
+}
 /* sk/rd/sz gesetzt: beim ersten Öffnen die Ergebnisliste laden und das Event neu zeichnen */
 function toggleRes(rid,sk,rd,sz){
   const el=document.getElementById("s-"+rid);
   if(!el)return;
-  const isOpen=el.classList.contains("open");
+  const isOpen=el.classList.contains("open"), oben=zeileOben(el);
   if(OPEN_RES && OPEN_RES!==rid)klappen(document.getElementById("s-"+OPEN_RES),false);
-  if(isOpen){klappen(el,false);OPEN_RES=null;return;}
+  if(isOpen){klappen(el,false);OPEN_RES=null;zeileHalten(el,oben);return;}
   klappen(el,true);OPEN_RES=rid;
   const e=sk!=null?findEv(sk,rd,sz):null;
   if(e&&["offen","fehlt"].includes(ergStand(e).zustand)){
     ladeErgebnisse(e).then(()=>ergNeuZeichnen(e,rid));
     ergNeuZeichnen(e,rid);   /* „wird geladen …“ bzw. nach einem Fehler erneut */
   }
+  zeileHalten(document.getElementById("s-"+(OPEN_RES||rid))||el,oben);
 }
 /* Aufgeklappte Sessionliste eines Events neu zeichnen, die geöffnete Zeile bleibt offen */
 function ergNeuZeichnen(e,rid){
@@ -1710,12 +1721,13 @@ function ergNeuZeichnen(e,rid){
   box.removeAttribute("data-bau"); SESS_BAU.delete(ev.id);
   /* Lag der Tastaturfokus in der Liste (Pfeil), bleibt er nach dem Neuzeichnen auf der geöffneten Zeile */
   const fokus=!!document.activeElement&&box.contains(document.activeElement);
+  const oben=OPEN_RES?zeileOben(document.getElementById("s-"+OPEN_RES)):null;
   box.innerHTML=buildSessions(e,evId,st(e));
   if(!OPEN_RES)return;
   let el=document.getElementById("s-"+OPEN_RES);
   /* Platzhalter „Ergebnis“ wurde durch die Listen ersetzt: erste Liste öffnen */
   if(!el&&OPEN_RES===rid){const erste=box.querySelector(".sess-row.clk");el=erste&&erste.parentNode;OPEN_RES=el?el.id.slice(2):null;}
-  if(el){klappen(el,true);const b=fokus&&el.querySelector(".sess-chev");if(b)b.focus({preventScroll:true});}
+  if(el){klappen(el,true);const b=fokus&&el.querySelector(".sess-chev");if(b)b.focus({preventScroll:true});zeileHalten(el,oben);}
 }
 function toggleEv(id){const el=document.getElementById("ev-"+id);klappen(el,!el.classList.contains("open"));}
 

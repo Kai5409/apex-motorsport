@@ -125,37 +125,22 @@
     if (!saisons.some((s) => s.dataset.saison === k)) return;
     saisons.forEach((s) => { s.hidden = s.dataset.saison !== k; });
     $$(".saisonseg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.saison === k)));
-    jahrNavZeigen(k);
     document.dispatchEvent(new CustomEvent("apex-saison", { detail: k }));   /* Saisonkarte folgt der Saison */
   }
   $$(".saisonseg button").forEach((b) => b.addEventListener("click", () => saisonZeigen(b.dataset.saison)));
-  /* Jahres-Pfeile (Serien- und Archivseiten): in der Mitte die gezeigte Saison, ‹ › mit dem Zieljahr daneben. Saisons auf derselben
-     Seite sind Knöpfe (schalten wie der Umschalter um), archivierte Saisons und die Serienseite echte Links; am Ende ausgegraut.
-     Nach dem Umschalten baut das Skript die Pfeile aus SEITE.reihe ([Schlüssel, Name, Link oder null]) neu. */
+  /* Jahres-Pfeile (Serien- und Archivseiten): rechts in der Zeile der Saison-Überschrift, in der Mitte die Saison, ‹ › daneben
+     (Zieljahr nur in title und aria-label). Jede Saison einer Serienseite hat ihre eigenen Pfeile; Saisons auf derselben Seite sind
+     Knöpfe (schalten wie der Umschalter um), archivierte Saisons und die Serienseite echte Links; am Ende ausgegraut. */
   const jahrnav = $(".jahrnav");
-  const escJ = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  function jnPfeil(r, seite) {
-    const z = `<span class="jn-z" aria-hidden="true">${seite === "vor" ? "‹" : "›"}</span>`;
-    if (!r) return `<span class="jn-p jn-${seite}" aria-disabled="true">${z}</span>`;
-    const t = "Saison " + escJ(r[1]), innen = seite === "vor" ? `${z}<small>${escJ(r[1])}</small>` : `<small>${escJ(r[1])}</small>${z}`;
-    return r[2] != null ? `<a class="jn-p jn-${seite}" href="${escJ(r[2])}" title="${t}" aria-label="${t}">${innen}</a>`
-      : `<button class="jn-p jn-${seite}" type="button" data-saison="${escJ(r[0])}" title="${t}" aria-label="${t}">${innen}</button>`;
-  }
-  function jahrNavZeigen(k) {
-    const R = SEITE && SEITE.reihe; if (!jahrnav || !R || jahrnav.dataset.aktuell === k) return;
-    const i = R.findIndex((r) => r[0] === k); if (i < 0) return;
-    jahrnav.dataset.aktuell = k;
-    jahrnav.innerHTML = jnPfeil(R[i - 1], "vor") + `<b class="jn-jahr">${escJ(R[i][1])}</b>` + jnPfeil(R[i + 1], "nach");
-    ordnerLinks(jahrnav);
-  }
-  if (jahrnav) jahrnav.addEventListener("click", (ev) => {
-    const b = ev.target.closest("button[data-saison]"); if (!b) return;
-    const seite = b.classList.contains("jn-vor") ? "vor" : "nach";
-    saisonZeigen(b.dataset.saison);
-    const n = $(`.jn-${seite}:not([aria-disabled])`, jahrnav) || $(".jn-p:not([aria-disabled])", jahrnav); if (n) n.focus();
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".jahrnav button[data-saison]"); if (!b) return;
+    const seite = b.classList.contains("jn-vor") ? "vor" : "nach", k = b.dataset.saison;
+    saisonZeigen(k);
+    const s = saisons.find((x) => x.dataset.saison === k), nav = s && $(".jahrnav", s);
+    const n = nav && ($(`.jn-${seite}:not([aria-disabled])`, nav) || $(".jn-p:not([aria-disabled])", nav)); if (n) n.focus();
   });
   /* Gezeigte Saison: Umschalter oder Jahres-Pfeile */
-  const gezeigteSaison = () => { const an = $(".saisonseg button[aria-pressed='true']"); return an ? an.dataset.saison : jahrnav && saisons.some((s) => s.dataset.saison === jahrnav.dataset.aktuell) ? jahrnav.dataset.aktuell : null; };
+  const gezeigteSaison = () => { const an = $(".saisonseg button[aria-pressed='true']"); if (an) return an.dataset.saison; const s = jahrnav && saisons.find((x) => !x.hidden); return s ? s.dataset.saison : null; };
   /* Farbbalken der Streckenseiten: Serien der gezeigten Saison (data-saisons: je Saison [Kürzel, Farbe]) */
   const balken = $(".bar.serien[data-saisons]");
   if (balken) {
