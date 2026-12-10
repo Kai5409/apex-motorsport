@@ -1003,21 +1003,17 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .tvgr .sz-raster{grid-template-columns:1fr}
 @media (min-width:700px){.tvgr .sz-raster{grid-template-columns:1fr 1fr}}
 
-/* Jahres-Pfeile (Serien- und Archivseiten): wie die Saisonpfeile der App rechts in der Zeile der Saison-Überschrift – in der Mitte
-   das Jahr (Gold), ‹ › daneben; am Anfang bzw. Ende ausgegraut. „abgeschlossen“ rückt bei Platzmangel unter die Überschrift, auf sehr
-   schmalen Bildschirmen auch die Pfeile */
-.sechead.mitnav>div{flex:1 1 100%;min-width:0}
-.jn-zeile{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:6px 10px}
-.jn-zeile h2.sec{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;white-space:nowrap}
-.jn-zeile h2.sec .abg{margin:0}
-@media (max-width:479px){.jn-zeile h2.sec.lang{font-size:clamp(22px,6.2vw,34px)}}
-@media (max-width:359px){.jn-zeile h2.sec{font-size:clamp(26px,8.4vw,34px)}}
-.jahrnav{display:inline-flex;flex:none;align-items:center;gap:2px;min-height:36px;margin-top:-1px}
-.jn-jahr{font-family:var(--display);font-size:23px;line-height:1;font-weight:400;letter-spacing:.03em;color:var(--gold);padding:0 4px}
-.jn-p{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:36px;margin:-4px 0;padding:0;background:none;border:0;border-radius:6px;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
+/* Jahres-Pfeile (Serien- und Archivseiten): im Kopf rechts neben dem Hell/Dunkel-Knopf wie die Saisonpfeile der App (gleiche Größe
+   und Schrift), das Jahr in Gold; am Anfang bzw. Ende ausgegraut. Wo Logo, Pfeile, Hell/Dunkel und „Alle Serien“ nicht in eine Zeile
+   passen, entfällt „Alle Serien“ (die Brotkrumen darunter verlinken „Serien“) */
+.jahrnav{display:inline-flex;align-items:center;flex:none;white-space:nowrap}
+header.top .jahrnav{margin-right:14px}
+.jn-jahr{font-family:var(--display);font-size:23px;line-height:1;font-weight:400;letter-spacing:.03em;color:var(--gold);padding:0 3px}
+.jn-p{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;background:none;border:0;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
 .jn-z{font-size:21px;line-height:1}
 a.jn-p:hover,button.jn-p:hover{color:var(--gold)}
 .jn-p[aria-disabled]{color:var(--faint);opacity:.3;cursor:default}
+@media (max-width:419px){header.top.mitpfeil .toplink{display:none}header.top.mitpfeil .jahrnav{margin-right:4px}}
 /* Wertung einer archivierten Saison: Link auf ihre Archivseite */
 .warchiv{display:block;width:fit-content;margin-top:14px;font-size:13.5px;color:var(--gold);text-underline-offset:3px}
 .warchiv[hidden]{display:none}
@@ -1029,7 +1025,6 @@ a.jn-p:hover,button.jn-p:hover{color:var(--gold)}
 
 /* Archivseiten (Rückblick einer Saison): Zahlen, Endstand, alle Rennen mit Ergebnislisten; Ergebnisse immer sichtbar */
 .archiv .az{order:2}.archiv .subnav{order:3}.archiv .wert{order:4}.archiv .arennen{order:5}.archiv .atests{order:6}.archiv .skarte{order:7}
-.archiv .hero .sechead{margin:22px 0 0}
 @media (min-width:1000px){
   .archiv .az{grid-column:1;grid-row:2}
   .archiv.ohnekarte{grid-template-columns:minmax(0,1fr)}
