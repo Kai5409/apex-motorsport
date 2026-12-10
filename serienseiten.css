@@ -1002,3 +1002,55 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .dstand+footer{margin-top:12px}
 .tvgr .sz-raster{grid-template-columns:1fr}
 @media (min-width:700px){.tvgr .sz-raster{grid-template-columns:1fr 1fr}}
+
+/* Jahres-Pfeile (Serien- und Archivseiten): wie die Saisonpfeile der App – in der Mitte das Jahr (Gold), ‹ › mit dem Zieljahr
+   klein daneben; am Anfang bzw. Ende ausgegraut */
+.jahrnav{display:inline-flex;align-items:center;gap:4px;min-height:36px}
+.jn-jahr{font-family:var(--display);font-size:23px;line-height:1;font-weight:400;letter-spacing:.03em;color:var(--gold);padding:0 6px}
+.jn-p{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:34px;min-height:36px;margin:-4px 0;padding:0 4px;background:none;border:0;border-radius:6px;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
+.jn-z{font-size:21px;line-height:1}
+.jn-p small{font:500 12.5px var(--mono);color:var(--muted)}
+a.jn-p:hover,button.jn-p:hover,a.jn-p:hover small,button.jn-p:hover small{color:var(--gold)}
+.jn-p[aria-disabled]{color:var(--faint);opacity:.3;cursor:default}
+/* Wertung einer archivierten Saison: Link auf ihre Archivseite */
+.warchiv{display:block;width:fit-content;margin-top:14px;font-size:13.5px;color:var(--gold);text-underline-offset:3px}
+.warchiv[hidden]{display:none}
+/* Seite „Alle Serien“: Rückblick der jüngsten archivierten Saison unter der Karte */
+.mitrueck{display:flex;flex-direction:column}
+.mitrueck .scard{flex:1;border-radius:10px 10px 0 0}
+.srueck{display:block;background:var(--bg2);border:1px solid var(--rule);border-top-style:dashed;border-left:3px solid var(--serie);border-radius:0 0 10px 10px;margin-top:-1px;padding:9px 16px 10px;font-size:13px;color:var(--paper);text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
+.srueck:hover{text-decoration-color:var(--paper)}
+
+/* Archivseiten (Rückblick einer Saison): Zahlen, Endstand, alle Rennen mit Ergebnislisten; Ergebnisse immer sichtbar */
+.archiv .az{order:2}.archiv .subnav{order:3}.archiv .wert{order:4}.archiv .arennen{order:5}.archiv .atests{order:6}.archiv .skarte{order:7}
+.archiv .hero .saisonwahl{margin-top:20px}
+@media (min-width:1000px){
+  .archiv .az{grid-column:1;grid-row:2}
+  .archiv.ohnekarte{grid-template-columns:minmax(0,1fr)}
+  .archiv .side .skarte{margin-top:0}
+}
+.az{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.az li{background:var(--bg2);border:1px solid var(--rule);border-radius:10px;padding:12px 14px 11px;min-width:0}
+.az li>b{display:block;font-family:var(--display);font-weight:400;font-size:34px;line-height:1;color:var(--paper)}
+.az li>span:not(.champ){display:block;font-size:13px;color:var(--muted);margin-top:5px}
+.az .aztitel{grid-column:span 2;border-left:3px solid var(--gold-fl)}
+.az .aztitel .champ{margin:0}
+.az .aztitel .azname{display:block;font:600 16px/1.3 var(--text);color:var(--paper);margin-top:6px;overflow-wrap:anywhere}
+.az li small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+@media (max-width:420px){.az{grid-template-columns:1fr 1fr}.az li>b{font-size:30px}}
+.arennen .prov{margin-top:0}
+.ar{display:grid;grid-template-columns:30px 74px minmax(0,1fr);gap:12px;align-items:start;padding:14px 2px;border-bottom:1px solid var(--rule)}
+.ar.hl{animation:hl 1.6s ease-out}
+.ar .rd,.ar .when{padding-top:3px}
+.arn{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.ar.cancel .arn{text-decoration:line-through;text-decoration-color:var(--muted);color:var(--muted)}
+.abs{display:block;font-size:13px;color:var(--muted);margin-top:3px}
+.ar details.erg{border:0;margin-top:8px}
+.erg summary{padding:6px 0;font-weight:500;font-size:13.5px;color:var(--gold);justify-content:flex-start;gap:10px}
+.erg summary small{font:400 12px var(--mono);color:var(--muted)}
+.erg summary::after{order:-1;font-size:16px;width:12px;color:var(--gold)}
+.erg .tbl{margin-top:6px}
+.erg .tbl li{padding:7px 2px}
+.erg .tbl .nm{white-space:normal}
+.erg .eq{padding:8px 2px 0;font-size:12px;color:var(--muted)}
+@media (max-width:560px){.ar{grid-template-columns:22px 60px minmax(0,1fr);gap:10px}}
