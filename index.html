@@ -1849,7 +1849,16 @@ function spanneHTML(von,bis){
    mit Rennzeiten und Verweisen, unten der Weg zum ganzen Zeitplan und – falls vorhanden – ausgeblendete Serien */
 function wochenendHTML(WE){
   const z=wochenendZeitraum();
-  let von=WE.reduce((a,e)=>e.d0<a?e.d0:a,WE[0].d0), bis=WE.reduce((a,e)=>e.d1>a?e.d1:a,WE[0].d1);
+  /* Beginn wie auf der Seite „Dieses Wochenende“: ein Event, das schon vor dem Donnerstag läuft, zählt ab dem Tag seiner
+     ersten Session im Zeitraum, ohne Sessionzeiten ab Freitag (z. B. Rallye Dakar) – nicht ab Donnerstag */
+  const lt=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  const beginn=e=>{
+    if(!z||e.d0>=z.d0)return e.d0;
+    const s=e.sessions.filter(x=>x.t).map(x=>lt(sessionAbsDate(e,x))).filter(d=>d>=z.d0&&d<=z.d1).sort()[0];
+    if(s)return s;
+    const f=pd(z.d0); f.setDate(f.getDate()+1); return lt(f);
+  };
+  let von=WE.map(beginn).reduce((a,b)=>b<a?b:a), bis=WE.reduce((a,e)=>e.d1>a?e.d1:a,WE[0].d1);
   if(z){if(von<z.d0)von=z.d0; if(bis>z.d1)bis=z.d1;}
   const aus=z?[...new Set(EVENTS.filter(e=>!sichtbar(e)&&e.status!=="cancel"&&inSeason(e)&&e.d0<=z.d1&&e.d1>=z.d0&&!unterDerWoche(e)).map(e=>SERIES[e.s].short))]:[];
   return `<div class="we-block" id="wochenende" aria-label="Dieses Wochenende">`+
