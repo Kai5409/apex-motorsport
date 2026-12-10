@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-wsbk90-2027-ganztag@apex-motorsport
+DTSTAMP:20261210T023503Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:WSBK · Phillip-Island-Test
+LOCATION:Phillip Island
+DESCRIPTION:APEX · Superbike-WM · Test – keine Wertung · Phillip Island — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+END:VEVENT
+END:VCALENDAR

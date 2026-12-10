@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-indycar90-2027-ganztag@apex-motorsport
+DTSTAMP:20261210T023503Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar · Indianapolis-Test
+LOCATION:Indianapolis
+DESCRIPTION:APEX · IndyCar · Test – keine Wertung · Indianapolis — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+END:VEVENT
+END:VCALENDAR

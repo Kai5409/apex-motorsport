@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-gtwc91-2027-ganztag@apex-motorsport
+DTSTAMP:20261210T023503Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Spa-Test
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · GT World Challenge Europe · Test – keine Wertung · Spa-Francorchamps — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+END:VEVENT
+END:VCALENDAR
