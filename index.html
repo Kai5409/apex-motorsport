@@ -782,8 +782,9 @@ function uebernehmeDaten(d){
     if(!istObj(x)||!istText(x.geprueft)||!istObj(x.serien))return false;
     TV_GEPRUEFT=x.geprueft;
     Object.keys(x.serien).forEach(k=>{const v=x.serien[k];
-      if(luecke("sender",!!SERIES[k]&&istObj(v)&&istText(v.tv)&&(v.tvd==null||istObj(v.tvd)&&Object.values(v.tvd).every(istText)))){
-        SERIES[k].tv=v.tv; if(v.tvd)SERIES[k].tvd=v.tvd;}});
+      if(luecke("sender",!!SERIES[k]&&istObj(v)&&istText(v.tv)&&(v.tvd==null||istObj(v.tvd)&&Object.entries(v.tvd).every(([l,t])=>l==="frei"?istObj(t):istText(t))))){
+        SERIES[k].tv=v.tv; if(v.tvd)SERIES[k].tvd=v.tvd;
+        if(istText(v.geprueft))SERIES[k].tvGeprueft=v.geprueft; if(Number.isInteger(v.saison))SERIES[k].tvSaison=v.saison;}});
   });
   DATEN.filter(n=>n.startsWith("wertungen-")).forEach(n=>teil(n,x=>{
     const j=+n.slice(10);
@@ -2126,6 +2127,7 @@ function renderTV(){
       ["de","at","ch"].forEach(k=>{ if(!S0.tvd[k])return;
         html+=`<span class="tv-l"><span class="tv-c">${LAND[k]}</span>${S0.tvd[k]}</span>`;});
       if(S0.tvd.note)html+=`<span class="tv-note">${S0.tvd.note}</span>`;
+      if(S0.tvGeprueft)html+=`<span class="tv-note">${S0.tvSaison?`Angaben zur Saison ${S0.tvSaison} · g`:"G"}eprüft am ${esc(S0.tvGeprueft)}</span>`;
     }
     html+=`</span></div>`;});});
   host.innerHTML=html;

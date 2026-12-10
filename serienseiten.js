@@ -130,18 +130,20 @@
   /* abgeschlossen: alle Termine der Saison liegen vor heute */
   saisons.forEach((s) => { const a = $(".abg", s); if (a && s.dataset.bis && s.dataset.bis < heute) a.hidden = false; });
 
-  /* Seite „Saison“: Countdown je Karte und Übersichtszeile nach Kalendertagen (deutsche Zeit) – in N Tagen, morgen, heute,
-     läuft (zwischen d0 und d1), gestartet (nach d1); ohne JavaScript bleibt das Feld leer */
+  /* Seiten „Saison“ und „Testfahrten“: Countdown je Karte und Übersichtszeile nach Kalendertagen (deutsche Zeit) – in N Tagen,
+     morgen, heute, läuft (zwischen d0 und d1), nach d1 „gestartet“ bzw. data-nach („vorbei“); ohne JavaScript bleibt das
+     Feld leer. Nach dem Tausch der Karte „Nächster Test“ läuft er erneut (countdowns()). */
   const tagNr = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5;
-  $$(".sz-cd[data-d0]").forEach((el) => {
+  const countdowns = () => $$(".sz-cd[data-d0]").forEach((el) => {
     const t = tagNr(el.dataset.d0) - tagNr(heute), d1 = el.dataset.d1 || el.dataset.d0;
     el.classList.remove("live");
     if (t > 1) el.textContent = "in " + t + " Tagen";
     else if (t === 1) el.textContent = "morgen";
     else if (t === 0) { el.textContent = "heute"; el.classList.add("live"); }
     else if (heute <= d1) { el.textContent = "läuft"; el.classList.add("live"); }
-    else el.textContent = "gestartet";
+    else el.textContent = el.dataset.nach || "gestartet";
   });
+  countdowns();
   /* Titelverteidiger (bei „Ergebnisse verbergen“ verdeckt): nur diese Karte aufdecken, nichts gespeichert */
   $$(".sz-tv .tvr").forEach((b) => b.addEventListener("click", () => b.closest(".sz-tv").classList.add("auf")));
   /* Gruppenauswahl: blendet Übersicht und Karten nach Gruppe aus, nichts gespeichert; ohne JavaScript ausgeblendet */
@@ -237,7 +239,7 @@
     const neu = x ? x.id : ende ? "" : NEXT;
     if (neu !== NEXT) {
       const q = x ? x.t : ende;
-      if (q && q.content) { karte.replaceWith(q.content.cloneNode(true)); NEXT = neu; }
+      if (q && q.content) { karte.replaceWith(q.content.cloneNode(true)); NEXT = neu; countdowns(); }
     }
     $$(".race.next").forEach((li) => { if (li.id !== "r-" + NEXT) li.classList.remove("next"); });
     const nl = NEXT && document.getElementById("r-" + NEXT); if (nl) nl.classList.add("next");
