@@ -49,6 +49,10 @@
   design();
 
   const SPOILER = "apex_spoiler";
+  /* Archivseiten (<html data-archiv>, Rückblick einer Saison): Ergebnisse immer sichtbar – kein Schalter, apex_spoiler wirkt nicht */
+  const ARCHIV = root.hasAttribute("data-archiv");
+  /* Seitendaten der Serienseiten (#apex-seite): reihe = Jahres-Pfeile, archiv = Anker archivierter Saisons */
+  const SEITE = (() => { const x = document.getElementById("apex-seite"); try { return x ? JSON.parse(x.textContent) : null; } catch (e) { return null; } })();
   const heute = (() => {
     try { return new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" }); }
     catch (e) { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
@@ -57,7 +61,7 @@
   /* Vorschau ohne Ordneradressen (…/formel-1/index.html): Verweise auf Ordner mit index.html ergänzen */
   function ordnerLinks(r) {
     if (/\/index\.html$/.test(location.pathname)) $$("a[href]", r).forEach((a) => {
-      const m = /^((?:\.\.?\/)+(?:[\w-]+\/)*)([?#].*)?$/.exec(a.getAttribute("href"));
+      const m = /^((?:\.\.?\/)+(?:[\w-]+\/)*|(?:[\w-]+\/)+)([?#].*)?$/.exec(a.getAttribute("href"));
       if (m) a.setAttribute("href", m[1] + "index.html" + (m[2] || ""));
     });
   }
@@ -79,7 +83,7 @@
     schalter.setAttribute("aria-checked", String(root.classList.contains("sp")));
     schalter.addEventListener("click", () => spoiler(!root.classList.contains("sp"), true));
   }
-  addEventListener("storage", (e) => { if (e.key === SPOILER) spoiler(e.newValue === "1", false); });
+  if (!ARCHIV) addEventListener("storage", (e) => { if (e.key === SPOILER) spoiler(e.newValue === "1", false); });
 
   /* Klicks: Zeile aufklappen, Ergebnis aufdecken */
   function oeffnen(li, an) {
@@ -94,10 +98,17 @@
     if (g) oeffnen(g.closest(".race"));
   });
   function zuZeile(id, sanft) {
-    const li = document.getElementById("r-" + id); if (!li) return;
+    const li = document.getElementById("r-" + id);
+    if (!li) {
+      /* Alter Anker eines Events, das jetzt auf der Archivseite seiner Saison steht: dorthin weiterleiten (nur bekannte Anker) */
+      const z = SEITE && SEITE.archiv && SEITE.archiv.find((x) => x[1].includes(id));
+      if (z) location.replace(z[0] + (/\/index\.html$/.test(location.pathname) ? "index.html" : "") + "#r-" + id);
+      return;
+    }
     /* Zeile einer anderen Saison: vorher umschalten */
     const s = li.closest(".saison"); if (s && s.hidden) saisonZeigen(s.dataset.saison);
     oeffnen(li, true);
+    const erg = li.querySelector("details.erg"); if (erg) erg.open = true;
     li.scrollIntoView({ block: "center", behavior: sanft ? "smooth" : "auto" });
     li.classList.remove("hl"); void li.offsetWidth; li.classList.add("hl");
   }
@@ -114,9 +125,37 @@
     if (!saisons.some((s) => s.dataset.saison === k)) return;
     saisons.forEach((s) => { s.hidden = s.dataset.saison !== k; });
     $$(".saisonseg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.saison === k)));
+    jahrNavZeigen(k);
     document.dispatchEvent(new CustomEvent("apex-saison", { detail: k }));   /* Saisonkarte folgt der Saison */
   }
   $$(".saisonseg button").forEach((b) => b.addEventListener("click", () => saisonZeigen(b.dataset.saison)));
+  /* Jahres-Pfeile (Serien- und Archivseiten): in der Mitte die gezeigte Saison, ‹ › mit dem Zieljahr daneben. Saisons auf derselben
+     Seite sind Knöpfe (schalten wie der Umschalter um), archivierte Saisons und die Serienseite echte Links; am Ende ausgegraut.
+     Nach dem Umschalten baut das Skript die Pfeile aus SEITE.reihe ([Schlüssel, Name, Link oder null]) neu. */
+  const jahrnav = $(".jahrnav");
+  const escJ = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function jnPfeil(r, seite) {
+    const z = `<span class="jn-z" aria-hidden="true">${seite === "vor" ? "‹" : "›"}</span>`;
+    if (!r) return `<span class="jn-p jn-${seite}" aria-disabled="true">${z}</span>`;
+    const t = "Saison " + escJ(r[1]), innen = seite === "vor" ? `${z}<small>${escJ(r[1])}</small>` : `<small>${escJ(r[1])}</small>${z}`;
+    return r[2] != null ? `<a class="jn-p jn-${seite}" href="${escJ(r[2])}" title="${t}" aria-label="${t}">${innen}</a>`
+      : `<button class="jn-p jn-${seite}" type="button" data-saison="${escJ(r[0])}" title="${t}" aria-label="${t}">${innen}</button>`;
+  }
+  function jahrNavZeigen(k) {
+    const R = SEITE && SEITE.reihe; if (!jahrnav || !R || jahrnav.dataset.aktuell === k) return;
+    const i = R.findIndex((r) => r[0] === k); if (i < 0) return;
+    jahrnav.dataset.aktuell = k;
+    jahrnav.innerHTML = jnPfeil(R[i - 1], "vor") + `<b class="jn-jahr">${escJ(R[i][1])}</b>` + jnPfeil(R[i + 1], "nach");
+    ordnerLinks(jahrnav);
+  }
+  if (jahrnav) jahrnav.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-saison]"); if (!b) return;
+    const seite = b.classList.contains("jn-vor") ? "vor" : "nach";
+    saisonZeigen(b.dataset.saison);
+    const n = $(`.jn-${seite}:not([aria-disabled])`, jahrnav) || $(".jn-p:not([aria-disabled])", jahrnav); if (n) n.focus();
+  });
+  /* Gezeigte Saison: Umschalter oder Jahres-Pfeile */
+  const gezeigteSaison = () => { const an = $(".saisonseg button[aria-pressed='true']"); return an ? an.dataset.saison : jahrnav && saisons.some((s) => s.dataset.saison === jahrnav.dataset.aktuell) ? jahrnav.dataset.aktuell : null; };
   /* Farbbalken der Streckenseiten: Serien der gezeigten Saison (data-saisons: je Saison [Kürzel, Farbe]) */
   const balken = $(".bar.serien[data-saisons]");
   if (balken) {
@@ -272,6 +311,7 @@
     $$(".wst", wert).forEach((x) => { x.hidden = x.dataset.saison !== k; });
     $$(".wquelle", wert).forEach((x) => { x.hidden = !String(x.dataset.saisons).split(" ").includes(k); });
     $$(".wspaeter", wert).forEach((x) => { x.hidden = x.dataset.saison !== k; });
+    $$(".warchiv", wert).forEach((x) => { x.hidden = x.dataset.saison !== k; });
     festPruefen();
   }
   if (wert) {
@@ -279,8 +319,7 @@
     $$(".wspaeter", wert).forEach((a) => a.addEventListener("click", (ev) => {
       ev.preventDefault(); saisonZeigen(a.dataset.zu); wert.scrollIntoView({ block: "start" });
     }));
-    const an = $(".saisonseg button[aria-pressed='true']");
-    wertungZeigen(an ? an.dataset.saison : (($$(".wst", wert).find((x) => !x.hidden) || {}).dataset || {}).saison);
+    wertungZeigen(gezeigteSaison() || (($$(".wst", wert).find((x) => !x.hidden) || {}).dataset || {}).saison);
   }
 
   /* Wertung und lange Zeitpläne: erst gekürzt, auf Wunsch alles */
@@ -401,7 +440,7 @@
       box.innerHTML = `<h3>${escK(o.loc)}</h3>` + o.ev.map((e) =>
         `<p class="sev ${e.z}"><span class="srd">${e.rd ? "Lauf " + e.rd : "—"}</span><span class="snm">${e.z === "c" ? `<s>${escK(e.name)}</s>` : escK(e.name)}<small>${spanne(e.von, e.bis)}${e.z === "c" && !/abgesagt/i.test(e.name) ? " · abgesagt" : e.z === "n" ? " · nächstes Rennen" : ""}</small></span></p>`).join("") +
         `<p class="sakt">${o.ev.filter((e) => e.z !== "c").map((e) => `<button type="button" class="szeile" data-id="${e.id}">Im Kalender <span aria-hidden="true">↓</span></button>`).slice(0, 1).join("")}` +
-        (o.slug ? `<a href="../strecken/${o.slug}/">Zur Streckenseite <span aria-hidden="true">→</span></a>` : "") + `</p>`;
+        (o.slug ? `<a href="${kartenDat.tiefe || "../"}strecken/${o.slug}/">Zur Streckenseite <span aria-hidden="true">→</span></a>` : "") + `</p>`;
       ordnerLinks(box);
     }
     function zeichnenKarte() {
@@ -457,8 +496,8 @@
     });
     document.addEventListener("apex-saison", (ev) => { if (ev.detail !== saison) karteZeigen(ev.detail); });
     document.addEventListener("apex-design", () => { if (!kartenEl.hidden && ansicht) zeichnenKarte(); });
-    const an = $(".saisonseg button[aria-pressed='true']");
-    karteZeigen(an ? an.dataset.saison : (Object.keys(kartenDat.saisons).find((k) => (kartenDat.saisons[k] || []).some((x) => x[0] === NEXT)) || Object.keys(kartenDat.saisons)[0]));
+    const an = gezeigteSaison();
+    karteZeigen(an && kartenDat.saisons[an] ? an : (Object.keys(kartenDat.saisons).find((k) => (kartenDat.saisons[k] || []).some((x) => x[0] === NEXT)) || Object.keys(kartenDat.saisons)[0]));
   }
 
   /* Karte bleibt am PC nur stehen, wenn sie ganz auf den Bildschirm passt. Mit Saisonkarte stehen beide gemeinsam (.klebt):
