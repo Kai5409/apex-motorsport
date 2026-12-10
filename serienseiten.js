@@ -129,17 +129,18 @@
     document.dispatchEvent(new CustomEvent("apex-saison", { detail: k }));   /* Saisonkarte folgt der Saison */
   }
   $$(".saisonseg button").forEach((b) => b.addEventListener("click", () => saisonZeigen(b.dataset.saison)));
-  /* Jahres-Pfeile (Serien- und Archivseiten): in der Mitte die gezeigte Saison, ‹ › mit dem Zieljahr daneben. Saisons auf derselben
-     Seite sind Knöpfe (schalten wie der Umschalter um), archivierte Saisons und die Serienseite echte Links; am Ende ausgegraut.
+  /* Jahres-Pfeile (Serien- und Archivseiten) im Kopf neben dem Hell/Dunkel-Knopf: in der Mitte die gezeigte Saison, ‹ › daneben
+     (Zieljahr nur in title und aria-label). Saisons auf derselben Seite sind Knöpfe (schalten wie der Umschalter um), archivierte
+     Saisons und die Serienseite echte Links; am Ende ausgegraut.
      Nach dem Umschalten baut das Skript die Pfeile aus SEITE.reihe ([Schlüssel, Name, Link oder null]) neu. */
   const jahrnav = $(".jahrnav");
   const escJ = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   function jnPfeil(r, seite) {
     const z = `<span class="jn-z" aria-hidden="true">${seite === "vor" ? "‹" : "›"}</span>`;
     if (!r) return `<span class="jn-p jn-${seite}" aria-disabled="true">${z}</span>`;
-    const t = "Saison " + escJ(r[1]), innen = seite === "vor" ? `${z}<small>${escJ(r[1])}</small>` : `<small>${escJ(r[1])}</small>${z}`;
-    return r[2] != null ? `<a class="jn-p jn-${seite}" href="${escJ(r[2])}" title="${t}" aria-label="${t}">${innen}</a>`
-      : `<button class="jn-p jn-${seite}" type="button" data-saison="${escJ(r[0])}" title="${t}" aria-label="${t}">${innen}</button>`;
+    const t = "Saison " + escJ(r[1]);
+    return r[2] != null ? `<a class="jn-p jn-${seite}" href="${escJ(r[2])}" title="${t}" aria-label="${t}">${z}</a>`
+      : `<button class="jn-p jn-${seite}" type="button" data-saison="${escJ(r[0])}" title="${t}" aria-label="${t}">${z}</button>`;
   }
   function jahrNavZeigen(k) {
     const R = SEITE && SEITE.reihe; if (!jahrnav || !R || jahrnav.dataset.aktuell === k) return;
