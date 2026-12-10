@@ -1,0 +1,62 @@
+{
+  "igtc-1": [
+    {"n": "Rennen (12h)", "quelle": "intercontinentalgtchallenge.com · en.wikipedia.org", "zeilen": [
+      [1, "Engel / Grenier / Martin", "Mercedes-AMG Team GMR #888", "Pro"],
+      [2, "Boccolacci / Fjordbach / Li", "High Class Racing #86", "Bronze"],
+      [3, "Farfus / Marciello / Rossi", "Team WRT #46", "Pro"],
+      [4, "Schumacher / Haase / Brown", "Jamec Racing/Team MPC #55", "Pro"],
+      [5, "Hesse / Oosten / Ruan", "Team KRC #89", "Bronze"],
+      [6, "Campbell / Picariello / Buus", "Absolute Racing #911", "Pro"],
+      [7, "Habul / Stolz / Gounon", "75 Express #75", "Pro"],
+      [8, "Feller / Heinrich / Bachler", "EBM #61", "Pro"],
+      [9, "Evans / Rigon / Serra", "Arise Racing GT #26", "Pro"],
+      [10, "Wood / Froggatt / Hui / Patrese", "Ziggo Sport Tempesta by ARGT #193", "Bronze"],
+      [11, "R. Renauer / A. Renauer / Bohn", "Herberth Motorsport #21", "Bronze"],
+      [12, "Pepper / van der Linde / Weerts", "Team WRT #32", "Pro"],
+      [13, "O'Keeffe / Hobson / Walden", "RAM Motorsport / GWR Australia #45", "Pro-Am"],
+      [14, "Green / Ibrahim / Bakar / Love", "Johor Motorsports Racing JMR #99", "Pro-Am"],
+      [15, "Mapelli / D'Alberto / Denyer / Deitz", "Wall Racing #93", "Bronze"],
+      [16, "Holdsworth / Fiore / Cini", "Hallmarc/Team MPC #9", "Bronze"],
+      [17, "De Angelis / Barrichello / James", "Heart of Racing by SPS #27", "Bronze"],
+      [18, "Klark Quinn / R. Quinn / T. Quinn / Kent Quinn", "Q/Team MPC #101", "Bronze"],
+      [19, "Fullwood / Hamilton / Pato / Robin", "Volante Rosso Motorsport #14", "Pro-Am"],
+      [20, "Leitch / Pires / Zalloua / Andrews", "Geyer Valmont Racing/Tigani Motorsport #44", "Pro-Am"],
+      [21, "Bates / Russell / J. Koundouris / T. Koundouris", "Supabarn Supermarkets/Tigani #47", "Bronze"],
+      [22, "Currie / Stutterd / Donaldson", "111 Racing #111", "Invitational"],
+      [23, "Madsen / Kunzle / Aghakhani", "Method Motorsport #42", "GT4"],
+      [24, "Grove / Allen / Davison", "Grove Racing #100", "Pro"]
+    ]}
+  ],
+  "igtc-4": [
+    {"n": "Rennen (1000 km)", "quelle": "intercontinentalgtchallenge.com", "zeilen": [
+      [1, "Picariello / Heinrich / Andlauer", "AO by Absolute Racing #8", "Pro"],
+      [2, "Mies / Olsen / Vervisch", "Miedecke Motorsport By Team MPC #64", "Pro"],
+      [3, "Güven / Ghiretti / Boccolacci", "Absolute Racing #7", "Pro"],
+      [4, "Sims / McLaughlin / Catsburg", "Johor Motorsports Racing - JMR #2", "Pro"],
+      [5, "Martin / Ohta / Stolz", "Mercedes-AMG Team Craft-Bamboo Racing #77", "Pro"],
+      [6, "Nonaka / Shinohara / Makino", "PONOS RACING #45", "Pro"],
+      [7, "McIntosh / Thompson / Harper", "Team WRT #69", "Bronze"],
+      [8, "Li / Fjordbach / Sturm", "High Class Racing #86", "Bronze"],
+      [9, "Sakaguchi / Yamauchi / Matsui", "K-tunes Racing #96", "Pro"],
+      [10, "Nakanishi / Wakisaka / Fisichella", "LM Corsa #60", "Pro-Am"],
+      [11, "Bohn / A. Renauer / R. Renauer", "Herberth Motorsport #91", "Bronze"],
+      [12, "Jefri Ibrahim / Abu Bakar Ibrahim / Green", "Johor Motorsports Racing - JMR #99", "Pro-Am"],
+      [13, "Hattori / Ogawa / Yoshimoto", "LM Corsa #80", "Bronze"],
+      [14, "Ara / Yamaguchi / Hirota", "PLUS with BMW M Team Studie #5", "Bronze"],
+      [15, "Maezawa / Yokomizo / Rovera", "Maezawa Racing #555", "Bronze"],
+      [16, "Ohyagi / Fujinami / Matsuda", "Team Daishin #81", "Bronze"],
+      [17, "Song / Liu / Leitch", "Harmony Racing #72", "Bronze"],
+      [18, "Hui / Froggatt / Cheever", "Ziggo Sport Tempesta Racing #93", "Bronze"],
+      [19, "Chiyo / Hiramine / Miyake", "TEAM 5ZIGEN #500", "Pro"],
+      [20, "Lee / Tomasoni / Farfus", "Team KRC #10", "Pro-Am"],
+      [21, "Takei / Itou / Sasahara", "Bingo Racing with LM Corsa #9", "Bronze"],
+      [22, "'Norik' / Tan / Bamba", "Norik Racing #181", "Pro-Am"],
+      [23, "Uchiyama / Kondo / Kamimura", "Porsche Center Okazaki NK Racing #25", "Bronze"],
+      [24, "Zelger / Gaunt / Babini", "Tsunami RT #79", "Pro-Am"],
+      [25, "Tse / Yamawaki / De Oliveira", "Craft-Bamboo Racing #28", "Pro-Am"],
+      [26, "Nagai / Taira / Kotaka", "Porsche Center Okazaki Nine Racing #18", "Bronze"],
+      [27, "D'Silva / Ye / Jaminet", "EBM Giga Racing #61", "Bronze"],
+      [28, "Nishikawa / A. Tanaka / T. Tanaka", "Runup Sports #360", "Am"]
+    ]}
+  ]
+}

@@ -1,4 +1,127 @@
 {
+  "gtwcam-1": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Stephens / Grenier", "JMF Motorsports #34", "Pro"],
+      [2, "Perez Companc / Schandorff", "AF Corse USA #12", "Pro"],
+      [3, "Washington / Sargent", "GMG Racing #32", "Pro-Am"],
+      [4, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [5, "Sedgwick / Lawrence", "Dollahite Racing #6", "Pro"],
+      [6, "Rothberg / Foley", "Turner Motorsport #29", "Pro"],
+      [7, "Martinez / Heylen", "RS1 #28", "Pro-Am"],
+      [8, "Parriott / Dickinson", "Kellymoss #13", "Pro-Am"],
+      [9, "Lahlouh / Merrill", "Wright Motorsports #242", "Pro-Am"],
+      [10, "Clark / Braun", "Kellymoss #017", "Pro-Am"],
+      [11, "DeBoer / Eriksson", "Random Vandals Racing #99", "Pro-Am"],
+      [12, "Elghanayan / Siljehaug", "Chicago Performance and Tuning Co. #64", "Pro-Am"],
+      [13, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [14, "Daskalos / Hanafin", "JMF Motorsports #27", "Pro-Am"],
+      [15, "Coleman / Telitz", "Archangel Motorsports #69", "Pro-Am"],
+      [16, "Schreibman / Negri", "AF Corse USA #163", "Am"],
+      [17, "Williams / Bamber", "TR3 Racing #9", "Pro-Am"]
+    ]}
+  ],
+  "gtwcam-2": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [2, "Stephens / Grenier", "JMF Motorsports #34", "Pro"],
+      [3, "Lahlouh / Merrill", "Wright Motorsports #242", "Pro-Am"],
+      [4, "Rothberg / Foley", "Turner Motorsport #29", "Pro"],
+      [5, "Martinez / Heylen", "RS1 #28", "Pro-Am"],
+      [6, "Washington / Sargent", "GMG Racing #32", "Pro-Am"],
+      [7, "Stewart / Lee", "Riley Technologies #14", "Pro-Am"],
+      [8, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [9, "Mascaro / Agostini", "Triarsi Competizione #18", "Pro-Am"],
+      [10, "Gilliland / Hartog", "Kellymoss #88", "Pro-Am"],
+      [11, "Clark / Braun", "Kellymoss #017", "Pro-Am"],
+      [12, "DeBoer / Eriksson", "Random Vandals Racing #99", "Pro-Am"],
+      [13, "Williams / Morad", "TR3 Racing #9", "Pro-Am"],
+      [14, "Parriott / Dickinson", "Kellymoss #13", "Pro-Am"],
+      [15, "Schreibman / Negri", "AF Corse USA #163", "Am"],
+      [16, "Logan / Austin", "MAD Joker by Lone Star Racing #11", "Am"],
+      [17, "Depew / Liddell", "Rebel Rock Racing #71", "Pro-Am"],
+      [18, "Coleman / Telitz", "Archangel Motorsports #69", "Pro-Am"],
+      [19, "Perez Companc / Schandorff", "AF Corse USA #12", "Pro"]
+    ]}
+  ],
+  "gtwcam-3": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Rothberg / Foley", "Turner Motorsport #29", "Pro"],
+      [2, "Sedgwick / Lawrence", "Dollahite Racing #6", "Pro"],
+      [3, "Perez Companc / Schandorff", "AF Corse USA #12", "Pro"],
+      [4, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [5, "Washington / Sargent", "GMG Racing #32", "Pro-Am"],
+      [6, "Martinez / Heylen", "RS1 #28", "Pro-Am"],
+      [7, "Daskalos / Hanafin", "JMF Motorsports #27", "Pro-Am"],
+      [8, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [9, "Mascaro / Agostini", "Triarsi Competizione #18", "Pro-Am"],
+      [10, "Williams / Morad", "TR3 Racing #9", "Pro-Am"],
+      [11, "Stewart / Lee", "Riley Technologies #14", "Pro-Am"],
+      [12, "Lahlouh / Merrill", "Wright Motorsports #242", "Pro-Am"],
+      [13, "Clark / Braun", "Kellymoss #017", "Pro-Am"],
+      [14, "Gilliland / Hartog", "Kellymoss #88", "Pro-Am"],
+      [15, "Parriott / Dickinson", "Kellymoss #13", "Pro-Am"],
+      [16, "Schreibman / Negri", "AF Corse USA #163", "Am"],
+      [17, "Depew / Liddell", "Rebel Rock Racing #71", "Pro-Am"]
+    ]}
+  ],
+  "gtwcam-4": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Daskalos / Ellis", "JMF Motorsports #27", "Pro-Am"],
+      [2, "Perez Companc / Schandorff", "AF Corse USA #12", "Pro"],
+      [3, "Coleman / Telitz", "Archangel Motorsports #69", "Pro-Am"],
+      [4, "Washington / Sargent", "GMG Racing #32", "Pro-Am"],
+      [5, "Clark / Braun", "Kellymoss #017", "Pro-Am"],
+      [6, "Stephens / Grenier", "JMF Motorsports #34", "Pro"],
+      [7, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [8, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [9, "Stewart / Lee", "Riley Technologies #14", "Pro-Am"],
+      [10, "Williams / Morad", "TR3 Racing #9", "Pro-Am"],
+      [11, "Parriott / Dickinson", "Kellymoss #13", "Pro-Am"],
+      [12, "Gilliland / Hartog", "Kellymoss #88", "Pro-Am"],
+      [13, "Depew / Liddell", "Rebel Rock Racing #71", "Pro-Am"],
+      [14, "Schreibman / Simonsen", "AF Corse USA #163", "Am"],
+      [15, "Lahlouh / Merrill", "Wright Motorsports #242", "Pro-Am"]
+    ]}
+  ],
+  "gtwcam-5": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Rothberg / Foley", "Turner Motorsport #29", "Pro"],
+      [2, "Stephens / Grenier", "JMF Motorsports #34", "Pro"],
+      [3, "Williams / Morad", "TR3 Racing #9", "Pro-Am"],
+      [4, "Dyszelski / Heylen", "RS1 #28", "Pro-Am"],
+      [5, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [6, "Lahlouh / Merrill", "Wright Motorsports #242", "Pro-Am"],
+      [7, "Daskalos / Ellis", "JMF Motorsports #27", "Pro-Am"],
+      [8, "Mascaro / Agostini", "Triarsi Competizione #18", "Pro-Am"],
+      [9, "Green / Morley", "Scuderia Corsa #67", "Am"],
+      [10, "DeBoer / Eriksson", "Random Vandals Racing #99", "Pro-Am"],
+      [11, "Sedgwick / Lawrence", "Dollahite Racing #6", "Pro"],
+      [12, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [13, "Elghanayan / Siljehaug", "Chicago Performance and Tuning Co. #64", "Pro-Am"],
+      [14, "Coleman / Telitz", "Archangel Motorsports #69", "Pro-Am"]
+    ]}
+  ],
+  "gtwcam-6": [
+    {"n": "Rennen", "quelle": "gt-world-challenge-america.com", "unvollstaendig": true, "zeilen": [
+      [1, "Perez Companc / Schandorff", "AF Corse USA #12", "Pro"],
+      [2, "Stephens / Grenier", "JMF Motorsports #34", "Pro"],
+      [3, "Coleman / Telitz", "Archangel Motorsports #69", "Pro-Am"],
+      [4, "Dyszelski / Heylen", "RS1 #28", "Pro-Am"],
+      [5, "McCann Jr. / Vanier", "McCann Racing #8", "Pro"],
+      [6, "Rothberg / Foley", "Turner Motorsport #29", "Pro"],
+      [7, "Washington / Sargent", "GMG Racing #32", "Pro-Am"],
+      [8, "Daskalos / Ellis", "JMF Motorsports #27", "Pro-Am"],
+      [9, "Davis / Andrews", "HP-TECH Motorsport #04", "Pro-Am"],
+      [10, "Parriott / Dickinson", "Kellymoss #13", "Pro-Am"],
+      [11, "Musial Jr. / Yardley", "Wright Motorsports #31", "Pro-Am"],
+      [12, "Clark / Braun", "Kellymoss #017", "Pro-Am"],
+      [13, "Stewart / Lee", "Riley Technologies #14", "Pro-Am"],
+      [14, "Depew / Liddell", "Rebel Rock Racing #71", "Pro-Am"],
+      [15, "DeBoer / Eriksson", "Random Vandals Racing #99", "Pro-Am"],
+      [16, "Schreibman / Negri", "AF Corse USA #163", "Am"],
+      [17, "Williams / Morad", "TR3 Racing #9", "Pro-Am"]
+    ]}
+  ],
   "gtwcam-7": [
     {"n": "Rennen (8h)", "quelle": "gt-world-challenge-america.com · intercontinentalgtchallenge.com", "unvollstaendig": true, "zeilen": [
       [1, "Washington / Pera / Guven", "GMG Racing #32", "Pro-Am"],
