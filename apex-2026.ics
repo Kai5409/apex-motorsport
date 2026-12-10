@@ -4,7 +4,7 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX Motorsport-Kalender
-X-WR-CALDESC:26 Rennserien — Sessions 2026 und 2027 in deutscher Zeit
+X-WR-CALDESC:26 Rennserien — alle Sessions der aktuellen und der nächsten Saison in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
