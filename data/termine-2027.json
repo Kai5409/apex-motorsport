@@ -409,6 +409,11 @@
     "sessions": []},
   {"s": "fe", "rd": 21, "sz": "S13", "prov": true, "name": "Tokio E-Prix II · Finale", "loc": "Tokio", "d0": "2027-07-25", "d1": "2027-07-25", "status": "up",
     "sessions": []},
+  {"s": "indycar", "rd": 91, "sz": "2027", "sonder": "test", "name": "Phoenix-Test", "loc": "Phoenix", "d0": "2027-02-23", "d1": "2027-02-24", "status": "up",
+    "sessions": [
+      {"n": "Testtag 1 (4h)", "day": "Di", "t": "21:00"},
+      {"n": "Testtag 2 (9h)", "day": "Mi", "t": "20:00"}
+    ]},
   {"s": "indycar", "rd": 1, "sz": "2027", "prov": true, "name": "Grand Prix von St. Petersburg", "loc": "St. Petersburg", "d0": "2027-03-07", "d1": "2027-03-07", "status": "up",
     "sessions": []},
   {"s": "indycar", "rd": 2, "sz": "2027", "prov": true, "name": "Phoenix 250", "loc": "Phoenix", "d0": "2027-03-13", "d1": "2027-03-13", "status": "up",
