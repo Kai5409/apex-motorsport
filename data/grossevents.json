@@ -74,15 +74,19 @@
       "kurz": "24h Daytona",
       "eigenname": "Rolex 24 At Daytona",
       "seo_titel": "24 Stunden von Daytona {saison} – Termin, Startzeit und TV",
-      "fakten": [["Ausgabe", "65."], ["Runde", "5,73", "km"], ["Dauer", "24", "Std."], ["Termin", "28.–31.", "Jan."]],
+      "fakten": [["Ausgabe", "65."], ["Runde", "5,73", "km"], ["Erstes 24h-Rennen", "1966"], ["Termin", "28.–31.", "Jan."]],
       "ueberblick": [
         "Die 24 Stunden von Daytona sind der Auftakt der IMSA WeatherTech SportsCar Championship. Offiziell heißt das Rennen „Rolex 24 At Daytona“. Gefahren wird auf dem 5,73 Kilometer langen Kurs des Daytona International Speedway in Florida.",
-        "Am Start stehen mehrere Klassen gleichzeitig – 2026 waren es GTP und LMP2 für Prototypen sowie GTD Pro und GTD für GT3-Fahrzeuge."
+        "Am Start stehen vier Klassen gleichzeitig: GTP und LMP2 für Prototypen, GTD Pro und GTD für GT3-Fahrzeuge."
       ],
-      "geschichte": [],
+      "geschichte": [
+        "Das erste Langstreckenrennen in Daytona war 1962 der drei Stunden lange ‚Daytona Continental‘. 1964 und 1965 ging es über 2.000 Kilometer, seit 1966 über 24 Stunden. Rolex ist seit 1992 Namensgeber. Die Sieger erhalten eine Rolex Daytona.",
+        "Die meisten Gesamtsiege haben Hurley Haywood und Scott Pruett mit je fünf."
+      ],
       "wissen": [
         ["Offizieller Name", "Rolex 24 At Daytona"],
         ["Strecke", "Daytona International Speedway, 3,56 Meilen (5,73 km)"],
+        ["Rekordsieger", "Hurley Haywood und Scott Pruett, je 5 Siege"],
         ["Vorher", "Roar Before the Rolex 24, 22.–24. Januar 2027"]
       ],
       "saisons": {
