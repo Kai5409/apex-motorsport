@@ -20,7 +20,7 @@
       "wissen": [
         ["Veranstalter", "Amaury Sport Organisation (A.S.O.)"],
         ["Erste Ausgabe", "1978/79, Paris – Dakar"],
-        ["Start 2027", "Algarve (Portugal), 9. Januar"],
+        ["Start 2027", "Portimão (Portugal), 9. Januar"],
         ["Ziel 2027", "Marrakesch (Marokko), 23. Januar"],
         ["Ruhetag", "Agadir"],
         ["Rekordsieger", "Stéphane Peterhansel, 14 Siege"]
@@ -29,8 +29,8 @@
         "2027": {
           "titel": "Dakar 2027 – zurück in Afrika",
           "absaetze": [
-            "Die 49. Ausgabe führt ausnahmsweise nicht durch Saudi-Arabien, sondern durch Portugal und Marokko. Start ist am 9. Januar an der Algarve in Portugal, danach führt die Rallye nach Marokko.",
-            "In Marokko liegt der Ruhetag in Agadir, Ziel ist am 23. Januar Marrakesch. Insgesamt sind es 7.824 Kilometer, davon 4.341 Kilometer Wertungsprüfungen. 2028 soll die Rallye zur 50. Ausgabe nach Saudi-Arabien zurückkehren."
+            "Die 49. Ausgabe führt ausnahmsweise nicht durch Saudi-Arabien, sondern durch Portugal und Marokko. Start ist am 9. Januar in Portimão an der Algarve.",
+            "Nach Prolog und erster Etappe in Portugal setzt die Karawane über Nacht nach Nador in Marokko über. In Marokko liegt der Ruhetag in Agadir, Ziel ist am 23. Januar Marrakesch. Insgesamt sind es 7.824 Kilometer, davon 4.341 Kilometer Wertungsprüfungen, mit sechs Biwaks. 2028 soll die Rallye zur 50. Ausgabe nach Saudi-Arabien zurückkehren."
           ]
         }
       }
@@ -45,22 +45,22 @@
       "seo_titel": "Rallye Monte-Carlo {saison} – Termin, Zeitplan und TV",
       "fakten": [["Ausgabe", "95."], ["Erste Ausgabe", "1911"], ["Rallye-Zentrum", "Gap"], ["Shakedown", "20.", "Jan."]],
       "ueberblick": [
-        "Die Rallye Monte-Carlo eröffnet jedes Jahr die Rallye-Weltmeisterschaft (WRC)."
+        "Die Rallye Monte-Carlo eröffnet jedes Jahr die Rallye-Weltmeisterschaft (WRC). Gefahren wird mitten im Winter auf Bergstraßen in den französischen Alpen. Die Bedingungen wechseln ständig, Schnee, Eis und Nässe sind möglich. Der Umgang mit den Reifen ist deshalb entscheidend.",
+        "Das Servicezentrum liegt in Gap."
       ],
       "geschichte": [
-        "Die erste Rallye fand 1911 statt. Veranstalter ist der Automobile Club de Monaco.",
+        "Die erste Rallye fand 1911 statt. Veranstalter ist der Automobile Club de Monaco. Zur Rallye-Weltmeisterschaft gehörte sie schon in deren erstem Jahr 1973.",
         "Rekordsieger ist Sébastien Ogier mit zehn Siegen; Walter Röhrl gewann viermal."
       ],
       "wissen": [
         ["Veranstalter", "Automobile Club de Monaco"],
-        ["Rallye-Zentrum", "Gap"],
         ["Rekordsieger", "Sébastien Ogier, 10 Siege"]
       ],
       "saisons": {
         "2027": {
           "titel": "2027",
           "absaetze": [
-            "Die 95. Ausgabe läuft vom 21. bis 24. Januar, der Shakedown am Mittwoch, 20. Januar, in Gap. Gap ist das Zentrum der Rallye."
+            "Die 95. Ausgabe läuft vom 21. bis 24. Januar. Am Mittwoch, 20. Januar, steht in Gap der Shakedown an."
           ]
         }
       }
@@ -106,10 +106,10 @@
       "fakten": [["Runde", "25,378", "km"], ["Renntage", "4"], ["Nürburgring", "100", "Jahre"], ["Qualifiers", "30.4.–2.5."]],
       "ueberblick": [
         "Das 24-Stunden-Rennen auf dem Nürburgring ist der Höhepunkt der Saison auf der Nordschleife. Gefahren wird auf der Kombination aus Grand-Prix-Strecke und Nordschleife – 25,378 Kilometer pro Runde.",
-        "Profis und Amateure fahren in vielen getrennten Klassen gleichzeitig, vom GT3-Fahrzeug bis zum seriennahen Tourenwagen."
+        "Profis und Amateure fahren in vielen getrennten Klassen gleichzeitig, vom GT3-Fahrzeug bis zum seriennahen Tourenwagen. Das große Feld startet in mehreren Startgruppen. Rund um die Nordschleife campen viele Fans an der Strecke."
       ],
       "geschichte": [
-        "Veranstalter ist der ADAC Nordrhein. Seit 2005 fährt das Rennen auf der heutigen Streckenkombination von 25,378 Kilometern."
+        "Das erste 24-Stunden-Rennen fand 1970 statt, gewonnen von Hans-Joachim Stuck und Clemens Schickentanz im BMW 2002. Veranstalter ist der ADAC Nordrhein. Seit 2005 fährt das Rennen auf der heutigen Streckenkombination von 25,378 Kilometern."
       ],
       "wissen": [
         ["Offizieller Name", "ADAC RAVENOL 24h Nürburgring"],
@@ -135,12 +135,13 @@
       "titel": "Indianapolis 500",
       "kurz": "Indy 500",
       "seo_titel": "Indy 500 {saison} – Termin, Startzeit und TV",
-      "fakten": [["Ausgabe", "111."], ["Distanz", "500", "Meilen"], ["Oval", "2,5", "Meilen"], ["Qualifying", "4", "Runden"]],
+      "fakten": [["Ausgabe", "111."], ["Distanz", "500", "Meilen"], ["Starter", "33"], ["Qualifying", "4", "Runden"]],
       "ueberblick": [
-        "Das Indianapolis 500 ist ein Lauf der IndyCar-Serie. Gefahren werden 500 Meilen, gut 800 Kilometer, auf dem 2,5 Meilen langen Oval des Indianapolis Motor Speedway. Im Qualifying erreichen die Autos Schnitte von mehr als 370 km/h."
+        "Das Indianapolis 500 ist ein Lauf der IndyCar-Serie und findet am Wochenende des Memorial Day statt. 33 Autos starten, gefahren werden 200 Runden auf dem 2,5 Meilen langen Oval des Indianapolis Motor Speedway – zusammen 500 Meilen, gut 800 Kilometer. Im Qualifying erreichen die Autos Schnitte von mehr als 370 km/h."
       ],
       "geschichte": [
-        "Das erste Indianapolis 500 fand 1911 statt. Seit 1936 gibt es für den Sieger die Borg-Warner-Trophäe. Vier Fahrer haben das Rennen viermal gewonnen: A. J. Foyt, Al Unser, Rick Mears und Hélio Castroneves."
+        "Das erste Indianapolis 500 fand 1911 statt. Seit 1936 gibt es für den Sieger die Borg-Warner-Trophäe; auf dasselbe Jahr geht die Tradition zurück, dass der Sieger Milch trinkt. Vier Fahrer haben das Rennen viermal gewonnen: A. J. Foyt, Al Unser, Rick Mears und Hélio Castroneves.",
+        "Zusammen mit Le Mans und dem Großen Preis von Monaco bildet das Indianapolis 500 die sogenannte „Triple Crown“ des Motorsports. Gewonnen hat alle drei bisher nur Graham Hill."
       ],
       "wissen": [
         ["Strecke", "Indianapolis Motor Speedway, Oval, 2,5 Meilen (4,023 km)"],
@@ -167,11 +168,13 @@
       "seo_titel": "24 Stunden von Le Mans {saison} – Termin, Zeitplan und TV",
       "fakten": [["Ausgabe", "95."], ["Runde", "13,626", "km"], ["Erstes Rennen", "1923"], ["Start", "16", "Uhr"]],
       "ueberblick": [
-        "Das 24-Stunden-Rennen von Le Mans gehört zur Langstrecken-WM (WEC). Gefahren wird auf dem 13,626 Kilometer langen Circuit de la Sarthe.",
+        "Das 24-Stunden-Rennen von Le Mans gehört zur Langstrecken-WM (WEC). Gefahren wird auf dem 13,626 Kilometer langen Circuit de la Sarthe. Teile davon sind öffentliche Straßen, die nur für das Rennen gesperrt werden – darunter die lange Gerade von Les Hunaudières zwischen Le Mans und Mulsanne.",
         "Mehrere Klassen fahren gleichzeitig: die Hypercars um den Gesamtsieg, dazu LMP2-Prototypen und GT3-Fahrzeuge in der Klasse LMGT3. Gestartet wird traditionell um 16 Uhr, Ziel ist 24 Stunden später."
       ],
       "geschichte": [
         "Das erste Rennen fand 1923 statt, Veranstalter ist bis heute der Automobile Club de l’Ouest (ACO).",
+        "Von 1925 bis 1969 begann das Rennen mit dem „Le-Mans-Start“: Die Fahrer liefen über die Strecke zu ihren Autos. 1970 saßen sie beim Start schon im Auto, seit 1971 wird fliegend gestartet.",
+        "Zusammen mit dem Indianapolis 500 und dem Großen Preis von Monaco bildet Le Mans die sogenannte „Triple Crown“ des Motorsports.",
         "Rekordsieger ist Tom Kristensen mit neun Siegen. Die weiteste Distanz schaffte 2010 ein Audi mit 5.410 Kilometern."
       ],
       "wissen": [
@@ -186,7 +189,8 @@
         "2027": {
           "titel": "2027 – eine ganze Rennwoche",
           "absaetze": [
-            "Die 95. Ausgabe ist eine ganze Woche: Testtag am Sonntag, 6. Juni, Training und Qualifying ab Mittwoch, 9. Juni, Start am Samstag, 12. Juni."
+            "Die 95. Ausgabe ist eine ganze Woche: Testtag am Sonntag, 6. Juni, Training und Qualifying ab Mittwoch, 9. Juni, Start am Samstag, 12. Juni.",
+            "In der Hypercar-Klasse sind für die WEC-Saison 2027 acht Hersteller eingeschrieben: Aston Martin, BMW, Cadillac, Ferrari, Ford, Genesis, McLaren und Toyota. Ford und McLaren kommen neu dazu; McLaren hatte Le Mans 1995 bei seinem ersten Start gewonnen."
           ]
         }
       }
@@ -202,7 +206,7 @@
       "seo_titel": "24 Stunden von Spa {saison} – Termin, Zeitplan und TV",
       "fakten": [["Runde", "7,004", "km"], ["Kurven", "19"], ["Erstes Rennen", "1924"], ["Rennwoche", "24.–27.", "Juni"]],
       "ueberblick": [
-        "Die 24 Stunden von Spa gehören zum Endurance Cup der GT World Challenge Europe und zählen auch zur Intercontinental GT Challenge. Gefahren wird mit GT3-Fahrzeugen auf dem 7,004 Kilometer langen Circuit de Spa-Francorchamps in den Ardennen."
+        "Die 24 Stunden von Spa gehören zum Endurance Cup der GT World Challenge Europe und zählen auch zur Intercontinental GT Challenge. Gefahren wird mit GT3-Fahrzeugen auf dem 7,004 Kilometer langen Circuit de Spa-Francorchamps in den Ardennen. 2026 waren es 69 Autos in fünf Klassen: Pro, Gold Cup, Silver Cup, Bronze Cup und Pro-Am. Nach Angaben des Veranstalters SRO kamen 2026 132.000 Zuschauer."
       ],
       "geschichte": [
         "Die 24 Stunden von Spa gibt es seit 1924. Lange war es ein Rennen für Tourenwagen, seit 2001 fahren GT-Fahrzeuge um den Sieg. 2024 feierte das Rennen seinen 100. Geburtstag."
@@ -218,7 +222,7 @@
         "2027": {
           "titel": "2027",
           "absaetze": [
-            "Die Rennwoche läuft vom 24. bis 27. Juni."
+            "Die Rennwoche läuft vom 24. bis 27. Juni. Das Rennen ist der vierte Lauf der GT World Challenge Europe."
           ]
         }
       }
