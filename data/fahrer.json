@@ -1,0 +1,9 @@
+{
+  "fahrer": [
+    {
+      "name": "Maro Engel",
+      "namen": { "imsa": "Engel", "gtwc": "Engel", "igtc": ["Maro Engel", "Engel"], "dtm": "Maro Engel" },
+      "quelle": "imsa.results.alkamelcloud.com · gt-world-challenge-europe.com · intercontinentalgtchallenge.com · dtm.com · en.wikipedia.org"
+    }
+  ]
+}

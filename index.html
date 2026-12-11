@@ -711,6 +711,25 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-favtreffer li small{display:block;font-size:11px;color:var(--muted)}
 .sl-favtreffer li.akt,.sl-favtreffer li[data-favadd]:hover{background:color-mix(in srgb,var(--gold-fl) 12%,transparent)}
 .sl-favtreffer li.mehr{border:0;cursor:default;color:var(--muted);font-size:11.5px}
+/* Favoriten überall (10.12.2026): ☆ neben jedem Namen im Wertungs-Reiter und in den Ergebnislisten, Favoriten-Zeilen mit
+   Goldton und goldenem Strich links; ★ „über das Fahrerverzeichnis“ schaltet nichts. Kasten „★ Favoriten“ oben im
+   Wertungs-Reiter (auch am Handy) mit je Tabelle einer Zeile und der Suche der Seitenleiste. */
+.ft-stern{background:none;border:0;padding:0 4px;margin-left:2px;font-size:12px;line-height:1;color:var(--faint);cursor:pointer;vertical-align:1px;opacity:.75;font-family:inherit;font-weight:400}
+.ft-stern:hover,.ft-stern:focus-visible{opacity:1;color:var(--gold)}
+.ft-stern.an,.ft-stern.ueber{opacity:1;color:var(--gold)}
+.ft-stern.ueber{cursor:help}
+.std-row.ft-fav,.res-row.ft-fav{background:color-mix(in srgb,var(--gold-fl) 11%,transparent);box-shadow:inset 3px 0 0 var(--gold-fl);padding-left:8px;margin-left:-8px}
+.fk{margin:18px 0 6px;padding:12px 14px;border:1px solid var(--rule-strong);border-radius:10px;background:var(--bg2)}
+.fk-k{font:500 10.5px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.fk-k small{color:var(--muted);letter-spacing:.04em;text-transform:none;margin-left:6px;font-size:inherit}
+.fk-z{display:grid;grid-template-columns:auto auto 1fr;gap:4px 10px;align-items:start;padding:7px 0;border-top:1px solid var(--rule);font-size:13px}
+.fk-z:first-child{border-top:0}
+.fk-z b{font-weight:500}
+.fk-weg{background:none;border:0;color:var(--muted);font-size:15px;line-height:1.1;cursor:pointer;padding:0 2px}
+.fk-weg:hover,.fk-weg:focus-visible{color:var(--paper)}
+.fk-wo{display:flex;flex-direction:column;gap:2px;font:500 11.5px "IBM Plex Mono",monospace;color:var(--muted)}
+.fk-wo>span{display:block} .fk-wo i{font-style:normal}
+.fk .sl-favsuche{max-width:420px;margin-top:8px}
 /* Saison & Änderungen: die Elemente der Zeitleiste, hier ohne Außenabstand und mit Umbruch */
 .sl-aend{display:flex;flex-direction:column;gap:14px;padding-top:6px}
 #seite .aend{margin:0}
@@ -871,13 +890,16 @@ APEX · Saison <span id="fuss-saison">2026</span> · 26 Serien<span id="datensta
    und geprüft. Fehlt eine Datei oder ist sie fehlerhaft, fehlt nur der zugehörige Teil
    (mit kurzem Hinweis) – der Rest der App läuft normal. Einzelne unlesbare Einträge werden
    übersprungen. */
-const DATEN=["serien","sender","termine-2026","termine-2027","wertungen-2026","wertungen-2027","regeln","strecken","aenderungen"];
+const DATEN=["serien","sender","termine-2026","termine-2027","wertungen-2026","wertungen-2027","regeln","strecken","aenderungen","fahrer"];
 /* STAND[jahr][serie]: Wertungen je Saison aus wertungen-<jahr>.json – Saison = Jahr der Termindatei (Formel E mit der
    Saisonkennung S13 steht in termine-2027.json und gehört zu wertungen-2027.json) */
 const SERIES={}, EVENTS=[], STAND={}, REGELN={}, KARTE_ORT=new Map(), KARTE_STRECKEN=[];
 /* Änderungen (data/aenderungen.json): Kalendermeldungen, je Meldung 14 Tage ab „datum“ in der Leiste über der Heute-Linie
    und auf der Seite „Änderungen“ (aenderungen/) */
 const AEND=[];
+/* Fahrerverzeichnis (data/fahrer.json, fvBauen): je Serie Text in den Daten → voller Name. Fehlt die Datei oder ist sie
+   kaputt, bleibt es leer – Favoriten treffen dann nur über den gleichen Namen */
+let FV={};
 const GRUPPEN={};              /* Seriengruppen aus serien.json (Reihenfolge = Reihenfolge in der App) */
 let TV_GEPRUEFT="";        /* Prüfdatum der Senderangaben (aus sender.json) */
 const DATEN_FEHLT=new Set();   /* Dateien, die nicht geladen oder nicht gelesen werden konnten */
@@ -1024,6 +1046,7 @@ function uebernehmeDaten(d){
     });
     AEND.sort((a,b)=>a.datum<b.datum?1:a.datum>b.datum?-1:0);   /* neueste zuerst; gleicher Tag: Reihenfolge der Datei */
   });
+  teil("fahrer",x=>{const v=fvBauen(x);if(!v)return false;FV=v;});
 }
 /* Kurzer Hinweis statt Inhalt, wenn eine Datendatei fehlt oder Einträge übersprungen wurden */
 const DATEN_TEXT={serien:"Die Seriendaten",sender:"Die Senderangaben",regeln:"Die Regeltexte"};
@@ -1773,8 +1796,10 @@ function ladeErgebnisse(e){
 }
 /* Stand der Ergebnislisten für ein Event: zustand "offen" = noch nicht geladen */
 function ergStand(e){const o=ERG[ergDatei(e)];return {zustand:o?o.zustand:"offen",listen:(o&&o.listen[ergKey(e)])||[]};}
-function fmtListe(l){
-  let h=l.zeilen.map(z=>`<div class="res-row ${z[0]===1?'p1':''}"><span class="res-p">${z[0]}</span><span class="res-w">${esc(z[1])}${z[2]?` <span class="rt">${esc(z[2])}</span>`:''}</span><span class="res-g">${z[3]?esc(z[3]):''}</span></div>`).join("");
+/* sk: Serie des Events der Liste – für Favoriten (☆ und Hervorhebung, favZeile) */
+function fmtListe(l,sk){
+  let h=l.zeilen.map(z=>{const fz=favZeile(z[1],sk);
+    return `<div class="res-row ${z[0]===1?'p1':''}${fz.kl}"${fz.attr}><span class="res-p">${z[0]}</span><span class="res-w">${esc(z[1])}${fz.stern}${z[2]?` <span class="rt">${esc(z[2])}</span>`:''}</span><span class="res-g">${z[3]?esc(z[3]):''}</span></div>`;}).join("");
   if(l.vorlaeufig)h+=`<div class="res-note">Vorläufiges Ergebnis – kann sich noch ändern</div>`;
   if(l.gekuerzt)h+=`<div class="res-note">Gezeigt sind die ersten ${l.zeilen.length} Plätze</div>`;
   else if(l.unvollstaendig)h+=`<div class="res-note">Weitere Plätze werden ergänzt</div>`;
@@ -1784,7 +1809,7 @@ function fmtListe(l){
 /* Inhalt eines aufgeklappten Rennergebnisses: Liste, sonst Session-Ergebnis oder Sieger */
 function ergPanel(e,n,erg,res,partial){
   const l=erg.listen.find(x=>x.n===n);
-  if(l)return fmtListe(l);
+  if(l)return fmtListe(l,e.s);
   if(erg.zustand==="offen"||erg.zustand==="laedt")return `<div class="res-note">Ergebnis wird geladen …</div>`;
   let h=erg.zustand==="fehlt"?`<div class="res-note">Die Ergebnisliste konnte gerade nicht geladen werden.</div>`:"";
   if(res)h+=fmtRes(res,partial);
@@ -2233,7 +2258,7 @@ function aboHTML(datei,text,seite){
 const SER_OFFEN=new Set();   /* aufgeklappte Runden (Event-Link-ID), bleiben beim Neuzeichnen offen */
 function serPanel(e){
   const erg=ergStand(e);
-  if(erg.listen.length)return erg.listen.map(l=>(erg.listen.length>1?`<div class="ser-erg-h">${esc(RALLYE_GESAMT.includes(e.s)&&l.n==="Gesamtwertung"?"Gesamtwertung (Rallye)":l.n)}</div>`:"")+fmtListe(l)).join("");
+  if(erg.listen.length)return erg.listen.map(l=>(erg.listen.length>1?`<div class="ser-erg-h">${esc(RALLYE_GESAMT.includes(e.s)&&l.n==="Gesamtwertung"?"Gesamtwertung (Rallye)":l.n)}</div>`:"")+fmtListe(l,e.s)).join("");
   return ergPanel(e,"",erg,e.resOverall||null,!e.resOverall);
 }
 function serErgebnis(sk,rd,sz){
@@ -2493,8 +2518,9 @@ function ergWertungHTML(sk,J){
     `<button type="button" aria-pressed="${tab===j}" onclick="stdTab('${sk}',${j})">${esc(x.n.replace(/^Gesamtwertung\s*/,"")||x.n)}</button>`).join("")+`</div>`:"";
   let t=`<div class="std-sub">${esc(l.n)}</div>`;
   l.zeilen.forEach(z=>{
-    t+=`<div class="std-row ${z[0]===1?'lead':''}"><span class="sp">${z[0]}</span>`+
-      `<span class="std-nm">${esc(z[1])}${z[2]?`<span class="tm">${esc(z[2])}</span>`:''}</span>`+
+    const fz=favZeile(z[1],sk);
+    t+=`<div class="std-row ${z[0]===1?'lead':''}${fz.kl}"${fz.attr}><span class="sp">${z[0]}</span>`+
+      `<span class="std-nm">${esc(z[1])}${fz.stern}${z[2]?`<span class="tm">${esc(z[2])}</span>`:''}</span>`+
       `<span class="std-wins"></span><span class="std-pts"></span></div>`;
   });
   return kopf+tag+seg+t+spaeter+`</div>`;
@@ -2515,7 +2541,7 @@ function renderStandings(){
   if(SEASON===null)SEASON=defaultSeason();
   const J=SEASON;
   if(wertungFehlt(J)){host.innerHTML=ladeHinweis("serien")+ladeHinweis("wertungen-"+J);return;}
-  let html=snavHTML("standings")+ladeHinweis("serien")+ladeHinweis("wertungen-"+J), any=false;
+  let html=snavHTML("standings")+favKastenHTML()+ladeHinweis("serien")+ladeHinweis("wertungen-"+J), any=false;
   serienGruppiert(sk=>ACTIVE.has(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
     const q=wertungQuelle(sk,J);
     if(!(q&&q.D)&&WERTUNG_AUS_ERGEBNIS.includes(sk)){html+=ergWertungHTML(sk,J);any=true;return;}
@@ -2539,8 +2565,9 @@ function renderStandings(){
     const tabelle=(liste,klasse,wertung,titel)=>{
       let t=`<div class="std-sub">${wertung||"Fahrerwertung"}${klasse?` · ${klasse}`:""}</div>`;
       [...liste].sort((a,b)=>b[2]-a[2]).forEach(([nm,tm,pts],i)=>{
-        t+=`<div class="std-row ${i===0?'lead':''}"><span class="sp">${i+1}</span>`+
-          `<span class="std-nm">${nm}${i===0?championHTML(titel):""}${tm?`<span class="tm">${tm}</span>`:''}</span>`+
+        const fz=favZeile(nm,sk);
+        t+=`<div class="std-row ${i===0?'lead':''}${fz.kl}"${fz.attr}><span class="sp">${i+1}</span>`+
+          `<span class="std-nm">${nm}${fz.stern}${i===0?championHTML(titel):""}${tm?`<span class="tm">${tm}</span>`:''}</span>`+
           `<span class="std-wins"></span><span class="std-pts">${String(pts).replace(".",",")}<small>PKT</small></span></div>`;
       });
       return t;
@@ -2601,9 +2628,13 @@ function leisteLaden(){
     if(Array.isArray(v.an)&&v.an.every(istText))an=[...new Set(v.an.filter(id=>KACHEL[id]))];
     if(Array.isArray(v.wertungen)&&v.wertungen.every(istText))LEISTE.wertungen=[...new Set(v.wertungen.filter(tabelleGibt))].slice(0,3);
   }
+  favLaden();
+  LEISTE.an=an||leisteStandard();
+}
+/* Favoriten (apex_favoriten): auch ohne Seitenleiste – Wertungs-Reiter und Ergebnislisten markieren sie */
+function favLaden(){
   let f=null; try{f=JSON.parse(localStorage.getItem(FAV_SPEICHER)||"[]");}catch(err){f=null;}
   FAV=Array.isArray(f)?[...new Set(f.filter(x=>istText(x)&&x.trim()))]:[];
-  LEISTE.an=an||leisteStandard();
 }
 function leisteSpeichern(){
   try{
@@ -2682,31 +2713,106 @@ function wertungWahl(){
   const w=(LEISTE.wertungen||[]).filter(k=>ACTIVE.has(k.split(":")[0])&&slTabelle(k));
   return w.length?w:wertungStandard();
 }
-const istFav=n=>FAV.includes(n);
+/* ── Favoriten-Zuordnung (Fahrerverzeichnis, 10.12.2026) – gleich in serienseiten.js, das Prüfskript vergleicht beide ──
+   Vorkommen = ein Name in einer Wertungstabelle oder Ergebnisliste, bei Crews („A / B“) zusätzlich jeder Crew-Teil.
+   Es gehört dem Eintrag des Fahrerverzeichnisses, der den Text in dieser Serie nennt; sonst dem Namen selbst (verglichen
+   mit suchNorm: Groß-/Kleinschreibung und Akzente egal); Crew-Teile ohne Eintrag gehören niemandem. Ein Favorit trifft
+   alle Vorkommen, die ihm gehören – ein Vorkommen, das das Verzeichnis einer anderen Person gibt, nie. */
+function fvBauen(x){
+  if(!x||typeof x!=="object"||!Array.isArray(x.fahrer))return null;
+  const v={};
+  x.fahrer.forEach(p=>{
+    if(!p||typeof p!=="object"||typeof p.name!=="string"||!p.name.trim()||!p.namen||typeof p.namen!=="object"||Array.isArray(p.namen))return;
+    Object.keys(p.namen).forEach(sk=>[].concat(p.namen[sk]).forEach(t=>{if(typeof t==="string"&&t){if(!v[sk])v[sk]={};v[sk][t]=p.name;}}));
+  });
+  return v;
+}
+/* Vorkommen eines Namens der Serie sk: [{t: Text, teil: Crew-Teil?, p: voller Name aus dem Verzeichnis oder "", k: Inhaber (suchNorm) oder ""}] */
+function favVorkommenVon(text,sk,v){
+  const t=String(text), e=v&&Object.prototype.hasOwnProperty.call(v,sk)?v[sk]:null;
+  const von=(x,teil)=>e&&Object.prototype.hasOwnProperty.call(e,x)?{t:x,teil:teil,p:e[x],k:suchNorm(e[x])}:{t:x,teil:teil,p:"",k:teil?"":suchNorm(x)};
+  const r=[von(t,false)];
+  if(t.indexOf(" / ")>=0)t.split(" / ").forEach(x=>{x=x.trim();if(x)r.push(von(x,true));});
+  return r;
+}
+/* Trifft der Name (Serie sk) einen der Favoriten? → {n: Favorit, ueber: nur über einen Crew-Teil} oder null */
+function favTrifft(text,sk,favs,v){
+  if(!favs||!favs.length)return null;
+  const o=favVorkommenVon(text,sk,v), fk=favs.map(f=>suchNorm(f));
+  for(let i=0;i<o.length;i++){if(!o[i].k)continue;const j=fk.indexOf(o[i].k);if(j>=0)return {n:favs[j],ueber:o[i].teil};}
+  return null;
+}
+/* Ende Favoriten-Zuordnung */
+const istFav=n=>{const k=suchNorm(n);return FAV.some(f=>suchNorm(f)===k);};
 function favUmschalten(n){
-  const i=FAV.indexOf(n);
+  const k=suchNorm(n), i=FAV.findIndex(f=>suchNorm(f)===k);
   if(i>=0)FAV.splice(i,1);
   else{FAV.push(n);
     /* erster Favorit: Kachel „Favoriten“ vor „Wertungen“ einblenden */
     if(FAV.length===1&&!LEISTE.an.includes("favoriten")){const w=LEISTE.an.indexOf("wertung");LEISTE.an.splice(w>=0?w:LEISTE.an.length,0,"favoriten");leisteSpeichern();}}
-  favSpeichern(); FAV_LISTE=null; leisteZeichnen();
+  favSpeichern(); FAV_LISTE=null; leisteZeichnen(); favAuffrischen();
 }
-/* Alle Vorkommen eines Namens in den aktuellen Wertungen (alle Serien) */
-function favVorkommen(n,tabs){const v=[];tabs.forEach(x=>{const i=x.rows.findIndex(r=>r[0]===n);if(i>=0)v.push({x,p:i+1,r:x.rows[i]});});return v;}
+/* Alle Vorkommen eines Favoriten in den aktuellen Wertungen (alle Serien): je Tabelle das beste */
+function favVorkommen(n,tabs){const v=[];tabs.forEach(x=>{const i=x.rows.findIndex(r=>!!favTrifft(r[0],x.sk,[n],FV));if(i>=0)v.push({x,p:i+1,r:x.rows[i]});});return v;}
+/* Stern und Hervorhebung einer Zeile im Wertungs-Reiter oder in einer Ergebnisliste: ☆/★ schaltet den Favoriten des ganzen
+   Namens (bzw. des Verzeichniseintrags); trifft die Zeile nur über einen Crew-Teil, steht ein gefüllter ★ mit Hinweis, der
+   nichts schaltet. attr: data-fz/data-fs für favAuffrischen() */
+function favZeile(text,sk){
+  const h=favTrifft(text,sk,FAV,FV), o=favVorkommenVon(text,sk,FV)[0], eig=o.p||o.t;
+  const kl=h?" ft-fav":"", attr=` data-fz="${esc(text)}" data-fs="${esc(sk)}"`;
+  if(h&&h.ueber)return {kl,attr,stern:`<span class="ft-stern ueber" role="img" title="${esc(h.n)} (über das Fahrerverzeichnis)" aria-label="Favorit ${esc(h.n)} (über das Fahrerverzeichnis)">★</span>`};
+  const t=h?"Favorit entfernen":"Als Favorit markieren";
+  return {kl,attr,stern:`<button type="button" class="ft-stern${h?" an":""}" data-favz="${esc(h?h.n:eig)}" title="${t}" aria-label="${esc(eig)}: ${t}" aria-pressed="${!!h}">${h?"★":"☆"}</button>`};
+}
+/* Nach dem Umschalten: Zeilen im Wertungs-Reiter und in offenen Ergebnislisten neu markieren, Kasten neu (Eingabe bleibt) */
+function favAuffrischen(){
+  if(!BEREIT||!document.querySelectorAll)return;
+  document.querySelectorAll("#app [data-fz]").forEach(r=>{
+    const z=favZeile(r.getAttribute("data-fz"),r.getAttribute("data-fs")), s0=r.querySelector(".ft-stern");
+    r.classList.toggle("ft-fav",!!z.kl); if(s0)s0.outerHTML=z.stern;});
+  const l=document.getElementById("fk-liste"); if(l&&currentView==="standings")l.innerHTML=favKastenListe();
+}
+/* Kasten „★ Favoriten“ oben im Wertungs-Reiter: je Favorit Name, × und je Tabelle eine Zeile (Tabelle in Serienfarbe, Platz) –
+   Tabellen der gezeigten Saison bzw. ihr Endstand wie in der Seitenleiste; „Ergebnisse verbergen“ verdeckt die Plätze */
+function favKastenListe(){
+  const tabs=FAV.length?slTabellen(false):[];
+  return `<h2 class="fk-k">★ Favoriten <small>${FAV.length?FAV.length:"– noch keine"}</small></h2>`+FAV.map(n=>{
+    const v=favVorkommen(n,tabs);
+    return `<div class="fk-z"><b>${esc(n)}</b><button type="button" class="fk-weg" data-favz="${esc(n)}" title="Favorit entfernen" aria-label="${esc(n)}: Favorit entfernen">×</button>`+
+      `<span class="fk-wo">${v.length?v.map(o=>`<span><i style="color:${slFarbe(o.x.sk)}">${esc(o.x.name)}</i> ${verborgen("wertung-"+o.x.sk)?"verborgen":"P"+o.p}</span>`).join(""):"<span>in keiner aktuellen Wertung</span>"}</span></div>`;
+  }).join("");
+}
+function favKastenHTML(){return `<section class="fk" id="fav-kasten" aria-label="Favoriten"><div id="fk-liste">${favKastenListe()}</div>${favSucheHTML("fk")}</section>`;}
+/* Klicks auf ☆/× (data-favz) und Treffer der Suche im Kasten; Eingabe und Tasten der Suche im Kasten */
+function favStarten(){
+  if(!document.addEventListener)return;
+  document.addEventListener("click",ev=>{
+    const b=ev.target&&ev.target.closest&&ev.target.closest("[data-favz],#fav-kasten [data-favadd]"); if(!b)return;
+    ev.preventDefault(); ev.stopPropagation();
+    if(b.hasAttribute("data-favz")){favUmschalten(b.getAttribute("data-favz"));return;}
+    favUmschalten(b.getAttribute("data-favadd"));
+    const i=document.getElementById("fk-favin"); if(i){i.value="";favSuchen(i);i.focus();}
+  },true);
+  document.addEventListener("input",ev=>{if(ev.target&&ev.target.id==="fk-favin")favSuchen(ev.target);});
+  document.addEventListener("keydown",ev=>{if(ev.target&&ev.target.id==="fk-favin")favSucheTaste(ev);});
+}
 /* Suche wie die Ortssuche auf „In der Nähe“: Groß-/Kleinschreibung, Akzente und Umlaute egal */
 const SUCH_SOND={ø:"o",đ:"d",ł:"l",æ:"ae",œ:"oe",ı:"i",ð:"d",þ:"th"};
 const suchNorm=t=>String(t).toLowerCase().replace(/ß/g,"ss").replace(/[øđłæœıðþ]/g,c=>SUCH_SOND[c]).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/ae|oe|ue/g,m=>m[0]);
-let FAV_LISTE=null;   /* Suchliste: je Name einmal, mit seinen Vorkommen – gilt bis zum nächsten Zeichnen */
+let FAV_LISTE=null;   /* Suchliste: je Inhaber (Name bzw. Verzeichniseintrag) einmal, mit seinen Vorkommen – gilt bis zum nächsten Zeichnen */
 function favListe(){
   if(FAV_LISTE)return FAV_LISTE;
   const m=new Map(); FAV_LISTE=[];
-  slTabellen(false).forEach(x=>x.rows.forEach((r,i)=>{
-    let e=m.get(r[0]);
-    if(!e){e={n:r[0],wo:[],woOhne:[],namen:suchNorm(r[0]),such:suchNorm(r[0]),best:serienRang(x.sk),sk:x.sk};m.set(r[0],e);FAV_LISTE.push(e);}
-    e.wo.push(x.name+" P"+(i+1)); e.woOhne.push(x.name);
-    if(r[1])e.such+=" "+suchNorm(r[1]);
+  const eintrag=(k,n,sk)=>{let e=m.get(k);if(!e){e={n,wo:[],woOhne:[],tabs:new Set(),namen:suchNorm(n),such:suchNorm(n),best:serienRang(sk),sk};m.set(k,e);FAV_LISTE.push(e);}return e;};
+  slTabellen(false).forEach(x=>x.rows.forEach((r,i)=>favVorkommenVon(r[0],x.sk,FV).forEach(o=>{
+    if(!o.k)return;
+    const e=eintrag(o.k,o.p||o.t,x.sk);
+    if(!e.tabs.has(x.key)){e.tabs.add(x.key);e.wo.push(x.name+" P"+(i+1));e.woOhne.push(x.name);}
+    if(r[1]&&!o.teil)e.such+=" "+suchNorm(r[1]);
     if(serienRang(x.sk)<e.best){e.best=serienRang(x.sk);e.sk=x.sk;}
-  }));
+  })));
+  /* Namen aus dem Fahrerverzeichnis, die in keiner aktuellen Tabelle stehen */
+  Object.keys(FV).forEach(sk=>Object.keys(FV[sk]).forEach(t=>{const n=FV[sk][t];eintrag(suchNorm(n),n,sk);}));
   return FAV_LISTE;
 }
 function favTreffer(q){
@@ -2715,21 +2821,34 @@ function favTreffer(q){
   const anfang=x=>x.namen.split(" ").some(y=>y.startsWith(w[0]))?0:1;
   return t.sort((a,b)=>anfang(a)-anfang(b)||a.best-b.best||a.n.localeCompare(b.n,"de"));
 }
-function favSucheHTML(){
-  return `<div class="sl-favsuche"><input type="search" class="sl-favin" id="sl-favin" placeholder="＋ Fahrer oder Team suchen" autocomplete="off" spellcheck="false" `+
-    `role="combobox" aria-expanded="false" aria-controls="sl-favtreffer" aria-autocomplete="list" aria-label="Fahrer oder Team als Favorit suchen">`+
-    `<ul class="sl-favtreffer" id="sl-favtreffer" role="listbox" aria-label="Treffer" hidden></ul></div>`;
+/* Suchfeld: p = "sl" (Seitenleiste) oder "fk" (Kasten im Wertungs-Reiter) */
+function favSucheHTML(p){
+  p=p||"sl";
+  return `<div class="sl-favsuche"><input type="search" class="sl-favin" id="${p}-favin" placeholder="＋ Fahrer oder Team suchen" autocomplete="off" spellcheck="false" `+
+    `role="combobox" aria-expanded="false" aria-controls="${p}-favtreffer" aria-autocomplete="list" aria-label="Fahrer oder Team als Favorit suchen">`+
+    `<ul class="sl-favtreffer" id="${p}-favtreffer" role="listbox" aria-label="Treffer" hidden></ul></div>`;
 }
 function favSuchen(inp){
-  const ul=document.getElementById("sl-favtreffer"); if(!ul)return;
+  const p=inp.id==="fk-favin"?"fk":"sl", ul=document.getElementById(p+"-favtreffer"); if(!ul)return;
   const t=favTreffer(inp.value);
   if(!t){ul.hidden=true;ul.innerHTML="";inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant");return;}
-  ul.innerHTML=t.length?t.slice(0,8).map((x,i)=>`<li role="option" id="sl-ft-${i}" data-favadd="${esc(x.n)}" aria-selected="${i===0}" class="${i===0?"akt":""}" style="--c:${slFarbe(x.sk)}">`+
-      `<b>${esc(x.n)}</b><small>${esc((SPOILER?x.woOhne:x.wo).join(" · "))}</small></li>`).join("")+
+  ul.innerHTML=t.length?t.slice(0,8).map((x,i)=>`<li role="option" id="${p}-ft-${i}" data-favadd="${esc(x.n)}" aria-selected="${i===0}" class="${i===0?"akt":""}" style="--c:${slFarbe(x.sk)}">`+
+      `<b>${esc(x.n)}</b><small>${esc((SPOILER?x.woOhne:x.wo).join(" · ")||"in keiner aktuellen Wertung")}</small></li>`).join("")+
       (t.length>8?`<li class="mehr" role="presentation">${t.length-8} weitere – weitertippen</li>`:"")
     :`<li class="mehr" role="presentation">Nichts gefunden</li>`;
   ul.hidden=false; inp.setAttribute("aria-expanded","true");
-  if(t.length)inp.setAttribute("aria-activedescendant","sl-ft-0"); else inp.removeAttribute("aria-activedescendant");
+  if(t.length)inp.setAttribute("aria-activedescendant",p+"-ft-0"); else inp.removeAttribute("aria-activedescendant");
+}
+/* Pfeiltasten, Enter und Esc im Suchfeld (Seitenleiste und Kasten) */
+function favSucheTaste(ev){
+  const t=ev.target, ul=document.getElementById(t.getAttribute("aria-controls")), li=ul?[...ul.querySelectorAll("[data-favadd]")]:[], i=li.findIndex(x=>x.classList.contains("akt"));
+  if(ev.key==="ArrowDown"||ev.key==="ArrowUp"){ev.preventDefault();if(!li.length||ul.hidden)return;
+    if(i>=0){li[i].classList.remove("akt");li[i].setAttribute("aria-selected","false");}
+    const n=(i+(ev.key==="ArrowDown"?1:-1)+li.length)%li.length; li[n].classList.add("akt"); li[n].setAttribute("aria-selected","true");
+    t.setAttribute("aria-activedescendant",li[n].id); li[n].scrollIntoView({block:"nearest"});}
+  else if(ev.key==="Enter"){ev.preventDefault();if(i>=0&&!ul.hidden){favUmschalten(li[i].dataset.favadd);
+    if(t.id==="sl-favin")slFokus("#sl-favin");else{const f=document.getElementById(t.id);if(f){f.value="";favSuchen(f);f.focus();}}}}
+  else if(ev.key==="Escape"){t.value="";favSuchen(t);}
 }
 
 /* ── Kacheln: je id eine Funktion, die den Inhalt liefert ("" = Kachel entfällt) ── */
@@ -2806,11 +2925,14 @@ SL.wertung=()=>{
     html+=`<div class="sl-w" style="--c:${slFarbe(x.sk)}"><p class="sl-wk">${esc(x.lang)}<small>${esc(x.stand)}</small></p>`;
     if(verborgen("wertung-"+x.sk)){html+=`<button type="button" class="aufdecken" data-aufdecken="${x.sk}">Wertung anzeigen</button></div>`;return;}
     const zeilen=x.rows.slice(0,5).map((r,i)=>[i,r]);
-    x.rows.forEach((r,i)=>{if(i>=5&&istFav(r[0]))zeilen.push([i,r]);});
+    x.rows.forEach((r,i)=>{if(i>=5&&favTrifft(r[0],x.sk,FAV,FV))zeilen.push([i,r]);});
     zeilen.forEach(([i,r],j)=>{
-      const f=istFav(r[0]), t=f?"Favorit entfernen":"Als Favorit markieren";
+      /* Favorit nach der Zuordnung (Fahrerverzeichnis); nur über einen Crew-Teil: ★ mit Hinweis, schaltet nichts */
+      const h=favTrifft(r[0],x.sk,FAV,FV), f=!!h, t=f?"Favorit entfernen":"Als Favorit markieren", o=favVorkommenVon(r[0],x.sk,FV)[0], eig=o.p||o.t;
       if(j>0&&i!==zeilen[j-1][0]+1)html+=`<div class="sl-wr luecke" aria-hidden="true"><span>⋮</span></div>`;
-      html+=`<div class="sl-wr${f?" fav":""}${i===0?" p1":""}"><span class="pl">${i+1}</span><span class="nm">${esc(r[0])}<button type="button" class="stern" data-fav="${esc(r[0])}" title="${t}" aria-label="${esc(r[0])}: ${t}" aria-pressed="${f}">${f?"★":"☆"}</button></span><span class="pt">${zahlDE(r[2])}</span></div>`;
+      const stern=h&&h.ueber?`<span class="stern ueber" role="img" title="${esc(h.n)} (über das Fahrerverzeichnis)" aria-label="Favorit ${esc(h.n)} (über das Fahrerverzeichnis)">★</span>`
+        :`<button type="button" class="stern" data-fav="${esc(f?h.n:eig)}" title="${t}" aria-label="${esc(eig)}: ${t}" aria-pressed="${f}">${f?"★":"☆"}</button>`;
+      html+=`<div class="sl-wr${f?" fav":""}${i===0?" p1":""}"><span class="pl">${i+1}</span><span class="nm">${esc(r[0])}${stern}</span><span class="pt">${zahlDE(r[2])}</span></div>`;
     });
     html+=`</div>`;
   });
@@ -2947,7 +3069,7 @@ function leisteStarten(){
     if(LEISTE_MQ.addEventListener)LEISTE_MQ.addEventListener("change",f);else if(LEISTE_MQ.addListener)LEISTE_MQ.addListener(f);}
   window.addEventListener("resize",leisteMehr,{passive:true});
   /* Startort, Favoriten oder Zusammenstellung in einem anderen Fenster geändert */
-  window.addEventListener("storage",ev=>{if([LEISTE_SPEICHER,FAV_SPEICHER,"apex_ort",null].includes(ev.key)){if(ev.key!=="apex_ort")leisteLaden();leisteZeichnen();}});
+  window.addEventListener("storage",ev=>{if([LEISTE_SPEICHER,FAV_SPEICHER,"apex_ort",null].includes(ev.key)){if(ev.key!=="apex_ort")leisteLaden();leisteZeichnen();if(ev.key!=="apex_ort")favAuffrischen();}});
   /* Abstände („in 25 Min“) und „Jetzt live“ jede Minute neu – nicht beim Anpassen und nicht während einer Eingabe in der Leiste */
   setInterval(()=>{const a=document.activeElement, s=document.getElementById("seite");
     if(!LEISTE.anpassen&&!LEISTE.zieht&&!(s&&s.contains&&a&&s.contains(a)&&a.tagName==="INPUT"))leisteZeichnen();},60000);
@@ -2983,14 +3105,7 @@ function leisteEreignisse(seite){
       else if(ev.key===" "||ev.key==="Spacebar"){ev.preventDefault();kachelSchalten(t.dataset.griff);slFokus(`[data-griff="${t.dataset.griff}"]`);}
       return;
     }
-    if(t.id!=="sl-favin")return;
-    const ul=document.getElementById("sl-favtreffer"), li=ul?[...ul.querySelectorAll("[data-favadd]")]:[], i=li.findIndex(x=>x.classList.contains("akt"));
-    if(ev.key==="ArrowDown"||ev.key==="ArrowUp"){ev.preventDefault();if(!li.length||ul.hidden)return;
-      if(i>=0){li[i].classList.remove("akt");li[i].setAttribute("aria-selected","false");}
-      const n=(i+(ev.key==="ArrowDown"?1:-1)+li.length)%li.length; li[n].classList.add("akt"); li[n].setAttribute("aria-selected","true");
-      t.setAttribute("aria-activedescendant",li[n].id); li[n].scrollIntoView({block:"nearest"});}
-    else if(ev.key==="Enter"){ev.preventDefault();if(i>=0&&!ul.hidden){favUmschalten(li[i].dataset.favadd);slFokus("#sl-favin");}}
-    else if(ev.key==="Escape"){t.value="";favSuchen(t);}
+    if(t.id==="sl-favin")favSucheTaste(ev);
   });
   /* Verschieben durch Ziehen des ganzen Blocks */
   seite.addEventListener("dragstart",ev=>{const li=ev.target.closest&&ev.target.closest(".sl-mods li");if(!li)return;
@@ -3252,7 +3367,7 @@ function ordnerLinks(){document.querySelectorAll("a.ordner").forEach(a=>a.setAtt
 function start(){
   BEREIT=true;
   filterLaden(); nurSerieLaden(); spoilerLaden();
-  [ordnerLinks,saisonFuss,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,rerender,kopfMessen,leisteStarten,()=>applyHash(true),startPosition]
+  [ordnerLinks,saisonFuss,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,favLaden,favStarten,rerender,kopfMessen,leisteStarten,()=>applyHash(true),startPosition]
     .forEach(f=>{try{f();}catch(err){console.error(err);}});
   window.addEventListener("scroll",updateJumpBtn,{passive:true});
   window.addEventListener("resize",updateJumpBtn,{passive:true});
