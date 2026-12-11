@@ -1370,3 +1370,21 @@
     }
   }
 })();
+/* Große Rennen: „Sieger anzeigen“ deckt die Zeile „Sieger <Vorjahr>“ auf (nur bei „Ergebnisse verbergen“ sichtbar); Terminkarte
+   mit Abstand in Tagen bis zum Rennstart (data-ge-start) bzw. bis zum Beginn – ohne Sekunden, „morgen“, „heute“, „läuft“, „vorbei“ */
+(function () {
+  document.addEventListener("click", (ev) => { const b = ev.target.closest && ev.target.closest(".ge-rev"); if (b) { const w = b.closest(".ge-sieger"); if (w) w.classList.add("auf"); } });
+  const k = document.querySelector("[data-ge-von]"), el = k && k.querySelector(".ge-count");
+  if (!el) return;
+  const tag = (s) => { const p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); };
+  const jetzt = new Date(), heute = new Date(jetzt.getFullYear(), jetzt.getMonth(), jetzt.getDate());
+  const von = tag(k.dataset.geVon), bis = tag(k.dataset.geBis), st = k.dataset.geStart || "";
+  const n = Math.round(((st ? tag(st) : von) - heute) / 864e5);
+  let t;
+  if (heute > bis) t = "vorbei";
+  else if (n === 0) t = "heute";
+  else if (n < 0) t = "läuft";
+  else if (n === 1) t = "morgen";
+  else t = `in ${n}<small>Tagen</small>`;
+  el.innerHTML = t;
+})();

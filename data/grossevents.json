@@ -1,0 +1,227 @@
+{
+  "eintraege": [
+    {
+      "id": "dakar",
+      "adresse": "rallye-dakar",
+      "serie": "dakar",
+      "muster": { "name": "Rallye Dakar" },
+      "nur_abschnitt": true,
+      "titel": "Rallye Dakar",
+      "kurz": "Dakar",
+      "fakten": [["Ausgabe", "49."], ["Strecke", "7.824", "km"], ["Wertung", "4.341", "km"], ["Ziel", "Marrakesch"]],
+      "ueberblick": [
+        "Zwei Wochen lang fahren Motorräder, Autos und Lkw von Biwak zu Biwak, Tag für Tag mehrere hundert Kilometer, großteils durch Sand, Dünen und Geröll. Gewertet wird die Gesamtzeit über alle Wertungsprüfungen, getrennt nach Klassen.",
+        "Gefahren wird nicht auf abgesperrten Rundstrecken, sondern nach dem Roadbook des Veranstalters. Wer sich verfährt, verliert viel Zeit – Navigation zählt deshalb so viel wie Tempo."
+      ],
+      "geschichte": [
+        "Die erste Rallye startete am 26. Dezember 1978 in Paris und endete im Januar 1979 in Dakar, der Hauptstadt Senegals. Erfunden hat sie der Franzose Thierry Sabine; heute veranstaltet die Amaury Sport Organisation (A.S.O.) die Rallye.",
+        "2008 wurde die Dakar einen Tag vor dem Start abgesagt, nach Terrordrohungen und einer Reisewarnung der französischen Regierung. Von 2009 an fuhr sie in Südamerika, seit 2020 in Saudi-Arabien – den Namen der senegalesischen Hauptstadt hat sie behalten. Rekordsieger ist Stéphane Peterhansel mit 14 Siegen, sechs auf dem Motorrad und acht im Auto."
+      ],
+      "wissen": [
+        ["Veranstalter", "Amaury Sport Organisation (A.S.O.)"],
+        ["Erste Ausgabe", "1978/79, Paris – Dakar"],
+        ["Start 2027", "Algarve (Portugal), 9. Januar"],
+        ["Ziel 2027", "Marrakesch (Marokko), 23. Januar"],
+        ["Ruhetag", "Agadir"],
+        ["Rekordsieger", "Stéphane Peterhansel, 14 Siege"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "Dakar 2027 – zurück in Afrika",
+          "absaetze": [
+            "Die 49. Ausgabe führt ausnahmsweise nicht durch Saudi-Arabien, sondern durch Portugal und Marokko. Start ist am 9. Januar an der Algarve in Portugal, danach führt die Rallye nach Marokko.",
+            "In Marokko liegt der Ruhetag in Agadir, Ziel ist am 23. Januar Marrakesch. Insgesamt sind es 7.824 Kilometer, davon 4.341 Kilometer Wertungsprüfungen. 2028 soll die Rallye zur 50. Ausgabe nach Saudi-Arabien zurückkehren."
+          ]
+        }
+      }
+    },
+    {
+      "id": "monte-carlo",
+      "adresse": "rallye-monte-carlo",
+      "serie": "wrc",
+      "muster": { "name": "Rallye Monte-Carlo" },
+      "titel": "Rallye Monte-Carlo",
+      "kurz": "Monte-Carlo",
+      "seo_titel": "Rallye Monte-Carlo {saison} – Termin, Zeitplan und TV",
+      "fakten": [["Ausgabe", "95."], ["Erste Ausgabe", "1911"], ["Rallye-Zentrum", "Gap"], ["Shakedown", "20.", "Jan."]],
+      "ueberblick": [
+        "Die Rallye Monte-Carlo eröffnet jedes Jahr die Rallye-Weltmeisterschaft (WRC)."
+      ],
+      "geschichte": [
+        "Die erste Rallye fand 1911 statt. Veranstalter ist der Automobile Club de Monaco.",
+        "Rekordsieger ist Sébastien Ogier mit zehn Siegen; Walter Röhrl gewann viermal."
+      ],
+      "wissen": [
+        ["Veranstalter", "Automobile Club de Monaco"],
+        ["Rallye-Zentrum", "Gap"],
+        ["Rekordsieger", "Sébastien Ogier, 10 Siege"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027",
+          "absaetze": [
+            "Die 95. Ausgabe läuft vom 21. bis 24. Januar, der Shakedown am Mittwoch, 20. Januar, in Gap. Gap ist das Zentrum der Rallye."
+          ]
+        }
+      }
+    },
+    {
+      "id": "daytona",
+      "adresse": "24h-daytona",
+      "serie": "imsa",
+      "muster": { "name": "24 Stunden von Daytona" },
+      "titel": "24 Stunden von Daytona",
+      "kurz": "24h Daytona",
+      "eigenname": "Rolex 24 At Daytona",
+      "seo_titel": "24 Stunden von Daytona {saison} – Termin, Startzeit und TV",
+      "fakten": [["Ausgabe", "65."], ["Runde", "5,73", "km"], ["Dauer", "24", "Std."], ["Termin", "28.–31.", "Jan."]],
+      "ueberblick": [
+        "Die 24 Stunden von Daytona sind der Auftakt der IMSA WeatherTech SportsCar Championship. Offiziell heißt das Rennen „Rolex 24 At Daytona“. Gefahren wird auf dem 5,73 Kilometer langen Kurs des Daytona International Speedway in Florida.",
+        "Am Start stehen mehrere Klassen gleichzeitig – 2026 waren es GTP und LMP2 für Prototypen sowie GTD Pro und GTD für GT3-Fahrzeuge."
+      ],
+      "geschichte": [],
+      "wissen": [
+        ["Offizieller Name", "Rolex 24 At Daytona"],
+        ["Strecke", "Daytona International Speedway, 3,56 Meilen (5,73 km)"],
+        ["Vorher", "Roar Before the Rolex 24, 22.–24. Januar 2027"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – eine Woche später",
+          "absaetze": [
+            "Die 65. Ausgabe läuft vom 28. bis 31. Januar und damit eine Woche später als 2026. Eine Woche vorher, vom 22. bis 24. Januar, testen alle Teams beim Pflichttest „Roar Before the Rolex 24“."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nuerburgring",
+      "adresse": "24h-nuerburgring",
+      "serie": "nls",
+      "muster": { "sonder": "24h" },
+      "titel": "24h Nürburgring",
+      "kurz": "24h Nürburgring",
+      "eigenname": "ADAC RAVENOL 24h Nürburgring",
+      "seo_titel": "24h Nürburgring {saison} – Termin, Zeitplan und TV",
+      "fakten": [["Runde", "25,378", "km"], ["Renntage", "4"], ["Nürburgring", "100", "Jahre"], ["Qualifiers", "30.4.–2.5."]],
+      "ueberblick": [
+        "Das 24-Stunden-Rennen auf dem Nürburgring ist der Höhepunkt der Saison auf der Nordschleife. Gefahren wird auf der Kombination aus Grand-Prix-Strecke und Nordschleife – 25,378 Kilometer pro Runde.",
+        "Profis und Amateure fahren in vielen getrennten Klassen gleichzeitig, vom GT3-Fahrzeug bis zum seriennahen Tourenwagen."
+      ],
+      "geschichte": [
+        "Veranstalter ist der ADAC Nordrhein. Seit 2005 fährt das Rennen auf der heutigen Streckenkombination von 25,378 Kilometern."
+      ],
+      "wissen": [
+        ["Offizieller Name", "ADAC RAVENOL 24h Nürburgring"],
+        ["Veranstalter", "ADAC Nordrhein"],
+        ["Strecke", "Nordschleife + Grand-Prix-Strecke, 25,378 km"],
+        ["Generalprobe", "24h Qualifiers, 30. April – 2. Mai 2027"],
+        ["Zählt auch zu", "Intercontinental GT Challenge"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – 100 Jahre Nürburgring",
+          "absaetze": [
+            "Das Rennen läuft von Donnerstag, 27., bis Sonntag, 30. Mai. Der Nürburgring feiert 2027 sein 100-jähriges Bestehen. Als Generalprobe dienen die 24h Qualifiers vom 30. April bis 2. Mai. Das Rennen zählt auch zur Intercontinental GT Challenge."
+          ]
+        }
+      }
+    },
+    {
+      "id": "indy-500",
+      "adresse": "indy-500",
+      "serie": "indycar",
+      "muster": { "name": "Indianapolis 500" },
+      "titel": "Indianapolis 500",
+      "kurz": "Indy 500",
+      "seo_titel": "Indy 500 {saison} – Termin, Startzeit und TV",
+      "fakten": [["Ausgabe", "111."], ["Distanz", "500", "Meilen"], ["Oval", "2,5", "Meilen"], ["Qualifying", "4", "Runden"]],
+      "ueberblick": [
+        "Das Indianapolis 500 ist ein Lauf der IndyCar-Serie. Gefahren werden 500 Meilen, gut 800 Kilometer, auf dem 2,5 Meilen langen Oval des Indianapolis Motor Speedway. Im Qualifying erreichen die Autos Schnitte von mehr als 370 km/h."
+      ],
+      "geschichte": [
+        "Das erste Indianapolis 500 fand 1911 statt. Seit 1936 gibt es für den Sieger die Borg-Warner-Trophäe. Vier Fahrer haben das Rennen viermal gewonnen: A. J. Foyt, Al Unser, Rick Mears und Hélio Castroneves."
+      ],
+      "wissen": [
+        ["Strecke", "Indianapolis Motor Speedway, Oval, 2,5 Meilen (4,023 km)"],
+        ["Termin 2027", "Sonntag, 30. Mai"],
+        ["Qualifying", "22. und 23. Mai"],
+        ["Rekordsieger", "Foyt, Unser, Mears, Castroneves – je 4 Siege"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – der Mai in Indianapolis",
+          "absaetze": [
+            "Die 111. Ausgabe ist am Sonntag, 30. Mai. Davor liegt ein ganzer Monat: Training am 18. bis 21. Mai, Qualifying am 22. und 23. Mai, ein letztes Training am 24. Mai. Im Qualifying fährt jeder Fahrer vier Runden auf Zeit."
+          ]
+        }
+      }
+    },
+    {
+      "id": "le-mans",
+      "adresse": "24h-le-mans",
+      "serie": "wec",
+      "muster": { "name": "24 Stunden von Le Mans" },
+      "titel": "24 Stunden von Le Mans",
+      "kurz": "24h Le Mans",
+      "seo_titel": "24 Stunden von Le Mans {saison} – Termin, Zeitplan und TV",
+      "fakten": [["Ausgabe", "95."], ["Runde", "13,626", "km"], ["Erstes Rennen", "1923"], ["Start", "16", "Uhr"]],
+      "ueberblick": [
+        "Das 24-Stunden-Rennen von Le Mans gehört zur Langstrecken-WM (WEC). Gefahren wird auf dem 13,626 Kilometer langen Circuit de la Sarthe.",
+        "Mehrere Klassen fahren gleichzeitig: die Hypercars um den Gesamtsieg, dazu LMP2-Prototypen und GT3-Fahrzeuge in der Klasse LMGT3. Gestartet wird traditionell um 16 Uhr, Ziel ist 24 Stunden später."
+      ],
+      "geschichte": [
+        "Das erste Rennen fand 1923 statt, Veranstalter ist bis heute der Automobile Club de l’Ouest (ACO).",
+        "Rekordsieger ist Tom Kristensen mit neun Siegen. Die weiteste Distanz schaffte 2010 ein Audi mit 5.410 Kilometern."
+      ],
+      "wissen": [
+        ["Veranstalter", "Automobile Club de l’Ouest (ACO)"],
+        ["Strecke", "Circuit de la Sarthe, 13,626 km, 38 Kurven"],
+        ["Klassen", "Hypercar, LMP2, LMGT3"],
+        ["Rennwoche 2027", "9.–13. Juni, Testtag 6. Juni"],
+        ["Rekordsieger", "Tom Kristensen, 9 Siege"],
+        ["Distanzrekord", "5.410 km (2010)"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – eine ganze Rennwoche",
+          "absaetze": [
+            "Die 95. Ausgabe ist eine ganze Woche: Testtag am Sonntag, 6. Juni, Training und Qualifying ab Mittwoch, 9. Juni, Start am Samstag, 12. Juni."
+          ]
+        }
+      }
+    },
+    {
+      "id": "spa",
+      "adresse": "24h-spa",
+      "serie": "gtwc",
+      "muster": { "name": "24 Stunden von Spa" },
+      "titel": "24 Stunden von Spa",
+      "kurz": "24h Spa",
+      "eigenname": "CrowdStrike 24 Hours of Spa",
+      "seo_titel": "24 Stunden von Spa {saison} – Termin, Zeitplan und TV",
+      "fakten": [["Runde", "7,004", "km"], ["Kurven", "19"], ["Erstes Rennen", "1924"], ["Rennwoche", "24.–27.", "Juni"]],
+      "ueberblick": [
+        "Die 24 Stunden von Spa gehören zum Endurance Cup der GT World Challenge Europe und zählen auch zur Intercontinental GT Challenge. Gefahren wird mit GT3-Fahrzeugen auf dem 7,004 Kilometer langen Circuit de Spa-Francorchamps in den Ardennen."
+      ],
+      "geschichte": [
+        "Die 24 Stunden von Spa gibt es seit 1924. Lange war es ein Rennen für Tourenwagen, seit 2001 fahren GT-Fahrzeuge um den Sieg. 2024 feierte das Rennen seinen 100. Geburtstag."
+      ],
+      "wissen": [
+        ["Offizieller Name", "CrowdStrike 24 Hours of Spa"],
+        ["Strecke", "Circuit de Spa-Francorchamps, 7,004 km, 19 Kurven"],
+        ["Fahrzeuge", "GT3"],
+        ["Zählt zu", "GT World Challenge Europe (Endurance Cup), Intercontinental GT Challenge"],
+        ["Rennwoche 2027", "24.–27. Juni"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027",
+          "absaetze": [
+            "Die Rennwoche läuft vom 24. bis 27. Juni."
+          ]
+        }
+      }
+    }
+  ]
+}

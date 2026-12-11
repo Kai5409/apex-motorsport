@@ -929,8 +929,23 @@ function ladeDatei(n){
     .then(t=>JSON.parse(t))
     .catch(()=>{DATEN_FEHLT.add(n);return null;});
 }
+/* Große Rennen (data/grossevents.json): Link „Alles zum Rennen →“ in der aufgeklappten Event-Karte. Zuordnung wie im
+   Generator (passtGross() in tools/seiten.mjs): Serie, kein Test, muster = Teil des Namens oder sonder. Fehlt die Datei
+   oder ist sie kaputt, gibt es keinen Link – sonst ändert sich nichts (kein Hinweis) */
+let GROSS=[];
+const grossPasst=(g,e)=>!!g&&!!e&&!!g.muster&&e.s===g.serie&&e.sonder!=="test"&&(typeof g.muster.name==="string"?typeof e.name==="string"&&e.name.includes(g.muster.name):typeof g.muster.sonder==="string"?e.sonder===g.muster.sonder:false);
+function ladeGross(){
+  return Promise.resolve().then(()=>fetch("data/grossevents.json",{cache:"no-cache"})).then(r=>r.ok?r.json():null)
+    .then(d=>{GROSS=istObj(d)&&Array.isArray(d.eintraege)?d.eintraege.filter(g=>istObj(g)&&istText(g.serie)&&istObj(g.muster)&&istText(g.adresse)&&/^[a-z0-9-]+$/.test(g.adresse)):[];})
+    .catch(()=>{GROSS=[];});
+}
+function grossLinkHTML(e){
+  const g=GROSS.find(x=>grossPasst(x,e)); if(!g)return "";
+  const ziel=g.nur_abschnitt?ordnerHref(((SERIES[g.serie]&&SERIES[g.serie].seite)||g.adresse)+"/")+"#rallye":ordnerHref(g.adresse+"/");
+  return `<a class="calbtn ge-app" href="${ziel}">Alles zum Rennen <span aria-hidden="true">→</span></a>`;
+}
 function ladeDaten(){
-  return Promise.all(DATEN.map(ladeDatei)).then(werte=>{
+  return Promise.all([Promise.all(DATEN.map(ladeDatei)),ladeGross()]).then(([werte])=>{
     const d={}; DATEN.forEach((n,i)=>d[n]=werte[i]);
     uebernehmeDaten(d);
   });
@@ -1871,6 +1886,7 @@ function buildSessions(e,evId,status){
   if((hasTimes||istTest(e))&&e.status!=="cancel"){
     out+=`<a class="calbtn" href="kalender/termine/${ergKey(e)}.ics">${istTest(e)?"＋ Test in Kalender":"＋ Ganzes Wochenende in Kalender"}</a>`;
   }
+  out+=grossLinkHTML(e);
   if(istTest(e)&&!hasTimes) out+=`<div class="sess-flat prov-note">Ganztägig – Uhrzeiten nicht veröffentlicht</div>`;
   else if(e.prov) out+=`<div class="sess-flat prov-note">${hasTimes?"Weitere Sessionzeiten folgen":"Sessionzeiten folgen"}, sobald der offizielle Zeitplan vorliegt.</div>`;
   /* Ergebnislisten gibt es nur für gewertete Events mit Sieger */
