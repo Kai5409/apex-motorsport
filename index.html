@@ -2924,12 +2924,14 @@ SL.aend=()=>{
   const t=saisonLeisteHTML("sl-szl")+aendLeisteHTML("sl-aend");
   return t?`<div class="sl-aend">${t}</div>`:"";
 };
+/* immer die Strecke des nächsten Rennens (kein Rallye-Zentrum); ohne Varianten-Daten (keine Länge, var null) statt der Zahlen
+   „Länge und Kurven folgen“ und der offizielle Name an Stelle der Variante – nichts schätzen */
 SL.strecke=()=>{
-  const e=slKommende().find(x=>{const k=KARTE_ORT.get(x.loc);return k&&k.typ!=="rallye"&&circuitFor(x);}); if(!e)return "";
+  const e=slKommende().find(x=>{const k=KARTE_ORT.get(x.loc);return k&&k.typ!=="rallye";}); if(!e)return "";
   const k=KARTE_ORT.get(e.loc), c=circuitFor(e), slug=streckeSlug(e.loc);
   return slKopf("Die Strecke",esc(kuerzel(e))+" · "+evZeitraum(e))+
-    `<p class="sl-n">${esc(k.name)}</p><p class="sl-leise sl-ort">${[k.ort&&k.ort!==k.name?k.ort:"",c.name].filter(Boolean).map(esc).join(" · ")}</p>`+
-    `<div class="sl-zahlen"><div><b>${zahlDE(c.len)}</b><span>km</span></div>${c.turns?`<div><b>${c.turns}</b><span>Kurven</span></div>`:""}</div>`+
+    `<p class="sl-n">${esc(k.name)}</p><p class="sl-leise sl-ort">${[k.ort&&k.ort!==k.name?k.ort:"",c?c.name:k.offiziell].filter(Boolean).map(esc).join(" · ")}</p>`+
+    (c?`<div class="sl-zahlen"><div><b>${zahlDE(c.len)}</b><span>km</span></div>${c.turns?`<div><b>${c.turns}</b><span>Kurven</span></div>`:""}</div>`:`<p class="sl-leise sl-folgen">Länge und Kurven folgen</p>`)+
     `<p class="sl-zweilinks">${slug?`<a class="sl-mehr" href="${ordnerHref("strecken/"+slug+"/")}">Zur Streckenseite →</a>`:""}<a class="sl-mehr" href="${ordnerHref("strecken/")}">Alle Strecken →</a></p>`;
 };
 SL.wertung=()=>{
