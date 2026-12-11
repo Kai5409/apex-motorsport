@@ -1073,3 +1073,47 @@ a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
 /* Favoriten (apex_favoriten): Goldton und ★ in Wertungen und Ergebnislisten der Serien- und Archivseiten – Gold der Auszeichnung, nicht die Serienfarbe */
 .tbl li.ft-fav{background:color-mix(in srgb,var(--auszeichnung-fl) 11%,transparent);box-shadow:inset 3px 0 0 var(--auszeichnung-fl)}
 .ft-mark{color:var(--auszeichnung);font-size:12px;margin-left:5px;font-weight:400}
+/* Große Rennen: Seiten <adresse>/, Abschnitt „Die Rallye“ der Serienseite, Link im aufgeklappten Termin, Band der Streckenseite, Abschnitt auf serien/ */
+.ge-text{order:5}
+.ge #mehr{order:10}
+.ge h1{font-size:clamp(44px,6.4vw,84px);line-height:.95}
+.ge .lead{max-width:40ch}
+.ge .racebig{flex-wrap:wrap}
+.ge-text p{max-width:66ch;font-size:16.5px;line-height:1.62;margin:0 0 14px}
+.ge-text .fakten{margin:6px 0 16px}
+.ge-h3{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px}
+.ge-kv{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;margin:12px 0 6px;border-top:1px solid var(--rule);max-width:66ch}
+.ge-kv div{display:contents}
+.ge-kv dt,.ge-kv dd{padding:9px 0;border-bottom:1px solid var(--rule);margin:0}
+.ge-kv dt{font:500 11px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-right:16px;padding-top:11px}
+.ge-kv dd{font-size:15px}
+.ge-sieger dd{color:var(--paper)}
+.ge-rev{display:none;background:none;border:1px solid var(--rule);border-radius:999px;padding:3px 10px;font:500 12px var(--mono);color:var(--muted);cursor:pointer}
+.sp .ge-sieger:not(.auf) .ge-sw{display:none}
+.sp .ge-sieger:not(.auf) .ge-rev{display:inline-block}
+.ge-start{font:500 13px var(--mono);color:var(--muted);letter-spacing:.02em}
+.leerzp{font-size:15px;color:var(--muted);border-left:2px solid var(--serie,var(--gold-fl));padding:2px 0 2px 12px;max-width:62ch}
+#zeitplan .hinweis{margin:10px 0 0;max-width:62ch;font-size:14px}
+.ge-nb{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule);max-width:66ch}
+.ge-nb li{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule)}
+.ge-nbd{font:500 13px var(--mono);color:var(--muted);min-width:9.5em}
+.ge-nb a{color:var(--paper);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.ge-nb a:hover{color:var(--sct,var(--gold))}
+.ge-nb i{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.ge-mehr{display:block;margin:0 0 12px;padding:9px 12px;border:1px solid var(--rule);border-left:3px solid var(--serie,var(--gold-fl));border-radius:8px;background:var(--bg2);color:var(--paper);text-decoration:none;font-size:14px}
+.ge-mehr:hover{border-color:var(--muted)}
+.ge-mehr span{color:var(--muted)}
+.ge-band{display:grid;grid-template-columns:1fr;gap:2px 12px;align-items:baseline;margin:22px 0 4px;padding:12px 14px;border:1px solid var(--rule);border-left:3px solid var(--serie,var(--gold-fl));border-radius:10px;background:var(--bg2);color:var(--paper);text-decoration:none}
+.ge-band:hover{border-color:var(--muted)}
+.ge-bk{grid-column:1/-1;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.ge-band b{font-family:var(--display);font-weight:400;font-size:22px;text-transform:uppercase;letter-spacing:.01em}
+.ge-bz{font:500 13px var(--mono);color:var(--muted);white-space:nowrap}
+.vchips{margin-top:16px}
+.vchips .ge-sprung{border-color:var(--gold-fl);color:var(--paper)}
+.ge-karten{list-style:none;margin:8px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.ge-karte{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 14px 12px;border:1px solid var(--rule);border-left:3px solid var(--serie);border-radius:10px;background:var(--bg2);color:var(--paper);text-decoration:none}
+.ge-karte:hover{border-color:var(--muted);border-left-color:var(--serie)}
+.ge-karte b{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+.ge-kd{font:500 12px var(--mono);color:var(--muted);letter-spacing:.03em}
+.ge-ks{font-size:13px;color:var(--muted)}
+@media (max-width:600px){.ge-kv{grid-template-columns:1fr}.ge-kv dt{padding-bottom:0;border-bottom:0}.ge-nb li{flex-direction:column;gap:2px}.ge-nbd{min-width:0}}
