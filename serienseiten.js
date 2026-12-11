@@ -1308,4 +1308,65 @@
       })
       .catch(() => {});
   }
+  /* Favoriten (apex_favoriten, dieselbe Liste wie in der App): auf Serien- und Archivseiten (<body class="sc sc-<serie>">)
+     Namen in den Wertungen und Ergebnislisten hervorheben – Goldton und ★, nichts zum Antippen. Das Fahrerverzeichnis
+     (data/fahrer.json, eine Datei der Website) wird nur geladen, wenn es Favoriten gibt. Verdeckte Ergebnisse bleiben
+     verdeckt (die Markierung steht in der Zeile). */
+  {
+    const favSk = (/(?:^|\s)sc-([a-z0-9]+)(?:\s|$)/.exec((document.body && document.body.className) || "") || [])[1];
+    const favZeilen = favSk ? $$(".tbl li") : [];
+    const SUCH_SOND={ø:"o",đ:"d",ł:"l",æ:"ae",œ:"oe",ı:"i",ð:"d",þ:"th"};
+    const suchNorm=t=>String(t).toLowerCase().replace(/ß/g,"ss").replace(/[øđłæœıðþ]/g,c=>SUCH_SOND[c]).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/ae|oe|ue/g,m=>m[0]);
+    function fvBauen(x){
+      if(!x||typeof x!=="object"||!Array.isArray(x.fahrer))return null;
+      const v={};
+      x.fahrer.forEach(p=>{
+        if(!p||typeof p!=="object"||typeof p.name!=="string"||!p.name.trim()||!p.namen||typeof p.namen!=="object"||Array.isArray(p.namen))return;
+        Object.keys(p.namen).forEach(sk=>[].concat(p.namen[sk]).forEach(t=>{if(typeof t==="string"&&t){if(!v[sk])v[sk]={};v[sk][t]=p.name;}}));
+      });
+      return v;
+    }
+    /* Vorkommen eines Namens der Serie sk: [{t: Text, teil: Crew-Teil?, p: voller Name aus dem Verzeichnis oder "", k: Inhaber (suchNorm) oder ""}] */
+    function favVorkommenVon(text,sk,v){
+      const t=String(text), e=v&&Object.prototype.hasOwnProperty.call(v,sk)?v[sk]:null;
+      const von=(x,teil)=>e&&Object.prototype.hasOwnProperty.call(e,x)?{t:x,teil:teil,p:e[x],k:suchNorm(e[x])}:{t:x,teil:teil,p:"",k:teil?"":suchNorm(x)};
+      const r=[von(t,false)];
+      if(t.indexOf(" / ")>=0)t.split(" / ").forEach(x=>{x=x.trim();if(x)r.push(von(x,true));});
+      return r;
+    }
+    /* Trifft der Name (Serie sk) einen der Favoriten? → {n: Favorit, ueber: nur über einen Crew-Teil} oder null */
+    function favTrifft(text,sk,favs,v){
+      if(!favs||!favs.length)return null;
+      const o=favVorkommenVon(text,sk,v), fk=favs.map(f=>suchNorm(f));
+      for(let i=0;i<o.length;i++){if(!o[i].k)continue;const j=fk.indexOf(o[i].k);if(j>=0)return {n:favs[j],ueber:o[i].teil};}
+      return null;
+    }
+    /* Ende Favoriten-Zuordnung */
+    let favFV = null, favLaedt = false;
+    const favLesen = () => { try { const f = JSON.parse(localStorage.getItem("apex_favoriten") || "[]"); return Array.isArray(f) ? f.filter((x) => typeof x === "string" && x.trim()) : []; } catch (e) { return []; } };
+    function favMarkieren() {
+      const favs = favLesen();
+      favZeilen.forEach((li) => {
+        const nm = $(".nm", li); if (!nm) return;
+        const text = Array.from(nm.childNodes).filter((c) => c.nodeType === 3).map((c) => c.textContent).join("").trim();
+        const h = text ? favTrifft(text, favSk, favs, favFV) : null, alt = $(".ft-mark", nm);
+        li.classList.toggle("ft-fav", !!h);
+        if (alt) alt.remove();
+        if (!h) return;
+        const s = document.createElement("span"), t = h.ueber ? h.n + " (über das Fahrerverzeichnis)" : "Favorit";
+        s.className = "ft-mark"; s.textContent = "★"; s.title = t; s.setAttribute("role", "img"); s.setAttribute("aria-label", t);
+        nm.insertBefore(s, $(".champ, .tm", nm));
+      });
+      if (favs.length && !favFV && !favLaedt && skriptUrl) {
+        favLaedt = true;
+        fetch(new URL("data/fahrer.json", skriptUrl).href, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then((x) => { favFV = fvBauen(x) || {}; favMarkieren(); })
+          .catch(() => { favFV = {}; });
+      }
+    }
+    if (favZeilen.length) {
+      favMarkieren();
+      addEventListener("storage", (e) => { if (e.key === "apex_favoriten" || e.key === null) favMarkieren(); });
+    }
+  }
 })();
