@@ -101,7 +101,8 @@
     {
       "id": "nuerburgring",
       "adresse": "24h-nuerburgring",
-      "serie": "nls",
+      "serie": "klsport",
+      "serie_vorher": "nls",
       "muster": { "sonder": "24h" },
       "titel": "24h Nürburgring",
       "kurz": "24h Nürburgring",
@@ -229,6 +230,40 @@
             "Die Rennwoche läuft vom 24. bis 27. Juni. Das Rennen ist der vierte Lauf der GT World Challenge Europe."
           ]
         }
+      }
+    },
+    {
+      "id": "suzuka8h",
+      "adresse": "8h-suzuka",
+      "serie": "klmoto",
+      "muster": { "name": "8 Stunden von Suzuka" },
+      "titel": "8 Stunden von Suzuka",
+      "kurz": "8h Suzuka",
+      "seo_titel": "8 Stunden von Suzuka {saison} – Termin, Startzeit und TV",
+      "fakten": [["Renndauer", "8", "Std."], ["Runde", "5,807", "km"], ["Kurven", "18"], ["Rennwoche", "2.–4.", "Juli"]],
+      "ueberblick": [
+        "Die 8 Stunden von Suzuka sind ein Langstreckenrennen für Motorräder und ein Lauf der Langstrecken-Weltmeisterschaft (FIM EWC).",
+        "Die Strecke gehört zu Honda."
+      ],
+      "geschichte": [],
+      "wissen": [
+        ["Meisterschaft", "FIM Langstrecken-WM (EWC)"],
+        ["Strecke", "Suzuka International Racing Course, 5,807 km"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027",
+          "absaetze": [
+            "Die Ausgabe 2027 läuft vom 2. bis 4. Juli 2027. Der Zeitplan ist noch nicht veröffentlicht."
+          ]
+        }
+      },
+      "regeln": {
+        "kurz": "Acht Stunden Langstrecke.",
+        "bloecke": [
+          ["Format", "Acht Stunden am Stück."],
+          ["Wertung", "Das Rennen ist ein Lauf der Langstrecken-Weltmeisterschaft (FIM EWC)."]
+        ]
       }
     }
   ]

@@ -425,6 +425,9 @@ a.calbtn{line-height:normal;text-decoration:none}
 .ser-round .no{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
 .ser-round .dt{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
 .ser-round .rn{font-size:14.5px;font-weight:600}
+.ser-round.kl{grid-template-columns:78px 1fr auto}.ser-round.kl .rn a{color:inherit;text-decoration:none}.ser-round.kl .rn a:hover{text-decoration:underline}
+.tv-alle{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;margin:-6px 0 18px}
+.tv-aus{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);letter-spacing:.04em;padding:16px 0 0;border-top:1px solid var(--rule)}.tv-aus a{color:var(--gold)}
 .ser-round .rn .loc{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.04em;text-transform:uppercase}
 .ser-round .st{font-family:"IBM Plex Mono",monospace;font-size:10px;text-align:right;text-transform:uppercase;letter-spacing:.05em}
 .ser-round .st.done{color:var(--gold)} .ser-round .st.up{color:var(--muted)} .ser-round .st.next{color:var(--gold)} .ser-round .st.cancel{color:var(--muted)}
@@ -544,6 +547,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   .sess-date{display:none}
   .month-head{font-size:42px}
   .ser-round{grid-template-columns:30px 1fr auto 12px;gap:10px} .ser-round .dt{display:none}
+  .ser-round.kl{grid-template-columns:58px 1fr auto} .ser-round.kl .dt{display:block}
   .ser-erg{padding-left:0}
   .chip .cn-l{display:none} .chip .cn-s{display:inline}
   .grp-n-l{display:none} .grp-n-s{display:inline}
@@ -863,7 +867,9 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
       <li style="--c:var(--s-dtm,#4493a1)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>DTM Spielberg</b><span class="st-s"><a href="dtm/">DTM</a> · Red Bull Ring</span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-gtmasters,#a0d8f8)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Red Bull Ring</b><span class="st-s"><a href="adac-gt-masters/">ADAC GT Masters</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-erc,#c8ea4a)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Rallye Sierra Morena (Andalusien)</b><span class="st-s"><a href="erc/">ERC</a> · Córdoba</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-klsport,#e0cfa0)"><time class="st-d" datetime="2027-04-30">30.04. – 02.05.2027</time><span class="st-e"><b>ADAC 24h Nürburgring Qualifiers</b><span class="st-s"><a href="serien/#klassiker">Klassiker</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-supercup,#8b79ae)"><time class="st-d" datetime="2027-06-03">03.–06.06.2027</time><span class="st-e"><b>Großer Preis von Monaco</b><span class="st-s"><a href="porsche-supercup/">Porsche Supercup</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-klmoto,#e0cfa0)"><time class="st-d" datetime="2027-07-02">02.–04.07.2027</time><span class="st-e"><b>8 Stunden von Suzuka</b><span class="st-s"><a href="8h-suzuka/">Klassiker</a></span></span><span class="st-z">Zeiten folgen</span></li>
     </ol>
     <p class="st-mehr"><a href="serien/">Alle Serien</a> · <a href="strecken/">Alle Strecken</a> · <a href="dieses-wochenende/">Dieses Wochenende</a> · <a class="st-saison" href="saison-2027/" data-bis="2027-03-14">Saison 2027</a></p>
     <noscript><p class="st-stand">Die vollständige Zeitleiste mit Serienfilter, Wertungen und Regeln benötigt JavaScript.</p></noscript>
@@ -933,12 +939,15 @@ function ladeDatei(n){
    Generator (passtGross() in tools/seiten.mjs): Serie, kein Test, muster = Teil des Namens oder sonder. Fehlt die Datei
    oder ist sie kaputt, gibt es keinen Link – sonst ändert sich nichts (kein Hinweis) */
 let GROSS=[];
-const grossPasst=(g,e)=>!!g&&!!e&&!!g.muster&&e.s===g.serie&&e.sonder!=="test"&&(typeof g.muster.name==="string"?typeof e.name==="string"&&e.name.includes(g.muster.name):typeof g.muster.sonder==="string"?e.sonder===g.muster.sonder:false);
+const grossPasst=(g,e)=>!!g&&!!e&&!!g.muster&&(e.s===g.serie||(typeof g.serie_vorher==="string"&&e.s===g.serie_vorher))&&e.sonder!=="test"&&(typeof g.muster.name==="string"?typeof e.name==="string"&&e.name.includes(g.muster.name):typeof g.muster.sonder==="string"?e.sonder===g.muster.sonder:false);
 function ladeGross(){
   return Promise.resolve().then(()=>fetch("data/grossevents.json",{cache:"no-cache"})).then(r=>r.ok?r.json():null)
     .then(d=>{GROSS=istObj(d)&&Array.isArray(d.eintraege)?d.eintraege.filter(g=>istObj(g)&&istText(g.serie)&&istObj(g.muster)&&istText(g.adresse)&&/^[a-z0-9-]+$/.test(g.adresse)):[];})
     .catch(()=>{GROSS=[];});
 }
+/* Klassiker (12.12.2026): Seite des Rennens (Eintrag mit Seite), ohne Seite der Abschnitt Klassiker auf serien/ */
+function klGross(e){return GROSS.find(x=>!x.nur_abschnitt&&grossPasst(x,e))||null;}
+function klHref(e){const g=klGross(e);return g?ordnerHref(g.adresse+"/"):ordnerHref("serien/")+"#klassiker";}
 function grossLinkHTML(e){
   const g=GROSS.find(x=>grossPasst(x,e)); if(!g)return "";
   const ziel=g.nur_abschnitt?ordnerHref(((SERIES[g.serie]&&SERIES[g.serie].seite)||g.adresse)+"/")+"#rallye":ordnerHref(g.adresse+"/");
@@ -1002,8 +1011,9 @@ function uebernehmeDaten(d){
     Object.keys(x.serien).forEach(k=>{const v=x.serien[k];
       if(luecke("serien",istKey(k)&&istObj(v)&&istText(v.name)&&istText(v.short)&&istFarbe(v.color)
           &&(v.gruppe==null||istText(v.gruppe))&&(v.ausgeblendet==null||typeof v.ausgeblendet==="boolean")
-          &&(v.seite==null||istText(v.seite)&&/^[a-z0-9-]+$/.test(v.seite))))
-        SERIES[k]={name:v.name,short:v.short,color:`var(--s-${k})`,hex:v.color,gruppe:v.gruppe||"",aus:v.ausgeblendet===true,seite:v.seite||seiteAusName(v.name),familie:istText(v.familie)&&istObj(x.familien)&&istObj(x.familien[v.familie])?v.familie:"",famLabel:istText(v.fam_label)?v.fam_label:v.name};});
+          &&(v.seite==null||istText(v.seite)&&/^[a-z0-9-]+$/.test(v.seite))&&(v.klassiker==null||v.klassiker===true)))
+        /* Klassiker (12.12.2026): keine Serienseite (seite leer), Links führen zur Seite des Rennens */
+        SERIES[k]={name:v.name,short:v.short,color:`var(--s-${k})`,hex:v.color,gruppe:v.gruppe||"",aus:v.ausgeblendet===true,kl:v.klassiker===true,seite:v.klassiker===true?"":v.seite||seiteAusName(v.name),familie:istText(v.familie)&&istObj(x.familien)&&istObj(x.familien[v.familie])?v.familie:"",famLabel:istText(v.fam_label)?v.fam_label:v.name};});
     FAMILIEN=istObj(x.familien)?x.familien:{};
     farbenSetzen();
     return Object.keys(SERIES).length>0;
@@ -1353,7 +1363,7 @@ const ABBRUCH="Rennen abgebrochen – nicht gewertet";
 /* Eigenständige Rennen ohne Meisterschaftswertung (z. B. 24h Nürburgring unter NLS); Testfahrten (sonder "test"):
    kein Lauf, keine Wertung, kein Sieger – ohne Sessionzeiten ganztägig */
 function istTest(e){return e.sonder==="test";}
-function sonderText(e){return istTest(e)?"Test – keine Wertung":"Eigenständiges Rennen – zählt nicht zur "+SERIES[e.s].short+"-Wertung";}
+function sonderText(e){return istTest(e)?"Test – keine Wertung":SERIES[e.s].kl?"Eigenständiges Rennen":"Eigenständiges Rennen – zählt nicht zur "+SERIES[e.s].short+"-Wertung";}
 function isRaceName(n){return /^Rennen|^Sprint$|^Rennen \(|^Power Stage/.test(n);}
 /* Familien (serien.json → familien) und „zählt auch zu“ (Event-Feld auch: [{s, rd}]) – ein Event ist sichtbar, wenn seine Serie oder eine der auch-Serien eingeblendet ist */
 let FAMILIEN={};
@@ -1383,9 +1393,15 @@ function tagNext(){
 function gruppenListe(){
   const liste=Object.keys(GRUPPEN).map(g=>({key:g,name:GRUPPEN[g].name,short:GRUPPEN[g].short,farbe:GRUPPEN[g].farben[0]?`var(--g-${g})`:"",serien:[]}));
   const rest={key:"weitere",name:liste.length?"Weitere":"Serien",short:liste.length?"Weitere":"Serien",farbe:"",serien:[],ohneTitel:!liste.length};
-  Object.keys(SERIES).forEach(sk=>{const g=liste.find(x=>x.key===SERIES[sk].gruppe);(g||rest).serien.push(sk);});
+  Object.keys(SERIES).forEach(sk=>{if(klLeer(sk))return;const g=liste.find(x=>x.key===SERIES[sk].gruppe);(g||rest).serien.push(sk);});
   return liste.concat(rest).filter(g=>g.serien.length);
 }
+/* Klassiker (12.12.2026): eine Klassiker-Serie ohne Event in der gezeigten Saison erscheint nirgends (Filter, Leisten, Listen) */
+function klLeer(sk){return !!SERIES[sk]&&SERIES[sk].kl&&!EVENTS.some(e=>e.s===sk&&inSeason(e));}
+const istKl=sk=>!!SERIES[sk]&&SERIES[sk].kl;
+/* Klassiker der Saison (alle, unabhängig vom Filter) nach Datum; Farbe = Farbe der Klassiker-Serien */
+function klEvents(){return EVENTS.filter(e=>istKl(e.s)&&inSeason(e)).sort(chronoRang);}
+function klFarbe(){const k=Object.keys(SERIES).find(istKl);return k?SERIES[k].color:"var(--gold)";}
 /* Zwischenüberschrift je Gruppe in Serien-, Wertungs-, Regeln- und TV-Tab */
 function gruppenKopf(g){
   if(g.ohneTitel)return "";
@@ -1994,7 +2010,7 @@ function weZusatz(e){
   let zeiten="";
   if(rennen.length)zeiten=rennen.map(s=>{const ct=convTime(e,s);return `<span class="we-z"><span>${esc(s.n)}</span>${ct.day} ${ct.t}</span>`;}).join("");
   else if(!e.sessions.some(s=>s.t))zeiten=`<span class="we-z we-leer">${istTest(e)?"Ganztägig":"Zeiten folgen"}</span>`;
-  const seite=S0.seite?`<a class="we-link" href="${ordnerHref(S0.seite+"/")}">Serienseite <span aria-hidden="true">→</span></a>`:"";
+  const seite=S0.kl?`<a class="we-link" href="${klHref(e)}">${klGross(e)?"Seite des Rennens":"Klassiker"} <span aria-hidden="true">→</span></a>`:S0.seite?`<a class="we-link" href="${ordnerHref(S0.seite+"/")}">Serienseite <span aria-hidden="true">→</span></a>`:"";
   /* Wertung nur, wenn die Saison des Events (Termindatei) für die Serie eine hat – der Verweis öffnet genau diese Saison;
      eigenständige Rennen zählen nicht zur Wertung */
   const wert=wertungVon(e.s,+e._jahr)&&!e.sonder?`<a class="we-link" href="#v=standings" onclick="event.preventDefault();zuWertung('${e.s}',${+e._jahr})">Wertung <span aria-hidden="true">→</span></a>`:"";
@@ -2021,7 +2037,7 @@ function eventHTML(e,imBlock,letzt,von,bis){
     `<div><div class="ev" id="ev-${evId}"><div class="ev-row" onclick="toggleEv('${evId}')">`+
       `<span class="ev-bar" style="background:${auchVon(e).length?`linear-gradient(${S0.color} 0 50%,${SERIES[auchVon(e)[0]].color} 50% 100%)`:S0.color}"></span>`+
       `<span class="ev-body"><span class="ev-name">${e.name}</span>`+
-      `<span class="ev-sub">${tag}<span class="ser" style="color:${S0.color}">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser" style="color:${SERIES[a.s].color}">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")} · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
+      `<span class="ev-sub">${tag}<span class="ser" style="color:${S0.color}">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser" style="color:${SERIES[a.s].color}">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
       (z.zeiten?`<span class="ev-zeiten">${z.zeiten}</span>`:"")+
       `<button class="ev-teilen" aria-label="Teilen" title="Teilen" onclick="event.stopPropagation();teilen('${e.s}','${e.rd}','${e.sz||""}')">${TEILEN_SVG}</button>`+
       `<button class="ev-toggle" type="button" aria-expanded="false" aria-label="Sessions anzeigen">+</button></div>`+links+
@@ -2242,7 +2258,7 @@ function renderTimeline(){
   const evs=actEvents().filter(e=>e.status!=="cancel"&&inSeason(e));
   let html=ladeHinweis("serien")+ladeHinweis("termine-"+SEASON);
   /* Aktive Serien ohne einen einzigen Termin in dieser Saison */
-  const fehlen=termineFehlen(SEASON)?[]:Object.keys(SERIES).filter(sk=>ACTIVE.has(sk)&&!EVENTS.some(e=>gehoertZu(e,sk)&&inSeason(e)&&!e.sonder));
+  const fehlen=termineFehlen(SEASON)?[]:Object.keys(SERIES).filter(sk=>ACTIVE.has(sk)&&!istKl(sk)&&!EVENTS.some(e=>gehoertZu(e,sk)&&inSeason(e)&&!e.sonder));
   if(fehlen.length) html+=`<div class="seasonnote">Kalender ${SEASON} noch nicht veröffentlicht: <b>${fehlen.map(k=>SERIES[k].name).join(", ")}</b></div>`;
   /* Das ganze Jahr: vergangene und kommende Events, dazwischen die Heute-Linie */
   if(evs.length||heuteImBlick()) html+=monthGroupsHTML(evs,heuteImBlick()&&!termineFehlen(SEASON));
@@ -2296,7 +2312,7 @@ function renderSeries(){
   if(Object.keys(SERIES).length)html+=`<a class="abo-box ueb-box" href="${ordnerHref("serien/")}"><b>Alle Serien im Überblick</b> <span aria-hidden="true">→</span><span class="ueb-t">Je Serie eine eigene Seite mit Kalender, Startzeiten, Wertung, Sendern und Regeln</span></a>`;
   if(Object.keys(SERIES).length)html+=`<div class="abo-box"><p><b>Kalender verbinden</b> · Alle Sessions in deutscher Zeit direkt auf dem Handy, in Google oder Outlook – aktualisiert sich selbst. Für alle Serien oder unten je Serie.</p>${aboHTML("apex-2026.ics","Alle Serien mit Kalender verbinden")}</div>`;
   const leer=termineFehlen(SEASON)?"Termine gerade nicht verfügbar":`Kalender ${SEASON} noch nicht veröffentlicht`;
-  serienGruppiert(sk=>ACTIVE.has(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
+  serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
     const S0=SERIES[sk],evs=EVENTS.filter(e=>gehoertZu(e,sk)&&inSeason(e)).sort((a,b)=>startW(a)-startW(b));
     const abo=aboHTML("kalender/"+sk+".ics","Mit Kalender verbinden",S0.seite);
     if(!evs.length){html+=`<div class="ser-block" id="ser-${sk}"><div class="ser-title" style="color:${S0.color}">${serienName(sk)}</div><div class="ser-meta">${leer}</div>${abo}</div>`;return;}
@@ -2321,8 +2337,27 @@ function renderSeries(){
       html+=`<div class="ser-round${erg?" clk":""}${auf?" offen":""}"${klick}><span class="no">${istTest(e)?"T":fremd?String(auchRd(e,sk)).padStart(2,"0"):e.sonder||String(e.rd).padStart(2,"0")}</span><span class="dt">${dayRange(e)}. ${MONABK[pd(e.d0).getMonth()]}</span><span class="rn">${e.name}<span class="loc">${e.loc}${fremd?` · ${e.sonder?"im Kalender":"Lauf"} der ${SERIES[e.s].short}`:e.sonder?` · ${sonderText(e)}`:""}</span></span>${right}<span class="sch">${erg?"▶":""}</span></div>`;
       if(erg)html+=`<div class="ser-erg" id="se-${id}"${auf?"":" hidden"}>${auf?serPanel(e):""}</div>`;});
     html+=`</div>`;});});
+  html+=klassikerBlock();
   if(!html)html=`<div class="emptyhint">Keine Serien ausgewählt.</div>`;
   host.innerHTML=html; snavMessen(); snavBeimScrollen();
+}
+
+/* Klassiker (12.12.2026): ein gemeinsamer Block ganz am Ende, immer alle Klassiker der Saison (unabhängig vom Filter) nach
+   Datum – Datum, Name (Link zur Seite des Rennens), Kategorie · Ort, Status; „Als Nächstes“ nur beim ersten kommenden */
+function klassikerBlock(){
+  const evs=klEvents(); if(!evs.length)return "";
+  const F=klFarbe(); let naechst=false;
+  let h=`<div class="grp-h" style="--gf:${F}">Klassiker</div><div class="ser-block" id="ser-klassiker"><div class="ser-title" style="color:${F}">Klassiker</div><div class="ser-meta">Einzelrennen ohne eigene Serie bei APEX</div>`;
+  evs.forEach(e=>{const status=st(e),G=GRUPPEN[SERIES[e.s].gruppe],kat=G?G.name:"";
+    const g=klGross(e),name=g?`<a href="${klHref(e)}">${esc(e.name)}</a>`:esc(e.name);
+    let rechts;
+    if(status==="cancel")rechts=`<span class="st cancel">Abgesagt</span>`;
+    else if(status==="done")rechts=(e.result||e.abbruch)?siegerSerie(e):`<span class="st done">Beendet</span>`;
+    else if(status==="live")rechts=`<span class="st next">Live</span>`;
+    else if(!naechst){naechst=true;rechts=`<span class="st next">Als Nächstes</span>`;}
+    else rechts=`<span class="st up">Geplant</span>`;
+    h+=`<div class="ser-round kl${status==="cancel"?" cancel":""}"><span class="dt">${dayRange(e)}. ${MONABK[pd(e.d0).getMonth()]}</span><span class="rn">${status==="cancel"?`<s>${name}</s>`:name}<span class="loc">${esc([kat,e.loc].filter(Boolean).join(" · "))}</span></span>${rechts}</div>`;});
+  return h+`</div>`;
 }
 
 /* ═══════ TV ═══════ */
@@ -2343,6 +2378,12 @@ function toggleRule(sk){
   }
 }
 
+/* Klassiker mit Regeltexten: Einträge einer Klassiker-Serie mit Seite und gültigem regeln, nach dem nächsten Termin */
+function klRegeln(){
+  const ok=g=>istText(g.titel)&&istText(g.id)&&!g.nur_abschnitt&&istKl(g.serie)&&istObj(g.regeln)&&istText(g.regeln.kurz)&&Array.isArray(g.regeln.bloecke)&&g.regeln.bloecke.length>0&&g.regeln.bloecke.every(b=>Array.isArray(b)&&b.length===2&&b.every(istText));
+  const tag=g=>{const ev=EVENTS.filter(e=>grossPasst(g,e)&&e.status!=="cancel").sort(chronoRang);const h=ev.find(e=>inSeason(e))||ev[ev.length-1];return h?h.d0:"9999";};
+  return GROSS.filter(ok).sort((a,b)=>tag(a)<tag(b)?-1:tag(a)>tag(b)?1:0);
+}
 function renderRules(){
   const host=document.getElementById("view-rules"); if(!host)return;
   let html=`<p class="rl-intro">26 Serien, 26 sehr unterschiedliche Reglements.<br>
@@ -2366,16 +2407,34 @@ function renderRules(){
     }
     html+=`</div>`;
   });});
+  /* Klassiker (12.12.2026): nach Rallye je Rennen mit regeln (data/grossevents.json) ein Eintrag, Titel = Name des Rennens */
+  const kl=klRegeln();
+  if(kl.length){const F=klFarbe();html+=`<div class="grp-h" style="--gf:${F}">Klassiker</div>`;
+    kl.forEach(g=>{const key="kl-"+g.id,open=RULES_OPEN===key;
+      html+=`<div class="rl-block ${open?'open':''}" id="rl-${key}">
+      <button class="rl-head" onclick="toggleRule('${key}')" aria-expanded="${open}">
+        <span class="rl-chev">${open?'▾':'▸'}</span>
+        <span class="rl-name" style="color:${F}">${esc(g.titel)}</span>
+        <span class="rl-kurz">${esc(g.regeln.kurz)}</span>
+      </button>`;
+      if(open){html+=`<div class="rl-body">`;
+        g.regeln.bloecke.forEach(b=>{html+=`<div class="rl-item"><span class="rl-t">${esc(b[0])}</span><span class="rl-x">${esc(b[1])}</span></div>`;});
+        html+=`<div class="rl-seite">Termin, Zeitplan und Hintergrund: <a class="abo-a abo-s" href="${ordnerHref(g.adresse+"/")}">Zur Seite des Rennens <span aria-hidden="true">→</span></a></div></div>`;}
+      html+=`</div>`;});}
   host.innerHTML=html;
 }
 
 function renderTV(){
   const host=document.getElementById("view-tv"); if(!host)return;
   if(DATEN_FEHLT.has("sender")){host.innerHTML=ladeHinweis("sender");return;}
+  /* Kurzübersicht (12.12.2026): nur die im Filter eingeblendeten Serien (ohne Klassiker); alle Angaben auf motorsport-im-tv/ */
+  const TV_HREF=ordnerHref("motorsport-im-tv/");
   let html=`<p class="tv-intro">Wo läuft was in Deutschland, Österreich und der Schweiz?<br>
-    Geprüft am ${TV_GEPRUEFT} — Rechte können sich kurzfristig ändern, Angaben ohne Gewähr.</p>`+ladeHinweis("sender");
+    Geprüft am ${TV_GEPRUEFT} — Rechte können sich kurzfristig ändern, Angaben ohne Gewähr.</p>`+
+    `<p class="tv-alle">Alle Serien mit allen Angaben: <a class="abo-a abo-s" href="${TV_HREF}">Motorsport im TV <span aria-hidden="true">→</span></a></p>`+ladeHinweis("sender");
   const LAND={de:"Deutschland",at:"Österreich",ch:"Schweiz"};
-  serienGruppiert(()=>true).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
+  const aus=serienGruppiert(sk=>!istKl(sk)&&!ACTIVE.has(sk)).reduce((n,x)=>n+x.sks.length,0);
+  serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
     const S0=SERIES[sk];
     html+=`<div class="tv-row"><span class="tn" style="color:${S0.color}">${serienName(sk)}</span><span class="tb">`;
     if(!S0.tvd){
@@ -2387,6 +2446,7 @@ function renderTV(){
       if(S0.tvGeprueft)html+=`<span class="tv-note">${S0.tvSaison?`Angaben zur Saison ${S0.tvSaison} · g`:"G"}eprüft am ${esc(S0.tvGeprueft)}</span>`;
     }
     html+=`</span></div>`;});});
+  if(aus)html+=`<p class="tv-aus">${aus} ${aus===1?"Serie":"Serien"} ausgeblendet – alle auf der Seite <a href="${TV_HREF}">Motorsport im TV</a></p>`;
   host.innerHTML=html;
 }
 
@@ -2396,13 +2456,17 @@ function renderTV(){
    Handy (bis 640 px): eine schmale klebende Zeile zeigt die Serie im Bild, Tippen klappt die Auswahl
    auf, die Wahl springt hin und klappt zu (Tippen daneben oder Esc schließt). */
 let SNAV_SPERRE=0;   /* nach einem Tipp: Markierung kurz nicht vom Scrollen überschreiben */
+let SNAV_GETIPPT=null;   /* zuletzt angetippter Eintrag: ganz unten markiert, solange sein Abschnitt zu sehen ist (kurzer letzter Abschnitt wie „Klassiker“) */
 const SNAV_MQ=typeof matchMedia==="function"?matchMedia("(max-width:640px)"):null;
 function snavArt(){return SNAV_MQ&&SNAV_MQ.matches?"zeile":"sprung";}
+/* Klassiker: keine einzelnen Klassiker-Serien; im Serien-Tab am Ende ein Eintrag „Klassiker“ (Ziel: gemeinsamer Block ser-klassiker) */
+function snavInfo(sk){return sk==="klassiker"?{name:"Klassiker",short:"Klassiker",color:klFarbe()}:SERIES[sk];}
 function snavHTML(v){
-  const gr=serienGruppiert(sk=>ACTIVE.has(sk));
+  const gr=serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk));
+  if(v==="series"&&klEvents().length)gr.push({sks:["klassiker"]});
   if(gr.reduce((n,x)=>n+x.sks.length,0)<2)return "";
   const art=snavArt();
-  const chips=gr.map(({sks})=>`<span class="snav-g">`+sks.map(sk=>{const S0=SERIES[sk];
+  const chips=gr.map(({sks})=>`<span class="snav-g">`+sks.map(sk=>{const S0=snavInfo(sk);
     return `<button type="button" class="chip" data-sk="${sk}" style="--c:${S0.color}" onclick="snavTipp('${v}','${sk}')"><span class="cdot" style="--c:${S0.color}"></span>${esc(S0.short)}</button>`;
   }).join("")+`</span>`).join("");
   if(art==="zeile")return `<nav class="snav zeile" id="snav-${v}" aria-label="Zur Serie springen">`+
@@ -2424,14 +2488,14 @@ function snavTipp(v,sk){
   snavKlappe(v,false);
   const el=snavZiel(v,sk); if(!el)return;
   const y=el.getBoundingClientRect().top+(window.scrollY||0)-(KOPF.fest||0)-snavHoehe()+1;
-  SNAV_SPERRE=Date.now()+1200; snavMarke(v,sk);
+  SNAV_SPERRE=Date.now()+1200; SNAV_GETIPPT=sk; snavMarke(v,sk);
   scrollen(Math.max(0,y),true);
 }
 function snavMarke(v,sk){
   const n=document.getElementById("snav-"+v); if(!n)return;
   n.querySelectorAll(".chip").forEach(b=>b.classList.toggle("akt",b.dataset.sk===sk));
   const b=n.querySelector(".snav-akt"); if(!b)return;
-  const k=sk||(n.querySelector(".chip")||{dataset:{}}).dataset.sk, S0=SERIES[k]; if(!S0)return;
+  const k=sk||(n.querySelector(".chip")||{dataset:{}}).dataset.sk, S0=k&&snavInfo(k); if(!S0)return;
   b.style.setProperty("--c",S0.color); b.querySelector(".snav-nm").textContent=S0.name;
 }
 function snavBeimScrollen(){
@@ -2439,6 +2503,7 @@ function snavBeimScrollen(){
   const v=currentView, grenze=(KOPF.fest||0)+n.offsetHeight+40; let akt=null;
   n.querySelectorAll(".chip").forEach(b=>{const el=snavZiel(v,b.dataset.sk);if(el&&el.getBoundingClientRect().top<=grenze)akt=b.dataset.sk;});
   const unten=window.innerHeight+(window.scrollY||0)>=document.documentElement.scrollHeight-4;
+  if(unten&&SNAV_GETIPPT&&n.querySelector(`.chip[data-sk="${SNAV_GETIPPT}"]`)){const el=snavZiel(v,SNAV_GETIPPT);if(el&&el.getBoundingClientRect().top<window.innerHeight){snavMarke(v,SNAV_GETIPPT);return;}}
   if(unten){const m=n.querySelector(".chip.akt");if(m){const el=snavZiel(v,m.dataset.sk);if(el&&el.getBoundingClientRect().top<window.innerHeight)return;}}
   snavMarke(v,akt);
 }
@@ -2558,7 +2623,7 @@ function renderStandings(){
   const J=SEASON;
   if(wertungFehlt(J)){host.innerHTML=ladeHinweis("serien")+ladeHinweis("wertungen-"+J);return;}
   let html=snavHTML("standings")+favKastenHTML()+ladeHinweis("serien")+ladeHinweis("wertungen-"+J), any=false;
-  serienGruppiert(sk=>ACTIVE.has(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
+  serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
     const q=wertungQuelle(sk,J);
     if(!(q&&q.D)&&WERTUNG_AUS_ERGEBNIS.includes(sk)){html+=ergWertungHTML(sk,J);any=true;return;}
     const spaeter=spaeterHTML(sk,J);
@@ -2989,11 +3054,11 @@ function luftlinieKm(a,b){const R=Math.PI/180,p1=a[0]*R,p2=b[0]*R,dp=p2-p1,dl=(b
 function kmText(d){const r=d<50?Math.round(d):Math.round(d/5)*5;return "≈ "+r.toLocaleString("de-DE")+" km";}
 SL.links=()=>{
   const L=[["dieses-wochenende/","Dieses Wochenende","Alle Sessions aller Serien"],["in-der-naehe/","In der Nähe","Strecken rund um einen Ort"],["testfahrten/","Testfahrten","Alle offiziellen Tests"],
-    ["motorsport-im-tv/","Motorsport im TV","Sender in DE, AT und CH"],["serien/","Alle Serien",Object.keys(SERIES).length+" Serien im Überblick"],["strecken/","Alle Strecken","Termine je Rennstrecke"]];
+    ["motorsport-im-tv/","Motorsport im TV","Sender in DE, AT und CH"],["serien/","Alle Serien",Object.keys(SERIES).filter(k=>!istKl(k)).length+" Serien im Überblick"],["strecken/","Alle Strecken","Termine je Rennstrecke"]];
   return slKopf("Schnellzugriff")+`<div class="sl-links">${L.map(l=>`<a href="${ordnerHref(l[0])}"><b>${l[1]}</b><span>${l[2]}</span><i aria-hidden="true">→</i></a>`).join("")}</div>`;
 };
 SL.abo=()=>{
-  const sks=Object.keys(SERIES).filter(k=>ACTIVE.has(k)), web=d=>esc(aboUrl(d).replace(/^https?:/,"webcal:"));
+  const sks=Object.keys(SERIES).filter(k=>ACTIVE.has(k)&&!istKl(k)), web=d=>esc(aboUrl(d).replace(/^https?:/,"webcal:"));
   return slKopf("Kalender verbinden",sks.length===1?"1 Serie":sks.length+" Serien")+`<p class="sl-leise">Termine aktualisieren sich im Kalender von selbst.</p>`+
     `<div class="sl-abo">${sks.map(k=>`<a href="${web("kalender/"+k+".ics")}" style="--c:${slFarbe(k)}" title="${esc(SERIES[k].name)} mit dem Kalender verbinden">＋ ${esc(SERIES[k].short)}</a>`).join("")}</div>`+
     `<a class="sl-mehr" href="${web("apex-2026.ics")}">Alle Serien in einem Kalender →</a>`;
