@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-gtwc4-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · 24 Stunden von Spa · Endurance
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+END:VCALENDAR

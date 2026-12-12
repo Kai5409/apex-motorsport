@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-klmoto90-2027-ganztag@apex-motorsport
+DTSTAMP:20261212T171650Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:Klassiker · 8 Stunden von Suzuka
+LOCATION:Suzuka
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Suzuka — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+END:VCALENDAR
