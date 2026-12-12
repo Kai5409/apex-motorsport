@@ -803,7 +803,7 @@
       {"n": "Etappe 3", "day": "Sa", "t": "16:00"},
       {"n": "Power Stage", "day": "Sa", "t": "19:15"}
     ]},
-  {"s": "fe", "rd": 1, "name": "São Paulo E-Prix", "loc": "São Paulo", "d0": "2025-12-06", "d1": "2025-12-06", "status": "done", "result": "Jake Dennis (Andretti)",
+  {"s": "fe", "rd": 1, "name": "São Paulo E-Prix", "loc": "São Paulo", "var": "2025", "d0": "2025-12-06", "d1": "2025-12-06", "status": "done", "result": "Jake Dennis (Andretti)",
     "sessions": [
       {"n": "Freies Training", "day": "Fr", "t": "13:00"},
       {"n": "Qualifying", "day": "Sa", "t": "11:40"},
@@ -839,13 +839,13 @@
       {"n": "Qualifying", "day": "Sa", "t": "11:40"},
       {"n": "Rennen", "day": "Sa", "t": "16:00"}
     ]},
-  {"s": "fe", "rd": 7, "name": "Berlin E-Prix I", "loc": "Berlin-Tempelhof", "d0": "2026-05-02", "d1": "2026-05-02", "status": "done", "result": "Nico Müller (Porsche)",
+  {"s": "fe", "rd": 7, "name": "Berlin E-Prix I", "loc": "Berlin-Tempelhof", "var": "2026", "d0": "2026-05-02", "d1": "2026-05-02", "status": "done", "result": "Nico Müller (Porsche)",
     "sessions": [
       {"n": "Freies Training", "day": "Sa", "t": "09:30"},
       {"n": "Qualifying", "day": "Sa", "t": "11:40"},
       {"n": "Rennen", "day": "Sa", "t": "16:00"}
     ]},
-  {"s": "fe", "rd": 8, "name": "Berlin E-Prix II", "loc": "Berlin-Tempelhof", "d0": "2026-05-03", "d1": "2026-05-03", "status": "done", "result": "Mitch Evans (Jaguar)",
+  {"s": "fe", "rd": 8, "name": "Berlin E-Prix II", "loc": "Berlin-Tempelhof", "var": "2026", "d0": "2026-05-03", "d1": "2026-05-03", "status": "done", "result": "Mitch Evans (Jaguar)",
     "sessions": [
       {"n": "Freies Training", "day": "So", "t": "09:30"},
       {"n": "Qualifying", "day": "So", "t": "11:40"},
@@ -881,15 +881,15 @@
       {"n": "Qualifying", "day": "So", "t": "06:40"},
       {"n": "Rennen", "day": "So", "t": "09:00"}
     ]},
-  {"s": "fe", "rd": 14, "name": "Tokio E-Prix", "loc": "Tokio", "d0": "2026-07-25", "d1": "2026-07-26", "status": "done", "result": "Sa: Ticktum · So: de Vries",
+  {"s": "fe", "rd": 14, "name": "Tokio E-Prix", "loc": "Tokio", "var": "2026", "d0": "2026-07-25", "d1": "2026-07-26", "status": "done", "result": "Sa: Ticktum · So: de Vries",
     "sessions": [
       {"n": "Freies Training", "day": "Sa", "t": "03:30"},
       {"n": "Qualifying", "day": "Sa", "t": "05:40"},
       {"n": "Rennen", "day": "Sa", "t": "08:00"}
     ]},
-  {"s": "fe", "rd": 15, "name": "London E-Prix I", "loc": "ExCeL London", "d0": "2026-08-15", "d1": "2026-08-15", "status": "done", "result": "Pascal Wehrlein (Porsche)",
+  {"s": "fe", "rd": 15, "name": "London E-Prix I", "loc": "ExCeL London", "var": "2026", "d0": "2026-08-15", "d1": "2026-08-15", "status": "done", "result": "Pascal Wehrlein (Porsche)",
     "sessions": []},
-  {"s": "fe", "rd": 16, "name": "London E-Prix II · Finale", "loc": "ExCeL London", "d0": "2026-08-16", "d1": "2026-08-16", "status": "done", "result": "Taylor Barnard (DS Penske)",
+  {"s": "fe", "rd": 16, "name": "London E-Prix II · Finale", "loc": "ExCeL London", "var": "2026", "d0": "2026-08-16", "d1": "2026-08-16", "status": "done", "result": "Taylor Barnard (DS Penske)",
     "sessions": []},
   {"s": "gtwc", "rd": 1, "name": "6 Stunden von Paul Ricard · Endurance", "loc": "Paul Ricard", "d0": "2026-04-11", "d1": "2026-04-12", "status": "done", "result": "Aston Martin #7 (Drudi/Sørensen/Thiim)",
     "sessions": []},
