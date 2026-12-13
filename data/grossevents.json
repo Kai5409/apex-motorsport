@@ -99,9 +99,52 @@
       }
     },
     {
+      "id": "daytona500",
+      "adresse": "daytona-500",
+      "serie": "klsport",
+      "muster": { "name": "Daytona 500" },
+      "titel": "Daytona 500",
+      "kurz": "Daytona 500",
+      "seo_titel": "Daytona 500 {saison} – Termin, Startzeit und TV",
+      "fakten": [["Ausgabe", "69."], ["Distanz", "805", "km"], ["Runden", "200"], ["Erstes Rennen", "1959"]],
+      "ueberblick": [
+        "Das Daytona 500 ist ein Rennen der NASCAR Cup Series und eröffnet seit 1982 deren Saison. Gefahren werden 200 Runden auf dem 2,5 Meilen (4,023 km) langen Oval des Daytona International Speedway in Florida, zusammen 500 Meilen oder rund 805 Kilometer.",
+        "Die Startaufstellung entsteht in zwei Schritten: Das Qualifying legt die erste Startreihe fest, zwei Qualifikationsrennen, die „Duels“, den Rest des Feldes."
+      ],
+      "geschichte": [
+        "Das erste Daytona 500 fand am 22. Februar 1959 statt, im Eröffnungsjahr der Strecke. Gewonnen hat Lee Petty. Richard Petty ist mit sieben Siegen Rekordsieger. Der Sieger erhält die Harley J. Earl Trophy."
+      ],
+      "wissen": [
+        ["Serie", "NASCAR Cup Series, Saisonauftakt"],
+        ["Strecke", "Daytona International Speedway, Oval, 2,5 Meilen (4,023 km)"],
+        ["Rekordsieger", "Richard Petty, 7 Siege"],
+        ["Trophäe", "Harley J. Earl Trophy"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – eine Woche später",
+          "absaetze": [
+            "Die 69. Ausgabe ist am Sonntag, 21. Februar 2027 – eine Woche später als üblich, weil am 14. Februar der Super Bowl stattfindet.",
+            "Vorher stehen am Mittwoch, 17. Februar, das Qualifying und am Donnerstag, 18. Februar, die beiden Duels auf dem Programm. Die Startzeiten sind noch nicht veröffentlicht."
+          ]
+        }
+      },
+      "regeln": {
+        "kurz": "200 Runden in drei Abschnitten; die Startaufstellung entsteht aus Qualifying und zwei Qualifikationsrennen.",
+        "bloecke": [
+          ["Distanz und Stages", "200 Runden über 500 Meilen, aufgeteilt in drei Abschnitte (Stages): Stage 1 endet nach Runde 65, Stage 2 nach Runde 130, das Ziel ist nach Runde 200. Am Ende der ersten beiden Stages bekommen die ersten zehn Punkte für die Meisterschaft."],
+          ["Qualifying", "Jedes Auto fährt allein auf Zeit, die schnellsten zehn ein zweites Mal. Die beiden Schnellsten stehen in der ersten Startreihe."],
+          ["Duels", "Zwei Qualifikationsrennen über je 60 Runden (150 Meilen) legen die Plätze 3 bis 40 fest; die Autos aus dem ersten Duel stehen innen, die aus dem zweiten außen. Die ersten zehn jedes Duels bekommen Punkte, 10 bis 1."],
+          ["Startfeld", "In der Regel starten 40 Autos: 36 mit festem Startplatz (Charter) und 4 ohne (Open). Die Open-Plätze gehen an die zwei schnellsten Open-Autos im Qualifying und an das beste Open-Auto jedes Duels."],
+          ["Verlängerung", "Kommt es kurz vor Schluss zu einer Gelbphase, folgt nach dem Neustart eine Verlängerung über zwei Runden. Erreicht der Führende die Start- und Ziellinie unter Grün, beendet die nächste Flagge das Rennen; sonst gibt es einen neuen Versuch, beliebig oft."]
+        ]
+      }
+    },
+    {
       "id": "nuerburgring",
       "adresse": "24h-nuerburgring",
-      "serie": "nls",
+      "serie": "klsport",
+      "serie_vorher": "nls",
       "muster": { "sonder": "24h" },
       "titel": "24h Nürburgring",
       "kurz": "24h Nürburgring",
@@ -129,6 +172,15 @@
             "Das Rennen läuft von Donnerstag, 27., bis Sonntag, 30. Mai. Der Nürburgring feiert 2027 sein 100-jähriges Bestehen. Als Generalprobe dienen die 24h Qualifiers vom 30. April bis 2. Mai. Das Rennen zählt auch zur Intercontinental GT Challenge."
           ]
         }
+      },
+      "regeln": {
+        "kurz": "Viele Klassen gleichzeitig auf der Nordschleife, Start in drei Gruppen und Code-60-Zonen statt Safety Car.",
+        "bloecke": [
+          ["Fahrer", "Zwei bis vier Fahrer teilen sich ein Auto; ohne Fahrerwechsel darf niemand länger als drei Stunden fahren. Für die Nordschleife brauchen die Fahrer eine eigene Freigabe, das DMSB Permit Nordschleife."],
+          ["Start", "Das Feld startet in drei Startgruppen."],
+          ["Code 60", "Ein Safety Car, das das ganze Feld einbremst, gibt es im Rennen nicht. Bei einem Zwischenfall gilt nur im betroffenen Abschnitt Code 60: langsame Fahrt und Überholverbot."],
+          ["Startaufstellung", "Die vorderen Startplätze werden in einem eigenen Top-Qualifying vergeben."]
+        ]
       }
     },
     {
@@ -160,6 +212,49 @@
             "Die 111. Ausgabe ist am Sonntag, 30. Mai. Davor liegt ein ganzer Monat: Training am 18. bis 21. Mai, Qualifying am 22. und 23. Mai, ein letztes Training am 24. Mai. Im Qualifying fährt jeder Fahrer vier Runden auf Zeit."
           ]
         }
+      }
+    },
+    {
+      "id": "tt",
+      "adresse": "isle-of-man-tt",
+      "serie": "klmoto",
+      "muster": { "name": "Isle of Man TT" },
+      "titel": "Isle of Man TT",
+      "kurz": "Isle of Man TT",
+      "seo_titel": "Isle of Man TT {saison} – Termin, Rennprogramm und TV",
+      "fakten": [["Runde", "60,72", "km"], ["Erste TT", "1907"], ["Rennen 2027", "9"], ["Senior TT", "100."]],
+      "ueberblick": [
+        "Die Tourist Trophy auf der Isle of Man ist ein Motorradrennen gegen die Uhr auf dem 60,72 Kilometer langen Snaefell Mountain Course. Die Fahrer starten einzeln im Abstand von zehn Sekunden; es zählt die Gesamtzeit.",
+        "Die TT dauert 13 Tage: In der ersten Woche werden Training und Qualifying gefahren, in der zweiten die Rennen der einzelnen Klassen, von Superbike und Supersport bis zu den Seitenwagen."
+      ],
+      "geschichte": [
+        "Die erste TT fand 1907 statt, seit 1911 wird sie auf dem Snaefell Mountain Course gefahren. Rekordsieger ist Michael Dunlop mit 36 Siegen (Stand 2026)."
+      ],
+      "wissen": [
+        ["Strecke", "Snaefell Mountain Course, 37,73 Meilen (60,72 km)"],
+        ["Rekordsieger", "Michael Dunlop, 36 Siege (Stand 2026)"],
+        ["Qualifying 2027", "31. Mai – 4. Juni"],
+        ["Rennwoche 2027", "5.–12. Juni"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027 – die 100. Senior TT",
+          "absaetze": [
+            "Die TT läuft vom 31. Mai bis 12. Juni. Bis Freitag, 4. Juni, werden Training und Qualifying gefahren; die Rennwoche beginnt am Samstag, 5. Juni, mit der Superbike TT über sechs Runden.",
+            "Höhepunkt ist am Freitag, 11. Juni, die 100. Austragung der Senior TT, ebenfalls über sechs Runden. Der Samstag ist zugleich Ausweichtag für die Senior TT; Montag, 7. Juni, und Donnerstag, 10. Juni, sind Reservetage.",
+            "Rennprogramm (neun Rennen, Startzeiten folgen): Sa 5.6. Superbike TT · So 6.6. Supersport TT 1 · Di 8.6. Superstock TT und Sidecar TT 1 · Mi 9.6. Supersport TT 2 und Sportbike TT 1 · Fr 11.6. Senior TT · Sa 12.6. Sidecar TT 2 und Sportbike TT 2."
+          ]
+        }
+      },
+      "regeln": {
+        "kurz": "Zeitfahren – gewertet wird die Gesamtzeit, nicht wer zuerst ins Ziel kommt.",
+        "bloecke": [
+          ["Format", "Die Fahrer starten einzeln im Abstand von zehn Sekunden und fahren gegen die Uhr. Es gewinnt, wer für alle Runden die kürzeste Gesamtzeit braucht – der Erste im Ziel muss nicht der Sieger sein."],
+          ["Klassen und Distanzen 2027", "Superbike TT und Senior TT über je sechs Runden, Supersport (zwei Rennen), Superstock und Sportbike (zwei Rennen) über je vier Runden, Seitenwagen (zwei Rennen) über je zwei Runden. Eine Runde misst 60,72 Kilometer."],
+          ["Training und Qualifying", "In der ersten Woche werden Training und Qualifying gefahren, in der zweiten Woche die Rennen."],
+          ["Boxenstopps", "In einigen Rennen gehören Boxenstopps dazu."],
+          ["Reservetage", "Für verschobene Rennen gibt es Reservetage, 2027 Montag, 7. Juni, und Donnerstag, 10. Juni. Der Samstag, 12. Juni, ist zugleich Ausweichtag für die Senior TT."]
+        ]
       }
     },
     {
@@ -229,6 +324,48 @@
             "Die Rennwoche läuft vom 24. bis 27. Juni. Das Rennen ist der vierte Lauf der GT World Challenge Europe."
           ]
         }
+      }
+    },
+    {
+      "id": "suzuka8h",
+      "adresse": "8h-suzuka",
+      "serie": "klmoto",
+      "muster": { "name": "8 Stunden von Suzuka" },
+      "titel": "8 Stunden von Suzuka",
+      "kurz": "8h Suzuka",
+      "eigenname": "Coca-Cola Suzuka 8 Hours",
+      "seo_titel": "8 Stunden von Suzuka {saison} – Termin, Startzeit und TV",
+      "fakten": [["Ausgabe", "48."], ["Renndauer", "8", "Std."], ["Runde", "5,821", "km"], ["Erste Ausgabe", "1978"]],
+      "ueberblick": [
+        "Die 8 Stunden von Suzuka sind ein Langstreckenrennen für Motorräder und ein Lauf der Langstrecken-Weltmeisterschaft (FIM EWC). Die vorderen Startplätze vergibt ein eigenes Zeitfahren der zehn besten Teams, die „Top 10 Trial“.",
+        "Die Strecke wurde 1962 eröffnet und gehört Honda; Veranstalter des Rennens ist Honda Mobilityland."
+      ],
+      "geschichte": [
+        "Die erste Ausgabe fand am 30. Juli 1978 statt. Es gewannen Wes Cooley und Mike Baldwin auf einer Suzuki des Teams Yoshimura. Seit 1980 ist das Rennen ein Lauf der Weltmeisterschaft.",
+        "Honda ist mit Abstand Rekordsieger. Der Vertrag mit der Weltmeisterschaft läuft bis 2029."
+      ],
+      "wissen": [
+        ["Offizieller Name", "Coca-Cola Suzuka 8 Hours"],
+        ["Meisterschaft", "FIM Langstrecken-WM (EWC)"],
+        ["Veranstalter", "Honda Mobilityland"],
+        ["Strecke", "Suzuka International Racing Course, 5,821 km (Motorradkurs)"],
+        ["Meiste Siege", "Honda"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027",
+          "absaetze": [
+            "Die 48. Ausgabe läuft vom 2. bis 4. Juli 2027. Der Zeitplan ist noch nicht veröffentlicht."
+          ]
+        }
+      },
+      "regeln": {
+        "kurz": "Le-Mans-Start, acht Stunden Fahrzeit und ein eigenes Zeitfahren der zehn besten Teams um die vorderen Startplätze.",
+        "bloecke": [
+          ["Start", "Le-Mans-Start: Die Motorräder stehen in der Reihenfolge der Startaufstellung an der Boxenseite. Beim Startsignal laufen die Fahrer über die Strecke zu ihren Maschinen, starten den Motor und fahren los."],
+          ["Startaufstellung", "Am Samstag fahren die zehn besten Teams aus dem Qualifying die „Top 10 Trial“: Je Team fahren zwei Fahrer allein auf Zeit. Daraus ergeben sich die Startplätze 1 bis 10, ab Platz 11 zählt das Qualifying."],
+          ["Wertung", "Das Rennen ist ein Lauf der Langstrecken-Weltmeisterschaft (FIM EWC)."]
+        ]
       }
     }
   ]

@@ -68,14 +68,14 @@ LOCATION:Spa-Francorchamps
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
 END:VEVENT
 BEGIN:VEVENT
-UID:apex-nls0-2027-ganztag@apex-motorsport
-DTSTAMP:20261120T161855Z
+UID:apex-klsport0-2027-ganztag@apex-motorsport
+DTSTAMP:20261212T171650Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
-SUMMARY:NLS · ADAC RAVENOL 24h Nürburgring
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Eigenständiges Rennen · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam2-2027-ganztag@apex-motorsport

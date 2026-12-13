@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-klmoto0-2027-ganztag@apex-motorsport
+DTSTAMP:20261212T185605Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:Klassiker · Isle of Man TT
+LOCATION:Isle of Man
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Isle of Man — ganztägig\, Sessionzeiten liegen nicht vor
+END:VEVENT
+END:VCALENDAR

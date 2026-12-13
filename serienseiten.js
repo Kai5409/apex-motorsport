@@ -978,7 +978,7 @@
     /* Liste */
     function zeileHTML(z) { const hs = S[z.haupt];
       const rest = z.serien.slice(1).map((sk) => S[sk].short).join(" · ");
-      return `<li><time datetime="${z.d0}">${datum(z.d0, z.d1)}</time><a href="../${hs.seite}/"><span class="sk" style="color:${hs.color}">${esc(hs.short)}${rest ? ` <small>· ${esc(rest)}</small>` : ""}</span><span class="en">${esc(z.name)}</span></a></li>`; }
+      return `<li><time datetime="${z.d0}">${datum(z.d0, z.d1)}</time><a href="../${(N.klseiten && N.klseiten[z.name]) || hs.seite + "/"}"><span class="sk" style="color:${hs.color}">${esc(hs.short)}${rest ? ` <small>· ${esc(rest)}</small>` : ""}</span><span class="en">${esc(z.name)}</span></a></li>`; }
     function listeZeichnen() {
       const bands = [[300, "Bis 300 km"], [600, "300 bis 600 km"], [1000, "600 bis 1.000 km"], [3000, "1.000 bis 3.000 km"], [1e9, "Über 3.000 km"]];
       let h = "", b = -1;
@@ -1222,7 +1222,7 @@
     const quelleHTML = (a) => (a.quelle && a.quelle.url ? `<p class="aq">Quelle: <a href="${escH(a.quelle.url)}" rel="noopener" target="_blank">${escH(a.quelle.name || a.quelle.url)}</a>${a.quelle.datum ? ` · Mitteilung vom ${datumLang(a.quelle.datum)}` : ""}</p>` : "");
     const ausHTML = (a, aus) => (aus ? `<p class="aaus">In der Zeitleiste ausgeblendet · <button type="button" data-zeigen="${escH(a.id)}">wieder zeigen</button></p>` : "");
     function serienZeile(a, sks) {
-      return sks.map((sk) => `<a href="../${SER[sk].seite}/" style="color:${SER[sk].color}">${escH(SER[sk].name)}</a>`).join(`<i aria-hidden="true">·</i>`);
+      return sks.map((sk) => `<a href="../${SER[sk].seite.includes("#") ? SER[sk].seite : SER[sk].seite + "/"}" style="color:${SER[sk].color}">${escH(SER[sk].name)}</a>`).join(`<i aria-hidden="true">·</i>`);
     }
     function datumWort(s) { const d = pd(s); return d.getDate() + ". " + ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][d.getMonth()] + " " + d.getFullYear(); }
 
@@ -1233,7 +1233,7 @@
         const z = zielVon(ev), S = SER[ev.s], [k, kk] = kennung(ev, a.art), geaendert = ev.abgesagt || datumAnders(ev) || !!(ev.vorher && ev.vorher.loc);
         const lauf = ev.rd != null && ev.rd > 0 && ev.rd < 90 ? ev.rd : "";
         const bisher = bisherHTML(ev, a.art);
-        const name = z && S && S.seite ? `<a class="gp" href="../${S.seite}/#r-${z}">${escH(ev.name)}</a>` : `<span class="gp">${escH(ev.name)}</span>`;
+        const name = z && S && S.seite ? `<a class="gp" href="../${S.seite.includes("#") ? S.seite : S.seite + "/#r-" + z}">${escH(ev.name)}</a>` : `<span class="gp">${escH(ev.name)}</span>`;
         return `<li class="race ae-r${ev.abgesagt ? " cancel" : ""}${geaendert ? " ae-neu" : ""}"><div class="rh">` +
           `<span class="rd">${lauf}</span><span class="when">${gross(tagVon(ev))}</span>` +
           `<span class="what">${name}${bisher}</span><span class="start"><span class="ae-k ae-${kk}">${escH(k)}</span></span></div></li>`;
