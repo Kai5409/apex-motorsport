@@ -1311,7 +1311,7 @@ function trackInfoHTML(e){
   const c=circuitFor(e);
   let facts="";
   if(c){
-    facts+=`<span class="tfact">Länge <b>${c.len.toFixed(3)} km</b></span>`;
+    facts+=`<span class="tfact">Länge <b>${c.len.toFixed(3).replace(".", ",")} km</b></span>`;
     if(c.turns)facts+=`<span class="tfact">Kurven <b>${c.turns}</b></span>`;
     /* weicht der Termin von der Hauptvariante ab (z. B. Formel E, NLS, 24h Le Mans): Name der Variante, ohne den Streckennamen davor */
     const ks=Object.keys(k.varianten);
