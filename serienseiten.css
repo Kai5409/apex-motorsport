@@ -1120,3 +1120,45 @@ a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
 .ge-kd{font:500 12px var(--mono);color:var(--muted);letter-spacing:.03em}
 .ge-ks{font-size:13px;color:var(--muted)}
 @media (max-width:600px){.ge-kv{grid-template-columns:1fr}.ge-kv dt{padding-bottom:0;border-bottom:0}.ge-nb li{flex-direction:column;gap:2px}.ge-nbd{min-width:0}}
+
+/* Aufgeklapptes Event: Ortszeit der Strecke und „Mit dabei“ (andere Serien am selben Ort und Wochenende) */
+.ozeile,.mitdabei{font-size:13.5px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.ozeile+.mitdabei{margin-top:4px}
+.mitdabei a{color:var(--paper);text-underline-offset:3px}
+.mitdabei a:hover{color:var(--gold)}
+.what>.ozeile,.what>.mitdabei{margin:6px 0 0}
+
+/* Fenster „Mit Kalender verbinden“: Hilfe-Link und QR-Code (nur am PC, serienseiten.js) */
+.sheet .hilfe{display:inline-block;margin:6px 2px 0;font-size:14px;color:var(--gold);text-underline-offset:3px}
+.qr{display:flex;align-items:center;gap:16px;border-top:1px solid var(--rule);margin:14px 0 0;padding-top:14px}
+.qr[hidden]{display:none}
+.qr-bild{flex:none;width:152px;height:152px;border-radius:8px;overflow:hidden;background:#fff}
+.qr-bild svg{display:block;width:100%;height:100%}
+.sheet .qr p{margin:0;font-size:14px;color:var(--paper)}
+
+/* Seite „Kalender verbinden“ */
+.kv-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.kv-a{background:var(--bg2);border:1px solid var(--rule);border-radius:12px;padding:16px 18px}
+.kv-a h3{margin:0;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
+.kv-a ol{margin:10px 0 0;padding-left:20px;font-size:14.5px;line-height:1.55}
+.kv-a li+li{margin-top:6px}
+.kv-a a{color:var(--gold);text-underline-offset:3px}
+.kv-h{font-size:13.5px;line-height:1.5;color:var(--paper2);margin:10px 0 0}
+.kv-q{font-size:12.5px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.kv-q a{color:var(--muted)}
+.kv-doppelt{font-size:14.5px;line-height:1.55;color:var(--paper2);max-width:62ch;margin:0 0 14px;padding:10px 14px;border-left:3px solid var(--gold-fl);background:var(--bg2);border-radius:0 8px 8px 0}
+.kv-doppelt b{color:var(--paper)}
+.kv-gt{display:flex;align-items:center;gap:8px;margin:22px 0 6px;font:600 11.5px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--paper2)}
+.kv-gt::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--gf,var(--gold-fl))}
+.kv-liste{list-style:none;margin:0;padding:0}
+.kv-s{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:10px 0 10px 12px;border-top:1px solid var(--rule);border-left:3px solid var(--sf,var(--gold-fl));scroll-margin-top:90px}
+.kv-s:target{background:var(--bg2)}
+.kv-n{grid-row:span 2;font-weight:600;color:var(--paper);text-decoration:none}
+a.kv-n:hover{text-decoration:underline;text-underline-offset:3px}
+.kv-w{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:flex-end;font-size:14px}
+.kv-w.kv-ohne{font-size:13px}
+.kv-k{color:var(--gold);font-weight:600;text-underline-offset:3px}
+.kv-ohne .kv-k{font-weight:400}
+.kv-copy{color:var(--muted);text-underline-offset:3px}
+.kv-copy:hover,.kv-k:hover{color:var(--paper)}
+@media (max-width:600px){.kv-s{grid-template-columns:1fr}.kv-n{grid-row:auto}.kv-w{justify-content:flex-start}}
