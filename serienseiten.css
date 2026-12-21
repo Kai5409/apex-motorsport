@@ -44,7 +44,7 @@
 :root,.sc{--next-flaeche:color-mix(in srgb,var(--gold-fl) 8%,transparent)}
 :root[data-design="hell"],:root[data-design="hell"] .sc{--next-flaeche:color-mix(in srgb,var(--gold-fl) 17%,transparent);--gknopf:color-mix(in srgb,var(--gold-fl) 13%,transparent);--gknopf-rand:color-mix(in srgb,var(--gold-kante) 50%,transparent);--gknopf-hover:color-mix(in srgb,var(--gold-fl) 22%,transparent)}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--bg);color:var(--paper);font:15px/1.55 var(--text);-webkit-font-smoothing:antialiased}
 a{color:inherit}
