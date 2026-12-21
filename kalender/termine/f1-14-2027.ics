@@ -10,7 +10,9 @@ DTSTART:20270903T103000Z
 DTEND:20270903T113000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — FP1
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270903T143000Z
 DTEND:20270903T153000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Sprint-Quali
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270904T100000Z
 DTEND:20270904T104500Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Sprint
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270904T140000Z
 DTEND:20270904T150000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Qualifying
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270905T130000Z
 DTEND:20270905T150000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Rennen
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

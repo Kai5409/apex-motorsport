@@ -10,7 +10,9 @@ DTSTART:20270730T113000Z
 DTEND:20270730T123000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP1
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270730T150000Z
 DTEND:20270730T160000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP2
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270731T103000Z
 DTEND:20270731T113000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP3
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270731T140000Z
 DTEND:20270731T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Qualifying
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270801T130000Z
 DTEND:20270801T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Rennen
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

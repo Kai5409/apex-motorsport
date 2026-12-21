@@ -10,7 +10,9 @@ DTSTART:20261204T070500Z
 DTEND:20261204T080500Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Freies Training
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261204T110000Z
 DTEND:20261204T120000Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261205T121500Z
 DTEND:20261205T130000Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Sprint
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Rennen@apex-motorsport
@@ -37,6 +43,8 @@ DTSTART:20261206T091500Z
 DTEND:20261206T104500Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 END:VCALENDAR

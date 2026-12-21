@@ -10,7 +10,9 @@ DTSTART:20260605T113000Z
 DTEND:20260605T123000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP1
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260605T150000Z
 DTEND:20260605T160000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP2
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260606T103000Z
 DTEND:20260606T113000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP3
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260606T140000Z
 DTEND:20260606T150000Z
 SUMMARY:F1 · Großer Preis von Monaco — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260607T130000Z
 DTEND:20260607T150000Z
 SUMMARY:F1 · Großer Preis von Monaco — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

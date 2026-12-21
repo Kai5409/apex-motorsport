@@ -15,7 +15,9 @@ DTSTART:20261127T110000Z
 DTEND:20261127T120000Z
 SUMMARY:F2 · Großer Preis von Katar — Freies Training
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail
+DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f213-Qualifying@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20261127T150000Z
 DTEND:20261127T160000Z
 SUMMARY:F2 · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail
+DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f213-Sprint@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20261128T164000Z
 DTEND:20261128T172500Z
 SUMMARY:F2 · Großer Preis von Katar — Sprint
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail
+DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f213-Rennen@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20261129T120000Z
 DTEND:20261129T133000Z
 SUMMARY:F2 · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail
+DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-FreiesTraining@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20261204T070500Z
 DTEND:20261204T080500Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Freies Training
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Qualifying@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20261204T110000Z
 DTEND:20261204T120000Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Sprint@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20261205T121500Z
 DTEND:20261205T130000Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Sprint
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-Rennen@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20261206T091500Z
 DTEND:20261206T104500Z
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f21-ganztag@apex-motorsport
@@ -88,7 +104,10 @@ DTEND;VALUE=DATE:20260309
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Australien
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 2 · Lauf 1 · Albert Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 1 · Albert Park — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f22-ganztag@apex-motorsport
@@ -98,7 +117,10 @@ DTEND;VALUE=DATE:20260504
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Miami
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 2 · Lauf 2 · Miami — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 2 · Miami — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f23-ganztag@apex-motorsport
@@ -108,7 +130,10 @@ DTEND;VALUE=DATE:20260525
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Kanada
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 2 · Lauf 3 · Montréal — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 3 · Montréal — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/fo
+ rmel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f24-ganztag@apex-motorsport
@@ -118,7 +143,10 @@ DTEND;VALUE=DATE:20260608
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Monaco
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 2 · Lauf 4 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 4 · Monaco — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f25-ganztag@apex-motorsport
@@ -128,7 +156,10 @@ DTEND;VALUE=DATE:20260615
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Barcelona-Katalonien
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 2 · Lauf 5 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 5 · Barcelona — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/fo
+ rmel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f26-ganztag@apex-motorsport
@@ -138,7 +169,10 @@ DTEND;VALUE=DATE:20260629
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 2 · Lauf 6 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 6 · Red Bull Ring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f27-ganztag@apex-motorsport
@@ -148,7 +182,10 @@ DTEND;VALUE=DATE:20260706
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 2 · Lauf 7 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 7 · Silverstone — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f28-ganztag@apex-motorsport
@@ -158,7 +195,10 @@ DTEND;VALUE=DATE:20260720
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Belgien
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 2 · Lauf 8 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 8 · Spa-Francorchamps — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f29-ganztag@apex-motorsport
@@ -168,7 +208,10 @@ DTEND;VALUE=DATE:20260727
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Ungarn
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 2 · Lauf 9 · Hungaroring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 9 · Hungaroring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f210-ganztag@apex-motorsport
@@ -178,7 +221,10 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Italien
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 2 · Lauf 10 · Monza — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 10 · Monza — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f211-ganztag@apex-motorsport
@@ -188,7 +234,10 @@ DTEND;VALUE=DATE:20260914
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Spanien
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 2 · Lauf 11 · Madring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 11 · Madring — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/for
+ mel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f212-ganztag@apex-motorsport
@@ -198,7 +247,10 @@ DTEND;VALUE=DATE:20260927
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Aserbaidschan
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 2 · Lauf 12 · Baku — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 12 · Baku — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f21-2027-ganztag@apex-motorsport
@@ -208,7 +260,10 @@ DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Bahrain
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 2 · Lauf 1 · Sakhir — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 1 · Sakhir — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f22-2027-ganztag@apex-motorsport
@@ -218,7 +273,10 @@ DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Saudi-Arabien
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 2 · Lauf 2 · Dschidda — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 2 · Dschidda — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/for
+ mel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f23-2027-ganztag@apex-motorsport
@@ -228,7 +286,10 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Australien
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 2 · Lauf 3 · Albert Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 3 · Albert Park — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f24-2027-ganztag@apex-motorsport
@@ -238,7 +299,10 @@ DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Kanada
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 2 · Lauf 4 · Montréal — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 4 · Montréal — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/fo
+ rmel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f25-2027-ganztag@apex-motorsport
@@ -248,7 +312,10 @@ DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Monaco
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 2 · Lauf 5 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 5 · Monaco — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f26-2027-ganztag@apex-motorsport
@@ -258,7 +325,10 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 2 · Lauf 6 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 6 · Silverstone — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f27-2027-ganztag@apex-motorsport
@@ -268,7 +338,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 2 · Lauf 7 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 7 · Red Bull Ring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f28-2027-ganztag@apex-motorsport
@@ -278,7 +351,10 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Italien
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 2 · Lauf 8 · Monza — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 8 · Monza — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f29-2027-ganztag@apex-motorsport
@@ -288,7 +364,10 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Spanien
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 2 · Lauf 9 · Madring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 9 · Madring — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/form
+ el-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f210-2027-ganztag@apex-motorsport
@@ -298,7 +377,10 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Aserbaidschan
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 2 · Lauf 10 · Baku — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 10 · Baku — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f211-2027-ganztag@apex-motorsport
@@ -308,7 +390,10 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis der Türkei
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 2 · Lauf 11 · Istanbul Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 11 · Istanbul Park — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f212-2027-ganztag@apex-motorsport
@@ -318,7 +403,10 @@ DTEND;VALUE=DATE:20271101
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Mexiko
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 2 · Lauf 12 · Mexiko-Stadt — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 12 · Mexiko-Stadt — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f213-2027-ganztag@apex-motorsport
@@ -328,7 +416,10 @@ DTEND;VALUE=DATE:20271206
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Katar
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 13 · Lusail — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/form
+ el-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f214-2027-ganztag@apex-motorsport
@@ -338,6 +429,9 @@ DTEND;VALUE=DATE:20271213
 TRANSP:TRANSPARENT
 SUMMARY:F2 · Großer Preis von Abu Dhabi · Finale
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel 2 · Lauf 14 · Yas Marina — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-2/
+URL:https://apexkalender.de/formel-2/
 END:VEVENT
 END:VCALENDAR

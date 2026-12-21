@@ -10,7 +10,9 @@ DTSTART:20260212T070000Z
 DTEND:20260212T093000Z
 SUMMARY:WRC · Rallye Schweden — Shakedown
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260212T180000Z
 DTEND:20260212T203000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 1
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260213T070000Z
 DTEND:20260213T093000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 2
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260214T070000Z
 DTEND:20260214T093000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 3
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260215T111500Z
 DTEND:20260215T114500Z
 SUMMARY:WRC · Rallye Schweden — Power Stage
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

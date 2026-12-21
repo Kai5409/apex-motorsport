@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Daytona-Test
 LOCATION:Daytona
-DESCRIPTION:APEX · IMSA · Test – keine Wertung · Daytona — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+DESCRIPTION:APEX · IMSA · Test – keine Wertung · Daytona — ganztägi
+ g\, Uhrzeiten sind nicht veröffentlicht\nZeitplan: https://apexkalender.d
+ e/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 END:VCALENDAR

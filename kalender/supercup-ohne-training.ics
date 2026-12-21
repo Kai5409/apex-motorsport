@@ -4,7 +4,8 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX · Porsche Supercup (ohne Trainings)
-X-WR-CALDESC:Porsche Supercup — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-CALDESC:Porsche Supercup — Rennen\, Sprints und Qualifying in deutsc
+ her Zeit
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -16,7 +17,10 @@ DTEND;VALUE=DATE:20260608
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Monaco
 LOCATION:Monaco
-DESCRIPTION:APEX · Porsche Supercup · Lauf 1 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 1 · Monaco — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup2-ganztag@apex-motorsport
@@ -26,7 +30,10 @@ DTEND;VALUE=DATE:20260615
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Barcelona-Katalonien
 LOCATION:Barcelona
-DESCRIPTION:APEX · Porsche Supercup · Lauf 2 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 2 · Barcelona — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup3-ganztag@apex-motorsport
@@ -36,7 +43,10 @@ DTEND;VALUE=DATE:20260629
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Porsche Supercup · Lauf 3 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 3 · Red Bull Ring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup4-ganztag@apex-motorsport
@@ -46,7 +56,10 @@ DTEND;VALUE=DATE:20260720
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Belgien
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Porsche Supercup · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 4 · Spa-Francorchamps — gan
+ ztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ap
+ exkalender.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup5-ganztag@apex-motorsport
@@ -56,7 +69,10 @@ DTEND;VALUE=DATE:20260727
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Ungarn
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Porsche Supercup · Lauf 5 · Hungaroring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 5 · Hungaroring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup6-ganztag@apex-motorsport
@@ -66,7 +82,10 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis der Niederlande · Rennen 1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Porsche Supercup · Lauf 6 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 6 · Zandvoort — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup7-ganztag@apex-motorsport
@@ -76,7 +95,10 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis der Niederlande · Rennen 2
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Porsche Supercup · Lauf 7 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 7 · Zandvoort — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup8-ganztag@apex-motorsport
@@ -86,7 +108,10 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Italien · Finale
 LOCATION:Monza
-DESCRIPTION:APEX · Porsche Supercup · Lauf 8 · Monza — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 8 · Monza — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup1-2027-ganztag@apex-motorsport
@@ -96,7 +121,10 @@ DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Monaco
 LOCATION:Monaco
-DESCRIPTION:APEX · Porsche Supercup · Lauf 1 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 1 · Monaco — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup2-2027-ganztag@apex-motorsport
@@ -106,7 +134,10 @@ DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Portugal
 LOCATION:Portimão
-DESCRIPTION:APEX · Porsche Supercup · Lauf 2 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 2 · Portimão — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup3-2027-ganztag@apex-motorsport
@@ -116,7 +147,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Porsche Supercup · Lauf 3 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 3 · Red Bull Ring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup4-2027-ganztag@apex-motorsport
@@ -126,7 +160,10 @@ DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Belgien
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Porsche Supercup · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 4 · Spa-Francorchamps — gan
+ ztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ap
+ exkalender.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup5-2027-ganztag@apex-motorsport
@@ -136,7 +173,10 @@ DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Ungarn
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Porsche Supercup · Lauf 5 · Hungaroring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 5 · Hungaroring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup6-2027-ganztag@apex-motorsport
@@ -146,7 +186,10 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Italien
 LOCATION:Monza
-DESCRIPTION:APEX · Porsche Supercup · Lauf 6 · Monza — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 6 · Monza — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup7-2027-ganztag@apex-motorsport
@@ -156,7 +199,10 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis von Spanien
 LOCATION:Madring
-DESCRIPTION:APEX · Porsche Supercup · Lauf 7 · Madring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 7 · Madring — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-supercup8-2027-ganztag@apex-motorsport
@@ -166,6 +212,9 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:Supercup · Großer Preis der Türkei · Finale
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Porsche Supercup · Lauf 8 · Istanbul Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Porsche Supercup · Lauf 8 · Istanbul Park — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/porsche-supercup/
+URL:https://apexkalender.de/porsche-supercup/
 END:VEVENT
 END:VCALENDAR

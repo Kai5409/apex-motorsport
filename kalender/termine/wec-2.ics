@@ -10,7 +10,9 @@ DTSTART:20260507T133000Z
 DTEND:20260507T143000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — FP1
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260508T090000Z
 DTEND:20260508T100000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — FP2
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260508T140000Z
 DTEND:20260508T150000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — FP3
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-Hyperpole@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260509T100000Z
 DTEND:20260509T110000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — Hyperpole
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-Rennen6h@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260509T120000Z
 DTEND:20260509T180000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — Rennen (6h)
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

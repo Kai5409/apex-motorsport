@@ -10,7 +10,9 @@ DTSTART:20260912T063000Z
 DTEND:20260912T080000Z
 SUMMARY:NLS · 65. ADAC Reinoldus-Langstreckenrennen — Qualifying
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 8 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 8 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-nls8-Rennen4h@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260912T100000Z
 DTEND:20260912T140000Z
 SUMMARY:NLS · 65. ADAC Reinoldus-Langstreckenrennen — Rennen (4h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 8 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 8 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

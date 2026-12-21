@@ -16,7 +16,9 @@ DTEND;VALUE=DATE:20260126
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 24 Stunden von Daytona
 LOCATION:Daytona
-DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa2-ganztag@apex-motorsport
@@ -26,7 +28,9 @@ DTEND;VALUE=DATE:20260322
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 12 Stunden von Sebring
 LOCATION:Sebring
-DESCRIPTION:APEX · IMSA · Lauf 2 · Sebring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 2 · Sebring — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa3-ganztag@apex-motorsport
@@ -36,7 +40,9 @@ DTEND;VALUE=DATE:20260419
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Grand Prix von Long Beach
 LOCATION:Long Beach
-DESCRIPTION:APEX · IMSA · Lauf 3 · Long Beach — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 3 · Long Beach — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa4-ganztag@apex-motorsport
@@ -46,7 +52,10 @@ DTEND;VALUE=DATE:20260504
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Monterey SportsCar Championship
 LOCATION:Laguna Seca
-DESCRIPTION:APEX · IMSA · Lauf 4 · Laguna Seca — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 4 · Laguna Seca — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa
+ /
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa5-ganztag@apex-motorsport
@@ -56,7 +65,9 @@ DTEND;VALUE=DATE:20260531
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Detroit Sports Car Classic
 LOCATION:Detroit
-DESCRIPTION:APEX · IMSA · Lauf 5 · Detroit — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 5 · Detroit — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa6-ganztag@apex-motorsport
@@ -66,7 +77,10 @@ DTEND;VALUE=DATE:20260629
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 6 Stunden von Watkins Glen
 LOCATION:Watkins Glen
-DESCRIPTION:APEX · IMSA · Lauf 6 · Watkins Glen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 6 · Watkins Glen — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ims
+ a/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa7-ganztag@apex-motorsport
@@ -76,7 +90,9 @@ DTEND;VALUE=DATE:20260713
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Chevrolet Grand Prix
 LOCATION:CTMP
-DESCRIPTION:APEX · IMSA · Lauf 7 · CTMP — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 7 · CTMP — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa8-ganztag@apex-motorsport
@@ -86,7 +102,10 @@ DTEND;VALUE=DATE:20260803
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 6 Stunden von Road America
 LOCATION:Road America
-DESCRIPTION:APEX · IMSA · Lauf 8 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 8 · Road America — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ims
+ a/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa9-ganztag@apex-motorsport
@@ -96,7 +115,9 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · GT Challenge VIR
 LOCATION:VIR
-DESCRIPTION:APEX · IMSA · Lauf 9 · VIR — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 9 · VIR — ganztägig\, Sessionzeiten li
+ egen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa10-ganztag@apex-motorsport
@@ -106,7 +127,10 @@ DTEND;VALUE=DATE:20260921
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Battle on the Bricks
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IMSA · Lauf 10 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 10 · Indianapolis — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/im
+ sa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa11-ganztag@apex-motorsport
@@ -116,7 +140,10 @@ DTEND;VALUE=DATE:20261004
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Petit Le Mans · Finale
 LOCATION:Road Atlanta
-DESCRIPTION:APEX · IMSA · Lauf 11 · Road Atlanta — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 11 · Road Atlanta — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/im
+ sa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa1-2027-ganztag@apex-motorsport
@@ -126,7 +153,9 @@ DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 24 Stunden von Daytona
 LOCATION:Daytona
-DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa2-2027-ganztag@apex-motorsport
@@ -136,7 +165,9 @@ DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 12 Stunden von Sebring
 LOCATION:Sebring
-DESCRIPTION:APEX · IMSA · Lauf 2 · Sebring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 2 · Sebring — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa3-2027-ganztag@apex-motorsport
@@ -146,7 +177,9 @@ DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Grand Prix von Long Beach
 LOCATION:Long Beach
-DESCRIPTION:APEX · IMSA · Lauf 3 · Long Beach — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 3 · Long Beach — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa4-2027-ganztag@apex-motorsport
@@ -156,7 +189,10 @@ DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Monterey SportsCar Championship
 LOCATION:Laguna Seca
-DESCRIPTION:APEX · IMSA · Lauf 4 · Laguna Seca — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 4 · Laguna Seca — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa
+ /
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa5-2027-ganztag@apex-motorsport
@@ -166,7 +202,9 @@ DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Detroit Sports Car Classic
 LOCATION:Detroit
-DESCRIPTION:APEX · IMSA · Lauf 5 · Detroit — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 5 · Detroit — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa6-2027-ganztag@apex-motorsport
@@ -176,7 +214,10 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 6 Stunden von Watkins Glen
 LOCATION:Watkins Glen
-DESCRIPTION:APEX · IMSA · Lauf 6 · Watkins Glen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 6 · Watkins Glen — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ims
+ a/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa7-2027-ganztag@apex-motorsport
@@ -186,7 +227,9 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Chevrolet Grand Prix
 LOCATION:CTMP
-DESCRIPTION:APEX · IMSA · Lauf 7 · CTMP — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 7 · CTMP — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa8-2027-ganztag@apex-motorsport
@@ -196,7 +239,10 @@ DTEND;VALUE=DATE:20270809
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 6 Stunden von Road America
 LOCATION:Road America
-DESCRIPTION:APEX · IMSA · Lauf 8 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 8 · Road America — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ims
+ a/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa9-2027-ganztag@apex-motorsport
@@ -206,7 +252,9 @@ DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · GT Challenge VIR
 LOCATION:VIR
-DESCRIPTION:APEX · IMSA · Lauf 9 · VIR — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 9 · VIR — ganztägig\, Sessionzeiten li
+ egen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa10-2027-ganztag@apex-motorsport
@@ -216,7 +264,10 @@ DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Battle on the Bricks
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IMSA · Lauf 10 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 10 · Indianapolis — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/im
+ sa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-imsa11-2027-ganztag@apex-motorsport
@@ -226,6 +277,9 @@ DTEND;VALUE=DATE:20271010
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · Petit Le Mans · Finale
 LOCATION:Road Atlanta
-DESCRIPTION:APEX · IMSA · Lauf 11 · Road Atlanta — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 11 · Road Atlanta — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/im
+ sa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 END:VCALENDAR

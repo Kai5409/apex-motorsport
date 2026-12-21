@@ -10,7 +10,9 @@ DTSTART:20261030T010000Z
 DTEND:20261030T020000Z
 SUMMARY:Moto3 · Großer Preis von Malaysia — FP1
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto3/
+URL:https://apexkalender.de/moto3/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto319-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261030T051500Z
 DTEND:20261030T061500Z
 SUMMARY:Moto3 · Großer Preis von Malaysia — Practice
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto3/
+URL:https://apexkalender.de/moto3/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto319-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261031T004000Z
 DTEND:20261031T014000Z
 SUMMARY:Moto3 · Großer Preis von Malaysia — FP2
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto3/
+URL:https://apexkalender.de/moto3/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto319-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261031T044500Z
 DTEND:20261031T054500Z
 SUMMARY:Moto3 · Großer Preis von Malaysia — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto3/
+URL:https://apexkalender.de/moto3/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto319-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261101T040000Z
 DTEND:20261101T053000Z
 SUMMARY:Moto3 · Großer Preis von Malaysia — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto3 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto3/
+URL:https://apexkalender.de/moto3/
 END:VEVENT
 END:VCALENDAR

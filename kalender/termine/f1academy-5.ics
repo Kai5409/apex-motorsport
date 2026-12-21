@@ -10,7 +10,9 @@ DTSTART:20261022T172500Z
 DTEND:20261022T182500Z
 SUMMARY:F1 Academy · Großer Preis der USA — Freies Training
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261022T213000Z
 DTEND:20261022T223000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Qualifying
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Rennen1@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261023T225000Z
 DTEND:20261024T002000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Rennen 1
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Sprint@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261024T230000Z
 DTEND:20261024T234500Z
 SUMMARY:F1 Academy · Großer Preis der USA — Sprint
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Rennen2@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261025T170000Z
 DTEND:20261025T183000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Rennen 2
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 END:VCALENDAR

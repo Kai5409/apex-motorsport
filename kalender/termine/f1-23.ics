@@ -10,7 +10,9 @@ DTSTART:20261204T093000Z
 DTEND:20261204T103000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP1
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP2
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261205T103000Z
 DTEND:20261205T113000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP3
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261206T130000Z
 DTEND:20261206T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

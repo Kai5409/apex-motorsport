@@ -16,7 +16,10 @@ DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · Daytona 500
 LOCATION:Daytona
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Daytona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Daytona — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalender.de
+ /daytona-500/
+URL:https://apexkalender.de/daytona-500/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-klsport90-2027-ganztag@apex-motorsport
@@ -26,7 +29,10 @@ DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalend
+ er.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-klsport0-2027-ganztag@apex-motorsport
@@ -36,6 +42,9 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalend
+ er.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
 END:VEVENT
 END:VCALENDAR

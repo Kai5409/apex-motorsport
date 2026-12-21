@@ -10,7 +10,9 @@ DTSTART:20251206T120000Z
 DTEND:20251206T130000Z
 SUMMARY:F·E · São Paulo E-Prix — Freies Training
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe1-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20251206T104000Z
 DTEND:20251206T114000Z
 SUMMARY:F·E · São Paulo E-Prix — Qualifying
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe1-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20251206T160000Z
 DTEND:20251206T165000Z
 SUMMARY:F·E · São Paulo E-Prix — Rennen
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

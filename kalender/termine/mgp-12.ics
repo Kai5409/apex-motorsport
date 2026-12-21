@@ -10,7 +10,9 @@ DTSTART:20260807T084500Z
 DTEND:20260807T094500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — FP1
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260807T130000Z
 DTEND:20260807T140000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Practice
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260808T081000Z
 DTEND:20260808T091000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — FP2
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260808T085000Z
 DTEND:20260808T095000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Qualifying
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260808T150000Z
 DTEND:20260808T154500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Sprint
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260809T074000Z
 DTEND:20260809T084000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Warm Up
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260809T120000Z
 DTEND:20260809T124500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,10 @@ DTEND;VALUE=DATE:20260413
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Barcelona
 LOCATION:Barcelona
-DESCRIPTION:APEX · European Le Mans Series · Lauf 1 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 1 · Barcelona — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms2-ganztag@apex-motorsport
@@ -26,7 +29,10 @@ DTEND;VALUE=DATE:20260504
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Le Castellet
 LOCATION:Paul Ricard
-DESCRIPTION:APEX · European Le Mans Series · Lauf 2 · Paul Ricard — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 2 · Paul Ricard — ga
+ nztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://a
+ pexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms3-ganztag@apex-motorsport
@@ -36,7 +42,10 @@ DTEND;VALUE=DATE:20260706
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Imola
 LOCATION:Imola
-DESCRIPTION:APEX · European Le Mans Series · Lauf 3 · Imola — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 3 · Imola — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms4-ganztag@apex-motorsport
@@ -46,7 +55,10 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Spa-Francorchamps
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · European Le Mans Series · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 4 · Spa-Francorchamps 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms5-ganztag@apex-motorsport
@@ -56,7 +68,10 @@ DTEND;VALUE=DATE:20260914
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Silverstone
 LOCATION:Silverstone
-DESCRIPTION:APEX · European Le Mans Series · Lauf 5 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 5 · Silverstone — ga
+ nztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://a
+ pexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms6-ganztag@apex-motorsport
@@ -66,7 +81,10 @@ DTEND;VALUE=DATE:20261011
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Portimão · Finale
 LOCATION:Portimão
-DESCRIPTION:APEX · European Le Mans Series · Lauf 6 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 6 · Portimão — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms1-2027-ganztag@apex-motorsport
@@ -76,7 +94,10 @@ DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Barcelona
 LOCATION:Barcelona
-DESCRIPTION:APEX · European Le Mans Series · Lauf 1 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 1 · Barcelona — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms2-2027-ganztag@apex-motorsport
@@ -86,7 +107,10 @@ DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Le Castellet
 LOCATION:Paul Ricard
-DESCRIPTION:APEX · European Le Mans Series · Lauf 2 · Paul Ricard — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 2 · Paul Ricard — ga
+ nztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://a
+ pexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms3-2027-ganztag@apex-motorsport
@@ -96,7 +120,10 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Imola
 LOCATION:Imola
-DESCRIPTION:APEX · European Le Mans Series · Lauf 3 · Imola — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 3 · Imola — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms4-2027-ganztag@apex-motorsport
@@ -106,7 +133,10 @@ DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Spa-Francorchamps
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · European Le Mans Series · Lauf 4 · Spa-Francorchamps — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 4 · Spa-Francorchamps 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms5-2027-ganztag@apex-motorsport
@@ -116,7 +146,10 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Silverstone
 LOCATION:Silverstone
-DESCRIPTION:APEX · European Le Mans Series · Lauf 5 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 5 · Silverstone — ga
+ nztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://a
+ pexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-elms6-2027-ganztag@apex-motorsport
@@ -126,6 +159,9 @@ DTEND;VALUE=DATE:20271017
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · 4 Stunden von Portimão · Finale
 LOCATION:Portimão
-DESCRIPTION:APEX · European Le Mans Series · Lauf 6 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · European Le Mans Series · Lauf 6 · Portimão — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 END:VCALENDAR

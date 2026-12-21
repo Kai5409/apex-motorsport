@@ -16,7 +16,10 @@ DTEND;VALUE=DATE:20260427
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Red Bull Ring
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 1 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 1 · Red Bull Ring — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters2-ganztag@apex-motorsport
@@ -26,7 +29,10 @@ DTEND;VALUE=DATE:20260525
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Zandvoort
 LOCATION:Zandvoort
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 2 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 2 · Zandvoort — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters3-ganztag@apex-motorsport
@@ -36,7 +42,10 @@ DTEND;VALUE=DATE:20260622
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Lausitzring
 LOCATION:Lausitzring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 3 · Lausitzring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 3 · Lausitzring — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters4-ganztag@apex-motorsport
@@ -46,7 +55,10 @@ DTEND;VALUE=DATE:20260713
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 4 · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 4 · Nürburgring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters5-ganztag@apex-motorsport
@@ -56,7 +68,10 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Salzburgring
 LOCATION:Salzburgring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 5 · Salzburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 5 · Salzburgring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters6-ganztag@apex-motorsport
@@ -66,7 +81,10 @@ DTEND;VALUE=DATE:20261012
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Hockenheimring · Finale
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 6 · Hockenheimring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 6 · Hockenheimring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters1-2027-ganztag@apex-motorsport
@@ -76,7 +94,10 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Red Bull Ring
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 1 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 1 · Red Bull Ring — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters2-2027-ganztag@apex-motorsport
@@ -86,7 +107,10 @@ DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Lausitzring
 LOCATION:Lausitzring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 2 · Lausitzring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 2 · Lausitzring — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters3-2027-ganztag@apex-motorsport
@@ -96,7 +120,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 3 · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 3 · Nürburgring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters4-2027-ganztag@apex-motorsport
@@ -106,7 +133,10 @@ DTEND;VALUE=DATE:20270809
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Zandvoort
 LOCATION:Zandvoort
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 4 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 4 · Zandvoort — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters5-2027-ganztag@apex-motorsport
@@ -116,7 +146,10 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Sachsenring
 LOCATION:Sachsenring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 5 · Sachsenring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 5 · Sachsenring — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtmasters6-2027-ganztag@apex-motorsport
@@ -126,6 +159,9 @@ DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
 SUMMARY:GT Masters · Hockenheimring · Finale
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · ADAC GT Masters · Lauf 6 · Hockenheimring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ADAC GT Masters · Lauf 6 · Hockenheimring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/adac-gt-masters/
+URL:https://apexkalender.de/adac-gt-masters/
 END:VEVENT
 END:VCALENDAR

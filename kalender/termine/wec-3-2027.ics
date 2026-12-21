@@ -10,6 +10,8 @@ DTSTART:20270425T120000Z
 DTEND:20270425T133000Z
 SUMMARY:WEC · 6 Stunden von Silverstone — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · WEC · Lauf 3 · Silverstone
+DESCRIPTION:APEX · WEC · Lauf 3 · Silverstone\nZeitplan und Wertung: htt
+ ps://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

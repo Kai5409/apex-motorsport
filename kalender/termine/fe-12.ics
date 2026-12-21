@@ -10,7 +10,9 @@ DTSTART:20260704T023000Z
 DTEND:20260704T033000Z
 SUMMARY:F·E · Shanghai E-Prix I — Freies Training
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260704T044000Z
 DTEND:20260704T054000Z
 SUMMARY:F·E · Shanghai E-Prix I — Qualifying
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260704T070000Z
 DTEND:20260704T075000Z
 SUMMARY:F·E · Shanghai E-Prix I — Rennen
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

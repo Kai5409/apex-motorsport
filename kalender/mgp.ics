@@ -15,7 +15,9 @@ DTSTART:20260228T080000Z
 DTEND:20260228T084500Z
 SUMMARY:MotoGP · Großer Preis von Thailand — Sprint
 LOCATION:Buriram
-DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram
+DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp1-Rennen@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20260301T080000Z
 DTEND:20260301T084500Z
 SUMMARY:MotoGP · Großer Preis von Thailand — Rennen
 LOCATION:Buriram
-DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram
+DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp2-Sprint@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20260321T180000Z
 DTEND:20260321T184500Z
 SUMMARY:MotoGP · Großer Preis von Brasilien — Sprint
 LOCATION:Goiânia
-DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia
+DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp2-Rennen@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260322T180000Z
 DTEND:20260322T184500Z
 SUMMARY:MotoGP · Großer Preis von Brasilien — Rennen
 LOCATION:Goiânia
-DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia
+DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp3-Sprint@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260328T200000Z
 DTEND:20260328T204500Z
 SUMMARY:MotoGP · Großer Preis der Amerikas — Sprint
 LOCATION:COTA
-DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA
+DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA\nZeitplan und Wertung: https:/
+ /apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp3-Rennen@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260329T200000Z
 DTEND:20260329T204500Z
 SUMMARY:MotoGP · Großer Preis der Amerikas — Rennen
 LOCATION:COTA
-DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA
+DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA\nZeitplan und Wertung: https:/
+ /apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-FP1@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260424T084500Z
 DTEND:20260424T094500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — FP1
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Practice@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260424T130000Z
 DTEND:20260424T140000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Practice
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-FP2@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260425T081000Z
 DTEND:20260425T091000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — FP2
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Qualifying@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260425T085000Z
 DTEND:20260425T095000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Qualifying
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Sprint@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260425T130000Z
 DTEND:20260425T134500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Sprint
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-WarmUp@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260426T074000Z
 DTEND:20260426T084000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Warm Up
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Rennen@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260426T120000Z
 DTEND:20260426T124500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Rennen
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-FP1@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20260508T084500Z
 DTEND:20260508T094500Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — FP1
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-Practice@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20260508T130000Z
 DTEND:20260508T140000Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — Practice
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-FP2@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20260509T081000Z
 DTEND:20260509T091000Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — FP2
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-Qualifying@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20260509T085000Z
 DTEND:20260509T095000Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — Qualifying
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-Sprint@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20260509T130000Z
 DTEND:20260509T134500Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — Sprint
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-WarmUp@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20260510T074000Z
 DTEND:20260510T084000Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — Warm Up
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-Rennen@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20260510T120000Z
 DTEND:20260510T124500Z
 SUMMARY:MotoGP · Großer Preis von Frankreich — Rennen
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans
+DESCRIPTION:APEX · MotoGP · Lauf 5 · Le Mans\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-FP1@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20260515T084500Z
 DTEND:20260515T094500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — FP1
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Practice@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20260515T130000Z
 DTEND:20260515T140000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Practice
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-FP2@apex-motorsport
@@ -213,7 +257,9 @@ DTSTART:20260516T081000Z
 DTEND:20260516T091000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — FP2
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Qualifying@apex-motorsport
@@ -222,7 +268,9 @@ DTSTART:20260516T085000Z
 DTEND:20260516T095000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Qualifying
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Sprint@apex-motorsport
@@ -231,7 +279,9 @@ DTSTART:20260516T130000Z
 DTEND:20260516T134500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Sprint
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-WarmUp@apex-motorsport
@@ -240,7 +290,9 @@ DTSTART:20260517T074000Z
 DTEND:20260517T084000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Warm Up
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Rennen@apex-motorsport
@@ -249,7 +301,9 @@ DTSTART:20260517T120000Z
 DTEND:20260517T124500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Rennen
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-FP1@apex-motorsport
@@ -258,7 +312,9 @@ DTSTART:20260529T084500Z
 DTEND:20260529T094500Z
 SUMMARY:MotoGP · Großer Preis von Italien — FP1
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-Practice@apex-motorsport
@@ -267,7 +323,9 @@ DTSTART:20260529T130000Z
 DTEND:20260529T140000Z
 SUMMARY:MotoGP · Großer Preis von Italien — Practice
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-FP2@apex-motorsport
@@ -276,7 +334,9 @@ DTSTART:20260530T081000Z
 DTEND:20260530T091000Z
 SUMMARY:MotoGP · Großer Preis von Italien — FP2
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-Qualifying@apex-motorsport
@@ -285,7 +345,9 @@ DTSTART:20260530T085000Z
 DTEND:20260530T095000Z
 SUMMARY:MotoGP · Großer Preis von Italien — Qualifying
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-Sprint@apex-motorsport
@@ -294,7 +356,9 @@ DTSTART:20260530T130000Z
 DTEND:20260530T134500Z
 SUMMARY:MotoGP · Großer Preis von Italien — Sprint
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-WarmUp@apex-motorsport
@@ -303,7 +367,9 @@ DTSTART:20260531T074000Z
 DTEND:20260531T084000Z
 SUMMARY:MotoGP · Großer Preis von Italien — Warm Up
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-Rennen@apex-motorsport
@@ -312,7 +378,9 @@ DTSTART:20260531T120000Z
 DTEND:20260531T124500Z
 SUMMARY:MotoGP · Großer Preis von Italien — Rennen
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Mugello\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-FP1@apex-motorsport
@@ -321,7 +389,9 @@ DTSTART:20260605T084500Z
 DTEND:20260605T094500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — FP1
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Practice@apex-motorsport
@@ -330,7 +400,9 @@ DTSTART:20260605T130000Z
 DTEND:20260605T140000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Practice
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-FP2@apex-motorsport
@@ -339,7 +411,9 @@ DTSTART:20260606T081000Z
 DTEND:20260606T091000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — FP2
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Qualifying@apex-motorsport
@@ -348,7 +422,9 @@ DTSTART:20260606T085000Z
 DTEND:20260606T095000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Qualifying
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Sprint@apex-motorsport
@@ -357,7 +433,9 @@ DTSTART:20260606T130000Z
 DTEND:20260606T134500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Sprint
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-WarmUp@apex-motorsport
@@ -366,7 +444,9 @@ DTSTART:20260607T074000Z
 DTEND:20260607T084000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Warm Up
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Rennen@apex-motorsport
@@ -375,7 +455,9 @@ DTSTART:20260607T120000Z
 DTEND:20260607T124500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Rennen
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-FP1@apex-motorsport
@@ -384,7 +466,9 @@ DTSTART:20260619T084500Z
 DTEND:20260619T094500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — FP1
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Practice@apex-motorsport
@@ -393,7 +477,9 @@ DTSTART:20260619T130000Z
 DTEND:20260619T140000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Practice
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-FP2@apex-motorsport
@@ -402,7 +488,9 @@ DTSTART:20260620T081000Z
 DTEND:20260620T091000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — FP2
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Qualifying@apex-motorsport
@@ -411,7 +499,9 @@ DTSTART:20260620T085000Z
 DTEND:20260620T095000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Qualifying
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Sprint@apex-motorsport
@@ -420,7 +510,9 @@ DTSTART:20260620T130000Z
 DTEND:20260620T134500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Sprint
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-WarmUp@apex-motorsport
@@ -429,7 +521,9 @@ DTSTART:20260621T074000Z
 DTEND:20260621T084000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Warm Up
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Rennen@apex-motorsport
@@ -438,7 +532,9 @@ DTSTART:20260621T120000Z
 DTEND:20260621T124500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Rennen
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-FP1@apex-motorsport
@@ -447,7 +543,9 @@ DTSTART:20260626T084500Z
 DTEND:20260626T094500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — FP1
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Practice@apex-motorsport
@@ -456,7 +554,9 @@ DTSTART:20260626T130000Z
 DTEND:20260626T140000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Practice
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-FP2@apex-motorsport
@@ -465,7 +565,9 @@ DTSTART:20260627T081000Z
 DTEND:20260627T091000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — FP2
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Qualifying@apex-motorsport
@@ -474,7 +576,9 @@ DTSTART:20260627T085000Z
 DTEND:20260627T095000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Qualifying
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Sprint@apex-motorsport
@@ -483,7 +587,9 @@ DTSTART:20260627T130000Z
 DTEND:20260627T134500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Sprint
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-WarmUp@apex-motorsport
@@ -492,7 +598,9 @@ DTSTART:20260628T074000Z
 DTEND:20260628T084000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Warm Up
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Rennen@apex-motorsport
@@ -501,7 +609,9 @@ DTSTART:20260628T120000Z
 DTEND:20260628T124500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Rennen
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-FP1@apex-motorsport
@@ -510,7 +620,9 @@ DTSTART:20260710T084500Z
 DTEND:20260710T094500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — FP1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Practice@apex-motorsport
@@ -519,7 +631,9 @@ DTSTART:20260710T130000Z
 DTEND:20260710T140000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Practice
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-FP2@apex-motorsport
@@ -528,7 +642,9 @@ DTSTART:20260711T081000Z
 DTEND:20260711T091000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — FP2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Qualifying@apex-motorsport
@@ -537,7 +653,9 @@ DTSTART:20260711T085000Z
 DTEND:20260711T095000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Qualifying
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Sprint@apex-motorsport
@@ -546,7 +664,9 @@ DTSTART:20260711T130000Z
 DTEND:20260711T134500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Sprint
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-WarmUp@apex-motorsport
@@ -555,7 +675,9 @@ DTSTART:20260712T074000Z
 DTEND:20260712T084000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Warm Up
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Rennen@apex-motorsport
@@ -564,7 +686,9 @@ DTSTART:20260712T120000Z
 DTEND:20260712T124500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Rennen
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-FP1@apex-motorsport
@@ -573,7 +697,9 @@ DTSTART:20260807T084500Z
 DTEND:20260807T094500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — FP1
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Practice@apex-motorsport
@@ -582,7 +708,9 @@ DTSTART:20260807T130000Z
 DTEND:20260807T140000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Practice
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-FP2@apex-motorsport
@@ -591,7 +719,9 @@ DTSTART:20260808T081000Z
 DTEND:20260808T091000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — FP2
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Qualifying@apex-motorsport
@@ -600,7 +730,9 @@ DTSTART:20260808T085000Z
 DTEND:20260808T095000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Qualifying
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Sprint@apex-motorsport
@@ -609,7 +741,9 @@ DTSTART:20260808T150000Z
 DTEND:20260808T154500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Sprint
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-WarmUp@apex-motorsport
@@ -618,7 +752,9 @@ DTSTART:20260809T074000Z
 DTEND:20260809T084000Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Warm Up
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-Rennen@apex-motorsport
@@ -627,7 +763,9 @@ DTSTART:20260809T120000Z
 DTEND:20260809T124500Z
 SUMMARY:MotoGP · Großer Preis von Großbritannien — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Silverstone\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-FP1@apex-motorsport
@@ -636,7 +774,9 @@ DTSTART:20260828T084500Z
 DTEND:20260828T094500Z
 SUMMARY:MotoGP · Großer Preis von Aragón — FP1
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-Practice@apex-motorsport
@@ -645,7 +785,9 @@ DTSTART:20260828T130000Z
 DTEND:20260828T140000Z
 SUMMARY:MotoGP · Großer Preis von Aragón — Practice
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-FP2@apex-motorsport
@@ -654,7 +796,9 @@ DTSTART:20260829T081000Z
 DTEND:20260829T091000Z
 SUMMARY:MotoGP · Großer Preis von Aragón — FP2
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-Qualifying@apex-motorsport
@@ -663,7 +807,9 @@ DTSTART:20260829T085000Z
 DTEND:20260829T095000Z
 SUMMARY:MotoGP · Großer Preis von Aragón — Qualifying
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-Sprint@apex-motorsport
@@ -672,7 +818,9 @@ DTSTART:20260829T130000Z
 DTEND:20260829T134500Z
 SUMMARY:MotoGP · Großer Preis von Aragón — Sprint
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-WarmUp@apex-motorsport
@@ -681,7 +829,9 @@ DTSTART:20260830T074000Z
 DTEND:20260830T084000Z
 SUMMARY:MotoGP · Großer Preis von Aragón — Warm Up
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-Rennen@apex-motorsport
@@ -690,7 +840,9 @@ DTSTART:20260830T120000Z
 DTEND:20260830T124500Z
 SUMMARY:MotoGP · Großer Preis von Aragón — Rennen
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón
+DESCRIPTION:APEX · MotoGP · Lauf 13 · MotorLand Aragón\nZeitplan und We
+ rtung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-FP1@apex-motorsport
@@ -699,7 +851,9 @@ DTSTART:20260911T084500Z
 DTEND:20260911T094500Z
 SUMMARY:MotoGP · Großer Preis von San Marino — FP1
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-Practice@apex-motorsport
@@ -708,7 +862,9 @@ DTSTART:20260911T130000Z
 DTEND:20260911T140000Z
 SUMMARY:MotoGP · Großer Preis von San Marino — Practice
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-FP2@apex-motorsport
@@ -717,7 +873,9 @@ DTSTART:20260912T081000Z
 DTEND:20260912T091000Z
 SUMMARY:MotoGP · Großer Preis von San Marino — FP2
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-Qualifying@apex-motorsport
@@ -726,7 +884,9 @@ DTSTART:20260912T085000Z
 DTEND:20260912T095000Z
 SUMMARY:MotoGP · Großer Preis von San Marino — Qualifying
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-Sprint@apex-motorsport
@@ -735,7 +895,9 @@ DTSTART:20260912T130000Z
 DTEND:20260912T134500Z
 SUMMARY:MotoGP · Großer Preis von San Marino — Sprint
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-WarmUp@apex-motorsport
@@ -744,7 +906,9 @@ DTSTART:20260913T074000Z
 DTEND:20260913T084000Z
 SUMMARY:MotoGP · Großer Preis von San Marino — Warm Up
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-Rennen@apex-motorsport
@@ -753,7 +917,9 @@ DTSTART:20260913T120000Z
 DTEND:20260913T124500Z
 SUMMARY:MotoGP · Großer Preis von San Marino — Rennen
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Misano\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-FP1@apex-motorsport
@@ -762,7 +928,9 @@ DTSTART:20260918T084500Z
 DTEND:20260918T094500Z
 SUMMARY:MotoGP · Großer Preis von Österreich — FP1
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-Practice@apex-motorsport
@@ -771,7 +939,9 @@ DTSTART:20260918T130000Z
 DTEND:20260918T140000Z
 SUMMARY:MotoGP · Großer Preis von Österreich — Practice
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-FP2@apex-motorsport
@@ -780,7 +950,9 @@ DTSTART:20260919T081000Z
 DTEND:20260919T091000Z
 SUMMARY:MotoGP · Großer Preis von Österreich — FP2
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-Qualifying@apex-motorsport
@@ -789,7 +961,9 @@ DTSTART:20260919T085000Z
 DTEND:20260919T095000Z
 SUMMARY:MotoGP · Großer Preis von Österreich — Qualifying
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-Sprint@apex-motorsport
@@ -798,7 +972,9 @@ DTSTART:20260919T130000Z
 DTEND:20260919T134500Z
 SUMMARY:MotoGP · Großer Preis von Österreich — Sprint
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-WarmUp@apex-motorsport
@@ -807,7 +983,9 @@ DTSTART:20260920T074000Z
 DTEND:20260920T084000Z
 SUMMARY:MotoGP · Großer Preis von Österreich — Warm Up
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-Rennen@apex-motorsport
@@ -816,7 +994,9 @@ DTSTART:20260920T120000Z
 DTEND:20260920T124500Z
 SUMMARY:MotoGP · Großer Preis von Österreich — Rennen
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Red Bull Ring\nZeitplan und Wertun
+ g: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-FP1@apex-motorsport
@@ -825,7 +1005,9 @@ DTSTART:20261002T014500Z
 DTEND:20261002T024500Z
 SUMMARY:MotoGP · Großer Preis von Japan — FP1
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-Practice@apex-motorsport
@@ -834,7 +1016,9 @@ DTSTART:20261002T060000Z
 DTEND:20261002T070000Z
 SUMMARY:MotoGP · Großer Preis von Japan — Practice
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-FP2@apex-motorsport
@@ -843,7 +1027,9 @@ DTSTART:20261003T011000Z
 DTEND:20261003T021000Z
 SUMMARY:MotoGP · Großer Preis von Japan — FP2
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-Qualifying@apex-motorsport
@@ -852,7 +1038,9 @@ DTSTART:20261003T015000Z
 DTEND:20261003T025000Z
 SUMMARY:MotoGP · Großer Preis von Japan — Qualifying
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-Sprint@apex-motorsport
@@ -861,7 +1049,9 @@ DTSTART:20261003T060000Z
 DTEND:20261003T064500Z
 SUMMARY:MotoGP · Großer Preis von Japan — Sprint
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-WarmUp@apex-motorsport
@@ -870,7 +1060,9 @@ DTSTART:20261004T004000Z
 DTEND:20261004T014000Z
 SUMMARY:MotoGP · Großer Preis von Japan — Warm Up
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-Rennen@apex-motorsport
@@ -879,7 +1071,9 @@ DTSTART:20261004T050000Z
 DTEND:20261004T054500Z
 SUMMARY:MotoGP · Großer Preis von Japan — Rennen
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi
+DESCRIPTION:APEX · MotoGP · Lauf 16 · Motegi\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-FP1@apex-motorsport
@@ -888,7 +1082,9 @@ DTSTART:20261009T024500Z
 DTEND:20261009T034500Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — FP1
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-Practice@apex-motorsport
@@ -897,7 +1093,9 @@ DTSTART:20261009T070000Z
 DTEND:20261009T080000Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — Practice
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-FP2@apex-motorsport
@@ -906,7 +1104,9 @@ DTSTART:20261010T021000Z
 DTEND:20261010T031000Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — FP2
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-Qualifying@apex-motorsport
@@ -915,7 +1115,9 @@ DTSTART:20261010T025000Z
 DTEND:20261010T035000Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — Qualifying
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-Sprint@apex-motorsport
@@ -924,7 +1126,9 @@ DTSTART:20261010T070000Z
 DTEND:20261010T074500Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — Sprint
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-WarmUp@apex-motorsport
@@ -933,7 +1137,9 @@ DTSTART:20261011T024000Z
 DTEND:20261011T034000Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — Warm Up
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-Rennen@apex-motorsport
@@ -942,7 +1148,9 @@ DTSTART:20261011T070000Z
 DTEND:20261011T074500Z
 SUMMARY:MotoGP · Großer Preis von Indonesien — Rennen
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Mandalika\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-FP1@apex-motorsport
@@ -951,7 +1159,9 @@ DTSTART:20261022T234500Z
 DTEND:20261023T004500Z
 SUMMARY:MotoGP · Großer Preis von Australien — FP1
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-Practice@apex-motorsport
@@ -960,7 +1170,9 @@ DTSTART:20261023T040000Z
 DTEND:20261023T050000Z
 SUMMARY:MotoGP · Großer Preis von Australien — Practice
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-FP2@apex-motorsport
@@ -969,7 +1181,9 @@ DTSTART:20261023T231000Z
 DTEND:20261024T001000Z
 SUMMARY:MotoGP · Großer Preis von Australien — FP2
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-Qualifying@apex-motorsport
@@ -978,7 +1192,9 @@ DTSTART:20261023T235000Z
 DTEND:20261024T005000Z
 SUMMARY:MotoGP · Großer Preis von Australien — Qualifying
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-Sprint@apex-motorsport
@@ -987,7 +1203,9 @@ DTSTART:20261024T040000Z
 DTEND:20261024T044500Z
 SUMMARY:MotoGP · Großer Preis von Australien — Sprint
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-WarmUp@apex-motorsport
@@ -996,7 +1214,9 @@ DTSTART:20261024T224000Z
 DTEND:20261024T234000Z
 SUMMARY:MotoGP · Großer Preis von Australien — Warm Up
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-Rennen@apex-motorsport
@@ -1005,7 +1225,9 @@ DTSTART:20261025T030000Z
 DTEND:20261025T034500Z
 SUMMARY:MotoGP · Großer Preis von Australien — Rennen
 LOCATION:Phillip Island
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Phillip Island\nZeitplan und Wertu
+ ng: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-FP1@apex-motorsport
@@ -1014,7 +1236,9 @@ DTSTART:20261030T024500Z
 DTEND:20261030T034500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — FP1
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Practice@apex-motorsport
@@ -1023,7 +1247,9 @@ DTSTART:20261030T070000Z
 DTEND:20261030T080000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Practice
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-FP2@apex-motorsport
@@ -1032,7 +1258,9 @@ DTSTART:20261031T021000Z
 DTEND:20261031T031000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — FP2
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Qualifying@apex-motorsport
@@ -1041,7 +1269,9 @@ DTSTART:20261031T025000Z
 DTEND:20261031T035000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Sprint@apex-motorsport
@@ -1050,7 +1280,9 @@ DTSTART:20261031T070000Z
 DTEND:20261031T074500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Sprint
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-WarmUp@apex-motorsport
@@ -1059,7 +1291,9 @@ DTSTART:20261101T024000Z
 DTEND:20261101T034000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Warm Up
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Rennen@apex-motorsport
@@ -1068,7 +1302,9 @@ DTSTART:20261101T070000Z
 DTEND:20261101T074500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-FP1@apex-motorsport
@@ -1077,7 +1313,9 @@ DTSTART:20261106T114500Z
 DTEND:20261106T124500Z
 SUMMARY:MotoGP · Großer Preis von Katar — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Practice@apex-motorsport
@@ -1086,7 +1324,9 @@ DTSTART:20261106T160000Z
 DTEND:20261106T170000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Practice
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-FP2@apex-motorsport
@@ -1095,7 +1335,9 @@ DTSTART:20261107T110000Z
 DTEND:20261107T120000Z
 SUMMARY:MotoGP · Großer Preis von Katar — FP2
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Qualifying@apex-motorsport
@@ -1104,7 +1346,9 @@ DTSTART:20261107T114000Z
 DTEND:20261107T124000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Sprint@apex-motorsport
@@ -1113,7 +1357,9 @@ DTSTART:20261107T160000Z
 DTEND:20261107T164500Z
 SUMMARY:MotoGP · Großer Preis von Katar — Sprint
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-WarmUp@apex-motorsport
@@ -1122,7 +1368,9 @@ DTSTART:20261108T114000Z
 DTEND:20261108T124000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Warm Up
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Rennen@apex-motorsport
@@ -1131,7 +1379,9 @@ DTSTART:20261108T160000Z
 DTEND:20261108T164500Z
 SUMMARY:MotoGP · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-FP1@apex-motorsport
@@ -1140,7 +1390,9 @@ DTSTART:20261120T104500Z
 DTEND:20261120T114500Z
 SUMMARY:MotoGP · Großer Preis von Portugal — FP1
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-Practice@apex-motorsport
@@ -1149,7 +1401,9 @@ DTSTART:20261120T150000Z
 DTEND:20261120T160000Z
 SUMMARY:MotoGP · Großer Preis von Portugal — Practice
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-FP2@apex-motorsport
@@ -1158,7 +1412,9 @@ DTSTART:20261121T101000Z
 DTEND:20261121T111000Z
 SUMMARY:MotoGP · Großer Preis von Portugal — FP2
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-Qualifying@apex-motorsport
@@ -1167,7 +1423,9 @@ DTSTART:20261121T105000Z
 DTEND:20261121T115000Z
 SUMMARY:MotoGP · Großer Preis von Portugal — Qualifying
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-Sprint@apex-motorsport
@@ -1176,7 +1434,9 @@ DTSTART:20261121T150000Z
 DTEND:20261121T154500Z
 SUMMARY:MotoGP · Großer Preis von Portugal — Sprint
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-WarmUp@apex-motorsport
@@ -1185,7 +1445,9 @@ DTSTART:20261122T090000Z
 DTEND:20261122T100000Z
 SUMMARY:MotoGP · Großer Preis von Portugal — Warm Up
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-Rennen@apex-motorsport
@@ -1194,7 +1456,9 @@ DTSTART:20261122T130000Z
 DTEND:20261122T134500Z
 SUMMARY:MotoGP · Großer Preis von Portugal — Rennen
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Portimão\nZeitplan und Wertung: h
+ ttps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-FP1@apex-motorsport
@@ -1203,7 +1467,9 @@ DTSTART:20261127T094500Z
 DTEND:20261127T104500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — FP1
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Practice@apex-motorsport
@@ -1212,7 +1478,9 @@ DTSTART:20261127T140000Z
 DTEND:20261127T150000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Practice
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-FP2@apex-motorsport
@@ -1221,7 +1489,9 @@ DTSTART:20261128T091000Z
 DTEND:20261128T101000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — FP2
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Qualifying@apex-motorsport
@@ -1230,7 +1500,9 @@ DTSTART:20261128T095000Z
 DTEND:20261128T105000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Qualifying
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Sprint@apex-motorsport
@@ -1239,7 +1511,9 @@ DTSTART:20261128T140000Z
 DTEND:20261128T144500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Sprint
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-WarmUp@apex-motorsport
@@ -1248,7 +1522,9 @@ DTSTART:20261129T084000Z
 DTEND:20261129T094000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Warm Up
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Rennen@apex-motorsport
@@ -1257,7 +1533,9 @@ DTSTART:20261129T130000Z
 DTEND:20261129T134500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Rennen
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp1-2027-ganztag@apex-motorsport
@@ -1267,7 +1545,10 @@ DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Thailand
 LOCATION:Buriram
-DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 1 · Buriram — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp2-2027-ganztag@apex-motorsport
@@ -1277,7 +1558,9 @@ DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Katar
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 2 · Lusail — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 2 · Lusail — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp3-2027-ganztag@apex-motorsport
@@ -1287,7 +1570,10 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Brasilien
 LOCATION:Goiânia
-DESCRIPTION:APEX · MotoGP · Lauf 3 · Goiânia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 3 · Goiânia — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motog
+ p/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-2027-ganztag@apex-motorsport
@@ -1297,7 +1583,10 @@ DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Argentinien
 LOCATION:Buenos Aires
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Buenos Aires — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Buenos Aires — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/m
+ otogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp5-2027-ganztag@apex-motorsport
@@ -1307,7 +1596,9 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis der Amerikas
 LOCATION:COTA
-DESCRIPTION:APEX · MotoGP · Lauf 5 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 5 · COTA — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-2027-ganztag@apex-motorsport
@@ -1317,7 +1608,9 @@ DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Spanien
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Jerez — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Jerez — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp7-2027-ganztag@apex-motorsport
@@ -1327,7 +1620,10 @@ DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Frankreich
 LOCATION:Le Mans
-DESCRIPTION:APEX · MotoGP · Lauf 7 · Le Mans — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 7 · Le Mans — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-2027-ganztag@apex-motorsport
@@ -1337,7 +1633,10 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Italien
 LOCATION:Mugello
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Mugello — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Mugello — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-2027-ganztag@apex-motorsport
@@ -1347,7 +1646,10 @@ DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Katalonien
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Barcelona — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto
+ gp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-2027-ganztag@apex-motorsport
@@ -1357,7 +1659,9 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis der Niederlande
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-2027-ganztag@apex-motorsport
@@ -1367,7 +1671,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Deutschland
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/m
+ otogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp12-2027-ganztag@apex-motorsport
@@ -1377,7 +1684,10 @@ DTEND;VALUE=DATE:20270719
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Tschechien
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 12 · Brünn — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 12 · Brünn — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp13-2027-ganztag@apex-motorsport
@@ -1387,7 +1697,10 @@ DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · MotoGP · Lauf 13 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 13 · Silverstone — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/m
+ otogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp14-2027-ganztag@apex-motorsport
@@ -1397,7 +1710,10 @@ DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · MotoGP · Lauf 14 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 14 · Red Bull Ring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp15-2027-ganztag@apex-motorsport
@@ -1407,7 +1723,10 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von San Marino
 LOCATION:Misano
-DESCRIPTION:APEX · MotoGP · Lauf 15 · Misano — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 15 · Misano — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp16-2027-ganztag@apex-motorsport
@@ -1417,7 +1736,10 @@ DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Aragón
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · MotoGP · Lauf 16 · MotorLand Aragón — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 16 · MotorLand Aragón — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp17-2027-ganztag@apex-motorsport
@@ -1427,7 +1749,10 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Portugal
 LOCATION:Portimão
-DESCRIPTION:APEX · MotoGP · Lauf 17 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 17 · Portimão — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mot
+ ogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp18-2027-ganztag@apex-motorsport
@@ -1437,7 +1762,10 @@ DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Japan
 LOCATION:Motegi
-DESCRIPTION:APEX · MotoGP · Lauf 18 · Motegi — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 18 · Motegi — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-2027-ganztag@apex-motorsport
@@ -1447,7 +1775,10 @@ DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Malaysia
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/motogp
+ /
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-2027-ganztag@apex-motorsport
@@ -1457,7 +1788,10 @@ DTEND;VALUE=DATE:20271101
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Indonesien
 LOCATION:Mandalika
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Mandalika — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Mandalika — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mot
+ ogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp21-2027-ganztag@apex-motorsport
@@ -1467,7 +1801,10 @@ DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Australien
 LOCATION:Adelaide
-DESCRIPTION:APEX · MotoGP · Lauf 21 · Adelaide — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 21 · Adelaide — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto
+ gp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-2027-ganztag@apex-motorsport
@@ -1477,6 +1814,9 @@ DTEND;VALUE=DATE:20271129
 TRANSP:TRANSPARENT
 SUMMARY:MotoGP · Großer Preis von Valencia (Finale)
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto
+ gp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

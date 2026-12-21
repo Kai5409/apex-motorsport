@@ -10,7 +10,9 @@ DTSTART:20260710T084500Z
 DTEND:20260710T094500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — FP1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260710T130000Z
 DTEND:20260710T140000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Practice
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260711T081000Z
 DTEND:20260711T091000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — FP2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260711T085000Z
 DTEND:20260711T095000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Qualifying
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260711T130000Z
 DTEND:20260711T134500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Sprint
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260712T074000Z
 DTEND:20260712T084000Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Warm Up
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp11-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260712T120000Z
 DTEND:20260712T124500Z
 SUMMARY:MotoGP · Großer Preis von Deutschland — Rennen
 LOCATION:Sachsenring
-DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring
+DESCRIPTION:APEX · MotoGP · Lauf 11 · Sachsenring\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

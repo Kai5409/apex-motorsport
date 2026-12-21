@@ -10,7 +10,9 @@ DTSTART:20260328T200000Z
 DTEND:20260328T204500Z
 SUMMARY:MotoGP · Großer Preis der Amerikas — Sprint
 LOCATION:COTA
-DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA
+DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA\nZeitplan und Wertung: https:/
+ /apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp3-Rennen@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260329T200000Z
 DTEND:20260329T204500Z
 SUMMARY:MotoGP · Großer Preis der Amerikas — Rennen
 LOCATION:COTA
-DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA
+DESCRIPTION:APEX · MotoGP · Lauf 3 · COTA\nZeitplan und Wertung: https:/
+ /apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

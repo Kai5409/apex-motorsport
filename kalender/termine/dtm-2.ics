@@ -10,7 +10,9 @@ DTSTART:20260522T113000Z
 DTEND:20260522T123000Z
 SUMMARY:DTM · DTM Zandvoort — Freies Training
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Qualifying1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260523T074000Z
 DTEND:20260523T084000Z
 SUMMARY:DTM · DTM Zandvoort — Qualifying 1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Rennen1@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260523T113000Z
 DTEND:20260523T130000Z
 SUMMARY:DTM · DTM Zandvoort — Rennen 1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Qualifying2@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260524T073000Z
 DTEND:20260524T083000Z
 SUMMARY:DTM · DTM Zandvoort — Qualifying 2
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Rennen2@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260524T113000Z
 DTEND:20260524T130000Z
 SUMMARY:DTM · DTM Zandvoort — Rennen 2
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 END:VCALENDAR

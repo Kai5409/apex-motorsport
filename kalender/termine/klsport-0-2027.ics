@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalend
+ er.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
 END:VEVENT
 END:VCALENDAR

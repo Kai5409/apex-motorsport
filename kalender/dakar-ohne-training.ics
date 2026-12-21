@@ -4,7 +4,8 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX · Rallye Dakar (ohne Trainings)
-X-WR-CALDESC:Rallye Dakar — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-CALDESC:Rallye Dakar — Rennen\, Sprints und Qualifying in deutscher 
+ Zeit
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -16,7 +17,10 @@ DTEND;VALUE=DATE:20260118
 TRANSP:TRANSPARENT
 SUMMARY:Dakar · 48. Rallye Dakar
 LOCATION:Saudi-Arabien
-DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Saudi-Arabien — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Saudi-Arabien — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/rallye-dakar/
+URL:https://apexkalender.de/rallye-dakar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dakar1-2027-ganztag@apex-motorsport
@@ -26,6 +30,9 @@ DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
 SUMMARY:Dakar · 49. Rallye Dakar
 LOCATION:Portugal / Marokko
-DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Portugal / Marokko — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Portugal / Marokko — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/rallye-dakar/
+URL:https://apexkalender.de/rallye-dakar/
 END:VEVENT
 END:VCALENDAR

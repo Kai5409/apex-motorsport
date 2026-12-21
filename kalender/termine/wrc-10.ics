@@ -10,7 +10,9 @@ DTSTART:20260730T060000Z
 DTEND:20260730T083000Z
 SUMMARY:WRC · Rallye Finnland — Shakedown
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260731T050000Z
 DTEND:20260731T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 1
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260801T050000Z
 DTEND:20260801T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 2
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260802T050000Z
 DTEND:20260802T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 3
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260802T091500Z
 DTEND:20260802T094500Z
 SUMMARY:WRC · Rallye Finnland — Power Stage
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

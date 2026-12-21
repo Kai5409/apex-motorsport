@@ -15,7 +15,9 @@ DTSTART:20251206T120000Z
 DTEND:20251206T130000Z
 SUMMARY:F·E · São Paulo E-Prix — Freies Training
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe1-Qualifying@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20251206T104000Z
 DTEND:20251206T114000Z
 SUMMARY:F·E · São Paulo E-Prix — Qualifying
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe1-Rennen@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20251206T160000Z
 DTEND:20251206T165000Z
 SUMMARY:F·E · São Paulo E-Prix — Rennen
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo
+DESCRIPTION:APEX · Formel E · Lauf 1 · São Paulo\nZeitplan und Wertung:
+  https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe2-FreiesTraining@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260110T153000Z
 DTEND:20260110T163000Z
 SUMMARY:F·E · Mexiko-Stadt E-Prix — Freies Training
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe2-Qualifying@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260110T174000Z
 DTEND:20260110T184000Z
 SUMMARY:F·E · Mexiko-Stadt E-Prix — Qualifying
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe2-Rennen@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260110T220000Z
 DTEND:20260110T225000Z
 SUMMARY:F·E · Mexiko-Stadt E-Prix — Rennen
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel E · Lauf 2 · Mexiko-Stadt\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-FreiesTraining@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260131T143000Z
 DTEND:20260131T153000Z
 SUMMARY:F·E · Miami E-Prix — Freies Training
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-Qualifying@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260131T164000Z
 DTEND:20260131T174000Z
 SUMMARY:F·E · Miami E-Prix — Qualifying
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-Rennen@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260131T210000Z
 DTEND:20260131T215000Z
 SUMMARY:F·E · Miami E-Prix — Rennen
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe4-FreiesTraining@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260213T113000Z
 DTEND:20260213T123000Z
 SUMMARY:F·E · Jeddah E-Prix I — Freies Training
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe4-Qualifying@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260213T134000Z
 DTEND:20260213T144000Z
 SUMMARY:F·E · Jeddah E-Prix I — Qualifying
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe4-Rennen@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260213T180000Z
 DTEND:20260213T185000Z
 SUMMARY:F·E · Jeddah E-Prix I — Rennen
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 4 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-FreiesTraining@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260214T093000Z
 DTEND:20260214T103000Z
 SUMMARY:F·E · Jeddah E-Prix II — Freies Training
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-Qualifying@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20260214T114000Z
 DTEND:20260214T124000Z
 SUMMARY:F·E · Jeddah E-Prix II — Qualifying
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-Rennen@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20260214T180000Z
 DTEND:20260214T185000Z
 SUMMARY:F·E · Jeddah E-Prix II — Rennen
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-FreiesTraining@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20260321T083000Z
 DTEND:20260321T093000Z
 SUMMARY:F·E · Madrid E-Prix — Freies Training
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-Qualifying@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20260321T104000Z
 DTEND:20260321T114000Z
 SUMMARY:F·E · Madrid E-Prix — Qualifying
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-Rennen@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20260321T150000Z
 DTEND:20260321T155000Z
 SUMMARY:F·E · Madrid E-Prix — Rennen
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe7-FreiesTraining@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20260502T073000Z
 DTEND:20260502T083000Z
 SUMMARY:F·E · Berlin E-Prix I — Freies Training
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe7-Qualifying@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20260502T094000Z
 DTEND:20260502T104000Z
 SUMMARY:F·E · Berlin E-Prix I — Qualifying
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe7-Rennen@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20260502T140000Z
 DTEND:20260502T145000Z
 SUMMARY:F·E · Berlin E-Prix I — Rennen
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 7 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe8-FreiesTraining@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20260503T073000Z
 DTEND:20260503T083000Z
 SUMMARY:F·E · Berlin E-Prix II — Freies Training
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe8-Qualifying@apex-motorsport
@@ -213,7 +257,9 @@ DTSTART:20260503T094000Z
 DTEND:20260503T104000Z
 SUMMARY:F·E · Berlin E-Prix II — Qualifying
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe8-Rennen@apex-motorsport
@@ -222,7 +268,9 @@ DTSTART:20260503T140000Z
 DTEND:20260503T145000Z
 SUMMARY:F·E · Berlin E-Prix II — Rennen
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof
+DESCRIPTION:APEX · Formel E · Lauf 8 · Berlin-Tempelhof\nZeitplan und We
+ rtung: https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-FreiesTraining@apex-motorsport
@@ -231,7 +279,9 @@ DTSTART:20260516T063000Z
 DTEND:20260516T073000Z
 SUMMARY:F·E · Monaco E-Prix I — Freies Training
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-Qualifying@apex-motorsport
@@ -240,7 +290,9 @@ DTSTART:20260516T084000Z
 DTEND:20260516T094000Z
 SUMMARY:F·E · Monaco E-Prix I — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-Rennen@apex-motorsport
@@ -249,7 +301,9 @@ DTSTART:20260516T130000Z
 DTEND:20260516T135000Z
 SUMMARY:F·E · Monaco E-Prix I — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe10-FreiesTraining@apex-motorsport
@@ -258,7 +312,9 @@ DTSTART:20260517T063000Z
 DTEND:20260517T073000Z
 SUMMARY:F·E · Monaco E-Prix II — Freies Training
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe10-Qualifying@apex-motorsport
@@ -267,7 +323,9 @@ DTSTART:20260517T084000Z
 DTEND:20260517T094000Z
 SUMMARY:F·E · Monaco E-Prix II — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe10-Rennen@apex-motorsport
@@ -276,7 +334,9 @@ DTSTART:20260517T130000Z
 DTEND:20260517T135000Z
 SUMMARY:F·E · Monaco E-Prix II — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 10 · Monaco\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-FreiesTraining@apex-motorsport
@@ -285,7 +345,9 @@ DTSTART:20260620T023000Z
 DTEND:20260620T033000Z
 SUMMARY:F·E · Sanya E-Prix — Freies Training
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-Qualifying@apex-motorsport
@@ -294,7 +356,9 @@ DTSTART:20260620T044000Z
 DTEND:20260620T054000Z
 SUMMARY:F·E · Sanya E-Prix — Qualifying
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-Rennen@apex-motorsport
@@ -303,7 +367,9 @@ DTSTART:20260620T070000Z
 DTEND:20260620T075000Z
 SUMMARY:F·E · Sanya E-Prix — Rennen
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-FreiesTraining@apex-motorsport
@@ -312,7 +378,9 @@ DTSTART:20260704T023000Z
 DTEND:20260704T033000Z
 SUMMARY:F·E · Shanghai E-Prix I — Freies Training
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-Qualifying@apex-motorsport
@@ -321,7 +389,9 @@ DTSTART:20260704T044000Z
 DTEND:20260704T054000Z
 SUMMARY:F·E · Shanghai E-Prix I — Qualifying
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-Rennen@apex-motorsport
@@ -330,7 +400,9 @@ DTSTART:20260704T070000Z
 DTEND:20260704T075000Z
 SUMMARY:F·E · Shanghai E-Prix I — Rennen
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 12 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe13-FreiesTraining@apex-motorsport
@@ -339,7 +411,9 @@ DTSTART:20260705T023000Z
 DTEND:20260705T033000Z
 SUMMARY:F·E · Shanghai E-Prix II — Freies Training
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe13-Qualifying@apex-motorsport
@@ -348,7 +422,9 @@ DTSTART:20260705T044000Z
 DTEND:20260705T054000Z
 SUMMARY:F·E · Shanghai E-Prix II — Qualifying
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe13-Rennen@apex-motorsport
@@ -357,7 +433,9 @@ DTSTART:20260705T070000Z
 DTEND:20260705T075000Z
 SUMMARY:F·E · Shanghai E-Prix II — Rennen
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai
+DESCRIPTION:APEX · Formel E · Lauf 13 · Shanghai\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-FreiesTraining@apex-motorsport
@@ -366,7 +444,9 @@ DTSTART:20260725T013000Z
 DTEND:20260725T023000Z
 SUMMARY:F·E · Tokio E-Prix — Freies Training
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-Qualifying@apex-motorsport
@@ -375,7 +455,9 @@ DTSTART:20260725T034000Z
 DTEND:20260725T044000Z
 SUMMARY:F·E · Tokio E-Prix — Qualifying
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-Rennen@apex-motorsport
@@ -384,7 +466,9 @@ DTSTART:20260725T060000Z
 DTEND:20260725T065000Z
 SUMMARY:F·E · Tokio E-Prix — Rennen
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe15-ganztag@apex-motorsport
@@ -394,7 +478,10 @@ DTEND;VALUE=DATE:20260816
 TRANSP:TRANSPARENT
 SUMMARY:F·E · London E-Prix I
 LOCATION:ExCeL London
-DESCRIPTION:APEX · Formel E · Lauf 15 · ExCeL London — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 15 · ExCeL London — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe16-ganztag@apex-motorsport
@@ -404,7 +491,10 @@ DTEND;VALUE=DATE:20260817
 TRANSP:TRANSPARENT
 SUMMARY:F·E · London E-Prix II · Finale
 LOCATION:ExCeL London
-DESCRIPTION:APEX · Formel E · Lauf 16 · ExCeL London — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 16 · ExCeL London — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe1-S13-ganztag@apex-motorsport
@@ -414,7 +504,10 @@ DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Mexiko-Stadt E-Prix
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel E · Lauf 1 · Mexiko-Stadt — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 1 · Mexiko-Stadt — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe2-S13-ganztag@apex-motorsport
@@ -424,7 +517,10 @@ DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Austin E-Prix
 LOCATION:COTA
-DESCRIPTION:APEX · Formel E · Lauf 2 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 2 · COTA — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel-
+ e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-S13-ganztag@apex-motorsport
@@ -434,7 +530,10 @@ DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Miami E-Prix
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe4-S13-ganztag@apex-motorsport
@@ -444,7 +543,10 @@ DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
 SUMMARY:F·E · São Paulo E-Prix
 LOCATION:São Paulo
-DESCRIPTION:APEX · Formel E · Lauf 4 · São Paulo — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 4 · São Paulo — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ ormel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-S13-ganztag@apex-motorsport
@@ -454,7 +556,10 @@ DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Sanya E-Prix
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 5 · Sanya — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 5 · Sanya — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/formel
+ -e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-S13-ganztag@apex-motorsport
@@ -464,7 +569,10 @@ DTEND;VALUE=DATE:20270417
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Dschidda E-Prix I
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 6 · Dschidda — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 6 · Dschidda — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/for
+ mel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe7-S13-ganztag@apex-motorsport
@@ -474,7 +582,10 @@ DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Dschidda E-Prix II
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 7 · Dschidda — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 7 · Dschidda — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/for
+ mel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe8-S13-ganztag@apex-motorsport
@@ -484,7 +595,10 @@ DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Monaco E-Prix I
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 8 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 8 · Monaco — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-S13-ganztag@apex-motorsport
@@ -494,7 +608,10 @@ DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Monaco E-Prix II
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe10-S13-ganztag@apex-motorsport
@@ -504,7 +621,10 @@ DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Berlin E-Prix I
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 10 · Berlin-Tempelhof — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 10 · Berlin-Tempelhof — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-S13-ganztag@apex-motorsport
@@ -514,7 +634,10 @@ DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Berlin E-Prix II
 LOCATION:Berlin-Tempelhof
-DESCRIPTION:APEX · Formel E · Lauf 11 · Berlin-Tempelhof — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 11 · Berlin-Tempelhof — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe12-S13-ganztag@apex-motorsport
@@ -524,7 +647,10 @@ DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT
 SUMMARY:F·E · London E-Prix I
 LOCATION:Brands Hatch
-DESCRIPTION:APEX · Formel E · Lauf 12 · Brands Hatch — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 12 · Brands Hatch — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe13-S13-ganztag@apex-motorsport
@@ -534,7 +660,10 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:F·E · London E-Prix II
 LOCATION:Brands Hatch
-DESCRIPTION:APEX · Formel E · Lauf 13 · Brands Hatch — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 13 · Brands Hatch — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-S13-ganztag@apex-motorsport
@@ -544,7 +673,10 @@ DTEND;VALUE=DATE:20270619
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Zandvoort E-Prix I
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel E · Lauf 14 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 14 · Zandvoort — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ ormel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe15-S13-ganztag@apex-motorsport
@@ -554,7 +686,10 @@ DTEND;VALUE=DATE:20270620
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Zandvoort E-Prix II
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel E · Lauf 15 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 15 · Zandvoort — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ ormel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe16-S13-ganztag@apex-motorsport
@@ -564,7 +699,10 @@ DTEND;VALUE=DATE:20270627
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Madrid E-Prix I
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 16 · Jarama — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 16 · Jarama — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/form
+ el-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe17-S13-ganztag@apex-motorsport
@@ -574,7 +712,10 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Madrid E-Prix II
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 17 · Jarama — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 17 · Jarama — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/form
+ el-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe18-S13-ganztag@apex-motorsport
@@ -584,7 +725,10 @@ DTEND;VALUE=DATE:20270711
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Shanghai E-Prix I
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 18 · Shanghai — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 18 · Shanghai — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/fo
+ rmel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe19-S13-ganztag@apex-motorsport
@@ -594,7 +738,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Shanghai E-Prix II
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel E · Lauf 19 · Shanghai — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 19 · Shanghai — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/fo
+ rmel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe20-S13-ganztag@apex-motorsport
@@ -604,7 +751,10 @@ DTEND;VALUE=DATE:20270725
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Tokio E-Prix I
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 20 · Tokio — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 20 · Tokio — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe21-S13-ganztag@apex-motorsport
@@ -614,6 +764,9 @@ DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
 SUMMARY:F·E · Tokio E-Prix II · Finale
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 21 · Tokio — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Formel E · Lauf 21 · Tokio — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/forme
+ l-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

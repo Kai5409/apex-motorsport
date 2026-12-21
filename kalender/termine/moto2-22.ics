@@ -10,7 +10,9 @@ DTSTART:20261127T085000Z
 DTEND:20261127T095000Z
 SUMMARY:Moto2 · Großer Preis von Valencia — FP1
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261127T130500Z
 DTEND:20261127T140500Z
 SUMMARY:Moto2 · Großer Preis von Valencia — Practice
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261128T082500Z
 DTEND:20261128T092500Z
 SUMMARY:Moto2 · Großer Preis von Valencia — FP2
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261128T124000Z
 DTEND:20261128T134000Z
 SUMMARY:Moto2 · Großer Preis von Valencia — Qualifying
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261129T111500Z
 DTEND:20261129T124500Z
 SUMMARY:Moto2 · Großer Preis von Valencia — Rennen
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 END:VCALENDAR

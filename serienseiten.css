@@ -146,6 +146,7 @@ h1 .bar{display:block;width:64px;height:6px;background:var(--serie);margin:0 0 m
 h1 .h1zus{display:block;margin:10px 0 0;font:500 17px/1.3 var(--text);letter-spacing:0;text-transform:none;color:var(--muted)}
 .lead{font-size:clamp(17px,2.4vw,20px);line-height:1.4;margin:14px 0 0;max-width:36ch}
 .lead span{color:var(--muted)}
+.lead.antwort{margin-top:8px;max-width:44ch}
 
 /* Saisonlinie */
 .line{position:relative;margin:26px 0 6px}
@@ -184,6 +185,8 @@ h1 .h1zus{display:block;margin:10px 0 0;font:500 17px/1.3 var(--text);letter-spa
 .sess .v{font-family:var(--mono);font-size:13.5px;text-align:right}
 .sess .n.race,.sess .v.race{color:var(--paper);font-weight:600}
 .sess.kurz .x{display:none}
+/* Nacht-Hinweis: Session beginnt 00:00–05:59 deutscher Zeit */
+.nacht{width:.86em;height:.86em;vertical-align:-.08em;margin-right:.3em;color:var(--muted);fill:currentColor}
 .nextcard .more{padding-bottom:0}
 
 /* Knöpfe */

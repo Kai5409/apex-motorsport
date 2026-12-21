@@ -10,7 +10,9 @@ DTSTART:20260725T013000Z
 DTEND:20260725T023000Z
 SUMMARY:F·E · Tokio E-Prix — Freies Training
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260725T034000Z
 DTEND:20260725T044000Z
 SUMMARY:F·E · Tokio E-Prix — Qualifying
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe14-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260725T060000Z
 DTEND:20260725T065000Z
 SUMMARY:F·E · Tokio E-Prix — Rennen
 LOCATION:Tokio
-DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio
+DESCRIPTION:APEX · Formel E · Lauf 14 · Tokio\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

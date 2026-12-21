@@ -15,7 +15,9 @@ DTSTART:20261023T180500Z
 DTEND:20261023T203500Z
 SUMMARY:ERC · Rallye Nordportugal · Finale — Etappe 1
 LOCATION:Fafe
-DESCRIPTION:APEX · ERC · Lauf 7 · Fafe
+DESCRIPTION:APEX · ERC · Lauf 7 · Fafe\nZeitplan und Wertung: https://ap
+ exkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc7-Etappe2@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20261024T070500Z
 DTEND:20261024T093500Z
 SUMMARY:ERC · Rallye Nordportugal · Finale — Etappe 2
 LOCATION:Fafe
-DESCRIPTION:APEX · ERC · Lauf 7 · Fafe
+DESCRIPTION:APEX · ERC · Lauf 7 · Fafe\nZeitplan und Wertung: https://ap
+ exkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc7-Etappe3@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20261025T080500Z
 DTEND:20261025T103500Z
 SUMMARY:ERC · Rallye Nordportugal · Finale — Etappe 3
 LOCATION:Fafe
-DESCRIPTION:APEX · ERC · Lauf 7 · Fafe
+DESCRIPTION:APEX · ERC · Lauf 7 · Fafe\nZeitplan und Wertung: https://ap
+ exkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc7-PowerStage@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20261025T150500Z
 DTEND:20261025T153500Z
 SUMMARY:ERC · Rallye Nordportugal · Finale — Power Stage
 LOCATION:Fafe
-DESCRIPTION:APEX · ERC · Lauf 7 · Fafe
+DESCRIPTION:APEX · ERC · Lauf 7 · Fafe\nZeitplan und Wertung: https://ap
+ exkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc1-ganztag@apex-motorsport
@@ -52,7 +60,9 @@ DTEND;VALUE=DATE:20260420
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Sierra Morena (Andalusien)
 LOCATION:Córdoba
-DESCRIPTION:APEX · ERC · Lauf 1 · Córdoba — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 1 · Córdoba — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc2-ganztag@apex-motorsport
@@ -62,7 +72,9 @@ DTEND;VALUE=DATE:20260525
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Skandinavien
 LOCATION:Karlstad
-DESCRIPTION:APEX · ERC · Lauf 2 · Karlstad — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 2 · Karlstad — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc3-ganztag@apex-motorsport
@@ -72,7 +84,9 @@ DTEND;VALUE=DATE:20260706
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Rom
 LOCATION:Rom
-DESCRIPTION:APEX · ERC · Lauf 3 · Rom — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 3 · Rom — ganztägig\, Sessionzeiten lie
+ gen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc4-ganztag@apex-motorsport
@@ -82,7 +96,9 @@ DTEND;VALUE=DATE:20260727
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Polen
 LOCATION:Katowice
-DESCRIPTION:APEX · ERC · Lauf 4 · Katowice — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 4 · Katowice — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc5-ganztag@apex-motorsport
@@ -92,7 +108,9 @@ DTEND;VALUE=DATE:20260817
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Barum Rallye Zlín
 LOCATION:Zlín
-DESCRIPTION:APEX · ERC · Lauf 5 · Zlín — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 5 · Zlín — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc6-ganztag@apex-motorsport
@@ -102,7 +120,9 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Ceredigion (Wales)
 LOCATION:Aberystwyth
-DESCRIPTION:APEX · ERC · Lauf 6 · Aberystwyth — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 6 · Aberystwyth — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc1-2027-ganztag@apex-motorsport
@@ -112,7 +132,9 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Sierra Morena (Andalusien)
 LOCATION:Córdoba
-DESCRIPTION:APEX · ERC · Lauf 1 · Córdoba — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 1 · Córdoba — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc2-2027-ganztag@apex-motorsport
@@ -122,7 +144,9 @@ DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Schweden
 LOCATION:Schweden
-DESCRIPTION:APEX · ERC · Lauf 2 · Schweden — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 2 · Schweden — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc3-2027-ganztag@apex-motorsport
@@ -132,7 +156,9 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Polen
 LOCATION:Katowice
-DESCRIPTION:APEX · ERC · Lauf 3 · Katowice — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 3 · Katowice — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc4-2027-ganztag@apex-motorsport
@@ -142,7 +168,9 @@ DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Barum Rallye Zlín
 LOCATION:Zlín
-DESCRIPTION:APEX · ERC · Lauf 4 · Zlín — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 4 · Zlín — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc5-2027-ganztag@apex-motorsport
@@ -152,7 +180,9 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Ceredigion (Wales)
 LOCATION:Aberystwyth
-DESCRIPTION:APEX · ERC · Lauf 5 · Aberystwyth — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 5 · Aberystwyth — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc6-2027-ganztag@apex-motorsport
@@ -162,7 +192,9 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Sardinien
 LOCATION:Sardinien
-DESCRIPTION:APEX · ERC · Lauf 6 · Sardinien — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 6 · Sardinien — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-erc7-2027-ganztag@apex-motorsport
@@ -172,6 +204,8 @@ DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
 SUMMARY:ERC · Rallye Nordportugal · Finale
 LOCATION:Fafe
-DESCRIPTION:APEX · ERC · Lauf 7 · Fafe — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · ERC · Lauf 7 · Fafe — ganztägig\, Sessionzeiten li
+ egen nicht vor\nZeitplan und Wertung: https://apexkalender.de/erc/
+URL:https://apexkalender.de/erc/
 END:VEVENT
 END:VCALENDAR

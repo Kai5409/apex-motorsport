@@ -10,7 +10,9 @@ DTSTART:20260619T113000Z
 DTEND:20260619T123000Z
 SUMMARY:DTM · DTM Lausitzring — Freies Training
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Qualifying1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260620T070000Z
 DTEND:20260620T080000Z
 SUMMARY:DTM · DTM Lausitzring — Qualifying 1
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Rennen1@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260620T113000Z
 DTEND:20260620T130000Z
 SUMMARY:DTM · DTM Lausitzring — Rennen 1
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Qualifying2@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260621T070500Z
 DTEND:20260621T080500Z
 SUMMARY:DTM · DTM Lausitzring — Qualifying 2
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Rennen2@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260621T113000Z
 DTEND:20260621T130000Z
 SUMMARY:DTM · DTM Lausitzring — Rennen 2
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 END:VCALENDAR

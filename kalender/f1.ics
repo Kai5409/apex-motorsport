@@ -15,7 +15,9 @@ DTSTART:20260306T013000Z
 DTEND:20260306T023000Z
 SUMMARY:F1 · Großer Preis von Australien — FP1
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-FP2@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20260306T050000Z
 DTEND:20260306T060000Z
 SUMMARY:F1 · Großer Preis von Australien — FP2
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-FP3@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20260307T013000Z
 DTEND:20260307T023000Z
 SUMMARY:F1 · Großer Preis von Australien — FP3
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-Qualifying@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260307T050000Z
 DTEND:20260307T060000Z
 SUMMARY:F1 · Großer Preis von Australien — Qualifying
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-Rennen@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260308T040000Z
 DTEND:20260308T060000Z
 SUMMARY:F1 · Großer Preis von Australien — Rennen
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-FP1@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260313T033000Z
 DTEND:20260313T043000Z
 SUMMARY:F1 · Großer Preis von China · Sprint — FP1
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-SprintQuali@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260313T073000Z
 DTEND:20260313T083000Z
 SUMMARY:F1 · Großer Preis von China · Sprint — Sprint-Quali
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-Sprint@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260314T033000Z
 DTEND:20260314T041500Z
 SUMMARY:F1 · Großer Preis von China · Sprint — Sprint
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-Qualifying@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260314T070000Z
 DTEND:20260314T080000Z
 SUMMARY:F1 · Großer Preis von China · Sprint — Qualifying
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-Rennen@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260315T070000Z
 DTEND:20260315T090000Z
 SUMMARY:F1 · Großer Preis von China · Sprint — Rennen
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-FP1@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260327T023000Z
 DTEND:20260327T033000Z
 SUMMARY:F1 · Großer Preis von Japan — FP1
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-FP2@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260327T060000Z
 DTEND:20260327T070000Z
 SUMMARY:F1 · Großer Preis von Japan — FP2
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-FP3@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260328T023000Z
 DTEND:20260328T033000Z
 SUMMARY:F1 · Großer Preis von Japan — FP3
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-Qualifying@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20260328T060000Z
 DTEND:20260328T070000Z
 SUMMARY:F1 · Großer Preis von Japan — Qualifying
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-Rennen@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20260329T050000Z
 DTEND:20260329T070000Z
 SUMMARY:F1 · Großer Preis von Japan — Rennen
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-FP1@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20260501T163000Z
 DTEND:20260501T173000Z
 SUMMARY:F1 · Großer Preis von Miami · Sprint — FP1
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-SprintQuali@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20260501T203000Z
 DTEND:20260501T213000Z
 SUMMARY:F1 · Großer Preis von Miami · Sprint — Sprint-Quali
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-Sprint@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20260502T160000Z
 DTEND:20260502T164500Z
 SUMMARY:F1 · Großer Preis von Miami · Sprint — Sprint
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-Qualifying@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20260502T200000Z
 DTEND:20260502T210000Z
 SUMMARY:F1 · Großer Preis von Miami · Sprint — Qualifying
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-Rennen@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20260503T200000Z
 DTEND:20260503T220000Z
 SUMMARY:F1 · Großer Preis von Miami · Sprint — Rennen
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-FP1@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20260522T173000Z
 DTEND:20260522T183000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — FP1
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-SprintQuali@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20260522T210000Z
 DTEND:20260522T220000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint-Quali
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-Sprint@apex-motorsport
@@ -213,7 +257,9 @@ DTSTART:20260523T173000Z
 DTEND:20260523T181500Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-Qualifying@apex-motorsport
@@ -222,7 +268,9 @@ DTSTART:20260523T210000Z
 DTEND:20260523T220000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Qualifying
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-Rennen@apex-motorsport
@@ -231,7 +279,9 @@ DTSTART:20260524T180000Z
 DTEND:20260524T200000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Rennen
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-FP1@apex-motorsport
@@ -240,7 +290,9 @@ DTSTART:20260605T113000Z
 DTEND:20260605T123000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP1
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-FP2@apex-motorsport
@@ -249,7 +301,9 @@ DTSTART:20260605T150000Z
 DTEND:20260605T160000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP2
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-FP3@apex-motorsport
@@ -258,7 +312,9 @@ DTSTART:20260606T103000Z
 DTEND:20260606T113000Z
 SUMMARY:F1 · Großer Preis von Monaco — FP3
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-Qualifying@apex-motorsport
@@ -267,7 +323,9 @@ DTSTART:20260606T140000Z
 DTEND:20260606T150000Z
 SUMMARY:F1 · Großer Preis von Monaco — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-Rennen@apex-motorsport
@@ -276,7 +334,9 @@ DTSTART:20260607T130000Z
 DTEND:20260607T150000Z
 SUMMARY:F1 · Großer Preis von Monaco — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-FP1@apex-motorsport
@@ -285,7 +345,9 @@ DTSTART:20260612T113000Z
 DTEND:20260612T123000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP1
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-FP2@apex-motorsport
@@ -294,7 +356,9 @@ DTSTART:20260612T150000Z
 DTEND:20260612T160000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP2
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-FP3@apex-motorsport
@@ -303,7 +367,9 @@ DTSTART:20260613T103000Z
 DTEND:20260613T113000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP3
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-Qualifying@apex-motorsport
@@ -312,7 +378,9 @@ DTSTART:20260613T140000Z
 DTEND:20260613T150000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — Qualifying
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-Rennen@apex-motorsport
@@ -321,7 +389,9 @@ DTSTART:20260614T130000Z
 DTEND:20260614T150000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — Rennen
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-FP1@apex-motorsport
@@ -330,7 +400,9 @@ DTSTART:20260626T113000Z
 DTEND:20260626T123000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP1
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-FP2@apex-motorsport
@@ -339,7 +411,9 @@ DTSTART:20260626T150000Z
 DTEND:20260626T160000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP2
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-FP3@apex-motorsport
@@ -348,7 +422,9 @@ DTSTART:20260627T103000Z
 DTEND:20260627T113000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP3
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-Qualifying@apex-motorsport
@@ -357,7 +433,9 @@ DTSTART:20260627T140000Z
 DTEND:20260627T150000Z
 SUMMARY:F1 · Großer Preis von Österreich — Qualifying
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-Rennen@apex-motorsport
@@ -366,7 +444,9 @@ DTSTART:20260628T130000Z
 DTEND:20260628T150000Z
 SUMMARY:F1 · Großer Preis von Österreich — Rennen
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Red Bull Ring\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-FP1@apex-motorsport
@@ -375,7 +455,9 @@ DTSTART:20260703T113000Z
 DTEND:20260703T123000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — FP1
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-SprintQuali@apex-motorsport
@@ -384,7 +466,9 @@ DTSTART:20260703T153000Z
 DTEND:20260703T163000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Sprint-Quali
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-Sprint@apex-motorsport
@@ -393,7 +477,9 @@ DTSTART:20260704T110000Z
 DTEND:20260704T114500Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Sprint
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-Qualifying@apex-motorsport
@@ -402,7 +488,9 @@ DTSTART:20260704T150000Z
 DTEND:20260704T160000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Qualifying
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-Rennen@apex-motorsport
@@ -411,7 +499,9 @@ DTSTART:20260705T140000Z
 DTEND:20260705T160000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Silverstone\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-FP1@apex-motorsport
@@ -420,7 +510,9 @@ DTSTART:20260717T113000Z
 DTEND:20260717T123000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP1
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-FP2@apex-motorsport
@@ -429,7 +521,9 @@ DTSTART:20260717T150000Z
 DTEND:20260717T160000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP2
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-FP3@apex-motorsport
@@ -438,7 +532,9 @@ DTSTART:20260718T103000Z
 DTEND:20260718T113000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP3
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-Qualifying@apex-motorsport
@@ -447,7 +543,9 @@ DTSTART:20260718T140000Z
 DTEND:20260718T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Qualifying
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-Rennen@apex-motorsport
@@ -456,7 +554,9 @@ DTSTART:20260719T130000Z
 DTEND:20260719T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Rennen
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-FP1@apex-motorsport
@@ -465,7 +565,9 @@ DTSTART:20260724T113000Z
 DTEND:20260724T123000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP1
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-FP2@apex-motorsport
@@ -474,7 +576,9 @@ DTSTART:20260724T150000Z
 DTEND:20260724T160000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP2
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-FP3@apex-motorsport
@@ -483,7 +587,9 @@ DTSTART:20260725T103000Z
 DTEND:20260725T113000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP3
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-Qualifying@apex-motorsport
@@ -492,7 +598,9 @@ DTSTART:20260725T140000Z
 DTEND:20260725T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Qualifying
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-Rennen@apex-motorsport
@@ -501,7 +609,9 @@ DTSTART:20260726T130000Z
 DTEND:20260726T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Rennen
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-FP1@apex-motorsport
@@ -510,7 +620,9 @@ DTSTART:20260821T103000Z
 DTEND:20260821T113000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — FP1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-SprintQuali@apex-motorsport
@@ -519,7 +631,9 @@ DTSTART:20260821T143000Z
 DTEND:20260821T153000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Sprint-Quali
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Sprint@apex-motorsport
@@ -528,7 +642,9 @@ DTSTART:20260822T100000Z
 DTEND:20260822T104500Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Sprint
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Qualifying@apex-motorsport
@@ -537,7 +653,9 @@ DTSTART:20260822T140000Z
 DTEND:20260822T150000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Qualifying
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Rennen@apex-motorsport
@@ -546,7 +664,9 @@ DTSTART:20260823T130000Z
 DTEND:20260823T150000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Rennen
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-FP1@apex-motorsport
@@ -555,7 +675,9 @@ DTSTART:20260904T113000Z
 DTEND:20260904T123000Z
 SUMMARY:F1 · Großer Preis von Italien — FP1
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-FP2@apex-motorsport
@@ -564,7 +686,9 @@ DTSTART:20260904T150000Z
 DTEND:20260904T160000Z
 SUMMARY:F1 · Großer Preis von Italien — FP2
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-FP3@apex-motorsport
@@ -573,7 +697,9 @@ DTSTART:20260905T103000Z
 DTEND:20260905T113000Z
 SUMMARY:F1 · Großer Preis von Italien — FP3
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-Qualifying@apex-motorsport
@@ -582,7 +708,9 @@ DTSTART:20260905T140000Z
 DTEND:20260905T150000Z
 SUMMARY:F1 · Großer Preis von Italien — Qualifying
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-Rennen@apex-motorsport
@@ -591,7 +719,9 @@ DTSTART:20260906T130000Z
 DTEND:20260906T150000Z
 SUMMARY:F1 · Großer Preis von Italien — Rennen
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-FP1@apex-motorsport
@@ -600,7 +730,9 @@ DTSTART:20260911T113000Z
 DTEND:20260911T123000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP1
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-FP2@apex-motorsport
@@ -609,7 +741,9 @@ DTSTART:20260911T150000Z
 DTEND:20260911T160000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP2
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-FP3@apex-motorsport
@@ -618,7 +752,9 @@ DTSTART:20260912T103000Z
 DTEND:20260912T113000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP3
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-Qualifying@apex-motorsport
@@ -627,7 +763,9 @@ DTSTART:20260912T140000Z
 DTEND:20260912T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Qualifying
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-Rennen@apex-motorsport
@@ -636,7 +774,9 @@ DTSTART:20260913T130000Z
 DTEND:20260913T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Rennen
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-FP1@apex-motorsport
@@ -645,7 +785,9 @@ DTSTART:20260924T083000Z
 DTEND:20260924T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP1
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-FP2@apex-motorsport
@@ -654,7 +796,9 @@ DTSTART:20260924T120000Z
 DTEND:20260924T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP2
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-FP3@apex-motorsport
@@ -663,7 +807,9 @@ DTSTART:20260925T083000Z
 DTEND:20260925T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP3
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-Qualifying@apex-motorsport
@@ -672,7 +818,9 @@ DTSTART:20260925T120000Z
 DTEND:20260925T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Qualifying
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-Rennen@apex-motorsport
@@ -681,7 +829,9 @@ DTSTART:20260926T110000Z
 DTEND:20260926T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Rennen
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-FP1@apex-motorsport
@@ -690,7 +840,9 @@ DTSTART:20261002T043000Z
 DTEND:20261002T053000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP1
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-FP2@apex-motorsport
@@ -699,7 +851,9 @@ DTSTART:20261002T080000Z
 DTEND:20261002T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP2
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-FP3@apex-motorsport
@@ -708,7 +862,9 @@ DTSTART:20261003T043000Z
 DTEND:20261003T053000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP3
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-Qualifying@apex-motorsport
@@ -717,7 +873,9 @@ DTSTART:20261003T080000Z
 DTEND:20261003T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-Rennen@apex-motorsport
@@ -726,7 +884,9 @@ DTSTART:20261004T070000Z
 DTEND:20261004T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-FP1@apex-motorsport
@@ -735,7 +895,9 @@ DTSTART:20261009T083000Z
 DTEND:20261009T093000Z
 SUMMARY:F1 · Großer Preis von Singapur · Sprint — FP1
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-SprintQuali@apex-motorsport
@@ -744,7 +906,9 @@ DTSTART:20261009T123000Z
 DTEND:20261009T133000Z
 SUMMARY:F1 · Großer Preis von Singapur · Sprint — Sprint-Quali
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-Sprint@apex-motorsport
@@ -753,7 +917,9 @@ DTSTART:20261010T090000Z
 DTEND:20261010T094500Z
 SUMMARY:F1 · Großer Preis von Singapur · Sprint — Sprint
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-Qualifying@apex-motorsport
@@ -762,7 +928,9 @@ DTSTART:20261010T130000Z
 DTEND:20261010T140000Z
 SUMMARY:F1 · Großer Preis von Singapur · Sprint — Qualifying
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-Rennen@apex-motorsport
@@ -771,7 +939,9 @@ DTSTART:20261011T120000Z
 DTEND:20261011T140000Z
 SUMMARY:F1 · Großer Preis von Singapur · Sprint — Rennen
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-FP1@apex-motorsport
@@ -780,7 +950,9 @@ DTSTART:20261023T173000Z
 DTEND:20261023T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP1
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-FP2@apex-motorsport
@@ -789,7 +961,9 @@ DTSTART:20261023T210000Z
 DTEND:20261023T220000Z
 SUMMARY:F1 · Großer Preis der USA — FP2
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-FP3@apex-motorsport
@@ -798,7 +972,9 @@ DTSTART:20261024T173000Z
 DTEND:20261024T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP3
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-Qualifying@apex-motorsport
@@ -807,7 +983,9 @@ DTSTART:20261024T210000Z
 DTEND:20261024T220000Z
 SUMMARY:F1 · Großer Preis der USA — Qualifying
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-Rennen@apex-motorsport
@@ -816,7 +994,9 @@ DTSTART:20261025T200000Z
 DTEND:20261025T220000Z
 SUMMARY:F1 · Großer Preis der USA — Rennen
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-FP1@apex-motorsport
@@ -825,7 +1005,9 @@ DTSTART:20261030T183000Z
 DTEND:20261030T193000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP1
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-FP2@apex-motorsport
@@ -834,7 +1016,9 @@ DTSTART:20261030T220000Z
 DTEND:20261030T230000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP2
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-FP3@apex-motorsport
@@ -843,7 +1027,9 @@ DTSTART:20261031T173000Z
 DTEND:20261031T183000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP3
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-Qualifying@apex-motorsport
@@ -852,7 +1038,9 @@ DTSTART:20261031T210000Z
 DTEND:20261031T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Qualifying
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-Rennen@apex-motorsport
@@ -861,7 +1049,9 @@ DTSTART:20261101T200000Z
 DTEND:20261101T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Rennen
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-FP1@apex-motorsport
@@ -870,7 +1060,9 @@ DTSTART:20261106T153000Z
 DTEND:20261106T163000Z
 SUMMARY:F1 · Großer Preis von São Paulo — FP1
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-FP2@apex-motorsport
@@ -879,7 +1071,9 @@ DTSTART:20261106T190000Z
 DTEND:20261106T200000Z
 SUMMARY:F1 · Großer Preis von São Paulo — FP2
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-FP3@apex-motorsport
@@ -888,7 +1082,9 @@ DTSTART:20261107T143000Z
 DTEND:20261107T153000Z
 SUMMARY:F1 · Großer Preis von São Paulo — FP3
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-Qualifying@apex-motorsport
@@ -897,7 +1093,9 @@ DTSTART:20261107T180000Z
 DTEND:20261107T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo — Qualifying
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-Rennen@apex-motorsport
@@ -906,7 +1104,9 @@ DTSTART:20261108T170000Z
 DTEND:20261108T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo — Rennen
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-FP1@apex-motorsport
@@ -915,7 +1115,9 @@ DTSTART:20261120T003000Z
 DTEND:20261120T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP1
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-FP2@apex-motorsport
@@ -924,7 +1126,9 @@ DTSTART:20261120T040000Z
 DTEND:20261120T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP2
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-FP3@apex-motorsport
@@ -933,7 +1137,9 @@ DTSTART:20261121T003000Z
 DTEND:20261121T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP3
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-Qualifying@apex-motorsport
@@ -942,7 +1148,9 @@ DTSTART:20261121T040000Z
 DTEND:20261121T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Qualifying
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-Rennen@apex-motorsport
@@ -951,7 +1159,9 @@ DTSTART:20261122T040000Z
 DTEND:20261122T060000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Rennen
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-FP1@apex-motorsport
@@ -960,7 +1170,9 @@ DTSTART:20261127T133000Z
 DTEND:20261127T143000Z
 SUMMARY:F1 · Großer Preis von Katar — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-FP2@apex-motorsport
@@ -969,7 +1181,9 @@ DTSTART:20261127T170000Z
 DTEND:20261127T180000Z
 SUMMARY:F1 · Großer Preis von Katar — FP2
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-FP3@apex-motorsport
@@ -978,7 +1192,9 @@ DTSTART:20261128T143000Z
 DTEND:20261128T153000Z
 SUMMARY:F1 · Großer Preis von Katar — FP3
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-Qualifying@apex-motorsport
@@ -987,7 +1203,9 @@ DTSTART:20261128T180000Z
 DTEND:20261128T190000Z
 SUMMARY:F1 · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-Rennen@apex-motorsport
@@ -996,7 +1214,9 @@ DTSTART:20261129T160000Z
 DTEND:20261129T180000Z
 SUMMARY:F1 · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-FP1@apex-motorsport
@@ -1005,7 +1225,9 @@ DTSTART:20261204T093000Z
 DTEND:20261204T103000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP1
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-FP2@apex-motorsport
@@ -1014,7 +1236,9 @@ DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP2
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-FP3@apex-motorsport
@@ -1023,7 +1247,9 @@ DTSTART:20261205T103000Z
 DTEND:20261205T113000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — FP3
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-Qualifying@apex-motorsport
@@ -1032,7 +1258,9 @@ DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-Rennen@apex-motorsport
@@ -1041,7 +1269,9 @@ DTSTART:20261206T130000Z
 DTEND:20261206T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-FP1@apex-motorsport
@@ -1050,7 +1280,9 @@ DTSTART:20270312T113000Z
 DTEND:20270312T123000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — FP1
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-SprintQuali@apex-motorsport
@@ -1059,7 +1291,9 @@ DTSTART:20270312T153000Z
 DTEND:20270312T163000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Sprint-Quali
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Sprint@apex-motorsport
@@ -1068,7 +1302,9 @@ DTSTART:20270313T120000Z
 DTEND:20270313T124500Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Sprint
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Qualifying@apex-motorsport
@@ -1077,7 +1313,9 @@ DTSTART:20270313T160000Z
 DTEND:20270313T170000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Qualifying
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Rennen@apex-motorsport
@@ -1086,7 +1324,9 @@ DTSTART:20270314T150000Z
 DTEND:20270314T170000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Rennen
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-FP1@apex-motorsport
@@ -1095,7 +1335,9 @@ DTSTART:20270319T133000Z
 DTEND:20270319T143000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP1
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-FP2@apex-motorsport
@@ -1104,7 +1346,9 @@ DTSTART:20270319T170000Z
 DTEND:20270319T180000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP2
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-FP3@apex-motorsport
@@ -1113,7 +1357,9 @@ DTSTART:20270320T133000Z
 DTEND:20270320T143000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP3
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-Qualifying@apex-motorsport
@@ -1122,7 +1368,9 @@ DTSTART:20270320T170000Z
 DTEND:20270320T180000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — Qualifying
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-Rennen@apex-motorsport
@@ -1131,7 +1379,9 @@ DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — Rennen
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-FP1@apex-motorsport
@@ -1140,7 +1390,9 @@ DTSTART:20270402T013000Z
 DTEND:20270402T023000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — FP1
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-SprintQuali@apex-motorsport
@@ -1149,7 +1401,9 @@ DTSTART:20270402T053000Z
 DTEND:20270402T063000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Sprint-Quali
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Sprint@apex-motorsport
@@ -1158,7 +1412,9 @@ DTSTART:20270403T010000Z
 DTEND:20270403T014500Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Sprint
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Qualifying@apex-motorsport
@@ -1167,7 +1423,9 @@ DTSTART:20270403T050000Z
 DTEND:20270403T060000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Qualifying
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Rennen@apex-motorsport
@@ -1176,7 +1434,9 @@ DTSTART:20270404T050000Z
 DTEND:20270404T070000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Rennen
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-2027-FP1@apex-motorsport
@@ -1185,7 +1445,9 @@ DTSTART:20270409T023000Z
 DTEND:20270409T033000Z
 SUMMARY:F1 · Großer Preis von Japan · Sprint — FP1
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-2027-SprintQuali@apex-motorsport
@@ -1194,7 +1456,9 @@ DTSTART:20270409T063000Z
 DTEND:20270409T073000Z
 SUMMARY:F1 · Großer Preis von Japan · Sprint — Sprint-Quali
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-2027-Sprint@apex-motorsport
@@ -1203,7 +1467,9 @@ DTSTART:20270410T020000Z
 DTEND:20270410T024500Z
 SUMMARY:F1 · Großer Preis von Japan · Sprint — Sprint
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-2027-Qualifying@apex-motorsport
@@ -1212,7 +1478,9 @@ DTSTART:20270410T060000Z
 DTEND:20270410T070000Z
 SUMMARY:F1 · Großer Preis von Japan · Sprint — Qualifying
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f14-2027-Rennen@apex-motorsport
@@ -1221,7 +1489,9 @@ DTSTART:20270411T060000Z
 DTEND:20270411T080000Z
 SUMMARY:F1 · Großer Preis von Japan · Sprint — Rennen
 LOCATION:Suzuka
-DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka
+DESCRIPTION:APEX · Formel 1 · Lauf 4 · Suzuka\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-2027-FP1@apex-motorsport
@@ -1230,7 +1500,9 @@ DTSTART:20270416T053000Z
 DTEND:20270416T063000Z
 SUMMARY:F1 · Großer Preis von China — FP1
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-2027-FP2@apex-motorsport
@@ -1239,7 +1511,9 @@ DTSTART:20270416T090000Z
 DTEND:20270416T100000Z
 SUMMARY:F1 · Großer Preis von China — FP2
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-2027-FP3@apex-motorsport
@@ -1248,7 +1522,9 @@ DTSTART:20270417T043000Z
 DTEND:20270417T053000Z
 SUMMARY:F1 · Großer Preis von China — FP3
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-2027-Qualifying@apex-motorsport
@@ -1257,7 +1533,9 @@ DTSTART:20270417T080000Z
 DTEND:20270417T090000Z
 SUMMARY:F1 · Großer Preis von China — Qualifying
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f15-2027-Rennen@apex-motorsport
@@ -1266,7 +1544,9 @@ DTSTART:20270418T070000Z
 DTEND:20270418T090000Z
 SUMMARY:F1 · Großer Preis von China — Rennen
 LOCATION:Shanghai
-DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai
+DESCRIPTION:APEX · Formel 1 · Lauf 5 · Shanghai\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-FP1@apex-motorsport
@@ -1275,7 +1555,9 @@ DTSTART:20270430T173000Z
 DTEND:20270430T183000Z
 SUMMARY:F1 · Großer Preis von Miami — FP1
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-FP2@apex-motorsport
@@ -1284,7 +1566,9 @@ DTSTART:20270430T210000Z
 DTEND:20270430T220000Z
 SUMMARY:F1 · Großer Preis von Miami — FP2
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-FP3@apex-motorsport
@@ -1293,7 +1577,9 @@ DTSTART:20270501T163000Z
 DTEND:20270501T173000Z
 SUMMARY:F1 · Großer Preis von Miami — FP3
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-Qualifying@apex-motorsport
@@ -1302,7 +1588,9 @@ DTSTART:20270501T200000Z
 DTEND:20270501T210000Z
 SUMMARY:F1 · Großer Preis von Miami — Qualifying
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-Rennen@apex-motorsport
@@ -1311,7 +1599,9 @@ DTSTART:20270502T200000Z
 DTEND:20270502T220000Z
 SUMMARY:F1 · Großer Preis von Miami — Rennen
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-FP1@apex-motorsport
@@ -1320,7 +1610,9 @@ DTSTART:20270521T163000Z
 DTEND:20270521T173000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — FP1
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-SprintQuali@apex-motorsport
@@ -1329,7 +1621,9 @@ DTSTART:20270521T203000Z
 DTEND:20270521T213000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint-Quali
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Sprint@apex-motorsport
@@ -1338,7 +1632,9 @@ DTSTART:20270522T160000Z
 DTEND:20270522T164500Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Qualifying@apex-motorsport
@@ -1347,7 +1643,9 @@ DTSTART:20270522T200000Z
 DTEND:20270522T210000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Qualifying
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Rennen@apex-motorsport
@@ -1356,7 +1654,9 @@ DTSTART:20270523T190000Z
 DTEND:20270523T210000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Rennen
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-2027-FP1@apex-motorsport
@@ -1365,7 +1665,9 @@ DTSTART:20270604T103000Z
 DTEND:20270604T113000Z
 SUMMARY:F1 · Großer Preis von Monaco · Sprint — FP1
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-2027-SprintQuali@apex-motorsport
@@ -1374,7 +1676,9 @@ DTSTART:20270604T143000Z
 DTEND:20270604T153000Z
 SUMMARY:F1 · Großer Preis von Monaco · Sprint — Sprint-Quali
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-2027-Sprint@apex-motorsport
@@ -1383,7 +1687,9 @@ DTSTART:20270605T100000Z
 DTEND:20270605T104500Z
 SUMMARY:F1 · Großer Preis von Monaco · Sprint — Sprint
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-2027-Qualifying@apex-motorsport
@@ -1392,7 +1698,9 @@ DTSTART:20270605T140000Z
 DTEND:20270605T150000Z
 SUMMARY:F1 · Großer Preis von Monaco · Sprint — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f18-2027-Rennen@apex-motorsport
@@ -1401,7 +1709,9 @@ DTSTART:20270606T130000Z
 DTEND:20270606T150000Z
 SUMMARY:F1 · Großer Preis von Monaco · Sprint — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco
+DESCRIPTION:APEX · Formel 1 · Lauf 8 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-2027-FP1@apex-motorsport
@@ -1410,7 +1720,9 @@ DTSTART:20270618T123000Z
 DTEND:20270618T133000Z
 SUMMARY:F1 · Großer Preis von Portugal — FP1
 LOCATION:Portimão
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-2027-FP2@apex-motorsport
@@ -1419,7 +1731,9 @@ DTSTART:20270618T160000Z
 DTEND:20270618T170000Z
 SUMMARY:F1 · Großer Preis von Portugal — FP2
 LOCATION:Portimão
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-2027-FP3@apex-motorsport
@@ -1428,7 +1742,9 @@ DTSTART:20270619T113000Z
 DTEND:20270619T123000Z
 SUMMARY:F1 · Großer Preis von Portugal — FP3
 LOCATION:Portimão
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-2027-Qualifying@apex-motorsport
@@ -1437,7 +1753,9 @@ DTSTART:20270619T150000Z
 DTEND:20270619T160000Z
 SUMMARY:F1 · Großer Preis von Portugal — Qualifying
 LOCATION:Portimão
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f19-2027-Rennen@apex-motorsport
@@ -1446,7 +1764,9 @@ DTSTART:20270620T140000Z
 DTEND:20270620T160000Z
 SUMMARY:F1 · Großer Preis von Portugal — Rennen
 LOCATION:Portimão
-DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão
+DESCRIPTION:APEX · Formel 1 · Lauf 9 · Portimão\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-2027-FP1@apex-motorsport
@@ -1455,7 +1775,9 @@ DTSTART:20270702T113000Z
 DTEND:20270702T123000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — FP1
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-2027-SprintQuali@apex-motorsport
@@ -1464,7 +1786,9 @@ DTSTART:20270702T153000Z
 DTEND:20270702T163000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Sprint-Quali
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-2027-Sprint@apex-motorsport
@@ -1473,7 +1797,9 @@ DTSTART:20270703T110000Z
 DTEND:20270703T114500Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Sprint
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-2027-Qualifying@apex-motorsport
@@ -1482,7 +1808,9 @@ DTSTART:20270703T150000Z
 DTEND:20270703T160000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Qualifying
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-2027-Rennen@apex-motorsport
@@ -1491,7 +1819,9 @@ DTSTART:20270704T140000Z
 DTEND:20270704T160000Z
 SUMMARY:F1 · Großer Preis von Großbritannien · Sprint — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Silverstone\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-2027-FP1@apex-motorsport
@@ -1500,7 +1830,9 @@ DTSTART:20270709T113000Z
 DTEND:20270709T123000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP1
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-2027-FP2@apex-motorsport
@@ -1509,7 +1841,9 @@ DTSTART:20270709T150000Z
 DTEND:20270709T160000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP2
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-2027-FP3@apex-motorsport
@@ -1518,7 +1852,9 @@ DTSTART:20270710T103000Z
 DTEND:20270710T113000Z
 SUMMARY:F1 · Großer Preis von Österreich — FP3
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-2027-Qualifying@apex-motorsport
@@ -1527,7 +1863,9 @@ DTSTART:20270710T140000Z
 DTEND:20270710T150000Z
 SUMMARY:F1 · Großer Preis von Österreich — Qualifying
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f111-2027-Rennen@apex-motorsport
@@ -1536,7 +1874,9 @@ DTSTART:20270711T130000Z
 DTEND:20270711T150000Z
 SUMMARY:F1 · Großer Preis von Österreich — Rennen
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring
+DESCRIPTION:APEX · Formel 1 · Lauf 11 · Red Bull Ring\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-2027-FP1@apex-motorsport
@@ -1545,7 +1885,9 @@ DTSTART:20270723T113000Z
 DTEND:20270723T123000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP1
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-2027-FP2@apex-motorsport
@@ -1554,7 +1896,9 @@ DTSTART:20270723T150000Z
 DTEND:20270723T160000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP2
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-2027-FP3@apex-motorsport
@@ -1563,7 +1907,9 @@ DTSTART:20270724T103000Z
 DTEND:20270724T113000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP3
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-2027-Qualifying@apex-motorsport
@@ -1572,7 +1918,9 @@ DTSTART:20270724T140000Z
 DTEND:20270724T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Qualifying
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-2027-Rennen@apex-motorsport
@@ -1581,7 +1929,9 @@ DTSTART:20270725T130000Z
 DTEND:20270725T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Rennen
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-FP1@apex-motorsport
@@ -1590,7 +1940,9 @@ DTSTART:20270730T113000Z
 DTEND:20270730T123000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP1
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-FP2@apex-motorsport
@@ -1599,7 +1951,9 @@ DTSTART:20270730T150000Z
 DTEND:20270730T160000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP2
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-FP3@apex-motorsport
@@ -1608,7 +1962,9 @@ DTSTART:20270731T103000Z
 DTEND:20270731T113000Z
 SUMMARY:F1 · Großer Preis von Ungarn — FP3
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-Qualifying@apex-motorsport
@@ -1617,7 +1973,9 @@ DTSTART:20270731T140000Z
 DTEND:20270731T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Qualifying
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f113-2027-Rennen@apex-motorsport
@@ -1626,7 +1984,9 @@ DTSTART:20270801T130000Z
 DTEND:20270801T150000Z
 SUMMARY:F1 · Großer Preis von Ungarn — Rennen
 LOCATION:Hungaroring
-DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring
+DESCRIPTION:APEX · Formel 1 · Lauf 13 · Hungaroring\nZeitplan und Wertun
+ g: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-FP1@apex-motorsport
@@ -1635,7 +1995,9 @@ DTSTART:20270903T103000Z
 DTEND:20270903T113000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — FP1
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-SprintQuali@apex-motorsport
@@ -1644,7 +2006,9 @@ DTSTART:20270903T143000Z
 DTEND:20270903T153000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Sprint-Quali
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Sprint@apex-motorsport
@@ -1653,7 +2017,9 @@ DTSTART:20270904T100000Z
 DTEND:20270904T104500Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Sprint
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Qualifying@apex-motorsport
@@ -1662,7 +2028,9 @@ DTSTART:20270904T140000Z
 DTEND:20270904T150000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Qualifying
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-2027-Rennen@apex-motorsport
@@ -1671,7 +2039,9 @@ DTSTART:20270905T130000Z
 DTEND:20270905T150000Z
 SUMMARY:F1 · Großer Preis von Italien · Sprint — Rennen
 LOCATION:Monza
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Monza\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-2027-FP1@apex-motorsport
@@ -1680,7 +2050,9 @@ DTSTART:20270910T113000Z
 DTEND:20270910T123000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP1
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-2027-FP2@apex-motorsport
@@ -1689,7 +2061,9 @@ DTSTART:20270910T150000Z
 DTEND:20270910T160000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP2
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-2027-FP3@apex-motorsport
@@ -1698,7 +2072,9 @@ DTSTART:20270911T103000Z
 DTEND:20270911T113000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP3
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-2027-Qualifying@apex-motorsport
@@ -1707,7 +2083,9 @@ DTSTART:20270911T140000Z
 DTEND:20270911T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Qualifying
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-2027-Rennen@apex-motorsport
@@ -1716,7 +2094,9 @@ DTSTART:20270912T130000Z
 DTEND:20270912T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Rennen
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-2027-FP1@apex-motorsport
@@ -1725,7 +2105,9 @@ DTSTART:20270924T083000Z
 DTEND:20270924T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP1
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-2027-FP2@apex-motorsport
@@ -1734,7 +2116,9 @@ DTSTART:20270924T120000Z
 DTEND:20270924T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP2
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-2027-FP3@apex-motorsport
@@ -1743,7 +2127,9 @@ DTSTART:20270925T083000Z
 DTEND:20270925T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP3
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-2027-Qualifying@apex-motorsport
@@ -1752,7 +2138,9 @@ DTSTART:20270925T120000Z
 DTEND:20270925T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Qualifying
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-2027-Rennen@apex-motorsport
@@ -1761,7 +2149,9 @@ DTSTART:20270926T110000Z
 DTEND:20270926T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Rennen
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-FP1@apex-motorsport
@@ -1770,7 +2160,9 @@ DTSTART:20271001T103000Z
 DTEND:20271001T113000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP1
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-FP2@apex-motorsport
@@ -1779,7 +2171,9 @@ DTSTART:20271001T140000Z
 DTEND:20271001T150000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP2
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-FP3@apex-motorsport
@@ -1788,7 +2182,9 @@ DTSTART:20271002T093000Z
 DTEND:20271002T103000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP3
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-Qualifying@apex-motorsport
@@ -1797,7 +2193,9 @@ DTSTART:20271002T130000Z
 DTEND:20271002T140000Z
 SUMMARY:F1 · Großer Preis der Türkei — Qualifying
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-Rennen@apex-motorsport
@@ -1806,7 +2204,9 @@ DTSTART:20271003T120000Z
 DTEND:20271003T140000Z
 SUMMARY:F1 · Großer Preis der Türkei — Rennen
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-FP1@apex-motorsport
@@ -1815,7 +2215,9 @@ DTSTART:20271008T093000Z
 DTEND:20271008T103000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP1
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-FP2@apex-motorsport
@@ -1824,7 +2226,9 @@ DTSTART:20271008T130000Z
 DTEND:20271008T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP2
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-FP3@apex-motorsport
@@ -1833,7 +2237,9 @@ DTSTART:20271009T093000Z
 DTEND:20271009T103000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP3
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-Qualifying@apex-motorsport
@@ -1842,7 +2248,9 @@ DTSTART:20271009T130000Z
 DTEND:20271009T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — Qualifying
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-Rennen@apex-motorsport
@@ -1851,7 +2259,9 @@ DTSTART:20271010T120000Z
 DTEND:20271010T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — Rennen
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-2027-FP1@apex-motorsport
@@ -1860,7 +2270,9 @@ DTSTART:20271022T173000Z
 DTEND:20271022T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP1
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-2027-FP2@apex-motorsport
@@ -1869,7 +2281,9 @@ DTSTART:20271022T210000Z
 DTEND:20271022T220000Z
 SUMMARY:F1 · Großer Preis der USA — FP2
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-2027-FP3@apex-motorsport
@@ -1878,7 +2292,9 @@ DTSTART:20271023T173000Z
 DTEND:20271023T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP3
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-2027-Qualifying@apex-motorsport
@@ -1887,7 +2303,9 @@ DTSTART:20271023T210000Z
 DTEND:20271023T220000Z
 SUMMARY:F1 · Großer Preis der USA — Qualifying
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f119-2027-Rennen@apex-motorsport
@@ -1896,7 +2314,9 @@ DTSTART:20271024T200000Z
 DTEND:20271024T220000Z
 SUMMARY:F1 · Großer Preis der USA — Rennen
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 19 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-FP1@apex-motorsport
@@ -1905,7 +2325,9 @@ DTSTART:20271029T173000Z
 DTEND:20271029T183000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP1
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-FP2@apex-motorsport
@@ -1914,7 +2336,9 @@ DTSTART:20271029T210000Z
 DTEND:20271029T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP2
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-FP3@apex-motorsport
@@ -1923,7 +2347,9 @@ DTSTART:20271030T173000Z
 DTEND:20271030T183000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP3
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-Qualifying@apex-motorsport
@@ -1932,7 +2358,9 @@ DTSTART:20271030T210000Z
 DTEND:20271030T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Qualifying
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-Rennen@apex-motorsport
@@ -1941,7 +2369,9 @@ DTSTART:20271031T200000Z
 DTEND:20271031T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Rennen
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-FP1@apex-motorsport
@@ -1950,7 +2380,9 @@ DTSTART:20271105T143000Z
 DTEND:20271105T153000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — FP1
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-SprintQuali@apex-motorsport
@@ -1959,7 +2391,9 @@ DTSTART:20271105T183000Z
 DTEND:20271105T193000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Sprint-Quali
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Sprint@apex-motorsport
@@ -1968,7 +2402,9 @@ DTSTART:20271106T140000Z
 DTEND:20271106T144500Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Sprint
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Qualifying@apex-motorsport
@@ -1977,7 +2413,9 @@ DTSTART:20271106T180000Z
 DTEND:20271106T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Qualifying
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Rennen@apex-motorsport
@@ -1986,7 +2424,9 @@ DTSTART:20271107T170000Z
 DTEND:20271107T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Rennen
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-FP1@apex-motorsport
@@ -1995,7 +2435,9 @@ DTSTART:20271119T003000Z
 DTEND:20271119T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP1
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-FP2@apex-motorsport
@@ -2004,7 +2446,9 @@ DTSTART:20271119T040000Z
 DTEND:20271119T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP2
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-FP3@apex-motorsport
@@ -2013,7 +2457,9 @@ DTSTART:20271120T003000Z
 DTEND:20271120T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP3
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-Qualifying@apex-motorsport
@@ -2022,7 +2468,9 @@ DTSTART:20271120T040000Z
 DTEND:20271120T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Qualifying
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-Rennen@apex-motorsport
@@ -2031,7 +2479,9 @@ DTSTART:20271121T040000Z
 DTEND:20271121T060000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Rennen
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-FP1@apex-motorsport
@@ -2040,7 +2490,9 @@ DTSTART:20271203T133000Z
 DTEND:20271203T143000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-SprintQuali@apex-motorsport
@@ -2049,7 +2501,9 @@ DTSTART:20271203T173000Z
 DTEND:20271203T183000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Sprint-Quali
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Sprint@apex-motorsport
@@ -2058,7 +2512,9 @@ DTSTART:20271204T140000Z
 DTEND:20271204T144500Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Sprint
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Qualifying@apex-motorsport
@@ -2067,7 +2523,9 @@ DTSTART:20271204T180000Z
 DTEND:20271204T190000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Rennen@apex-motorsport
@@ -2076,7 +2534,9 @@ DTSTART:20271205T160000Z
 DTEND:20271205T180000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-FP1@apex-motorsport
@@ -2085,7 +2545,9 @@ DTSTART:20271210T093000Z
 DTEND:20271210T103000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — FP1
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-SprintQuali@apex-motorsport
@@ -2094,7 +2556,9 @@ DTSTART:20271210T133000Z
 DTEND:20271210T143000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Sprint-Quali
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Sprint@apex-motorsport
@@ -2103,7 +2567,9 @@ DTSTART:20271211T100000Z
 DTEND:20271211T104500Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Sprint
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Qualifying@apex-motorsport
@@ -2112,7 +2578,9 @@ DTSTART:20271211T140000Z
 DTEND:20271211T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Rennen@apex-motorsport
@@ -2121,6 +2589,8 @@ DTSTART:20271212T130000Z
 DTEND:20271212T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

@@ -16,7 +16,10 @@ DTEND;VALUE=DATE:20260302
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von St. Petersburg
 LOCATION:St. Petersburg
-DESCRIPTION:APEX · IndyCar · Lauf 1 · St. Petersburg — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 1 · St. Petersburg — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar2-ganztag@apex-motorsport
@@ -26,7 +29,10 @@ DTEND;VALUE=DATE:20260308
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Phoenix 250
 LOCATION:Phoenix
-DESCRIPTION:APEX · IndyCar · Lauf 2 · Phoenix — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 2 · Phoenix — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyc
+ ar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar3-ganztag@apex-motorsport
@@ -36,7 +42,10 @@ DTEND;VALUE=DATE:20260316
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Arlington
 LOCATION:Arlington
-DESCRIPTION:APEX · IndyCar · Lauf 3 · Arlington — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 3 · Arlington — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar4-ganztag@apex-motorsport
@@ -46,7 +55,10 @@ DTEND;VALUE=DATE:20260330
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Alabama
 LOCATION:Barber
-DESCRIPTION:APEX · IndyCar · Lauf 4 · Barber — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 4 · Barber — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyca
+ r/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar5-ganztag@apex-motorsport
@@ -56,7 +68,10 @@ DTEND;VALUE=DATE:20260420
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Long Beach
 LOCATION:Long Beach
-DESCRIPTION:APEX · IndyCar · Lauf 5 · Long Beach — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 5 · Long Beach — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar6-ganztag@apex-motorsport
@@ -66,7 +81,10 @@ DTEND;VALUE=DATE:20260510
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Indianapolis
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IndyCar · Lauf 6 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 6 · Indianapolis — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar7-ganztag@apex-motorsport
@@ -76,7 +94,10 @@ DTEND;VALUE=DATE:20260525
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · 110. Indianapolis 500
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IndyCar · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 7 · Indianapolis — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar8-ganztag@apex-motorsport
@@ -86,7 +107,10 @@ DTEND;VALUE=DATE:20260601
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Detroit
 LOCATION:Detroit
-DESCRIPTION:APEX · IndyCar · Lauf 8 · Detroit — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 8 · Detroit — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyc
+ ar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar9-ganztag@apex-motorsport
@@ -96,7 +120,10 @@ DTEND;VALUE=DATE:20260608
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Gateway 500
 LOCATION:Gateway
-DESCRIPTION:APEX · IndyCar · Lauf 9 · Gateway — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 9 · Gateway — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyc
+ ar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar10-ganztag@apex-motorsport
@@ -106,7 +133,10 @@ DTEND;VALUE=DATE:20260622
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Road America
 LOCATION:Road America
-DESCRIPTION:APEX · IndyCar · Lauf 10 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 10 · Road America — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar11-ganztag@apex-motorsport
@@ -116,7 +146,10 @@ DTEND;VALUE=DATE:20260706
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Indy 200 Mid-Ohio
 LOCATION:Mid-Ohio
-DESCRIPTION:APEX · IndyCar · Lauf 11 · Mid-Ohio — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 11 · Mid-Ohio — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar12-ganztag@apex-motorsport
@@ -126,7 +159,10 @@ DTEND;VALUE=DATE:20260721
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Music City Grand Prix
 LOCATION:Nashville
-DESCRIPTION:APEX · IndyCar · Lauf 12 · Nashville — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 12 · Nashville — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar13-ganztag@apex-motorsport
@@ -136,7 +172,10 @@ DTEND;VALUE=DATE:20260810
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Portland
 LOCATION:Portland
-DESCRIPTION:APEX · IndyCar · Lauf 13 · Portland — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 13 · Portland — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar14-ganztag@apex-motorsport
@@ -146,7 +185,10 @@ DTEND;VALUE=DATE:20260817
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Indy Markham
 LOCATION:Markham
-DESCRIPTION:APEX · IndyCar · Lauf 14 · Markham — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 14 · Markham — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indy
+ car/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar15-ganztag@apex-motorsport
@@ -156,7 +198,10 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Freedom 250 Washington
 LOCATION:Washington
-DESCRIPTION:APEX · IndyCar · Lauf 15 · Washington — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 15 · Washington — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/i
+ ndycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar16-ganztag@apex-motorsport
@@ -166,7 +211,10 @@ DTEND;VALUE=DATE:20260831
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Milwaukee Mile · Rennen 1
 LOCATION:Milwaukee
-DESCRIPTION:APEX · IndyCar · Lauf 16 · Milwaukee — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 16 · Milwaukee — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar17-ganztag@apex-motorsport
@@ -176,7 +224,10 @@ DTEND;VALUE=DATE:20260831
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Milwaukee Mile · Rennen 2
 LOCATION:Milwaukee
-DESCRIPTION:APEX · IndyCar · Lauf 17 · Milwaukee — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 17 · Milwaukee — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar18-ganztag@apex-motorsport
@@ -186,7 +237,10 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Monterey · Finale
 LOCATION:Laguna Seca
-DESCRIPTION:APEX · IndyCar · Lauf 18 · Laguna Seca — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 18 · Laguna Seca — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar1-2027-ganztag@apex-motorsport
@@ -196,7 +250,10 @@ DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von St. Petersburg
 LOCATION:St. Petersburg
-DESCRIPTION:APEX · IndyCar · Lauf 1 · St. Petersburg — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 1 · St. Petersburg — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar2-2027-ganztag@apex-motorsport
@@ -206,7 +263,10 @@ DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Phoenix 250
 LOCATION:Phoenix
-DESCRIPTION:APEX · IndyCar · Lauf 2 · Phoenix — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 2 · Phoenix — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyc
+ ar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar3-2027-ganztag@apex-motorsport
@@ -216,7 +276,10 @@ DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Arlington
 LOCATION:Arlington
-DESCRIPTION:APEX · IndyCar · Lauf 3 · Arlington — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 3 · Arlington — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar4-2027-ganztag@apex-motorsport
@@ -226,7 +289,10 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Alabama
 LOCATION:Barber
-DESCRIPTION:APEX · IndyCar · Lauf 4 · Barber — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 4 · Barber — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyca
+ r/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar5-2027-ganztag@apex-motorsport
@@ -236,7 +302,10 @@ DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Long Beach
 LOCATION:Long Beach
-DESCRIPTION:APEX · IndyCar · Lauf 5 · Long Beach — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 5 · Long Beach — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar6-2027-ganztag@apex-motorsport
@@ -246,7 +315,10 @@ DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Kansas Speedway
 LOCATION:Kansas
-DESCRIPTION:APEX · IndyCar · Lauf 6 · Kansas — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 6 · Kansas — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyca
+ r/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar7-2027-ganztag@apex-motorsport
@@ -256,7 +328,10 @@ DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Indianapolis
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IndyCar · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 7 · Indianapolis — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar8-2027-ganztag@apex-motorsport
@@ -266,7 +341,10 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · 111. Indianapolis 500
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IndyCar · Lauf 8 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 8 · Indianapolis — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar9-2027-ganztag@apex-motorsport
@@ -276,7 +354,10 @@ DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Detroit
 LOCATION:Detroit
-DESCRIPTION:APEX · IndyCar · Lauf 9 · Detroit — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 9 · Detroit — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indyc
+ ar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar10-2027-ganztag@apex-motorsport
@@ -286,7 +367,10 @@ DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Gateway 500
 LOCATION:Gateway
-DESCRIPTION:APEX · IndyCar · Lauf 10 · Gateway — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 10 · Gateway — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indy
+ car/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar11-2027-ganztag@apex-motorsport
@@ -296,7 +380,10 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Road America
 LOCATION:Road America
-DESCRIPTION:APEX · IndyCar · Lauf 11 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 11 · Road America — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar12-2027-ganztag@apex-motorsport
@@ -306,7 +393,10 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Indy 200 Mid-Ohio
 LOCATION:Mid-Ohio
-DESCRIPTION:APEX · IndyCar · Lauf 12 · Mid-Ohio — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 12 · Mid-Ohio — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar13-2027-ganztag@apex-motorsport
@@ -316,7 +406,10 @@ DTEND;VALUE=DATE:20270719
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Barcelona
 LOCATION:Barcelona
-DESCRIPTION:APEX · IndyCar · Lauf 13 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 13 · Barcelona — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar14-2027-ganztag@apex-motorsport
@@ -326,7 +419,10 @@ DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Portland
 LOCATION:Portland
-DESCRIPTION:APEX · IndyCar · Lauf 14 · Portland — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 14 · Portland — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/ind
+ ycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar15-2027-ganztag@apex-motorsport
@@ -336,7 +432,10 @@ DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Indy Markham
 LOCATION:Markham
-DESCRIPTION:APEX · IndyCar · Lauf 15 · Markham — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 15 · Markham — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/indy
+ car/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar16-2027-ganztag@apex-motorsport
@@ -346,7 +445,10 @@ DTEND;VALUE=DATE:20270829
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Milwaukee Mile · Rennen 1
 LOCATION:Milwaukee
-DESCRIPTION:APEX · IndyCar · Lauf 16 · Milwaukee — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 16 · Milwaukee — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar17-2027-ganztag@apex-motorsport
@@ -356,7 +458,10 @@ DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Milwaukee Mile · Rennen 2
 LOCATION:Milwaukee
-DESCRIPTION:APEX · IndyCar · Lauf 17 · Milwaukee — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 17 · Milwaukee — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/in
+ dycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-indycar18-2027-ganztag@apex-motorsport
@@ -366,6 +471,9 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Grand Prix von Monterey · Finale
 LOCATION:Laguna Seca
-DESCRIPTION:APEX · IndyCar · Lauf 18 · Laguna Seca — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IndyCar · Lauf 18 · Laguna Seca — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 END:VCALENDAR

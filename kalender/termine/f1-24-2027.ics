@@ -10,7 +10,9 @@ DTSTART:20271210T093000Z
 DTEND:20271210T103000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — FP1
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271210T133000Z
 DTEND:20271210T143000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Sprint-Quali
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271211T100000Z
 DTEND:20271211T104500Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Sprint
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271211T140000Z
 DTEND:20271211T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Qualifying
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f124-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271212T130000Z
 DTEND:20271212T150000Z
 SUMMARY:F1 · Großer Preis von Abu Dhabi · Sprint — Rennen
 LOCATION:Yas Marina
-DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina
+DESCRIPTION:APEX · Formel 1 · Lauf 24 · Yas Marina\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

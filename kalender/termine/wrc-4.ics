@@ -10,7 +10,9 @@ DTSTART:20260409T060000Z
 DTEND:20260409T083000Z
 SUMMARY:WRC · Rallye Kroatien — Shakedown
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260410T060000Z
 DTEND:20260410T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 1
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260411T060000Z
 DTEND:20260411T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 2
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260412T060000Z
 DTEND:20260412T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 3
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260412T101500Z
 DTEND:20260412T104500Z
 SUMMARY:WRC · Rallye Kroatien — Power Stage
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

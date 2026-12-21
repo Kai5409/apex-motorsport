@@ -10,7 +10,9 @@ DTSTART:20260214T093000Z
 DTEND:20260214T103000Z
 SUMMARY:F·E · Jeddah E-Prix II — Freies Training
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260214T114000Z
 DTEND:20260214T124000Z
 SUMMARY:F·E · Jeddah E-Prix II — Qualifying
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe5-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260214T180000Z
 DTEND:20260214T185000Z
 SUMMARY:F·E · Jeddah E-Prix II — Rennen
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda
+DESCRIPTION:APEX · Formel E · Lauf 5 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

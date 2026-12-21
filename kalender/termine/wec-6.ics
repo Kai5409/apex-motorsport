@@ -10,7 +10,9 @@ DTSTART:20260925T020000Z
 DTEND:20260925T030000Z
 SUMMARY:WEC · 6 Stunden von Fuji — FP1
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260925T063000Z
 DTEND:20260925T073000Z
 SUMMARY:WEC · 6 Stunden von Fuji — FP2
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260926T013000Z
 DTEND:20260926T023000Z
 SUMMARY:WEC · 6 Stunden von Fuji — FP3
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-Hyperpole@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260926T052000Z
 DTEND:20260926T062000Z
 SUMMARY:WEC · 6 Stunden von Fuji — Hyperpole
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-Rennen6h@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260927T020000Z
 DTEND:20260927T080000Z
 SUMMARY:WEC · 6 Stunden von Fuji — Rennen (6h)
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

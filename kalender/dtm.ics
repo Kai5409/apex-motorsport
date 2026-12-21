@@ -15,7 +15,9 @@ DTSTART:20260424T113000Z
 DTEND:20260424T123000Z
 SUMMARY:DTM · DTM Spielberg — Freies Training
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm1-Qualifying1@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20260425T074000Z
 DTEND:20260425T084000Z
 SUMMARY:DTM · DTM Spielberg — Qualifying 1
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm1-Rennen1@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20260425T113000Z
 DTEND:20260425T130000Z
 SUMMARY:DTM · DTM Spielberg — Rennen 1
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm1-Qualifying2@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260426T073000Z
 DTEND:20260426T083000Z
 SUMMARY:DTM · DTM Spielberg — Qualifying 2
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm1-Rennen2@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260426T113000Z
 DTEND:20260426T130000Z
 SUMMARY:DTM · DTM Spielberg — Rennen 2
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-FreiesTraining@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260522T113000Z
 DTEND:20260522T123000Z
 SUMMARY:DTM · DTM Zandvoort — Freies Training
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Qualifying1@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260523T074000Z
 DTEND:20260523T084000Z
 SUMMARY:DTM · DTM Zandvoort — Qualifying 1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Rennen1@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260523T113000Z
 DTEND:20260523T130000Z
 SUMMARY:DTM · DTM Zandvoort — Rennen 1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Qualifying2@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260524T073000Z
 DTEND:20260524T083000Z
 SUMMARY:DTM · DTM Zandvoort — Qualifying 2
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-Rennen2@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260524T113000Z
 DTEND:20260524T130000Z
 SUMMARY:DTM · DTM Zandvoort — Rennen 2
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort
+DESCRIPTION:APEX · DTM · Lauf 2 · Zandvoort\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-FreiesTraining@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260619T113000Z
 DTEND:20260619T123000Z
 SUMMARY:DTM · DTM Lausitzring — Freies Training
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Qualifying1@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260620T070000Z
 DTEND:20260620T080000Z
 SUMMARY:DTM · DTM Lausitzring — Qualifying 1
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Rennen1@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260620T113000Z
 DTEND:20260620T130000Z
 SUMMARY:DTM · DTM Lausitzring — Rennen 1
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Qualifying2@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20260621T070500Z
 DTEND:20260621T080500Z
 SUMMARY:DTM · DTM Lausitzring — Qualifying 2
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-Rennen2@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20260621T113000Z
 DTEND:20260621T130000Z
 SUMMARY:DTM · DTM Lausitzring — Rennen 2
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-FreiesTraining@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20260703T113000Z
 DTEND:20260703T123000Z
 SUMMARY:DTM · DTM Norisring — Freies Training
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Qualifying1@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20260704T070000Z
 DTEND:20260704T080000Z
 SUMMARY:DTM · DTM Norisring — Qualifying 1
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Rennen1@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20260704T113000Z
 DTEND:20260704T130000Z
 SUMMARY:DTM · DTM Norisring — Rennen 1
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Qualifying2@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20260705T070500Z
 DTEND:20260705T080500Z
 SUMMARY:DTM · DTM Norisring — Qualifying 2
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Rennen2@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20260705T113000Z
 DTEND:20260705T130000Z
 SUMMARY:DTM · DTM Norisring — Rennen 2
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-FreiesTraining@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20260724T113000Z
 DTEND:20260724T123000Z
 SUMMARY:DTM · DTM Oschersleben — Freies Training
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben
+DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-Qualifying1@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20260725T070000Z
 DTEND:20260725T080000Z
 SUMMARY:DTM · DTM Oschersleben — Qualifying 1
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben
+DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-Rennen1@apex-motorsport
@@ -213,7 +257,9 @@ DTSTART:20260725T113000Z
 DTEND:20260725T130000Z
 SUMMARY:DTM · DTM Oschersleben — Rennen 1
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben
+DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-Qualifying2@apex-motorsport
@@ -222,7 +268,9 @@ DTSTART:20260726T070500Z
 DTEND:20260726T080500Z
 SUMMARY:DTM · DTM Oschersleben — Qualifying 2
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben
+DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-Rennen2@apex-motorsport
@@ -231,7 +279,9 @@ DTSTART:20260726T113000Z
 DTEND:20260726T130000Z
 SUMMARY:DTM · DTM Oschersleben — Rennen 2
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben
+DESCRIPTION:APEX · DTM · Lauf 5 · Oschersleben\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-FreiesTraining@apex-motorsport
@@ -240,7 +290,9 @@ DTSTART:20260814T113000Z
 DTEND:20260814T123000Z
 SUMMARY:DTM · DTM Nürburgring — Freies Training
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-Qualifying1@apex-motorsport
@@ -249,7 +301,9 @@ DTSTART:20260815T070000Z
 DTEND:20260815T080000Z
 SUMMARY:DTM · DTM Nürburgring — Qualifying 1
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-Rennen1@apex-motorsport
@@ -258,7 +312,9 @@ DTSTART:20260815T113000Z
 DTEND:20260815T130000Z
 SUMMARY:DTM · DTM Nürburgring — Rennen 1
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-Qualifying2@apex-motorsport
@@ -267,7 +323,9 @@ DTSTART:20260816T070500Z
 DTEND:20260816T080500Z
 SUMMARY:DTM · DTM Nürburgring — Qualifying 2
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-Rennen2@apex-motorsport
@@ -276,7 +334,9 @@ DTSTART:20260816T113000Z
 DTEND:20260816T130000Z
 SUMMARY:DTM · DTM Nürburgring — Rennen 2
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring\nZeitplan und Wertung: ht
+ tps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-FreiesTraining@apex-motorsport
@@ -285,7 +345,9 @@ DTSTART:20260911T113000Z
 DTEND:20260911T123000Z
 SUMMARY:DTM · DTM Sachsenring — Freies Training
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Qualifying1@apex-motorsport
@@ -294,7 +356,9 @@ DTSTART:20260912T070000Z
 DTEND:20260912T080000Z
 SUMMARY:DTM · DTM Sachsenring — Qualifying 1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Rennen1@apex-motorsport
@@ -303,7 +367,9 @@ DTSTART:20260912T113000Z
 DTEND:20260912T130000Z
 SUMMARY:DTM · DTM Sachsenring — Rennen 1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Qualifying2@apex-motorsport
@@ -312,7 +378,9 @@ DTSTART:20260913T070500Z
 DTEND:20260913T080500Z
 SUMMARY:DTM · DTM Sachsenring — Qualifying 2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Rennen2@apex-motorsport
@@ -321,7 +389,9 @@ DTSTART:20260913T113000Z
 DTEND:20260913T130000Z
 SUMMARY:DTM · DTM Sachsenring — Rennen 2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-FreiesTraining@apex-motorsport
@@ -330,7 +400,9 @@ DTSTART:20261009T100500Z
 DTEND:20261009T110500Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Freies Training
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-FreiesTraining2@apex-motorsport
@@ -339,7 +411,9 @@ DTSTART:20261009T133000Z
 DTEND:20261009T143000Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Freies Training 2
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-Qualifying1@apex-motorsport
@@ -348,7 +422,9 @@ DTSTART:20261010T073500Z
 DTEND:20261010T083500Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Qualifying 1
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-Rennen1@apex-motorsport
@@ -357,7 +433,9 @@ DTSTART:20261010T113000Z
 DTEND:20261010T130000Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Rennen 1
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-Qualifying2@apex-motorsport
@@ -366,7 +444,9 @@ DTSTART:20261011T073000Z
 DTEND:20261011T083000Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Qualifying 2
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-Rennen2@apex-motorsport
@@ -375,7 +455,9 @@ DTSTART:20261011T143000Z
 DTEND:20261011T160000Z
 SUMMARY:DTM · DTM Hockenheim (Finale) — Rennen 2
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring\nZeitplan und Wertung: 
+ https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm1-2027-ganztag@apex-motorsport
@@ -385,7 +467,10 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Spielberg
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 1 · Red Bull Ring — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm
+ /
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm2-2027-ganztag@apex-motorsport
@@ -395,7 +480,9 @@ DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Oschersleben
 LOCATION:Oschersleben
-DESCRIPTION:APEX · DTM · Lauf 2 · Oschersleben — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 2 · Oschersleben — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm3-2027-ganztag@apex-motorsport
@@ -405,7 +492,9 @@ DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Lausitzring
 LOCATION:Lausitzring
-DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 3 · Lausitzring — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-2027-ganztag@apex-motorsport
@@ -415,7 +504,9 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Norisring
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm5-2027-ganztag@apex-motorsport
@@ -425,7 +516,9 @@ DTEND;VALUE=DATE:20270809
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Zandvoort
 LOCATION:Zandvoort
-DESCRIPTION:APEX · DTM · Lauf 5 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 5 · Zandvoort — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm6-2027-ganztag@apex-motorsport
@@ -435,7 +528,9 @@ DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Nürburgring
 LOCATION:Nürburgring
-DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 6 · Nürburgring — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-2027-ganztag@apex-motorsport
@@ -445,7 +540,9 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Sachsenring
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm8-2027-ganztag@apex-motorsport
@@ -455,6 +552,9 @@ DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
 SUMMARY:DTM · DTM Hockenheim (Finale)
 LOCATION:Hockenheimring
-DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · DTM · Lauf 8 · Hockenheimring — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/dt
+ m/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 END:VCALENDAR

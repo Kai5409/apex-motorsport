@@ -10,7 +10,9 @@ DTSTART:20271008T093000Z
 DTEND:20271008T103000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP1
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271008T130000Z
 DTEND:20271008T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP2
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271009T093000Z
 DTEND:20271009T103000Z
 SUMMARY:F1 · Großer Preis von Singapur — FP3
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271009T130000Z
 DTEND:20271009T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — Qualifying
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271010T120000Z
 DTEND:20271010T140000Z
 SUMMARY:F1 · Großer Preis von Singapur — Rennen
 LOCATION:Singapur
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · Singapur\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

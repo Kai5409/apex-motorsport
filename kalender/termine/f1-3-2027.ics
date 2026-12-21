@@ -10,7 +10,9 @@ DTSTART:20270402T013000Z
 DTEND:20270402T023000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — FP1
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270402T053000Z
 DTEND:20270402T063000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Sprint-Quali
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270403T010000Z
 DTEND:20270403T014500Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Sprint
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270403T050000Z
 DTEND:20270403T060000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Qualifying
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f13-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270404T050000Z
 DTEND:20270404T070000Z
 SUMMARY:F1 · Großer Preis von Australien · Sprint — Rennen
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 3 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

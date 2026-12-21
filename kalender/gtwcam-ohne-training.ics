@@ -4,7 +4,8 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX · GT World Challenge America (ohne Trainings)
-X-WR-CALDESC:GT World Challenge America — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-CALDESC:GT World Challenge America — Rennen\, Sprints und Qualifying
+  in deutscher Zeit
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -16,7 +17,10 @@ DTEND;VALUE=DATE:20260330
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Sonoma
 LOCATION:Sonoma
-DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam2-ganztag@apex-motorsport
@@ -26,7 +30,10 @@ DTEND;VALUE=DATE:20260427
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · COTA
 LOCATION:COTA
-DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam3-ganztag@apex-motorsport
@@ -36,7 +43,10 @@ DTEND;VALUE=DATE:20260511
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Sebring
 LOCATION:Sebring
-DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Sebring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Sebring — gan
+ ztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ap
+ exkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam4-ganztag@apex-motorsport
@@ -46,7 +56,10 @@ DTEND;VALUE=DATE:20260615
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Road Atlanta
 LOCATION:Road Atlanta
-DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam5-ganztag@apex-motorsport
@@ -56,7 +69,10 @@ DTEND;VALUE=DATE:20260831
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Road America
 LOCATION:Road America
-DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam6-ganztag@apex-motorsport
@@ -66,7 +82,10 @@ DTEND;VALUE=DATE:20260928
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Barber
 LOCATION:Barber
-DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam7-ganztag@apex-motorsport
@@ -76,7 +95,10 @@ DTEND;VALUE=DATE:20261011
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Indianapolis 8 Hour · Finale
 LOCATION:Indianapolis
-DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam1-2027-ganztag@apex-motorsport
@@ -86,7 +108,10 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Sonoma
 LOCATION:Sonoma
-DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam2-2027-ganztag@apex-motorsport
@@ -96,7 +121,10 @@ DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Texas 8 Hour
 LOCATION:COTA
-DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam3-2027-ganztag@apex-motorsport
@@ -106,7 +134,10 @@ DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Watkins Glen
 LOCATION:Watkins Glen
-DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Watkins Glen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Watkins Glen 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam4-2027-ganztag@apex-motorsport
@@ -116,7 +147,10 @@ DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Road Atlanta
 LOCATION:Road Atlanta
-DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam5-2027-ganztag@apex-motorsport
@@ -126,7 +160,10 @@ DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Road America
 LOCATION:Road America
-DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam6-2027-ganztag@apex-motorsport
@@ -136,7 +173,10 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Barber
 LOCATION:Barber
-DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam7-2027-ganztag@apex-motorsport
@@ -146,6 +186,9 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:GTWC Amerika · Indianapolis · Finale
 LOCATION:Indianapolis
-DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
 END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,9 @@ DTSTART:20271119T003000Z
 DTEND:20271119T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP1
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271119T040000Z
 DTEND:20271119T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP2
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271120T003000Z
 DTEND:20271120T013000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — FP3
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271120T040000Z
 DTEND:20271120T050000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Qualifying
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271121T040000Z
 DTEND:20271121T060000Z
 SUMMARY:F1 · Großer Preis von Las Vegas — Rennen
 LOCATION:Las Vegas
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Las Vegas\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

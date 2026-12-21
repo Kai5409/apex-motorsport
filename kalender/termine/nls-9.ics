@@ -10,7 +10,9 @@ DTSTART:20260913T063000Z
 DTEND:20260913T080000Z
 SUMMARY:NLS · 66. ADAC ACAS Cup — Qualifying
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 9 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 9 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-nls9-Rennen4h@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260913T100000Z
 DTEND:20260913T140000Z
 SUMMARY:NLS · 66. ADAC ACAS Cup — Rennen (4h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 9 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 9 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

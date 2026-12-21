@@ -10,7 +10,9 @@ DTSTART:20260821T103000Z
 DTEND:20260821T113000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — FP1
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260821T143000Z
 DTEND:20260821T153000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Sprint-Quali
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260822T100000Z
 DTEND:20260822T104500Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Sprint
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260822T140000Z
 DTEND:20260822T150000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Qualifying
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f112-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260823T130000Z
 DTEND:20260823T150000Z
 SUMMARY:F1 · Großer Preis der Niederlande · Sprint — Rennen
 LOCATION:Zandvoort
-DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort
+DESCRIPTION:APEX · Formel 1 · Lauf 12 · Zandvoort\nZeitplan und Wertung:
+  https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

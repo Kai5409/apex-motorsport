@@ -10,7 +10,9 @@ DTSTART:20260717T113000Z
 DTEND:20260717T123000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP1
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260717T150000Z
 DTEND:20260717T160000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP2
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260718T103000Z
 DTEND:20260718T113000Z
 SUMMARY:F1 · Großer Preis von Belgien — FP3
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260718T140000Z
 DTEND:20260718T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Qualifying
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f110-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260719T130000Z
 DTEND:20260719T150000Z
 SUMMARY:F1 · Großer Preis von Belgien — Rennen
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps
+DESCRIPTION:APEX · Formel 1 · Lauf 10 · Spa-Francorchamps\nZeitplan und 
+ Wertung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

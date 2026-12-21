@@ -10,7 +10,9 @@ DTSTART:20260612T113000Z
 DTEND:20260612T123000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP1
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260612T150000Z
 DTEND:20260612T160000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP2
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260613T103000Z
 DTEND:20260613T113000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — FP3
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260613T140000Z
 DTEND:20260613T150000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — Qualifying
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260614T130000Z
 DTEND:20260614T150000Z
 SUMMARY:F1 · Großer Preis von Barcelona-Katalonien — Rennen
 LOCATION:Barcelona
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Barcelona\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

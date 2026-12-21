@@ -10,7 +10,9 @@ DTSTART:20260605T084500Z
 DTEND:20260605T094500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — FP1
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260605T130000Z
 DTEND:20260605T140000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Practice
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260606T081000Z
 DTEND:20260606T091000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — FP2
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260606T085000Z
 DTEND:20260606T095000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Qualifying
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260606T130000Z
 DTEND:20260606T134500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Sprint
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260607T074000Z
 DTEND:20260607T084000Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Warm Up
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp8-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260607T120000Z
 DTEND:20260607T124500Z
 SUMMARY:MotoGP · Großer Preis von Ungarn — Rennen
 LOCATION:Balaton Park
-DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park
+DESCRIPTION:APEX · MotoGP · Lauf 8 · Balaton Park\nZeitplan und Wertung:
+  https://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

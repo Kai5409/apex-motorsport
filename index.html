@@ -282,6 +282,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .ev-zeiten-m{display:none;flex-wrap:wrap;gap:3px 16px;margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--paper)}
 @media(max-width:640px){.ev-zeiten{display:none}.ev-zeiten-m{display:flex}}
 .we-z{white-space:nowrap}
+.nacht{width:.86em;height:.86em;vertical-align:-.08em;margin-right:.3em;color:var(--muted)}
+/* Sessionzeilen am PC: feste Spalte (66 px) – der Mond steht links neben der Uhrzeit, ohne Umbruch und ohne die Spalte zu verbreitern */
+@media(min-width:641px){.sess-t .nacht{position:absolute;margin-left:-1.16em;margin-top:.3em}}
 .we-z span{color:var(--muted);margin-right:6px;font-size:.92em}
 .we-z.we-leer{color:var(--muted)}
 .ev-tag{color:var(--paper)}
@@ -1245,6 +1248,11 @@ function convTime(e,s){
   const d=sessionAbsDate(e,s);
   return {t:s.t, day:s.day, dt:`${String(d.getDate()).padStart(2,"0")}.${String(d.getMonth()+1).padStart(2,"0")}.`};
 }
+/* Nacht-Hinweis (21.12.2026, Q1): beginnt eine Session 00:00–05:59 deutscher Zeit (Feld t), steht vor der Uhrzeit ein
+   gefüllter Mond (Pfad wie dsw-mond) – gleich in tools/seiten.mjs (nacht), das Prüfskript vergleicht beide */
+function nacht(t){const m=/^(\d{1,2}):(\d{2})$/.exec(typeof t==="string"?t:"");return !!m&&+m[1]<6;}
+const NACHT_SVG='<svg class="nacht" role="img" aria-label="nachts" viewBox="0 0 24 24"><title>nachts (0–6 Uhr)</title><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" fill="currentColor"/></svg>';
+function nachtT(t){return (nacht(t)?NACHT_SVG:"")+t;}
 
 /* ── Kalender-Export (.ics) ── */
 function pad2(n){return String(n).padStart(2,"0");}
@@ -1272,14 +1280,22 @@ function sessDuration(e,s){const n=s.n, d=dauerAusName(n);
   if(/Power Stage/.test(n))return 30; if(/Etappe|Shakedown/.test(n))return 150;
   if(/^Sprint$/.test(n))return 45; if(/Hyperpole|Qualifying|Sprint-Quali/.test(n))return 60;
   return 60;}
+/* Link zur Seite mit Zeitplan und Hintergrund in jedem Kalendereintrag (21.12.2026, K3): Serienseite, bei Klassikern die Seite
+   des Rennens (ohne Seite serien/#klassiker) – gleich in tools/seiten.mjs (kalenderSeite, kalenderText), das Prüfskript vergleicht */
+function kalSeite(e){const S0=SERIES[e.s]||{};if(S0.kl){const g=klGross(e);return g?g.adresse+"/":"serien/#klassiker";}return (S0.seite||"serien")+"/";}
+function kalUrl(e){return "https://apexkalender.de/"+kalSeite(e);}
+function kalText(e){return ((SERIES[e.s]||{}).kl||istTest(e)?"Zeitplan":"Zeitplan und Wertung")+": "+kalUrl(e);}
+/* Zeile nach RFC 5545 bei 75 Oktetten (UTF-8) falten: Folgezeilen beginnen mit einem Leerzeichen */
+function icsFalten(z){let aus="",n=0;for(const c of String(z)){const cp=c.codePointAt(0),b=cp<128?1:cp<2048?2:cp<65536?3:4;if(n+b>75){aus+="\r\n ";n=1;}aus+=c;n+=b;}return aus;}
 function vevent(e,s){
   const start=sessionInstant(e,s), end=new Date(start.getTime()+sessDuration(e,s)*60000), S0=SERIES[e.s];
   return ["BEGIN:VEVENT","UID:apex-"+e.s+e.rd+(e.sz?"-"+e.sz:"")+"-"+s.n.replace(/\W+/g,"")+"@apex-motorsport",
     "DTSTAMP:"+icsStamp(new Date()),"DTSTART:"+icsStamp(start),"DTEND:"+icsStamp(end),
     "SUMMARY:"+icsEsc(S0.short+" · "+e.name+" — "+s.n),
     "LOCATION:"+icsEsc(e.loc),
-    "DESCRIPTION:"+icsEsc("APEX · "+S0.name+" · "+(e.sonder?sonderText(e):"Lauf "+e.rd)+" · "+e.loc),
-    "END:VEVENT"].join("\r\n");
+    "DESCRIPTION:"+icsEsc("APEX · "+S0.name+" · "+(e.sonder?sonderText(e):"Lauf "+e.rd)+" · "+e.loc+"\n"+kalText(e)),
+    "URL:"+kalUrl(e),
+    "END:VEVENT"].map(icsFalten).join("\r\n");
 }
 function downloadICS(fn,veventsArr){
   const cal=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//APEX//Motorsport-Kalender//DE","CALSCALE:GREGORIAN","METHOD:PUBLISH"].concat(veventsArr,["END:VCALENDAR"]).join("\r\n");
@@ -1936,7 +1952,7 @@ function buildSessions(e,evId,status){
     const rennen=fertig&&isRaceName(s.n)&&(!rg||liste||!!s.res)&&!s.abgesagt;
     const ct=convTime(e,s);
     const cal=s.t?`<button class="scal" title="Diese Session in den Kalender" onclick="event.stopPropagation();exportSession('${e.s}','${e.rd}',${i},'${e.sz||""}')">＋</button>`:`<span></span>`;
-    const kopf=`<span class="sess-chev">▶</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-t">${ct.t} Uhr</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span>${cal}`;
+    const kopf=`<span class="sess-chev">▶</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-t">${nachtT(ct.t)} Uhr</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span>${cal}`;
     if(rennen){
       out+=ergZeile(e,rid,kopf,ergPanel(e,s.n,erg,s.res,!!s.partial||!s.res),true);
     } else if(s.res){
@@ -1944,7 +1960,7 @@ function buildSessions(e,evId,status){
     } else {
       /* abgesagt: Session ausgefallen (z. B. Rennen wegen des Wetters) – Hinweis mit Grund statt „Wertung noch nicht erfasst“ */
       const note = s.abgesagt ? `<div class="sess-flat">Abgesagt (${esc(s.abgesagt)})</div>` : (status==="done"&&isRaceName(s.n)&&!rg&&!(e.abbruch&&verborgen(ergKey(e)))) ? `<div class="sess-flat">${e.abbruch?ABBRUCH:"Wertung noch nicht erfasst"}</div>` : "";
-      out+=`<div class="sess" id="s-${rid}"><div class="sess-row"><span class="sess-chev" style="opacity:.25">·</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-t">${ct.t} Uhr</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span>${cal}</div>${note}</div>`;
+      out+=`<div class="sess" id="s-${rid}"><div class="sess-row"><span class="sess-chev" style="opacity:.25">·</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-t">${nachtT(ct.t)} Uhr</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span>${cal}</div>${note}</div>`;
     }
   });
   return out+extra;
@@ -2010,7 +2026,7 @@ function siegerKarte(e){
 function weZusatz(e){
   const S0=SERIES[e.s], rennen=e.sessions.filter(s=>s.t&&isRaceName(s.n));
   let zeiten="";
-  if(rennen.length)zeiten=rennen.map(s=>{const ct=convTime(e,s);return `<span class="we-z"><span>${esc(s.n)}</span>${ct.day} ${ct.t}</span>`;}).join("");
+  if(rennen.length)zeiten=rennen.map(s=>{const ct=convTime(e,s);return `<span class="we-z"><span>${esc(s.n)}</span>${ct.day} ${nachtT(ct.t)}</span>`;}).join("");
   else if(!e.sessions.some(s=>s.t))zeiten=`<span class="we-z we-leer">${istTest(e)?"Ganztägig":"Zeiten folgen"}</span>`;
   const seite=S0.kl?`<a class="we-link" href="${klHref(e)}">${klGross(e)?"Seite des Rennens":"Klassiker"} <span aria-hidden="true">→</span></a>`:S0.seite?`<a class="we-link" href="${ordnerHref(S0.seite+"/")}">Serienseite <span aria-hidden="true">→</span></a>`:"";
   /* Wertung nur, wenn die Saison des Events (Termindatei) für die Serie eine hat – der Verweis öffnet genau diese Saison;
@@ -2976,8 +2992,8 @@ SL.naechst=()=>{
     `<span class="sl-u"><b>${esc(kuerzel(e))}</b>${ort?" · "+esc(ort):""}</span></span></a>`;
   if(kommend.length){
     const n=kommend[0], ct=convTime(e,n.s), istR=n.s===rs;
-    html+=`<div class="sl-start"><div><span>${esc(n.s.n)}</span><b>${ct.day} ${ct.t}</b></div><div class="r"><span>MEZ/MESZ</span><b>${abstandText(n.z)}</b></div></div>`;
-    if(rs&&!istR&&sessionInstant(e,rs).getTime()>jetzt){const cr=convTime(e,rs);html+=`<p class="sl-leise sl-rennen">${esc(rs.n)}: ${cr.day} ${cr.t}</p>`;}
+    html+=`<div class="sl-start"><div><span>${esc(n.s.n)}</span><b>${ct.day} ${nachtT(ct.t)}</b></div><div class="r"><span>MEZ/MESZ</span><b>${abstandText(n.z)}</b></div></div>`;
+    if(rs&&!istR&&sessionInstant(e,rs).getTime()>jetzt){const cr=convTime(e,rs);html+=`<p class="sl-leise sl-rennen">${esc(rs.n)}: ${cr.day} ${nachtT(cr.t)}</p>`;}
   } else {
     const [y,mo,d]=e.d0.split("-").map(Number);
     html+=`<p class="sl-leise sl-zeiten">${mitZeit(e).length?"Heute keine weiteren Sessions":"Zeiten folgen · "+(e.d0<=h?"läuft":tageText(slTage(wallToInstant(y,mo,d,12,0,"Europe/Berlin").getTime())))}</p>`;

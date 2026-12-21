@@ -10,7 +10,9 @@ DTSTART:20260620T063000Z
 DTEND:20260620T080000Z
 SUMMARY:NLS · 1. ADAC Eifel Trophy — Qualifying
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 6 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-nls6-Rennen4h@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260620T100000Z
 DTEND:20260620T140000Z
 SUMMARY:NLS · 1. ADAC Eifel Trophy — Rennen (4h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 6 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 6 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

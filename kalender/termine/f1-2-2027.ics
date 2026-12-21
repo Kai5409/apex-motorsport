@@ -10,7 +10,9 @@ DTSTART:20270319T133000Z
 DTEND:20270319T143000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP1
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270319T170000Z
 DTEND:20270319T180000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP2
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270320T133000Z
 DTEND:20270320T143000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — FP3
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270320T170000Z
 DTEND:20270320T180000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — Qualifying
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f12-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
 SUMMARY:F1 · Großer Preis von Saudi-Arabien — Rennen
 LOCATION:Dschidda
-DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda
+DESCRIPTION:APEX · Formel 1 · Lauf 2 · Dschidda\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

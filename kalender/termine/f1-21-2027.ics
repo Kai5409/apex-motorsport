@@ -10,7 +10,9 @@ DTSTART:20271105T143000Z
 DTEND:20271105T153000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — FP1
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271105T183000Z
 DTEND:20271105T193000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Sprint-Quali
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271106T140000Z
 DTEND:20271106T144500Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Sprint
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271106T180000Z
 DTEND:20271106T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Qualifying
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f121-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271107T170000Z
 DTEND:20271107T190000Z
 SUMMARY:F1 · Großer Preis von São Paulo · Sprint — Rennen
 LOCATION:Interlagos
-DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos
+DESCRIPTION:APEX · Formel 1 · Lauf 21 · Interlagos\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

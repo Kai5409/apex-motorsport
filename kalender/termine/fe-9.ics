@@ -10,7 +10,9 @@ DTSTART:20260516T063000Z
 DTEND:20260516T073000Z
 SUMMARY:F·E · Monaco E-Prix I — Freies Training
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260516T084000Z
 DTEND:20260516T094000Z
 SUMMARY:F·E · Monaco E-Prix I — Qualifying
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe9-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260516T130000Z
 DTEND:20260516T135000Z
 SUMMARY:F·E · Monaco E-Prix I — Rennen
 LOCATION:Monaco
-DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco
+DESCRIPTION:APEX · Formel E · Lauf 9 · Monaco\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

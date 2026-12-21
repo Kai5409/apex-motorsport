@@ -10,7 +10,9 @@ DTSTART:20271001T103000Z
 DTEND:20271001T113000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP1
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271001T140000Z
 DTEND:20271001T150000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP2
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271002T093000Z
 DTEND:20271002T103000Z
 SUMMARY:F1 · Großer Preis der Türkei — FP3
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271002T130000Z
 DTEND:20271002T140000Z
 SUMMARY:F1 · Großer Preis der Türkei — Qualifying
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f117-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271003T120000Z
 DTEND:20271003T140000Z
 SUMMARY:F1 · Großer Preis der Türkei — Rennen
 LOCATION:Istanbul Park
-DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park
+DESCRIPTION:APEX · Formel 1 · Lauf 17 · Istanbul Park\nZeitplan und Wert
+ ung: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

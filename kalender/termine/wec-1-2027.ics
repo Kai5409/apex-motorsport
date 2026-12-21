@@ -10,6 +10,8 @@ DTSTART:20270327T100000Z
 DTEND:20270327T113000Z
 SUMMARY:WEC · Qatar 1812 km — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · WEC · Lauf 1 · Lusail
+DESCRIPTION:APEX · WEC · Lauf 1 · Lusail\nZeitplan und Wertung: https://
+ apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

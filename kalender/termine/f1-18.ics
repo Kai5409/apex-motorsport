@@ -10,7 +10,9 @@ DTSTART:20261023T173000Z
 DTEND:20261023T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP1
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261023T210000Z
 DTEND:20261023T220000Z
 SUMMARY:F1 · Großer Preis der USA — FP2
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261024T173000Z
 DTEND:20261024T183000Z
 SUMMARY:F1 · Großer Preis der USA — FP3
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261024T210000Z
 DTEND:20261024T220000Z
 SUMMARY:F1 · Großer Preis der USA — Qualifying
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f118-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261025T200000Z
 DTEND:20261025T220000Z
 SUMMARY:F1 · Großer Preis der USA — Rennen
 LOCATION:COTA
-DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA
+DESCRIPTION:APEX · Formel 1 · Lauf 18 · COTA\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

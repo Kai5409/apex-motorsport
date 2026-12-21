@@ -10,7 +10,9 @@ DTSTART:20261106T114500Z
 DTEND:20261106T124500Z
 SUMMARY:MotoGP · Großer Preis von Katar — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261106T160000Z
 DTEND:20261106T170000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Practice
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261107T110000Z
 DTEND:20261107T120000Z
 SUMMARY:MotoGP · Großer Preis von Katar — FP2
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261107T114000Z
 DTEND:20261107T124000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20261107T160000Z
 DTEND:20261107T164500Z
 SUMMARY:MotoGP · Großer Preis von Katar — Sprint
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20261108T114000Z
 DTEND:20261108T124000Z
 SUMMARY:MotoGP · Großer Preis von Katar — Warm Up
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp20-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20261108T160000Z
 DTEND:20261108T164500Z
 SUMMARY:MotoGP · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail
+DESCRIPTION:APEX · MotoGP · Lauf 20 · Lusail\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR
