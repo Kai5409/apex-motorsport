@@ -241,8 +241,40 @@
     const um = $(".um", veil), hw = $(".umhinweis", veil);
     if (um) um.hidden = !d.w2;
     if (hw) hw.hidden = !d.w2;
+    /* „Hilfe zum Verbinden“ und QR-Code: Anleitungsseite mit dem Anker der Serie */
+    const h = $(".hilfe", veil), q = $(".qr", veil);
+    if (h) h.setAttribute("href", h.dataset.basis + "#" + sk);
+    if (q) q.dataset.qr = q.dataset.basis + "#" + sk;
   }
-  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); const o = $(".opt", veil); if (o) o.focus(); }
+  /* QR-Code (nur am PC: breite Ansicht mit Maus): zeigt die Adresse der Anleitung kalender/#<serie> zum Scannen mit dem Handy.
+     qr/qrcode.js (MIT-Lizenz, qr/LIZENZ.txt) liegt im eigenen Ordner und wird erst beim ersten Öffnen am PC geladen. Dunkle
+     Punkte auf hellem Grund mit Ruhezone von 4 Modulen – in beiden Designs gleich, damit jede Kamera ihn liest. */
+  const qrMQ = window.matchMedia ? matchMedia("(min-width: 768px) and (hover: hover) and (pointer: fine)") : null;
+  let qrLaden = null;
+  function qrSkript() {
+    if (typeof window.qrcode === "function") return Promise.resolve();
+    if (!qrLaden) qrLaden = new Promise((ok, nein) => {
+      const s = document.createElement("script");
+      s.src = skriptUrl ? new URL("qr/qrcode.js", skriptUrl).href : $(".qr", veil).dataset.skript;
+      s.onload = ok; s.onerror = () => { qrLaden = null; nein(); };
+      document.head.appendChild(s);
+    });
+    return qrLaden;
+  }
+  function qrZeigen() {
+    const q = veil && $(".qr", veil); if (!q) return;
+    if (!(qrMQ && qrMQ.matches) || !q.dataset.qr) { q.hidden = true; return; }
+    const url = q.dataset.qr, bild = $(".qr-bild", q);
+    if (bild.dataset.fuer === url) { q.hidden = false; return; }
+    qrSkript().then(() => {
+      const qr = window.qrcode(0, "M"); qr.addData(url); qr.make();
+      const n = qr.getModuleCount(), r = 4, g = n + 2 * r; let d = "";
+      for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (qr.isDark(y, x)) d += "M" + (x + r) + " " + (y + r) + "h1v1h-1z";
+      bild.innerHTML = '<svg viewBox="0 0 ' + g + " " + g + '" width="152" height="152" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect width="' + g + '" height="' + g + '" fill="#fff"/><path d="' + d + '" fill="#141210"/></svg>';
+      bild.dataset.fuer = url; q.hidden = false;
+    }).catch(() => { q.hidden = true; });
+  }
+  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); qrZeigen(); const o = $(".opt", veil); if (o) o.focus(); }
   if (veil && (abo || mehrere)) {
     if (abo) abo.addEventListener("click", (ev) => { ev.preventDefault(); aboAuf(abo); });
     /* Textlink im Hinweis „Kalender … noch nicht veröffentlicht“ (auch in nachgeladenen Karten): dieselbe Auswahl */
@@ -254,6 +286,8 @@
     const kopie = $("#copyabo");
     if (kopie) kopie.addEventListener("click", () => { kopieren(kopie.dataset.url); veil.classList.remove("on"); });
   }
+  /* Seite „Kalender verbinden“: „Adresse kopieren“ kopiert die https-Adresse (ohne JavaScript ein Link auf die Datei) */
+  document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.target.closest("a.kv-copy"); if (a) { ev.preventDefault(); kopieren(a.dataset.url || a.href); } });
   function kopieren(url) {
     const alt = () => {
       try {

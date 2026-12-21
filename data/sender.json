@@ -87,7 +87,12 @@
         "de": "Alle Qualifyings und Rennen laufen als <b>kostenloser Livestream</b>: auf Englisch beim offiziellen YouTube-Kanal <b>GTWorld</b>, mit <b>deutschem Kommentar</b> auf der offiziellen Serienseite gt-world-challenge-europe.com.",
         "at": "Wie in Deutschland: <b>kostenloser Livestream</b> auf YouTube (GTWorld), deutscher Kommentar auf der Serienseite.",
         "ch": "Wie in Deutschland: <b>kostenloser Livestream</b> auf YouTube (GTWorld), deutscher Kommentar auf der Serienseite.",
-        "note": "Eine Übertragung im klassischen Fernsehen ist nicht bekannt."
+        "note": "Eine Übertragung im klassischen Fernsehen ist nicht bekannt.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "nls": {
@@ -98,7 +103,12 @@
         "de": "Alle Rennen laufen als <b>kostenloser Livestream</b> mit deutschem Kommentar auf <b>VLN.de</b> und dem offiziellen <b>YouTube-Kanal der NLS</b>, dazu Onboard-Kanäle aus einzelnen Fahrzeugen.",
         "at": "Wie in Deutschland: <b>kostenloser Livestream</b> auf VLN.de und YouTube.",
         "ch": "Wie in Deutschland: <b>kostenloser Livestream</b> auf VLN.de und YouTube.",
-        "note": "Eine Übertragung im klassischen Fernsehen ist nicht bekannt."
+        "note": "Eine Übertragung im klassischen Fernsehen ist nicht bekannt.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "indycar": {
@@ -155,7 +165,12 @@
         "de": "<b>Sky Deutschland</b> zeigt die F1 Academy live auf Sky Sport F1, auch bei <b>WOW</b>. Qualifying und Rennen laufen außerdem <b>kostenlos</b> im offiziellen YouTube-Kanal und auf X.",
         "at": "<b>ORF</b> und <b>Sky</b>, dazu der kostenlose Livestream auf YouTube und X.",
         "ch": "<b>Sky</b> und <b>Canal+</b>, dazu der kostenlose Livestream auf YouTube und X.",
-        "note": "Auch bei F1 TV enthalten — in DACH sind dort aber keine neuen Abos möglich."
+        "note": "Auch bei F1 TV enthalten — in DACH sind dort aber keine neuen Abos möglich.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "wsbk": {
@@ -168,7 +183,9 @@
         "ch": "<b>Kostenlos</b> als Livestream bei <b>ServusTV On</b>.",
         "note": "Alle Sessions live gibt es mit dem kostenpflichtigen WorldSBK VideoPass der Serie (englischer Kommentar).",
         "frei": {
-          "at": "frei"
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
         }
       }
     },
@@ -255,7 +272,10 @@
         "de": "Laut Serie streamt TV-Partner <b>ProSieben</b> die Rennen kostenlos auf <b>Joyn</b>. Außerdem laufen beide Rennen jedes Wochenendes live im <b>Porsche Motorsport Hub</b> und auf den <b>Facebook</b>- und <b>YouTube</b>-Kanälen der Serie.",
         "at": "In den offiziellen Angaben ist kein Sender für Österreich genannt. Live im <b>Porsche Motorsport Hub</b> und auf den <b>Facebook</b>- und <b>YouTube</b>-Kanälen der Serie.",
         "ch": "In den offiziellen Angaben ist kein Sender für die Schweiz genannt. Live im <b>Porsche Motorsport Hub</b> und auf den <b>Facebook</b>- und <b>YouTube</b>-Kanälen der Serie.",
-        "note": "Stand: Angaben der Serie auf racing.porsche.com zum Saisonfinale 2026; die Übertragung 2027 ist noch nicht veröffentlicht."
+        "note": "Stand: Angaben der Serie auf racing.porsche.com zum Saisonfinale 2026; die Übertragung 2027 ist noch nicht veröffentlicht.",
+        "frei": {
+          "de": "frei"
+        }
       }
     },
     "elms": {
@@ -266,7 +286,12 @@
         "de": "Laut ACO laufen die Rennen weltweit <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal der ELMS und auf <b>FIAWEC.tv</b>. Ein Fernsehsender für Deutschland ist in den offiziellen Angaben nicht genannt.",
         "at": "Wie in Deutschland: <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal der ELMS und auf <b>FIAWEC.tv</b>.",
         "ch": "Wie in Deutschland: <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal der ELMS und auf <b>FIAWEC.tv</b>.",
-        "note": "Stand: Seite der ELMS auf lemans.org (ACO); die Senderliste der Serie (europeanlemansseries.com) war nicht abrufbar."
+        "note": "Stand: Seite der ELMS auf lemans.org (ACO); die Senderliste der Serie (europeanlemansseries.com) war nicht abrufbar.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "gtmasters": {
@@ -279,7 +304,9 @@
         "ch": "In den offiziellen Angaben ist kein Sender für die Schweiz genannt. Laut ADAC laufen alle Rennen <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
         "note": "Stand: Angaben des ADAC auf adac-motorsport.de zur Saison 2026; die Übertragung 2027 ist noch nicht veröffentlicht.",
         "frei": {
-          "de": "teilweise"
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
         }
       }
     },
@@ -291,7 +318,12 @@
         "de": "Laut SRO America laufen alle Rennwochenenden <b>kostenlos</b> live auf dem <b>YouTube</b>-Kanal <b>GT World</b> und auf dem <b>Twitch</b>-Kanal von SRO Motorsports, auf YouTube auch zum Nachschauen. Ein Fernsehsender für Deutschland ist in den offiziellen Angaben nicht genannt.",
         "at": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World) und Twitch. Ein Fernsehsender für Österreich ist in den offiziellen Angaben nicht genannt.",
         "ch": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World) und Twitch. Ein Fernsehsender für die Schweiz ist in den offiziellen Angaben nicht genannt.",
-        "note": "Stand: Angaben von SRO America auf gt-world-challenge-america.com zur Saison 2026 (im US-Fernsehen nur Zusammenfassungen bei FOX Sports FS1)."
+        "note": "Stand: Angaben von SRO America auf gt-world-challenge-america.com zur Saison 2026 (im US-Fernsehen nur Zusammenfassungen bei FOX Sports FS1).",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "gtwcas": {
@@ -313,7 +345,12 @@
         "de": "Laut Serie laufen alle Rennen weltweit <b>kostenlos</b> live auf dem <b>YouTube</b>-Kanal <b>GT World</b>. Ein Fernsehsender für Deutschland ist in den offiziellen Angaben nicht genannt.",
         "at": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für Österreich ist in den offiziellen Angaben nicht genannt.",
         "ch": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für die Schweiz ist in den offiziellen Angaben nicht genannt.",
-        "note": "Stand: Angaben der Serie auf gt-world-challenge-australia.com zur Saison 2026 (in Australien bei Kayo und Fox Sports)."
+        "note": "Stand: Angaben der Serie auf gt-world-challenge-australia.com zur Saison 2026 (in Australien bei Kayo und Fox Sports).",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "igtc": {
