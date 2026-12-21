@@ -1162,3 +1162,38 @@ a.kv-n:hover{text-decoration:underline;text-underline-offset:3px}
 .kv-copy{color:var(--muted);text-underline-offset:3px}
 .kv-copy:hover,.kv-k:hover{color:var(--paper)}
 @media (max-width:600px){.kv-s{grid-template-columns:1fr}.kv-n{grid-row:auto}.kv-w{justify-content:flex-start}}
+/* Familienseiten (z. B. gt-world-challenge/): Karten der Serien, Schaubild, Kalender, Knopf zum Familienkalender, Sender; Links von Serienseiten, serien/ und kalender/ */
+.fam-karten{list-style:none;margin:10px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.fam-karte{display:flex;flex-direction:column;gap:2px;height:100%;padding:14px 14px 12px;border:1px solid var(--rule);border-left:3px solid var(--serie);border-radius:10px;background:var(--bg2);color:var(--paper);text-decoration:none}
+.fam-karte:hover{border-color:var(--muted);border-left-color:var(--serie)}
+.fam-karte b{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+.fam-karte .fk-r{font:500 12px var(--mono);color:var(--muted);letter-spacing:.03em}
+.fam-karte dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:10px 0 8px;font-size:14px}
+.fam-karte dt{font:500 11px/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fam-karte dd{margin:0;line-height:1.45}
+.fam-karte .fk-mehr{margin-top:auto;padding-top:6px;font:500 12px var(--mono);letter-spacing:.04em;color:var(--sct,var(--muted))}
+.fam-bild{display:grid;gap:10px;margin:14px 0 6px;max-width:66ch}
+.fam-reg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fam-box{border:1px solid var(--rule);border-left:3px solid var(--c);border-radius:8px;padding:9px 11px;background:var(--bg2);font-size:13.5px;line-height:1.35}
+.fam-box b{display:block;font-size:14.5px}
+.fam-pfeil{text-align:center;color:var(--muted);font:500 12px var(--mono);letter-spacing:.05em}
+.fam-global{border:1px dashed var(--muted);border-radius:8px;padding:9px 11px;font-size:13.5px;line-height:1.4}
+.fam-global b{display:block}
+.fam-igtc{border:1px solid var(--rule);border-left:3px solid var(--s-igtc);border-radius:8px;padding:9px 11px;background:var(--bg2);font-size:13.5px;line-height:1.45}
+.fam-igtc ol{margin:6px 0 2px;padding-left:20px}
+.fam-auch{display:inline-block;margin-left:6px;font:500 11px var(--mono);letter-spacing:.04em;color:var(--muted);border:1px solid var(--rule);border-radius:4px;padding:1px 6px}
+.fam-cal{display:inline-flex;align-items:center;gap:8px;margin:6px 0 4px;padding:11px 18px;border-radius:999px;background:var(--gold-fl);color:var(--auf-gold);font-weight:600;text-decoration:none}
+.fam-cal:hover{filter:brightness(1.06)}
+.ge-text p.fam-hinweis{font-size:14px;color:var(--muted)}
+.fam-tv{list-style:none;margin:6px 0 4px;padding:0;border-top:1px solid var(--rule);max-width:66ch}
+.fam-tv li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.fam-tv a{min-width:9.5em;font-weight:600;color:var(--paper);text-underline-offset:3px}
+.fam-tv span{color:var(--paper2)}
+.fam-tv .tvb{margin:0 0 0 auto}
+.famlink{margin:10px 0 0;font:500 12px/1.4 var(--mono);letter-spacing:.04em}
+.famlink a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--serie,var(--gold-fl));padding-bottom:1px}
+.famlink a span{color:var(--sct,var(--gold))}
+.famlink a:hover{color:var(--sct,var(--gold))}
+.famcard{border-style:dashed;border-left-style:solid}
+.kv-fh{grid-column:1/-1;font-size:13px;color:var(--muted)}
+@media (max-width:600px){.fam-reg{grid-template-columns:1fr}.fam-tv .tvb{margin:0}}

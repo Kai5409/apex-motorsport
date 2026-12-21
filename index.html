@@ -42,6 +42,9 @@
 @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/inter-latin-700-normal.woff2") format("woff2")}
 .fam .fam-pf{font-size:9px;color:var(--muted);margin-left:2px}.fam .fam-z{font-size:9.5px;color:var(--gold)}.fam.fam-offen{border-color:var(--paper);color:var(--paper)}
 .fam-panel{display:flex;flex-direction:column;gap:10px;align-self:stretch;margin:-2px 0 0 12px;padding:10px 0 2px 12px;border-left:2px solid var(--rule-strong)}
+.fam-ueb{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.04em;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-fl);padding-bottom:1px}
+.fam-ueb:hover{color:var(--paper)}
+.fam-ueb-s{display:inline-block;margin:22px 0 -4px}
 .auch{color:var(--muted)}
 </style>
 <style>
@@ -869,7 +872,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
       <li style="--c:var(--s-gtwcam,#5fe0d4)"><time class="st-d" datetime="2027-04-02">02.–04.04.2027</time><span class="st-e"><b>Sonoma</b><span class="st-s"><a href="gt-world-challenge-america/">GT World Challenge America</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-gtwcas,#00a3ab)"><time class="st-d" datetime="2027-04-02">02.–04.04.2027</time><span class="st-e"><b>Sepang</b><span class="st-s"><a href="gt-world-challenge-asia/">GT World Challenge Asia</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-carreracup,#9a73b8)"><time class="st-d" datetime="2027-04-09">09.–11.04.2027</time><span class="st-e"><b>Imola</b><span class="st-s"><a href="porsche-carrera-cup-deutschland/">Porsche Carrera Cup Deutschland</a></span></span><span class="st-z">Zeiten folgen</span></li>
-      <li style="--c:var(--s-gtwc,#00c2b8)"><time class="st-d" datetime="2027-04-15">15.–18.04.2027</time><span class="st-e"><b>Paul Ricard · Endurance</b><span class="st-s"><a href="gt-world-challenge/">GT World Challenge Europe</a></span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-gtwc,#00c2b8)"><time class="st-d" datetime="2027-04-15">15.–18.04.2027</time><span class="st-e"><b>Paul Ricard · Endurance</b><span class="st-s"><a href="gt-world-challenge-europe/">GT World Challenge Europe</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-gtwcau,#9eeee6)"><time class="st-d" datetime="2027-04-16">16.–18.04.2027</time><span class="st-e"><b>Phillip Island</b><span class="st-s"><a href="gt-world-challenge-australia/">GT World Challenge Australia</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-dtm,#4493a1)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>DTM Spielberg</b><span class="st-s"><a href="dtm/">DTM</a> · Red Bull Ring</span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-gtmasters,#a0d8f8)"><time class="st-d" datetime="2027-04-23">23.–25.04.2027</time><span class="st-e"><b>Red Bull Ring</b><span class="st-s"><a href="adac-gt-masters/">ADAC GT Masters</a></span></span><span class="st-z">Zeiten folgen</span></li>
@@ -1486,7 +1489,7 @@ function renderFilter(){
             const fs=g.serien.filter(x=>SERIES[x].familie===f), fan=fs.filter(x=>ACTIVE.has(x)).length, F=FAMILIEN[f], fo=FAM_OFFEN===f;
             html+=`<button class="chip fam ${fan?'':'off'}${fo?' fam-offen':''}" type="button" data-fam="${f}" onclick="klappeFamilie('${f}')" aria-expanded="${fo}" title="${esc(F.name)}"><span class="cdot" style="--c:${SERIES[fs[0]].color}"></span><span class="cn-l">${esc(F.name)}</span><span class="cn-s">${esc(F.short)}</span>${fan&&fan<fs.length?`<span class="fam-z">${fan}/${fs.length}</span>`:""}<span class="fam-pf" aria-hidden="true">${fo?'▴':'▾'}</span></button>`;
             if(fo){
-              famBlock=`<div class="fam-panel" role="group" aria-label="${esc(F.name)}"><button class="grp-alle" type="button" role="switch" aria-checked="${fan===fs.length}" onclick="toggleFamilie('${f}')"><span class="grp-sw" aria-hidden="true"></span>Alle ${esc(F.name)}</button><div class="grp-chips">`+
+              famBlock=`<div class="fam-panel" role="group" aria-label="${esc(F.name)}"><button class="grp-alle" type="button" role="switch" aria-checked="${fan===fs.length}" onclick="toggleFamilie('${f}')"><span class="grp-sw" aria-hidden="true"></span>Alle ${esc(F.name)}</button>${famSeite(f)?`<a class="fam-ueb" href="${ordnerHref(famSeite(f)+"/")}">Überblick <span aria-hidden="true">→</span></a>`:""}<div class="grp-chips">`+
                 fs.map(x=>{const X=SERIES[x],xo=ACTIVE.has(x);return `<button class="chip ${xo?'':'off'}" type="button" data-serie="${x}" onclick="toggleSeries('${x}')" aria-pressed="${xo}" title="${X.name}" aria-label="${X.name}"><span class="cdot" style="--c:${X.color}"></span><span class="cn-l">${esc(X.famLabel)}</span><span class="cn-s">${esc(X.famLabel)}</span></button>`;}).join("")+`</div></div>`;
             }
             return;
@@ -1527,6 +1530,8 @@ function klappeGruppe(key){
   FILTER_OFFEN=FILTER_OFFEN===key?null:key; FAM_OFFEN=null; renderFilter();
 }
 /* Familie auf-/zuklappen, alle Serien der Familie an/aus */
+/* Übersichtsseite einer Familie (serien.json → familien.<f>.seite), sonst leer */
+function famSeite(f){const F=FAMILIEN[f];return F&&istText(F.seite)&&/^[a-z0-9]+(-[a-z0-9]+)*$/.test(F.seite)?F.seite:"";}
 function klappeFamilie(f){FAM_OFFEN=FAM_OFFEN===f?null:f; renderFilter();}
 function toggleFamilie(f){
   const fs=Object.keys(SERIES).filter(sk=>SERIES[sk].familie===f);
@@ -2332,6 +2337,9 @@ function renderSeries(){
   if(Object.keys(SERIES).length)html+=`<div class="abo-box"><p><b>Kalender verbinden</b> · Alle Sessions in deutscher Zeit direkt auf dem Handy, in Google oder Outlook – aktualisiert sich selbst. Für alle Serien oder unten je Serie.</p>${aboHTML("apex-2026.ics","Alle Serien mit Kalender verbinden")}<a class="abo-hilfe" href="${ordnerHref("kalender/")}">Hilfe zum Verbinden <span aria-hidden="true">→</span></a></div>`;
   const leer=termineFehlen(SEASON)?"Termine gerade nicht verfügbar":`Kalender ${SEASON} noch nicht veröffentlicht`;
   serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
+    /* Familie mit Übersichtsseite: Link vor ihrer ersten Serie */
+    const fam=SERIES[sk].familie;
+    if(fam&&famSeite(fam)&&sks.find(x=>SERIES[x].familie===fam)===sk)html+=`<a class="fam-ueb fam-ueb-s" href="${ordnerHref(famSeite(fam)+"/")}">Alle ${esc(FAMILIEN[fam].name)} im Überblick <span aria-hidden="true">→</span></a>`;
     const S0=SERIES[sk],evs=EVENTS.filter(e=>gehoertZu(e,sk)&&inSeason(e)).sort((a,b)=>startW(a)-startW(b));
     const abo=aboHTML("kalender/"+sk+".ics","Mit Kalender verbinden",S0.seite);
     if(!evs.length){html+=`<div class="ser-block" id="ser-${sk}"><div class="ser-title" style="color:${S0.color}">${serienName(sk)}</div><div class="ser-meta">${leer}</div>${abo}</div>`;return;}

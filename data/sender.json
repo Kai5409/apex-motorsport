@@ -334,7 +334,12 @@
         "de": "Laut Serie laufen Qualifying und beide Rennen <b>kostenlos</b> live auf dem <b>YouTube</b>-Kanal <b>GT World</b>. Ein Fernsehsender für Deutschland ist in den offiziellen Angaben nicht genannt.",
         "at": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für Österreich ist in den offiziellen Angaben nicht genannt.",
         "ch": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für die Schweiz ist in den offiziellen Angaben nicht genannt.",
-        "note": "Stand: Vorschau der Serie zum Saisonauftakt 2026 auf gt-world-challenge-asia.com (dazu chinesische Streamingplattformen)."
+        "note": "Stand: Vorschau der Serie zum Saisonauftakt 2026 auf gt-world-challenge-asia.com (dazu chinesische Streamingplattformen).",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
       }
     },
     "gtwcau": {
