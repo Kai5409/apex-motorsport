@@ -10,7 +10,9 @@ DTSTART:20260911T113000Z
 DTEND:20260911T123000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP1
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260911T150000Z
 DTEND:20260911T160000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP2
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260912T103000Z
 DTEND:20260912T113000Z
 SUMMARY:F1 · Großer Preis von Spanien — FP3
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260912T140000Z
 DTEND:20260912T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Qualifying
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f114-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260913T130000Z
 DTEND:20260913T150000Z
 SUMMARY:F1 · Großer Preis von Spanien — Rennen
 LOCATION:Madring
-DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring
+DESCRIPTION:APEX · Formel 1 · Lauf 14 · Madring\nZeitplan und Wertung: h
+ ttps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

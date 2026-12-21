@@ -10,7 +10,9 @@ DTSTART:20261010T063000Z
 DTEND:20261010T080000Z
 SUMMARY:NLS · 2. NLS Sportwarte-Trophy · Finale — Qualifying
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 10 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 10 · Nürburgr
+ ing\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-nls10-Rennen4h@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20261010T100000Z
 DTEND:20261010T140000Z
 SUMMARY:NLS · 2. NLS Sportwarte-Trophy · Finale — Rennen (4h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 10 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 10 · Nürburgr
+ ing\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

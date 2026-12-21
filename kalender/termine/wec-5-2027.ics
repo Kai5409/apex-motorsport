@@ -10,6 +10,8 @@ DTSTART:20270612T140000Z
 DTEND:20270612T153000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Rennen
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 5 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 5 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270501
 TRANSP:TRANSPARENT
 SUMMARY:IndyCar · Indianapolis-Test
 LOCATION:Indianapolis
-DESCRIPTION:APEX · IndyCar · Test – keine Wertung · Indianapolis — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+DESCRIPTION:APEX · IndyCar · Test – keine Wertung · Indianapolis — g
+ anztägig\, Uhrzeiten sind nicht veröffentlicht\nZeitplan: https://apexka
+ lender.de/indycar/
+URL:https://apexkalender.de/indycar/
 END:VEVENT
 END:VCALENDAR

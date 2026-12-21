@@ -4,7 +4,8 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX · Klassiker (ohne Trainings)
-X-WR-CALDESC:Klassiker — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-CALDESC:Klassiker — Rennen\, Sprints und Qualifying in deutscher Zei
+ t
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -16,7 +17,10 @@ DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · Isle of Man TT
 LOCATION:Isle of Man
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Isle of Man — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Isle of Man — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalende
+ r.de/isle-of-man-tt/
+URL:https://apexkalender.de/isle-of-man-tt/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-klmoto90-2027-ganztag@apex-motorsport
@@ -26,6 +30,9 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:Klassiker · 8 Stunden von Suzuka
 LOCATION:Suzuka
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Suzuka — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Suzuka — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalender.de/
+ 8h-suzuka/
+URL:https://apexkalender.de/8h-suzuka/
 END:VEVENT
 END:VCALENDAR

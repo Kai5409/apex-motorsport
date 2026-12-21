@@ -10,7 +10,9 @@ DTSTART:20270430T173000Z
 DTEND:20270430T183000Z
 SUMMARY:F1 · Großer Preis von Miami — FP1
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270430T210000Z
 DTEND:20270430T220000Z
 SUMMARY:F1 · Großer Preis von Miami — FP2
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270501T163000Z
 DTEND:20270501T173000Z
 SUMMARY:F1 · Großer Preis von Miami — FP3
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270501T200000Z
 DTEND:20270501T210000Z
 SUMMARY:F1 · Großer Preis von Miami — Qualifying
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f16-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270502T200000Z
 DTEND:20270502T220000Z
 SUMMARY:F1 · Großer Preis von Miami — Rennen
 LOCATION:Miami
-DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami
+DESCRIPTION:APEX · Formel 1 · Lauf 6 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

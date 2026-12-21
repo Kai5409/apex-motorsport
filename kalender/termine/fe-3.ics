@@ -10,7 +10,9 @@ DTSTART:20260131T143000Z
 DTEND:20260131T153000Z
 SUMMARY:F·E · Miami E-Prix — Freies Training
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260131T164000Z
 DTEND:20260131T174000Z
 SUMMARY:F·E · Miami E-Prix — Qualifying
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe3-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260131T210000Z
 DTEND:20260131T215000Z
 SUMMARY:F·E · Miami E-Prix — Rennen
 LOCATION:Miami
-DESCRIPTION:APEX · Formel E · Lauf 3 · Miami
+DESCRIPTION:APEX · Formel E · Lauf 3 · Miami\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

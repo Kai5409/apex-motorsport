@@ -10,7 +10,9 @@ DTSTART:20261127T133000Z
 DTEND:20261127T143000Z
 SUMMARY:F1 · Großer Preis von Katar — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261127T170000Z
 DTEND:20261127T180000Z
 SUMMARY:F1 · Großer Preis von Katar — FP2
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261128T143000Z
 DTEND:20261128T153000Z
 SUMMARY:F1 · Großer Preis von Katar — FP3
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261128T180000Z
 DTEND:20261128T190000Z
 SUMMARY:F1 · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f122-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261129T160000Z
 DTEND:20261129T180000Z
 SUMMARY:F1 · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 22 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

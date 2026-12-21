@@ -10,7 +10,9 @@ DTSTART:20260306T013000Z
 DTEND:20260306T023000Z
 SUMMARY:F1 · Großer Preis von Australien — FP1
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260306T050000Z
 DTEND:20260306T060000Z
 SUMMARY:F1 · Großer Preis von Australien — FP2
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260307T013000Z
 DTEND:20260307T023000Z
 SUMMARY:F1 · Großer Preis von Australien — FP3
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260307T050000Z
 DTEND:20260307T060000Z
 SUMMARY:F1 · Großer Preis von Australien — Qualifying
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260308T040000Z
 DTEND:20260308T060000Z
 SUMMARY:F1 · Großer Preis von Australien — Rennen
 LOCATION:Albert Park
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Albert Park\nZeitplan und Wertung
+ : https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

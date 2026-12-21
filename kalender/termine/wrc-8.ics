@@ -10,7 +10,9 @@ DTSTART:20260625T060000Z
 DTEND:20260625T083000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Shakedown
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260626T050000Z
 DTEND:20260626T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 1
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260627T050000Z
 DTEND:20260627T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 2
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260628T050000Z
 DTEND:20260628T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 3
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260628T091500Z
 DTEND:20260628T094500Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Power Stage
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

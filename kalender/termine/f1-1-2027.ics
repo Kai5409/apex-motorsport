@@ -10,7 +10,9 @@ DTSTART:20270312T113000Z
 DTEND:20270312T123000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — FP1
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270312T153000Z
 DTEND:20270312T163000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Sprint-Quali
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270313T120000Z
 DTEND:20270313T124500Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Sprint
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270313T160000Z
 DTEND:20270313T170000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Qualifying
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f11-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270314T150000Z
 DTEND:20270314T170000Z
 SUMMARY:F1 · Großer Preis von Bahrain · Sprint — Rennen
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir
+DESCRIPTION:APEX · Formel 1 · Lauf 1 · Sakhir\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

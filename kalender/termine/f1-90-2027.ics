@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
 SUMMARY:F1 · Bahrain-Test
 LOCATION:Sakhir
-DESCRIPTION:APEX · Formel 1 · Test – keine Wertung · Sakhir — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+DESCRIPTION:APEX · Formel 1 · Test – keine Wertung · Sakhir — ganzt
+ ägig\, Uhrzeiten sind nicht veröffentlicht\nZeitplan: https://apexkalend
+ er.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

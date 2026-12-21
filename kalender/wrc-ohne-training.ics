@@ -15,7 +15,9 @@ DTSTART:20260122T170000Z
 DTEND:20260122T193000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 1
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-Etappe2@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20260123T070000Z
 DTEND:20260123T093000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 2
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-Etappe3@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20260124T070000Z
 DTEND:20260124T093000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 3
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-PowerStage@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260125T110000Z
 DTEND:20260125T113000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Power Stage
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe1@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260212T180000Z
 DTEND:20260212T203000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 1
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe2@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260213T070000Z
 DTEND:20260213T093000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 2
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-Etappe3@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260214T070000Z
 DTEND:20260214T093000Z
 SUMMARY:WRC · Rallye Schweden — Etappe 3
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-PowerStage@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260215T111500Z
 DTEND:20260215T114500Z
 SUMMARY:WRC · Rallye Schweden — Power Stage
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc3-Etappe1@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260312T110000Z
 DTEND:20260312T133000Z
 SUMMARY:WRC · Safari-Rallye Kenia — Etappe 1
 LOCATION:Nairobi
-DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi
+DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi\nZeitplan und Wertung: https:/
+ /apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc3-Etappe2@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260313T040000Z
 DTEND:20260313T063000Z
 SUMMARY:WRC · Safari-Rallye Kenia — Etappe 2
 LOCATION:Nairobi
-DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi
+DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi\nZeitplan und Wertung: https:/
+ /apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc3-Etappe3@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260314T040000Z
 DTEND:20260314T063000Z
 SUMMARY:WRC · Safari-Rallye Kenia — Etappe 3
 LOCATION:Nairobi
-DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi
+DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi\nZeitplan und Wertung: https:/
+ /apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc3-PowerStage@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260315T091500Z
 DTEND:20260315T094500Z
 SUMMARY:WRC · Safari-Rallye Kenia — Power Stage
 LOCATION:Nairobi
-DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi
+DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi\nZeitplan und Wertung: https:/
+ /apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe1@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260410T060000Z
 DTEND:20260410T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 1
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe2@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20260411T060000Z
 DTEND:20260411T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 2
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-Etappe3@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20260412T060000Z
 DTEND:20260412T083000Z
 SUMMARY:WRC · Rallye Kroatien — Etappe 3
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-PowerStage@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20260412T101500Z
 DTEND:20260412T104500Z
 SUMMARY:WRC · Rallye Kroatien — Power Stage
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka\nZeitplan und Wertung: https://
+ apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc5-Etappe1@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20260424T060000Z
 DTEND:20260424T083000Z
 SUMMARY:WRC · Rallye Islas Canarias — Etappe 1
 LOCATION:Las Palmas (Gran Canaria)
-DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)
+DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)\nZeitplan un
+ d Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc5-Etappe2@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20260425T060000Z
 DTEND:20260425T083000Z
 SUMMARY:WRC · Rallye Islas Canarias — Etappe 2
 LOCATION:Las Palmas (Gran Canaria)
-DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)
+DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)\nZeitplan un
+ d Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc5-Etappe3@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20260426T060000Z
 DTEND:20260426T083000Z
 SUMMARY:WRC · Rallye Islas Canarias — Etappe 3
 LOCATION:Las Palmas (Gran Canaria)
-DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)
+DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)\nZeitplan un
+ d Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc5-PowerStage@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20260426T101500Z
 DTEND:20260426T104500Z
 SUMMARY:WRC · Rallye Islas Canarias — Power Stage
 LOCATION:Las Palmas (Gran Canaria)
-DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)
+DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria)\nZeitplan un
+ d Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc6-Etappe1@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20260508T060000Z
 DTEND:20260508T083000Z
 SUMMARY:WRC · Rallye Portugal — Etappe 1
 LOCATION:Matosinhos
-DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos
+DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc6-Etappe2@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20260509T060000Z
 DTEND:20260509T083000Z
 SUMMARY:WRC · Rallye Portugal — Etappe 2
 LOCATION:Matosinhos
-DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos
+DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc6-Etappe3@apex-motorsport
@@ -213,7 +257,9 @@ DTSTART:20260510T060000Z
 DTEND:20260510T083000Z
 SUMMARY:WRC · Rallye Portugal — Etappe 3
 LOCATION:Matosinhos
-DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos
+DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc6-PowerStage@apex-motorsport
@@ -222,7 +268,9 @@ DTSTART:20260510T101500Z
 DTEND:20260510T104500Z
 SUMMARY:WRC · Rallye Portugal — Power Stage
 LOCATION:Matosinhos
-DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos
+DESCRIPTION:APEX · WRC · Lauf 6 · Matosinhos\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe1@apex-motorsport
@@ -231,7 +279,9 @@ DTSTART:20260528T230000Z
 DTEND:20260529T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 1
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe2@apex-motorsport
@@ -240,7 +290,9 @@ DTSTART:20260529T230000Z
 DTEND:20260530T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 2
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe3@apex-motorsport
@@ -249,7 +301,9 @@ DTSTART:20260530T230000Z
 DTEND:20260531T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 3
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-PowerStage@apex-motorsport
@@ -258,7 +312,9 @@ DTSTART:20260531T061500Z
 DTEND:20260531T064500Z
 SUMMARY:WRC · Rallye Japan — Power Stage
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe1@apex-motorsport
@@ -267,7 +323,9 @@ DTSTART:20260626T050000Z
 DTEND:20260626T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 1
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe2@apex-motorsport
@@ -276,7 +334,9 @@ DTSTART:20260627T050000Z
 DTEND:20260627T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 2
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-Etappe3@apex-motorsport
@@ -285,7 +345,9 @@ DTSTART:20260628T050000Z
 DTEND:20260628T073000Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Etappe 3
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-PowerStage@apex-motorsport
@@ -294,7 +356,9 @@ DTSTART:20260628T091500Z
 DTEND:20260628T094500Z
 SUMMARY:WRC · Akropolis-Rallye Griechenland — Power Stage
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki
+DESCRIPTION:APEX · WRC · Lauf 8 · Loutraki\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc9-Etappe1@apex-motorsport
@@ -303,7 +367,9 @@ DTSTART:20260717T060000Z
 DTEND:20260717T083000Z
 SUMMARY:WRC · Rallye Estland — Etappe 1
 LOCATION:Tartu
-DESCRIPTION:APEX · WRC · Lauf 9 · Tartu
+DESCRIPTION:APEX · WRC · Lauf 9 · Tartu\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc9-Etappe2@apex-motorsport
@@ -312,7 +378,9 @@ DTSTART:20260718T060000Z
 DTEND:20260718T083000Z
 SUMMARY:WRC · Rallye Estland — Etappe 2
 LOCATION:Tartu
-DESCRIPTION:APEX · WRC · Lauf 9 · Tartu
+DESCRIPTION:APEX · WRC · Lauf 9 · Tartu\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc9-Etappe3@apex-motorsport
@@ -321,7 +389,9 @@ DTSTART:20260719T060000Z
 DTEND:20260719T083000Z
 SUMMARY:WRC · Rallye Estland — Etappe 3
 LOCATION:Tartu
-DESCRIPTION:APEX · WRC · Lauf 9 · Tartu
+DESCRIPTION:APEX · WRC · Lauf 9 · Tartu\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc9-PowerStage@apex-motorsport
@@ -330,7 +400,9 @@ DTSTART:20260719T101500Z
 DTEND:20260719T104500Z
 SUMMARY:WRC · Rallye Estland — Power Stage
 LOCATION:Tartu
-DESCRIPTION:APEX · WRC · Lauf 9 · Tartu
+DESCRIPTION:APEX · WRC · Lauf 9 · Tartu\nZeitplan und Wertung: https://a
+ pexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe1@apex-motorsport
@@ -339,7 +411,9 @@ DTSTART:20260731T050000Z
 DTEND:20260731T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 1
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe2@apex-motorsport
@@ -348,7 +422,9 @@ DTSTART:20260801T050000Z
 DTEND:20260801T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 2
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-Etappe3@apex-motorsport
@@ -357,7 +433,9 @@ DTSTART:20260802T050000Z
 DTEND:20260802T073000Z
 SUMMARY:WRC · Rallye Finnland — Etappe 3
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-PowerStage@apex-motorsport
@@ -366,7 +444,9 @@ DTSTART:20260802T091500Z
 DTEND:20260802T094500Z
 SUMMARY:WRC · Rallye Finnland — Power Stage
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP1Cambyreta1@apex-motorsport
@@ -375,7 +455,9 @@ DTSTART:20260828T120300Z
 DTEND:20260828T130300Z
 SUMMARY:WRC · Rallye Paraguay — WP1 Cambyreta 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP2NuevaAlborada1@apex-motorsport
@@ -384,7 +466,9 @@ DTSTART:20260828T125600Z
 DTEND:20260828T135600Z
 SUMMARY:WRC · Rallye Paraguay — WP2 Nueva Alborada 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP3Yerbateras1@apex-motorsport
@@ -393,7 +477,9 @@ DTSTART:20260828T134900Z
 DTEND:20260828T144900Z
 SUMMARY:WRC · Rallye Paraguay — WP3 Yerbateras 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP4Autodromo1@apex-motorsport
@@ -402,7 +488,9 @@ DTSTART:20260828T145000Z
 DTEND:20260828T155000Z
 SUMMARY:WRC · Rallye Paraguay — WP4 Autodromo 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP5Cambyreta2@apex-motorsport
@@ -411,7 +499,9 @@ DTSTART:20260828T171900Z
 DTEND:20260828T181900Z
 SUMMARY:WRC · Rallye Paraguay — WP5 Cambyreta 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP6NuevaAlborada2@apex-motorsport
@@ -420,7 +510,9 @@ DTSTART:20260828T181200Z
 DTEND:20260828T191200Z
 SUMMARY:WRC · Rallye Paraguay — WP6 Nueva Alborada 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP7Yerbateras2@apex-motorsport
@@ -429,7 +521,9 @@ DTSTART:20260828T190500Z
 DTEND:20260828T200500Z
 SUMMARY:WRC · Rallye Paraguay — WP7 Yerbateras 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP8Autodromo2@apex-motorsport
@@ -438,7 +532,9 @@ DTSTART:20260828T201800Z
 DTEND:20260828T211800Z
 SUMMARY:WRC · Rallye Paraguay — WP8 Autodromo 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP9BellaVista1@apex-motorsport
@@ -447,7 +543,9 @@ DTSTART:20260829T111900Z
 DTEND:20260829T121900Z
 SUMMARY:WRC · Rallye Paraguay — WP9 Bella Vista 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP10BellaVistaSur1@apex-motorsport
@@ -456,7 +554,9 @@ DTSTART:20260829T121200Z
 DTEND:20260829T131200Z
 SUMMARY:WRC · Rallye Paraguay — WP10 Bella Vista Sur 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP11Hohenau1@apex-motorsport
@@ -465,7 +565,9 @@ DTSTART:20260829T130500Z
 DTEND:20260829T140500Z
 SUMMARY:WRC · Rallye Paraguay — WP11 Hohenau 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP12Trinidad1@apex-motorsport
@@ -474,7 +576,9 @@ DTSTART:20260829T140200Z
 DTEND:20260829T150200Z
 SUMMARY:WRC · Rallye Paraguay — WP12 Trinidad 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP13BellaVista2@apex-motorsport
@@ -483,7 +587,9 @@ DTSTART:20260829T171600Z
 DTEND:20260829T181600Z
 SUMMARY:WRC · Rallye Paraguay — WP13 Bella Vista 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP14BellaVistaSur2@apex-motorsport
@@ -492,7 +598,9 @@ DTSTART:20260829T180900Z
 DTEND:20260829T190900Z
 SUMMARY:WRC · Rallye Paraguay — WP14 Bella Vista Sur 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP15Hohenau2@apex-motorsport
@@ -501,7 +609,9 @@ DTSTART:20260829T190500Z
 DTEND:20260829T200500Z
 SUMMARY:WRC · Rallye Paraguay — WP15 Hohenau 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP16Trinidad2@apex-motorsport
@@ -510,7 +620,9 @@ DTSTART:20260829T200200Z
 DTEND:20260829T210200Z
 SUMMARY:WRC · Rallye Paraguay — WP16 Trinidad 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP17EncarnacinCostanera@apex-motorsport
@@ -519,7 +631,9 @@ DTSTART:20260829T210500Z
 DTEND:20260829T220500Z
 SUMMARY:WRC · Rallye Paraguay — WP17 Encarnación Costanera
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP18Encarnacin1@apex-motorsport
@@ -528,7 +642,9 @@ DTSTART:20260830T100500Z
 DTEND:20260830T110500Z
 SUMMARY:WRC · Rallye Paraguay — WP18 Encarnación 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP19Artigas1@apex-motorsport
@@ -537,7 +653,9 @@ DTSTART:20260830T113800Z
 DTEND:20260830T123800Z
 SUMMARY:WRC · Rallye Paraguay — WP19 Artigas 1
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP20ArtigasOeste@apex-motorsport
@@ -546,7 +664,9 @@ DTSTART:20260830T135100Z
 DTEND:20260830T145100Z
 SUMMARY:WRC · Rallye Paraguay — WP20 Artigas Oeste
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP21Artigas2@apex-motorsport
@@ -555,7 +675,9 @@ DTSTART:20260830T144300Z
 DTEND:20260830T154300Z
 SUMMARY:WRC · Rallye Paraguay — WP21 Artigas 2
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-WP22Encarnacin2PowerStage@apex-motorsport
@@ -564,7 +686,9 @@ DTSTART:20260830T171500Z
 DTEND:20260830T174500Z
 SUMMARY:WRC · Rallye Paraguay — WP22 Encarnación 2 · Power Stage
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación
+DESCRIPTION:APEX · WRC · Lauf 11 · Encarnación\nZeitplan und Wertung: h
+ ttps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP1Turqua1@apex-motorsport
@@ -573,7 +697,9 @@ DTSTART:20260911T115300Z
 DTEND:20260911T125300Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP1 Turquía 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP2NuevoRere1@apex-motorsport
@@ -582,7 +708,9 @@ DTSTART:20260911T124800Z
 DTEND:20260911T134800Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP2 Nuevo Rere 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP3Hualqui1@apex-motorsport
@@ -591,7 +719,9 @@ DTSTART:20260911T133600Z
 DTEND:20260911T143600Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP3 Hualqui 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP4Turqua2@apex-motorsport
@@ -600,7 +730,9 @@ DTSTART:20260911T180900Z
 DTEND:20260911T190900Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP4 Turquía 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP5NuevoRere2@apex-motorsport
@@ -609,7 +741,9 @@ DTSTART:20260911T190400Z
 DTEND:20260911T200400Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP5 Nuevo Rere 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP6Hualqui2@apex-motorsport
@@ -618,7 +752,9 @@ DTSTART:20260911T195200Z
 DTEND:20260911T205200Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP6 Hualqui 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP7Peln1@apex-motorsport
@@ -627,7 +763,9 @@ DTSTART:20260912T120800Z
 DTEND:20260912T130800Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP7 Pelún 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP8Lota1@apex-motorsport
@@ -636,7 +774,9 @@ DTSTART:20260912T130100Z
 DTEND:20260912T140100Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP8 Lota 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP9MaralasCruces1@apex-motorsport
@@ -645,7 +785,9 @@ DTSTART:20260912T140500Z
 DTEND:20260912T150500Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP9 María las Cruces 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP10Peln2@apex-motorsport
@@ -654,7 +796,9 @@ DTSTART:20260912T180800Z
 DTEND:20260912T190800Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP10 Pelún 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP11Lota2@apex-motorsport
@@ -663,7 +807,9 @@ DTSTART:20260912T190100Z
 DTEND:20260912T200100Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP11 Lota 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP12MaralasCruces2@apex-motorsport
@@ -672,7 +818,9 @@ DTSTART:20260912T200500Z
 DTEND:20260912T210500Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP12 María las Cruces 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP13Carampangue1@apex-motorsport
@@ -681,7 +829,9 @@ DTSTART:20260913T120000Z
 DTEND:20260913T130000Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP13 Carampangue 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP14BioBo1@apex-motorsport
@@ -690,7 +840,9 @@ DTSTART:20260913T130500Z
 DTEND:20260913T140500Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP14 BioBío 1
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP15Carampangue2@apex-motorsport
@@ -699,7 +851,9 @@ DTSTART:20260913T141300Z
 DTEND:20260913T151300Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP15 Carampangue 2
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-WP16BioBo2PowerStage@apex-motorsport
@@ -708,16 +862,21 @@ DTSTART:20260913T161500Z
 DTEND:20260913T164500Z
 SUMMARY:WRC · Rallye Chile Bio Bío — WP16 BioBío 2 · Power Stage
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 12 · Concepción
+DESCRIPTION:APEX · WRC · Lauf 12 · Concepción\nZeitplan und Wertung: ht
+ tps://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP1IttiriArenaShow@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261001T140500Z
 DTEND:20261001T150500Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP1 Ittiri Arena Show
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP1 Ittiri Arena Sh
+ ow
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP2TulaErula1@apex-motorsport
@@ -726,16 +885,21 @@ DTSTART:20261002T060100Z
 DTEND:20261002T070100Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP2 Tula–Erula 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP3SuFiligosuLerno1@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261002T070100Z
 DTEND:20261002T080100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP3 Su Filigosu–Lerno 1
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP3 Su Filigosu–L
+ erno 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP4MontidiAl1@apex-motorsport
@@ -744,7 +908,9 @@ DTSTART:20261002T080800Z
 DTEND:20261002T090800Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP4 Monti di Alà 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP5TulaErula2@apex-motorsport
@@ -753,16 +919,21 @@ DTSTART:20261002T123100Z
 DTEND:20261002T133100Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP5 Tula–Erula 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP6SuFiligosuLerno2@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261002T133100Z
 DTEND:20261002T143100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP6 Su Filigosu–Lerno 2
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP6 Su Filigosu–L
+ erno 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP7MontidiAl2@apex-motorsport
@@ -771,25 +942,33 @@ DTSTART:20261002T143800Z
 DTEND:20261002T153800Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP7 Monti di Alà 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP8LernoMontidiAl1@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261003T060100Z
 DTEND:20261003T070100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP8 Lerno–Monti di Alà 1
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP8 Lerno–Monti d
+ i Alà 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP9CoilunaLoelle1@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261003T071100Z
 DTEND:20261003T081100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP9 Coiluna–Loelle 1
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP9 Coiluna–Loell
+ e 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP10Solorch1@apex-motorsport
@@ -798,25 +977,33 @@ DTSTART:20261003T080700Z
 DTEND:20261003T090700Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP10 Solorchè 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP11LernoMontidiAl2@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261003T123100Z
 DTEND:20261003T133100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP11 Lerno–Monti di Alà 2
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP11 Lerno–Monti 
+ di Alà 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP12CoilunaLoelle2@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261003T134100Z
 DTEND:20261003T144100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP12 Coiluna–Loelle 2
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP12 Coiluna–Loel
+ le 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP13Solorch2@apex-motorsport
@@ -825,43 +1012,57 @@ DTSTART:20261003T143700Z
 DTEND:20261003T153700Z
 SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP13 Solorchè 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP14OsiloTergu1@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261004T063100Z
 DTEND:20261004T073100Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP14 Osilo–Tergu 1
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP14 Osilo–Tergu 
+ 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP15SassariArgentiera1@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261004T080500Z
 DTEND:20261004T090500Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP15 Sassari–Argentiera 1
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP15 Sassari–Arge
+ ntiera 1
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP16OsiloTergu2@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261004T093800Z
 DTEND:20261004T103800Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP16 Osilo–Tergu 2
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP16 Osilo–Tergu 
+ 2
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-WP17SassariArgentiera2PowerStage@apex-motorsport
 DTSTAMP:20260925T230300Z
 DTSTART:20261004T121500Z
 DTEND:20261004T124500Z
-SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP17 Sassari–Argentiera 2 · Power Stage
+SUMMARY:WRC · Rallye Italien (Sardinien) · Finale — WP17 Sassari–Arge
+ ntiera 2 · Power Stage
 LOCATION:Alghero
-DESCRIPTION:APEX · WRC · Lauf 13 · Alghero
+DESCRIPTION:APEX · WRC · Lauf 13 · Alghero\nZeitplan und Wertung: https:
+ //apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-2027-ganztag@apex-motorsport
@@ -871,7 +1072,9 @@ DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Monte-Carlo
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap — ganztägig\, Sessionzeiten lie
+ gen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc2-2027-ganztag@apex-motorsport
@@ -881,7 +1084,9 @@ DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Schweden
 LOCATION:Umeå
-DESCRIPTION:APEX · WRC · Lauf 2 · Umeå — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 2 · Umeå — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc3-2027-ganztag@apex-motorsport
@@ -891,7 +1096,9 @@ DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Safari-Rallye Kenia
 LOCATION:Nairobi
-DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 3 · Nairobi — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc4-2027-ganztag@apex-motorsport
@@ -901,7 +1108,9 @@ DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Kroatien
 LOCATION:Rijeka
-DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 4 · Rijeka — ganztägig\, Sessionzeiten 
+ liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc5-2027-ganztag@apex-motorsport
@@ -911,7 +1120,10 @@ DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Islas Canarias
 LOCATION:Las Palmas (Gran Canaria)
-DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria) — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 5 · Las Palmas (Gran Canaria) — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc6-2027-ganztag@apex-motorsport
@@ -921,7 +1133,9 @@ DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Japan
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 6 · Aichi/Gifu — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 6 · Aichi/Gifu — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-2027-ganztag@apex-motorsport
@@ -931,7 +1145,9 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Akropolis-Rallye Griechenland
 LOCATION:Loutraki
-DESCRIPTION:APEX · WRC · Lauf 7 · Loutraki — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 7 · Loutraki — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc8-2027-ganztag@apex-motorsport
@@ -941,7 +1157,9 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Italien (Rom)
 LOCATION:Rom
-DESCRIPTION:APEX · WRC · Lauf 8 · Rom — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 8 · Rom — ganztägig\, Sessionzeiten lie
+ gen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc9-2027-ganztag@apex-motorsport
@@ -951,7 +1169,9 @@ DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Estland
 LOCATION:Tartu
-DESCRIPTION:APEX · WRC · Lauf 9 · Tartu — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 9 · Tartu — ganztägig\, Sessionzeiten l
+ iegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc10-2027-ganztag@apex-motorsport
@@ -961,7 +1181,9 @@ DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Finnland
 LOCATION:Jyväskylä
-DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 10 · Jyväskylä — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc11-2027-ganztag@apex-motorsport
@@ -971,7 +1193,10 @@ DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye USA
 LOCATION:Knoxville (Tennessee)
-DESCRIPTION:APEX · WRC · Lauf 11 · Knoxville (Tennessee) — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 11 · Knoxville (Tennessee) — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc12-2027-ganztag@apex-motorsport
@@ -981,7 +1206,9 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Schottland
 LOCATION:Aberdeen
-DESCRIPTION:APEX · WRC · Lauf 12 · Aberdeen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 12 · Aberdeen — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc13-2027-ganztag@apex-motorsport
@@ -991,7 +1218,10 @@ DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Paraguay
 LOCATION:Encarnación
-DESCRIPTION:APEX · WRC · Lauf 13 · Encarnación — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 13 · Encarnación — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc
+ /
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc14-2027-ganztag@apex-motorsport
@@ -1001,7 +1231,9 @@ DTEND;VALUE=DATE:20271108
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Chile Bio Bío
 LOCATION:Concepción
-DESCRIPTION:APEX · WRC · Lauf 14 · Concepción — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 14 · Concepción — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc15-2027-ganztag@apex-motorsport
@@ -1011,6 +1243,9 @@ DTEND;VALUE=DATE:20271129
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Saudi-Arabien · Finale
 LOCATION:Saudi-Arabien
-DESCRIPTION:APEX · WRC · Lauf 15 · Saudi-Arabien — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 15 · Saudi-Arabien — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wr
+ c/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,9 @@ DTSTART:20260620T023000Z
 DTEND:20260620T033000Z
 SUMMARY:F·E · Sanya E-Prix — Freies Training
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260620T044000Z
 DTEND:20260620T054000Z
 SUMMARY:F·E · Sanya E-Prix — Qualifying
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe11-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260620T070000Z
 DTEND:20260620T075000Z
 SUMMARY:F·E · Sanya E-Prix — Rennen
 LOCATION:Sanya
-DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya
+DESCRIPTION:APEX · Formel E · Lauf 11 · Sanya\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

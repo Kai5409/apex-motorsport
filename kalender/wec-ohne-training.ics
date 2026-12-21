@@ -15,7 +15,9 @@ DTSTART:20260418T122000Z
 DTEND:20260418T132000Z
 SUMMARY:WEC · 6 Stunden von Imola — Hyperpole
 LOCATION:Imola
-DESCRIPTION:APEX · WEC · Lauf 1 · Imola
+DESCRIPTION:APEX · WEC · Lauf 1 · Imola\nZeitplan und Wertung: https://a
+ pexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec1-Rennen6h@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20260419T110000Z
 DTEND:20260419T170000Z
 SUMMARY:WEC · 6 Stunden von Imola — Rennen (6h)
 LOCATION:Imola
-DESCRIPTION:APEX · WEC · Lauf 1 · Imola
+DESCRIPTION:APEX · WEC · Lauf 1 · Imola\nZeitplan und Wertung: https://a
+ pexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-Hyperpole@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20260509T100000Z
 DTEND:20260509T110000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — Hyperpole
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-Rennen6h@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20260509T120000Z
 DTEND:20260509T180000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — Rennen (6h)
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 2 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Qualifying@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20260610T170000Z
 DTEND:20260610T180000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Qualifying
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Hyperpole@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20260611T180000Z
 DTEND:20260611T190000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Hyperpole
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Rennen24h@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20260613T140000Z
 DTEND:20260614T140000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Rennen (24h)
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec4-Hyperpole@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20260711T172000Z
 DTEND:20260711T182000Z
 SUMMARY:WEC · 6 Stunden von São Paulo — Hyperpole
 LOCATION:Interlagos
-DESCRIPTION:APEX · WEC · Lauf 4 · Interlagos
+DESCRIPTION:APEX · WEC · Lauf 4 · Interlagos\nZeitplan und Wertung: http
+ s://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec4-Rennen6h@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20260712T140000Z
 DTEND:20260712T200000Z
 SUMMARY:WEC · 6 Stunden von São Paulo — Rennen (6h)
 LOCATION:Interlagos
-DESCRIPTION:APEX · WEC · Lauf 4 · Interlagos
+DESCRIPTION:APEX · WEC · Lauf 4 · Interlagos\nZeitplan und Wertung: http
+ s://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-Hyperpole@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20260905T192000Z
 DTEND:20260905T202000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — Hyperpole
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-Rennen6h@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20260906T180000Z
 DTEND:20260907T000000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — Rennen (6h)
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-Hyperpole@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20260926T052000Z
 DTEND:20260926T062000Z
 SUMMARY:WEC · 6 Stunden von Fuji — Hyperpole
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-Rennen6h@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20260927T020000Z
 DTEND:20260927T080000Z
 SUMMARY:WEC · 6 Stunden von Fuji — Rennen (6h)
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 6 · Fuji
+DESCRIPTION:APEX · WEC · Lauf 6 · Fuji\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec7-Hyperpole@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20261017T140000Z
 DTEND:20261017T150000Z
 SUMMARY:WEC · 6 Stunden von Barcelona — Hyperpole
 LOCATION:Barcelona
-DESCRIPTION:APEX · WEC · Lauf 7 · Barcelona
+DESCRIPTION:APEX · WEC · Lauf 7 · Barcelona\nZeitplan und Wertung: https
+ ://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec7-Rennen6h@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20261018T100000Z
 DTEND:20261018T160000Z
 SUMMARY:WEC · 6 Stunden von Barcelona — Rennen (6h)
 LOCATION:Barcelona
-DESCRIPTION:APEX · WEC · Lauf 7 · Barcelona
+DESCRIPTION:APEX · WEC · Lauf 7 · Barcelona\nZeitplan und Wertung: https
+ ://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec8-Hyperpole@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20261107T142000Z
 DTEND:20261107T152000Z
 SUMMARY:WEC · 6 Stunden von Monza (Finale) — Hyperpole
 LOCATION:Monza
-DESCRIPTION:APEX · WEC · Lauf 8 · Monza
+DESCRIPTION:APEX · WEC · Lauf 8 · Monza\nZeitplan und Wertung: https://a
+ pexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec8-Rennen6h@apex-motorsport
@@ -159,7 +191,9 @@ DTSTART:20261108T100000Z
 DTEND:20261108T160000Z
 SUMMARY:WEC · 6 Stunden von Monza (Finale) — Rennen (6h)
 LOCATION:Monza
-DESCRIPTION:APEX · WEC · Lauf 8 · Monza
+DESCRIPTION:APEX · WEC · Lauf 8 · Monza\nZeitplan und Wertung: https://a
+ pexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec1-2027-Rennen@apex-motorsport
@@ -168,7 +202,9 @@ DTSTART:20270327T100000Z
 DTEND:20270327T113000Z
 SUMMARY:WEC · Qatar 1812 km — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · WEC · Lauf 1 · Lusail
+DESCRIPTION:APEX · WEC · Lauf 1 · Lusail\nZeitplan und Wertung: https://
+ apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec2-2027-Rennen@apex-motorsport
@@ -177,7 +213,9 @@ DTSTART:20270411T110000Z
 DTEND:20270411T123000Z
 SUMMARY:WEC · 6 Stunden von Imola — Rennen
 LOCATION:Imola
-DESCRIPTION:APEX · WEC · Lauf 2 · Imola
+DESCRIPTION:APEX · WEC · Lauf 2 · Imola\nZeitplan und Wertung: https://a
+ pexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-2027-Rennen@apex-motorsport
@@ -186,7 +224,9 @@ DTSTART:20270425T120000Z
 DTEND:20270425T133000Z
 SUMMARY:WEC · 6 Stunden von Silverstone — Rennen
 LOCATION:Silverstone
-DESCRIPTION:APEX · WEC · Lauf 3 · Silverstone
+DESCRIPTION:APEX · WEC · Lauf 3 · Silverstone\nZeitplan und Wertung: htt
+ ps://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec4-2027-Rennen@apex-motorsport
@@ -195,7 +235,9 @@ DTSTART:20270515T120000Z
 DTEND:20270515T133000Z
 SUMMARY:WEC · 6 Stunden von Spa-Francorchamps — Rennen
 LOCATION:Spa-Francorchamps
-DESCRIPTION:APEX · WEC · Lauf 4 · Spa-Francorchamps
+DESCRIPTION:APEX · WEC · Lauf 4 · Spa-Francorchamps\nZeitplan und Wertun
+ g: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-2027-Rennen@apex-motorsport
@@ -204,7 +246,9 @@ DTSTART:20270612T140000Z
 DTEND:20270612T153000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Rennen
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 5 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 5 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec6-2027-ganztag@apex-motorsport
@@ -214,7 +258,9 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:WEC · 6 Stunden von São Paulo
 LOCATION:Interlagos
-DESCRIPTION:APEX · WEC · Lauf 6 · Interlagos — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WEC · Lauf 6 · Interlagos — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec7-2027-ganztag@apex-motorsport
@@ -224,7 +270,9 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:WEC · Lone Star Le Mans (Austin)
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 7 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WEC · Lauf 7 · COTA — ganztägig\, Sessionzeiten li
+ egen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec8-2027-ganztag@apex-motorsport
@@ -234,7 +282,9 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:WEC · 6 Stunden von Fuji
 LOCATION:Fuji
-DESCRIPTION:APEX · WEC · Lauf 8 · Fuji — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WEC · Lauf 8 · Fuji — ganztägig\, Sessionzeiten li
+ egen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec9-2027-ganztag@apex-motorsport
@@ -244,6 +294,8 @@ DTEND;VALUE=DATE:20271107
 TRANSP:TRANSPARENT
 SUMMARY:WEC · 8 Stunden von Bahrain (Finale)
 LOCATION:Sakhir
-DESCRIPTION:APEX · WEC · Lauf 9 · Sakhir — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WEC · Lauf 9 · Sakhir — ganztägig\, Sessionzeiten 
+ liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

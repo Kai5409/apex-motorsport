@@ -15,7 +15,9 @@ DTSTART:20261009T092000Z
 DTEND:20261009T102000Z
 SUMMARY:WSBK · WM-Lauf Estoril — FP1
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-FP2@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20261009T140000Z
 DTEND:20261009T150000Z
 SUMMARY:WSBK · WM-Lauf Estoril — FP2
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-FP3@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20261010T084000Z
 DTEND:20261010T094000Z
 SUMMARY:WSBK · WM-Lauf Estoril — FP3
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-Superpole@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20261010T101500Z
 DTEND:20261010T111500Z
 SUMMARY:WSBK · WM-Lauf Estoril — Superpole
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-Rennen1@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20261010T143000Z
 DTEND:20261010T160000Z
 SUMMARY:WSBK · WM-Lauf Estoril — Rennen 1
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-WarmUp@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20261011T081500Z
 DTEND:20261011T091500Z
 SUMMARY:WSBK · WM-Lauf Estoril — Warm Up
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-Sprint@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20261011T101000Z
 DTEND:20261011T105500Z
 SUMMARY:WSBK · WM-Lauf Estoril — Sprint
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-Rennen2@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20261011T143000Z
 DTEND:20261011T160000Z
 SUMMARY:WSBK · WM-Lauf Estoril — Rennen 2
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril\nZeitplan und Wertun
+ g: https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-FP1@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20261016T083500Z
 DTEND:20261016T093500Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — FP1
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-FP2@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20261016T130000Z
 DTEND:20261016T140000Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — FP2
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-FP3@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20261017T073500Z
 DTEND:20261017T083500Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — FP3
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-Superpole@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20261017T091500Z
 DTEND:20261017T101500Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — Superpole
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-Rennen1@apex-motorsport
@@ -123,7 +147,9 @@ DTSTART:20261017T133000Z
 DTEND:20261017T150000Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — Rennen 1
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-WarmUp@apex-motorsport
@@ -132,7 +158,9 @@ DTSTART:20261018T073500Z
 DTEND:20261018T083500Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — Warm Up
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-Sprint@apex-motorsport
@@ -141,7 +169,9 @@ DTSTART:20261018T091000Z
 DTEND:20261018T095500Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — Sprint
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-Rennen2@apex-motorsport
@@ -150,7 +180,9 @@ DTSTART:20261018T133000Z
 DTEND:20261018T150000Z
 SUMMARY:WSBK · WM-Lauf Spanien · Finale — Rennen 2
 LOCATION:Jerez
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Jerez\nZeitplan und Wertung:
+  https://apexkalender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk1-ganztag@apex-motorsport
@@ -160,7 +192,10 @@ DTEND;VALUE=DATE:20260223
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Australien
 LOCATION:Phillip Island
-DESCRIPTION:APEX · Superbike-WM · Lauf 1 · Phillip Island — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 1 · Phillip Island — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk2-ganztag@apex-motorsport
@@ -170,7 +205,10 @@ DTEND;VALUE=DATE:20260330
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Portugal
 LOCATION:Portimão
-DESCRIPTION:APEX · Superbike-WM · Lauf 2 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 2 · Portimão — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk3-ganztag@apex-motorsport
@@ -180,7 +218,10 @@ DTEND;VALUE=DATE:20260420
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Niederlande
 LOCATION:Assen
-DESCRIPTION:APEX · Superbike-WM · Lauf 3 · Assen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 3 · Assen — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/su
+ perbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk4-ganztag@apex-motorsport
@@ -190,7 +231,10 @@ DTEND;VALUE=DATE:20260504
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Ungarn
 LOCATION:Balaton Park
-DESCRIPTION:APEX · Superbike-WM · Lauf 4 · Balaton Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 4 · Balaton Park — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk5-ganztag@apex-motorsport
@@ -200,7 +244,10 @@ DTEND;VALUE=DATE:20260518
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Tschechien
 LOCATION:Most
-DESCRIPTION:APEX · Superbike-WM · Lauf 5 · Most — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 5 · Most — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/sup
+ erbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk6-ganztag@apex-motorsport
@@ -210,7 +257,10 @@ DTEND;VALUE=DATE:20260601
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Aragón
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · Superbike-WM · Lauf 6 · MotorLand Aragón — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 6 · MotorLand Aragón — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk7-ganztag@apex-motorsport
@@ -220,7 +270,10 @@ DTEND;VALUE=DATE:20260615
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Emilia-Romagna
 LOCATION:Misano
-DESCRIPTION:APEX · Superbike-WM · Lauf 7 · Misano — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 7 · Misano — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/s
+ uperbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk8-ganztag@apex-motorsport
@@ -230,7 +283,10 @@ DTEND;VALUE=DATE:20260713
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Großbritannien
 LOCATION:Donington Park
-DESCRIPTION:APEX · Superbike-WM · Lauf 8 · Donington Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 8 · Donington Park — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk9-ganztag@apex-motorsport
@@ -240,7 +296,10 @@ DTEND;VALUE=DATE:20260907
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Frankreich
 LOCATION:Magny-Cours
-DESCRIPTION:APEX · Superbike-WM · Lauf 9 · Magny-Cours — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 9 · Magny-Cours — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk10-ganztag@apex-motorsport
@@ -250,7 +309,10 @@ DTEND;VALUE=DATE:20260928
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Italien
 LOCATION:Cremona
-DESCRIPTION:APEX · Superbike-WM · Lauf 10 · Cremona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 10 · Cremona — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk1-2027-ganztag@apex-motorsport
@@ -260,7 +322,10 @@ DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Australien
 LOCATION:Phillip Island
-DESCRIPTION:APEX · Superbike-WM · Lauf 1 · Phillip Island — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 1 · Phillip Island — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk2-2027-ganztag@apex-motorsport
@@ -270,7 +335,10 @@ DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Portugal
 LOCATION:Portimão
-DESCRIPTION:APEX · Superbike-WM · Lauf 2 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 2 · Portimão — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk3-2027-ganztag@apex-motorsport
@@ -280,7 +348,10 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Valencia
 LOCATION:Valencia
-DESCRIPTION:APEX · Superbike-WM · Lauf 3 · Valencia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 3 · Valencia — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk4-2027-ganztag@apex-motorsport
@@ -290,7 +361,10 @@ DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Niederlande
 LOCATION:Assen
-DESCRIPTION:APEX · Superbike-WM · Lauf 4 · Assen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 4 · Assen — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/su
+ perbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk5-2027-ganztag@apex-motorsport
@@ -300,7 +374,10 @@ DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Aragón
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · Superbike-WM · Lauf 5 · MotorLand Aragón — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 5 · MotorLand Aragón — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk6-2027-ganztag@apex-motorsport
@@ -310,7 +387,10 @@ DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Tschechien
 LOCATION:Most
-DESCRIPTION:APEX · Superbike-WM · Lauf 6 · Most — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 6 · Most — ganztägig\, Session
+ zeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/sup
+ erbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk7-2027-ganztag@apex-motorsport
@@ -320,7 +400,10 @@ DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Emilia-Romagna
 LOCATION:Misano
-DESCRIPTION:APEX · Superbike-WM · Lauf 7 · Misano — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 7 · Misano — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/s
+ uperbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk8-2027-ganztag@apex-motorsport
@@ -330,7 +413,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Großbritannien
 LOCATION:Donington Park
-DESCRIPTION:APEX · Superbike-WM · Lauf 8 · Donington Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 8 · Donington Park — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk9-2027-ganztag@apex-motorsport
@@ -340,7 +426,10 @@ DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Frankreich
 LOCATION:Magny-Cours
-DESCRIPTION:APEX · Superbike-WM · Lauf 9 · Magny-Cours — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 9 · Magny-Cours — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk10-2027-ganztag@apex-motorsport
@@ -350,7 +439,10 @@ DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Italien
 LOCATION:Cremona
-DESCRIPTION:APEX · Superbike-WM · Lauf 10 · Cremona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 10 · Cremona — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk11-2027-ganztag@apex-motorsport
@@ -360,7 +452,10 @@ DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf Estoril
 LOCATION:Estoril
-DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 11 · Estoril — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wsbk12-2027-ganztag@apex-motorsport
@@ -370,6 +465,9 @@ DTEND;VALUE=DATE:20271101
 TRANSP:TRANSPARENT
 SUMMARY:WSBK · WM-Lauf China · Finale
 LOCATION:Shanghai
-DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Shanghai — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Superbike-WM · Lauf 12 · Shanghai — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/superbike-wm/
+URL:https://apexkalender.de/superbike-wm/
 END:VEVENT
 END:VCALENDAR

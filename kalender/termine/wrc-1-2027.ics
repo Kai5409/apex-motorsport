@@ -11,6 +11,8 @@ DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
 SUMMARY:WRC · Rallye Monte-Carlo
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap — ganztägig\, Sessionzeiten lie
+ gen nicht vor\nZeitplan und Wertung: https://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

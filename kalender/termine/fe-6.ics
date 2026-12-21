@@ -10,7 +10,9 @@ DTSTART:20260321T083000Z
 DTEND:20260321T093000Z
 SUMMARY:F·E · Madrid E-Prix — Freies Training
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260321T104000Z
 DTEND:20260321T114000Z
 SUMMARY:F·E · Madrid E-Prix — Qualifying
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-fe6-Rennen@apex-motorsport
@@ -28,6 +32,8 @@ DTSTART:20260321T150000Z
 DTEND:20260321T155000Z
 SUMMARY:F·E · Madrid E-Prix — Rennen
 LOCATION:Jarama
-DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama
+DESCRIPTION:APEX · Formel E · Lauf 6 · Jarama\nZeitplan und Wertung: htt
+ ps://apexkalender.de/formel-e/
+URL:https://apexkalender.de/formel-e/
 END:VEVENT
 END:VCALENDAR

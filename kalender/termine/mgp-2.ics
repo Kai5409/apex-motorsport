@@ -10,7 +10,9 @@ DTSTART:20260321T180000Z
 DTEND:20260321T184500Z
 SUMMARY:MotoGP · Großer Preis von Brasilien — Sprint
 LOCATION:Goiânia
-DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia
+DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp2-Rennen@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260322T180000Z
 DTEND:20260322T184500Z
 SUMMARY:MotoGP · Großer Preis von Brasilien — Rennen
 LOCATION:Goiânia
-DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia
+DESCRIPTION:APEX · MotoGP · Lauf 2 · Goiânia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

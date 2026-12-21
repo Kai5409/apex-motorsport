@@ -10,7 +10,9 @@ DTSTART:20260904T160000Z
 DTEND:20260904T170000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — FP1
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260904T210000Z
 DTEND:20260904T220000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — FP2
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260905T150000Z
 DTEND:20260905T160000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — FP3
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-Hyperpole@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260905T192000Z
 DTEND:20260905T202000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — Hyperpole
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec5-Rennen6h@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260906T180000Z
 DTEND:20260907T000000Z
 SUMMARY:WEC · Lone Star Le Mans (Austin) — Rennen (6h)
 LOCATION:COTA
-DESCRIPTION:APEX · WEC · Lauf 5 · COTA
+DESCRIPTION:APEX · WEC · Lauf 5 · COTA\nZeitplan und Wertung: https://ap
+ exkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

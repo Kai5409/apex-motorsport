@@ -10,7 +10,9 @@ DTSTART:20271029T173000Z
 DTEND:20271029T183000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP1
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271029T210000Z
 DTEND:20271029T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP2
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271030T173000Z
 DTEND:20271030T183000Z
 SUMMARY:F1 · Großer Preis von Mexiko — FP3
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271030T210000Z
 DTEND:20271030T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Qualifying
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f120-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271031T200000Z
 DTEND:20271031T220000Z
 SUMMARY:F1 · Großer Preis von Mexiko — Rennen
 LOCATION:Mexiko-Stadt
-DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt
+DESCRIPTION:APEX · Formel 1 · Lauf 20 · Mexiko-Stadt\nZeitplan und Wertu
+ ng: https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,9 @@ DTSTART:20260626T084500Z
 DTEND:20260626T094500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — FP1
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260626T130000Z
 DTEND:20260626T140000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Practice
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260627T081000Z
 DTEND:20260627T091000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — FP2
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260627T085000Z
 DTEND:20260627T095000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Qualifying
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260627T130000Z
 DTEND:20260627T134500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Sprint
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260628T074000Z
 DTEND:20260628T084000Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Warm Up
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp10-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260628T120000Z
 DTEND:20260628T124500Z
 SUMMARY:MotoGP · Großer Preis der Niederlande — Rennen
 LOCATION:Assen
-DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen
+DESCRIPTION:APEX · MotoGP · Lauf 10 · Assen\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

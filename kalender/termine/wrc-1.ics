@@ -10,7 +10,9 @@ DTSTART:20260122T080000Z
 DTEND:20260122T103000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Shakedown
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260122T170000Z
 DTEND:20260122T193000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 1
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260123T070000Z
 DTEND:20260123T093000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 2
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260124T070000Z
 DTEND:20260124T093000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Etappe 3
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc1-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260125T110000Z
 DTEND:20260125T113000Z
 SUMMARY:WRC · Rallye Monte-Carlo — Power Stage
 LOCATION:Gap
-DESCRIPTION:APEX · WRC · Lauf 1 · Gap
+DESCRIPTION:APEX · WRC · Lauf 1 · Gap\nZeitplan und Wertung: https://ape
+ xkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,9 @@ DTSTART:20261002T043000Z
 DTEND:20261002T053000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP1
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261002T080000Z
 DTEND:20261002T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP2
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261003T043000Z
 DTEND:20261003T053000Z
 SUMMARY:F1 · Großer Preis von Bahrain — FP3
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261003T080000Z
 DTEND:20261003T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f116-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20261004T070000Z
 DTEND:20261004T090000Z
 SUMMARY:F1 · Großer Preis von Bahrain — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang
+DESCRIPTION:APEX · Formel 1 · Lauf 16 · Sepang\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

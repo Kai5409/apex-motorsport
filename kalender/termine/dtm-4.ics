@@ -10,7 +10,9 @@ DTSTART:20260703T113000Z
 DTEND:20260703T123000Z
 SUMMARY:DTM · DTM Norisring — Freies Training
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Qualifying1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260704T070000Z
 DTEND:20260704T080000Z
 SUMMARY:DTM · DTM Norisring — Qualifying 1
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Rennen1@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260704T113000Z
 DTEND:20260704T130000Z
 SUMMARY:DTM · DTM Norisring — Rennen 1
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Qualifying2@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260705T070500Z
 DTEND:20260705T080500Z
 SUMMARY:DTM · DTM Norisring — Qualifying 2
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm4-Rennen2@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260705T113000Z
 DTEND:20260705T130000Z
 SUMMARY:DTM · DTM Norisring — Rennen 2
 LOCATION:Norisring
-DESCRIPTION:APEX · DTM · Lauf 4 · Norisring
+DESCRIPTION:APEX · DTM · Lauf 4 · Norisring\nZeitplan und Wertung: https
+ ://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 END:VCALENDAR

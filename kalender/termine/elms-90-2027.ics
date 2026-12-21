@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270310
 TRANSP:TRANSPARENT
 SUMMARY:ELMS · Barcelona-Test
 LOCATION:Barcelona
-DESCRIPTION:APEX · European Le Mans Series · Test – keine Wertung · Barcelona — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+DESCRIPTION:APEX · European Le Mans Series · Test – keine Wertung · Ba
+ rcelona — ganztägig\, Uhrzeiten sind nicht veröffentlicht\nZeitplan: h
+ ttps://apexkalender.de/european-le-mans-series/
+URL:https://apexkalender.de/european-le-mans-series/
 END:VEVENT
 END:VCALENDAR

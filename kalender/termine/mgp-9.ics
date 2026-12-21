@@ -10,7 +10,9 @@ DTSTART:20260619T084500Z
 DTEND:20260619T094500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — FP1
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260619T130000Z
 DTEND:20260619T140000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Practice
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260620T081000Z
 DTEND:20260620T091000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — FP2
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260620T085000Z
 DTEND:20260620T095000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Qualifying
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260620T130000Z
 DTEND:20260620T134500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Sprint
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260621T074000Z
 DTEND:20260621T084000Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Warm Up
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp9-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260621T120000Z
 DTEND:20260621T124500Z
 SUMMARY:MotoGP · Großer Preis von Tschechien — Rennen
 LOCATION:Brünn
-DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn
+DESCRIPTION:APEX · MotoGP · Lauf 9 · Brünn\nZeitplan und Wertung: https
+ ://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

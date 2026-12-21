@@ -10,7 +10,9 @@ DTSTART:20260528T000000Z
 DTEND:20260528T023000Z
 SUMMARY:WRC · Rallye Japan — Shakedown
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260528T230000Z
 DTEND:20260529T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 1
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260529T230000Z
 DTEND:20260530T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 2
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-Etappe3@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260530T230000Z
 DTEND:20260531T013000Z
 SUMMARY:WRC · Rallye Japan — Etappe 3
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wrc7-PowerStage@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260531T061500Z
 DTEND:20260531T064500Z
 SUMMARY:WRC · Rallye Japan — Power Stage
 LOCATION:Aichi/Gifu
-DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu
+DESCRIPTION:APEX · WRC · Lauf 7 · Aichi/Gifu\nZeitplan und Wertung: http
+ s://apexkalender.de/wrc/
+URL:https://apexkalender.de/wrc/
 END:VEVENT
 END:VCALENDAR

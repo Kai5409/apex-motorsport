@@ -4,7 +4,8 @@ PRODID:-//APEX//Motorsport-Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:APEX · F1 Academy (ohne Trainings)
-X-WR-CALDESC:F1 Academy — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-CALDESC:F1 Academy — Rennen\, Sprints und Qualifying in deutscher Ze
+ it
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -15,7 +16,9 @@ DTSTART:20261022T213000Z
 DTEND:20261022T223000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Qualifying
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Rennen1@apex-motorsport
@@ -24,7 +27,9 @@ DTSTART:20261023T225000Z
 DTEND:20261024T002000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Rennen 1
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Sprint@apex-motorsport
@@ -33,7 +38,9 @@ DTSTART:20261024T230000Z
 DTEND:20261024T234500Z
 SUMMARY:F1 Academy · Großer Preis der USA — Sprint
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-Rennen2@apex-motorsport
@@ -42,7 +49,9 @@ DTSTART:20261025T170000Z
 DTEND:20261025T183000Z
 SUMMARY:F1 Academy · Großer Preis der USA — Rennen 2
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · COTA\nZeitplan und Wertung: htt
+ ps://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy6-Qualifying@apex-motorsport
@@ -51,7 +60,9 @@ DTSTART:20261120T053000Z
 DTEND:20261120T063000Z
 SUMMARY:F1 Academy · Großer Preis von Las Vegas · Finale — Qualifying
 LOCATION:Las Vegas
-DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas
+DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas\nZeitplan und Wertung
+ : https://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy6-Sprint@apex-motorsport
@@ -60,7 +71,9 @@ DTSTART:20261121T021500Z
 DTEND:20261121T030000Z
 SUMMARY:F1 Academy · Großer Preis von Las Vegas · Finale — Sprint
 LOCATION:Las Vegas
-DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas
+DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas\nZeitplan und Wertung
+ : https://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy6-Rennen@apex-motorsport
@@ -69,7 +82,9 @@ DTSTART:20261122T002000Z
 DTEND:20261122T015000Z
 SUMMARY:F1 Academy · Großer Preis von Las Vegas · Finale — Rennen
 LOCATION:Las Vegas
-DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas
+DESCRIPTION:APEX · F1 Academy · Lauf 6 · Las Vegas\nZeitplan und Wertung
+ : https://apexkalender.de/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy1-ganztag@apex-motorsport
@@ -79,7 +94,10 @@ DTEND;VALUE=DATE:20260316
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von China
 LOCATION:Shanghai
-DESCRIPTION:APEX · F1 Academy · Lauf 1 · Shanghai — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 1 · Shanghai — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ 1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy2-ganztag@apex-motorsport
@@ -89,7 +107,10 @@ DTEND;VALUE=DATE:20260525
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Kanada
 LOCATION:Montréal
-DESCRIPTION:APEX · F1 Academy · Lauf 2 · Montréal — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 2 · Montréal — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy3-ganztag@apex-motorsport
@@ -99,7 +120,10 @@ DTEND;VALUE=DATE:20260706
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · F1 Academy · Lauf 3 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 3 · Silverstone — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy4-ganztag@apex-motorsport
@@ -109,7 +133,10 @@ DTEND;VALUE=DATE:20260824
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis der Niederlande
 LOCATION:Zandvoort
-DESCRIPTION:APEX · F1 Academy · Lauf 4 · Zandvoort — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 4 · Zandvoort — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy1-2027-ganztag@apex-motorsport
@@ -119,7 +146,10 @@ DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Saudi-Arabien
 LOCATION:Dschidda
-DESCRIPTION:APEX · F1 Academy · Lauf 1 · Dschidda — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 1 · Dschidda — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ 1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy2-2027-ganztag@apex-motorsport
@@ -129,7 +159,10 @@ DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von China
 LOCATION:Shanghai
-DESCRIPTION:APEX · F1 Academy · Lauf 2 · Shanghai — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 2 · Shanghai — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f
+ 1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy3-2027-ganztag@apex-motorsport
@@ -139,7 +172,10 @@ DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Kanada
 LOCATION:Montréal
-DESCRIPTION:APEX · F1 Academy · Lauf 3 · Montréal — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 3 · Montréal — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy4-2027-ganztag@apex-motorsport
@@ -149,7 +185,10 @@ DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · F1 Academy · Lauf 4 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 4 · Silverstone — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy5-2027-ganztag@apex-motorsport
@@ -159,7 +198,10 @@ DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Ungarn
 LOCATION:Hungaroring
-DESCRIPTION:APEX · F1 Academy · Lauf 5 · Hungaroring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 5 · Hungaroring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy6-2027-ganztag@apex-motorsport
@@ -169,7 +211,10 @@ DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis der USA
 LOCATION:COTA
-DESCRIPTION:APEX · F1 Academy · Lauf 6 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 6 · COTA — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/f1-ac
+ ademy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f1academy7-2027-ganztag@apex-motorsport
@@ -179,6 +224,9 @@ DTEND;VALUE=DATE:20271121
 TRANSP:TRANSPARENT
 SUMMARY:F1 Academy · Großer Preis von Las Vegas · Finale
 LOCATION:Las Vegas
-DESCRIPTION:APEX · F1 Academy · Lauf 7 · Las Vegas — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · F1 Academy · Lauf 7 · Las Vegas — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ f1-academy/
+URL:https://apexkalender.de/f1-academy/
 END:VEVENT
 END:VCALENDAR

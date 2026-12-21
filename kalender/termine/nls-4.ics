@@ -10,7 +10,9 @@ DTSTART:20260418T063000Z
 DTEND:20260418T080000Z
 SUMMARY:NLS · ADAC 24h Nürburgring Qualifiers · Rennen 1 — Qualifying
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 4 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 4 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-nls4-Rennen4h@apex-motorsport
@@ -19,6 +21,8 @@ DTSTART:20260418T153000Z
 DTEND:20260418T193000Z
 SUMMARY:NLS · ADAC 24h Nürburgring Qualifiers · Rennen 1 — Rennen (4h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 4 · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Lauf 4 · Nürburgri
+ ng\nZeitplan und Wertung: https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

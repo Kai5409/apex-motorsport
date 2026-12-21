@@ -10,7 +10,9 @@ DTSTART:20260610T130000Z
 DTEND:20260610T140000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Free Practice
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Qualifying@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260610T170000Z
 DTEND:20260610T180000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Qualifying
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Hyperpole@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260611T180000Z
 DTEND:20260611T190000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Hyperpole
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-WarmUp@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260613T100000Z
 DTEND:20260613T110000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Warm Up
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-wec3-Rennen24h@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260613T140000Z
 DTEND:20260614T140000Z
 SUMMARY:WEC · 24 Stunden von Le Mans — Rennen (24h)
 LOCATION:Le Mans
-DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans
+DESCRIPTION:APEX · WEC · Lauf 3 · Le Mans\nZeitplan und Wertung: https:/
+ /apexkalender.de/wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

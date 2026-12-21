@@ -11,6 +11,9 @@ DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
 SUMMARY:WEC · Lusail-Test
 LOCATION:Lusail
-DESCRIPTION:APEX · WEC · Test – keine Wertung · Lusail — ganztägig\, Uhrzeiten sind nicht veröffentlicht
+DESCRIPTION:APEX · WEC · Test – keine Wertung · Lusail — ganztägig\
+ , Uhrzeiten sind nicht veröffentlicht\nZeitplan: https://apexkalender.de/
+ wec/
+URL:https://apexkalender.de/wec/
 END:VEVENT
 END:VCALENDAR

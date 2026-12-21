@@ -10,7 +10,9 @@ DTSTART:20260424T084500Z
 DTEND:20260424T094500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — FP1
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260424T130000Z
 DTEND:20260424T140000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Practice
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260425T081000Z
 DTEND:20260425T091000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — FP2
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260425T085000Z
 DTEND:20260425T095000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Qualifying
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260425T130000Z
 DTEND:20260425T134500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Sprint
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260426T074000Z
 DTEND:20260426T084000Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Warm Up
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp4-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260426T120000Z
 DTEND:20260426T124500Z
 SUMMARY:MotoGP · Großer Preis von Spanien — Rennen
 LOCATION:Jerez
-DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez
+DESCRIPTION:APEX · MotoGP · Lauf 4 · Jerez\nZeitplan und Wertung: https:
+ //apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

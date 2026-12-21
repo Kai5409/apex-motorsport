@@ -11,6 +11,8 @@ DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:IMSA · 24 Stunden von Daytona
 LOCATION:Daytona
-DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
 END:VEVENT
 END:VCALENDAR

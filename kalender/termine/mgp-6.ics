@@ -10,7 +10,9 @@ DTSTART:20260515T084500Z
 DTEND:20260515T094500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — FP1
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260515T130000Z
 DTEND:20260515T140000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Practice
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260516T081000Z
 DTEND:20260516T091000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — FP2
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260516T085000Z
 DTEND:20260516T095000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Qualifying
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20260516T130000Z
 DTEND:20260516T134500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Sprint
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20260517T074000Z
 DTEND:20260517T084000Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Warm Up
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp6-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20260517T120000Z
 DTEND:20260517T124500Z
 SUMMARY:MotoGP · Großer Preis von Katalonien — Rennen
 LOCATION:Barcelona
-DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona
+DESCRIPTION:APEX · MotoGP · Lauf 6 · Barcelona\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

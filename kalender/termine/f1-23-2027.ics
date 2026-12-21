@@ -10,7 +10,9 @@ DTSTART:20271203T133000Z
 DTEND:20271203T143000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — FP1
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20271203T173000Z
 DTEND:20271203T183000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Sprint-Quali
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20271204T140000Z
 DTEND:20271204T144500Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Sprint
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20271204T180000Z
 DTEND:20271204T190000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f123-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20271205T160000Z
 DTEND:20271205T180000Z
 SUMMARY:F1 · Großer Preis von Katar · Sprint — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail
+DESCRIPTION:APEX · Formel 1 · Lauf 23 · Lusail\nZeitplan und Wertung: ht
+ tps://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

@@ -15,7 +15,9 @@ DTSTART:20261003T044000Z
 DTEND:20261003T054000Z
 SUMMARY:Moto2 · Großer Preis von Japan — Qualifying
 LOCATION:Motegi
-DESCRIPTION:APEX · Moto2 · Lauf 16 · Motegi
+DESCRIPTION:APEX · Moto2 · Lauf 16 · Motegi\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto216-Rennen@apex-motorsport
@@ -24,7 +26,9 @@ DTSTART:20261004T031500Z
 DTEND:20261004T044500Z
 SUMMARY:Moto2 · Großer Preis von Japan — Rennen
 LOCATION:Motegi
-DESCRIPTION:APEX · Moto2 · Lauf 16 · Motegi
+DESCRIPTION:APEX · Moto2 · Lauf 16 · Motegi\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto217-Qualifying@apex-motorsport
@@ -33,7 +37,9 @@ DTSTART:20261010T054000Z
 DTEND:20261010T064000Z
 SUMMARY:Moto2 · Großer Preis von Indonesien — Qualifying
 LOCATION:Mandalika
-DESCRIPTION:APEX · Moto2 · Lauf 17 · Mandalika
+DESCRIPTION:APEX · Moto2 · Lauf 17 · Mandalika\nZeitplan und Wertung: ht
+ tps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto217-Rennen@apex-motorsport
@@ -42,7 +48,9 @@ DTSTART:20261011T051500Z
 DTEND:20261011T064500Z
 SUMMARY:Moto2 · Großer Preis von Indonesien — Rennen
 LOCATION:Mandalika
-DESCRIPTION:APEX · Moto2 · Lauf 17 · Mandalika
+DESCRIPTION:APEX · Moto2 · Lauf 17 · Mandalika\nZeitplan und Wertung: ht
+ tps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto219-Qualifying@apex-motorsport
@@ -51,7 +59,9 @@ DTSTART:20261031T054000Z
 DTEND:20261031T064000Z
 SUMMARY:Moto2 · Großer Preis von Malaysia — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto219-Rennen@apex-motorsport
@@ -60,7 +70,9 @@ DTSTART:20261101T051500Z
 DTEND:20261101T064500Z
 SUMMARY:Moto2 · Großer Preis von Malaysia — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang
+DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto220-Qualifying@apex-motorsport
@@ -69,7 +81,9 @@ DTSTART:20261107T144500Z
 DTEND:20261107T154500Z
 SUMMARY:Moto2 · Großer Preis von Katar — Qualifying
 LOCATION:Lusail
-DESCRIPTION:APEX · Moto2 · Lauf 20 · Lusail
+DESCRIPTION:APEX · Moto2 · Lauf 20 · Lusail\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto220-Rennen@apex-motorsport
@@ -78,7 +92,9 @@ DTSTART:20261108T141500Z
 DTEND:20261108T154500Z
 SUMMARY:Moto2 · Großer Preis von Katar — Rennen
 LOCATION:Lusail
-DESCRIPTION:APEX · Moto2 · Lauf 20 · Lusail
+DESCRIPTION:APEX · Moto2 · Lauf 20 · Lusail\nZeitplan und Wertung: https
+ ://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto221-Qualifying@apex-motorsport
@@ -87,7 +103,9 @@ DTSTART:20261121T134000Z
 DTEND:20261121T144000Z
 SUMMARY:Moto2 · Großer Preis von Portugal — Qualifying
 LOCATION:Portimão
-DESCRIPTION:APEX · Moto2 · Lauf 21 · Portimão
+DESCRIPTION:APEX · Moto2 · Lauf 21 · Portimão\nZeitplan und Wertung: ht
+ tps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto221-Rennen@apex-motorsport
@@ -96,7 +114,9 @@ DTSTART:20261122T111500Z
 DTEND:20261122T124500Z
 SUMMARY:Moto2 · Großer Preis von Portugal — Rennen
 LOCATION:Portimão
-DESCRIPTION:APEX · Moto2 · Lauf 21 · Portimão
+DESCRIPTION:APEX · Moto2 · Lauf 21 · Portimão\nZeitplan und Wertung: ht
+ tps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-Qualifying@apex-motorsport
@@ -105,7 +125,9 @@ DTSTART:20261128T124000Z
 DTEND:20261128T134000Z
 SUMMARY:Moto2 · Großer Preis von Valencia — Qualifying
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-Rennen@apex-motorsport
@@ -114,7 +136,9 @@ DTSTART:20261129T111500Z
 DTEND:20261129T124500Z
 SUMMARY:Moto2 · Großer Preis von Valencia — Rennen
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia\nZeitplan und Wertung: htt
+ ps://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto21-ganztag@apex-motorsport
@@ -124,7 +148,9 @@ DTEND;VALUE=DATE:20260302
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Thailand
 LOCATION:Buriram
-DESCRIPTION:APEX · Moto2 · Lauf 1 · Buriram — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 1 · Buriram — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto22-ganztag@apex-motorsport
@@ -134,7 +160,9 @@ DTEND;VALUE=DATE:20260323
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Brasilien
 LOCATION:Goiânia
-DESCRIPTION:APEX · Moto2 · Lauf 2 · Goiânia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 2 · Goiânia — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto23-ganztag@apex-motorsport
@@ -144,7 +172,9 @@ DTEND;VALUE=DATE:20260330
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis der Amerikas
 LOCATION:COTA
-DESCRIPTION:APEX · Moto2 · Lauf 3 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 3 · COTA — ganztägig\, Sessionzeiten 
+ liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto24-ganztag@apex-motorsport
@@ -154,7 +184,9 @@ DTEND;VALUE=DATE:20260427
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Spanien
 LOCATION:Jerez
-DESCRIPTION:APEX · Moto2 · Lauf 4 · Jerez — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 4 · Jerez — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto25-ganztag@apex-motorsport
@@ -164,7 +196,9 @@ DTEND;VALUE=DATE:20260511
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Frankreich
 LOCATION:Le Mans
-DESCRIPTION:APEX · Moto2 · Lauf 5 · Le Mans — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 5 · Le Mans — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto26-ganztag@apex-motorsport
@@ -174,7 +208,10 @@ DTEND;VALUE=DATE:20260518
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Katalonien
 LOCATION:Barcelona
-DESCRIPTION:APEX · Moto2 · Lauf 6 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 6 · Barcelona — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2
+ /
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto27-ganztag@apex-motorsport
@@ -184,7 +221,9 @@ DTEND;VALUE=DATE:20260601
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Italien
 LOCATION:Mugello
-DESCRIPTION:APEX · Moto2 · Lauf 7 · Mugello — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 7 · Mugello — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto28-ganztag@apex-motorsport
@@ -194,7 +233,10 @@ DTEND;VALUE=DATE:20260608
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Ungarn
 LOCATION:Balaton Park
-DESCRIPTION:APEX · Moto2 · Lauf 8 · Balaton Park — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 8 · Balaton Park — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto29-ganztag@apex-motorsport
@@ -204,7 +246,9 @@ DTEND;VALUE=DATE:20260622
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Tschechien
 LOCATION:Brünn
-DESCRIPTION:APEX · Moto2 · Lauf 9 · Brünn — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 9 · Brünn — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto210-ganztag@apex-motorsport
@@ -214,7 +258,9 @@ DTEND;VALUE=DATE:20260629
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis der Niederlande
 LOCATION:Assen
-DESCRIPTION:APEX · Moto2 · Lauf 10 · Assen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 10 · Assen — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto211-ganztag@apex-motorsport
@@ -224,7 +270,10 @@ DTEND;VALUE=DATE:20260713
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Deutschland
 LOCATION:Sachsenring
-DESCRIPTION:APEX · Moto2 · Lauf 11 · Sachsenring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 11 · Sachsenring — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto212-ganztag@apex-motorsport
@@ -234,7 +283,10 @@ DTEND;VALUE=DATE:20260810
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · Moto2 · Lauf 12 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 12 · Silverstone — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto213-ganztag@apex-motorsport
@@ -244,7 +296,10 @@ DTEND;VALUE=DATE:20260831
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Aragón
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · Moto2 · Lauf 13 · MotorLand Aragón — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 13 · MotorLand Aragón — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto214-ganztag@apex-motorsport
@@ -254,7 +309,9 @@ DTEND;VALUE=DATE:20260914
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von San Marino
 LOCATION:Misano
-DESCRIPTION:APEX · Moto2 · Lauf 14 · Misano — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 14 · Misano — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto215-ganztag@apex-motorsport
@@ -264,7 +321,10 @@ DTEND;VALUE=DATE:20260921
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Moto2 · Lauf 15 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 15 · Red Bull Ring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto21-2027-ganztag@apex-motorsport
@@ -274,7 +334,9 @@ DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Thailand
 LOCATION:Buriram
-DESCRIPTION:APEX · Moto2 · Lauf 1 · Buriram — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 1 · Buriram — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto22-2027-ganztag@apex-motorsport
@@ -284,7 +346,9 @@ DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Katar
 LOCATION:Lusail
-DESCRIPTION:APEX · Moto2 · Lauf 2 · Lusail — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 2 · Lusail — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto23-2027-ganztag@apex-motorsport
@@ -294,7 +358,9 @@ DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Brasilien
 LOCATION:Goiânia
-DESCRIPTION:APEX · Moto2 · Lauf 3 · Goiânia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 3 · Goiânia — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto24-2027-ganztag@apex-motorsport
@@ -304,7 +370,10 @@ DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Argentinien
 LOCATION:Buenos Aires
-DESCRIPTION:APEX · Moto2 · Lauf 4 · Buenos Aires — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 4 · Buenos Aires — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto25-2027-ganztag@apex-motorsport
@@ -314,7 +383,9 @@ DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis der Amerikas
 LOCATION:COTA
-DESCRIPTION:APEX · Moto2 · Lauf 5 · COTA — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 5 · COTA — ganztägig\, Sessionzeiten 
+ liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto26-2027-ganztag@apex-motorsport
@@ -324,7 +395,9 @@ DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Spanien
 LOCATION:Jerez
-DESCRIPTION:APEX · Moto2 · Lauf 6 · Jerez — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 6 · Jerez — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto27-2027-ganztag@apex-motorsport
@@ -334,7 +407,9 @@ DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Frankreich
 LOCATION:Le Mans
-DESCRIPTION:APEX · Moto2 · Lauf 7 · Le Mans — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 7 · Le Mans — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto28-2027-ganztag@apex-motorsport
@@ -344,7 +419,9 @@ DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Italien
 LOCATION:Mugello
-DESCRIPTION:APEX · Moto2 · Lauf 8 · Mugello — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 8 · Mugello — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto29-2027-ganztag@apex-motorsport
@@ -354,7 +431,10 @@ DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Katalonien
 LOCATION:Barcelona
-DESCRIPTION:APEX · Moto2 · Lauf 9 · Barcelona — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 9 · Barcelona — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2
+ /
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto210-2027-ganztag@apex-motorsport
@@ -364,7 +444,9 @@ DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis der Niederlande
 LOCATION:Assen
-DESCRIPTION:APEX · Moto2 · Lauf 10 · Assen — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 10 · Assen — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto211-2027-ganztag@apex-motorsport
@@ -374,7 +456,10 @@ DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Deutschland
 LOCATION:Sachsenring
-DESCRIPTION:APEX · Moto2 · Lauf 11 · Sachsenring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 11 · Sachsenring — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto212-2027-ganztag@apex-motorsport
@@ -384,7 +469,9 @@ DTEND;VALUE=DATE:20270719
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Tschechien
 LOCATION:Brünn
-DESCRIPTION:APEX · Moto2 · Lauf 12 · Brünn — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 12 · Brünn — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto213-2027-ganztag@apex-motorsport
@@ -394,7 +481,10 @@ DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Großbritannien
 LOCATION:Silverstone
-DESCRIPTION:APEX · Moto2 · Lauf 13 · Silverstone — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 13 · Silverstone — ganztägig\, Sessio
+ nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/mo
+ to2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto214-2027-ganztag@apex-motorsport
@@ -404,7 +494,10 @@ DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Österreich
 LOCATION:Red Bull Ring
-DESCRIPTION:APEX · Moto2 · Lauf 14 · Red Bull Ring — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 14 · Red Bull Ring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto215-2027-ganztag@apex-motorsport
@@ -414,7 +507,9 @@ DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von San Marino
 LOCATION:Misano
-DESCRIPTION:APEX · Moto2 · Lauf 15 · Misano — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 15 · Misano — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto216-2027-ganztag@apex-motorsport
@@ -424,7 +519,10 @@ DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Aragón
 LOCATION:MotorLand Aragón
-DESCRIPTION:APEX · Moto2 · Lauf 16 · MotorLand Aragón — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 16 · MotorLand Aragón — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto217-2027-ganztag@apex-motorsport
@@ -434,7 +532,10 @@ DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Portugal
 LOCATION:Portimão
-DESCRIPTION:APEX · Moto2 · Lauf 17 · Portimão — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 17 · Portimão — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto
+ 2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto218-2027-ganztag@apex-motorsport
@@ -444,7 +545,9 @@ DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Japan
 LOCATION:Motegi
-DESCRIPTION:APEX · Moto2 · Lauf 18 · Motegi — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 18 · Motegi — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto219-2027-ganztag@apex-motorsport
@@ -454,7 +557,9 @@ DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Malaysia
 LOCATION:Sepang
-DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 19 · Sepang — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto220-2027-ganztag@apex-motorsport
@@ -464,7 +569,10 @@ DTEND;VALUE=DATE:20271101
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Indonesien
 LOCATION:Mandalika
-DESCRIPTION:APEX · Moto2 · Lauf 20 · Mandalika — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 20 · Mandalika — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto
+ 2/
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto221-2027-ganztag@apex-motorsport
@@ -474,7 +582,10 @@ DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Australien
 LOCATION:Adelaide
-DESCRIPTION:APEX · Moto2 · Lauf 21 · Adelaide — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 21 · Adelaide — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2
+ /
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-moto222-2027-ganztag@apex-motorsport
@@ -484,6 +595,9 @@ DTEND;VALUE=DATE:20271129
 TRANSP:TRANSPARENT
 SUMMARY:Moto2 · Großer Preis von Valencia (Finale)
 LOCATION:Valencia
-DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia — ganztägig\, Sessionzeiten liegen nicht vor
+DESCRIPTION:APEX · Moto2 · Lauf 22 · Valencia — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/moto2
+ /
+URL:https://apexkalender.de/moto2/
 END:VEVENT
 END:VCALENDAR

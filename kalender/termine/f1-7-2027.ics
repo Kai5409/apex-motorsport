@@ -10,7 +10,9 @@ DTSTART:20270521T163000Z
 DTEND:20270521T173000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — FP1
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-SprintQuali@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20270521T203000Z
 DTEND:20270521T213000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint-Quali
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Sprint@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20270522T160000Z
 DTEND:20270522T164500Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Sprint
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20270522T200000Z
 DTEND:20270522T210000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Qualifying
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f17-2027-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20270523T190000Z
 DTEND:20270523T210000Z
 SUMMARY:F1 · Großer Preis von Kanada · Sprint — Rennen
 LOCATION:Montréal
-DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal
+DESCRIPTION:APEX · Formel 1 · Lauf 7 · Montréal\nZeitplan und Wertung: 
+ https://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

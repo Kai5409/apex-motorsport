@@ -10,7 +10,9 @@ DTSTART:20261030T024500Z
 DTEND:20261030T034500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — FP1
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261030T070000Z
 DTEND:20261030T080000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Practice
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261031T021000Z
 DTEND:20261031T031000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — FP2
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261031T025000Z
 DTEND:20261031T035000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Qualifying
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20261031T070000Z
 DTEND:20261031T074500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Sprint
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20261101T024000Z
 DTEND:20261101T034000Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Warm Up
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp19-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20261101T070000Z
 DTEND:20261101T074500Z
 SUMMARY:MotoGP · Großer Preis von Malaysia — Rennen
 LOCATION:Sepang
-DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang
+DESCRIPTION:APEX · MotoGP · Lauf 19 · Sepang\nZeitplan und Wertung: http
+ s://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR

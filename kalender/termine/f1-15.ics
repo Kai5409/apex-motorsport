@@ -10,7 +10,9 @@ DTSTART:20260924T083000Z
 DTEND:20260924T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP1
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-FP2@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260924T120000Z
 DTEND:20260924T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP2
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-FP3@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260925T083000Z
 DTEND:20260925T093000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — FP3
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260925T120000Z
 DTEND:20260925T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Qualifying
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-f115-Rennen@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260926T110000Z
 DTEND:20260926T130000Z
 SUMMARY:F1 · Großer Preis von Aserbaidschan — Rennen
 LOCATION:Baku
-DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku
+DESCRIPTION:APEX · Formel 1 · Lauf 15 · Baku\nZeitplan und Wertung: http
+ s://apexkalender.de/formel-1/
+URL:https://apexkalender.de/formel-1/
 END:VEVENT
 END:VCALENDAR

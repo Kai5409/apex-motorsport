@@ -10,7 +10,9 @@ DTSTART:20260911T113000Z
 DTEND:20260911T123000Z
 SUMMARY:DTM · DTM Sachsenring — Freies Training
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Qualifying1@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20260912T070000Z
 DTEND:20260912T080000Z
 SUMMARY:DTM · DTM Sachsenring — Qualifying 1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Rennen1@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20260912T113000Z
 DTEND:20260912T130000Z
 SUMMARY:DTM · DTM Sachsenring — Rennen 1
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Qualifying2@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20260913T070500Z
 DTEND:20260913T080500Z
 SUMMARY:DTM · DTM Sachsenring — Qualifying 2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-dtm7-Rennen2@apex-motorsport
@@ -46,6 +54,8 @@ DTSTART:20260913T113000Z
 DTEND:20260913T130000Z
 SUMMARY:DTM · DTM Sachsenring — Rennen 2
 LOCATION:Sachsenring
-DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring
+DESCRIPTION:APEX · DTM · Lauf 7 · Sachsenring\nZeitplan und Wertung: htt
+ ps://apexkalender.de/dtm/
+URL:https://apexkalender.de/dtm/
 END:VEVENT
 END:VCALENDAR

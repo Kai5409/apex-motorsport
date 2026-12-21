@@ -10,6 +10,9 @@ DTSTART:20260516T130000Z
 DTEND:20260517T130000Z
 SUMMARY:NLS · 54. ADAC RAVENOL 24h Nürburgring — Rennen (24h)
 LOCATION:Nürburgring
-DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Eigenständiges Rennen – zählt nicht zur NLS-Wertung · Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Eigenständiges Renn
+ en – zählt nicht zur NLS-Wertung · Nürburgring\nZeitplan und Wertung:
+  https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
 END:VEVENT
 END:VCALENDAR

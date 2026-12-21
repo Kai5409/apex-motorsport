@@ -10,7 +10,9 @@ DTSTART:20261127T094500Z
 DTEND:20261127T104500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — FP1
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Practice@apex-motorsport
@@ -19,7 +21,9 @@ DTSTART:20261127T140000Z
 DTEND:20261127T150000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Practice
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-FP2@apex-motorsport
@@ -28,7 +32,9 @@ DTSTART:20261128T091000Z
 DTEND:20261128T101000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — FP2
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Qualifying@apex-motorsport
@@ -37,7 +43,9 @@ DTSTART:20261128T095000Z
 DTEND:20261128T105000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Qualifying
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Sprint@apex-motorsport
@@ -46,7 +54,9 @@ DTSTART:20261128T140000Z
 DTEND:20261128T144500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Sprint
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-WarmUp@apex-motorsport
@@ -55,7 +65,9 @@ DTSTART:20261129T084000Z
 DTEND:20261129T094000Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Warm Up
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mgp22-Rennen@apex-motorsport
@@ -64,6 +76,8 @@ DTSTART:20261129T130000Z
 DTEND:20261129T134500Z
 SUMMARY:MotoGP · Großer Preis von Valencia — Rennen
 LOCATION:Valencia
-DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia
+DESCRIPTION:APEX · MotoGP · Lauf 22 · Valencia\nZeitplan und Wertung: ht
+ tps://apexkalender.de/motogp/
+URL:https://apexkalender.de/motogp/
 END:VEVENT
 END:VCALENDAR
