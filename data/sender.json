@@ -1,5 +1,5 @@
 {
-  "geprueft": "10.12.2026",
+  "geprueft": "22.12.2026",
   "serien": {
     "f1": {
       "tv": "Sky / WOW · RTL (5 Rennen frei)",
@@ -254,14 +254,14 @@
       }
     },
     "imsa": {
-      "tv": "Motorvision TV · IMSA-Stream",
+      "tv": "Motorvision+ (Pay-TV) · IMSA-Stream",
       "saison": 2026,
-      "geprueft": "10.12.2026",
+      "geprueft": "22.12.2026",
       "tvd": {
-        "de": "<b>Motorvision TV</b> überträgt die Rennen der WeatherTech Championship mit deutschem Kommentar.",
-        "at": "In der offiziellen Senderliste ist kein Sender für Österreich genannt. Wo es keine Live-Übertragung im Fernsehen gibt, zeigt IMSA die Rennen im Stream auf <b>IMSA.com/tvlive</b> und bei <b>YouTube</b> (IMSAOfficial) mit dem Kommentar von IMSA Radio.",
-        "ch": "In der offiziellen Senderliste ist kein Sender für die Schweiz genannt. Wo es keine Live-Übertragung im Fernsehen gibt, zeigt IMSA die Rennen im Stream auf <b>IMSA.com/tvlive</b> und bei <b>YouTube</b> (IMSAOfficial) mit dem Kommentar von IMSA Radio.",
-        "note": "Stand: offizielle Senderliste „International Coverage“ auf imsa.com."
+        "de": "<b>Motorvision+</b> (Pay-TV) überträgt die Rennen der WeatherTech Championship mit deutschem Kommentar.",
+        "at": "<b>Motorvision+</b> (Pay-TV) ist auch in Österreich empfangbar und zeigte die Rennen 2026 mit deutschem Kommentar. Wo es keine Live-Übertragung im Fernsehen gibt, zeigt IMSA die Rennen im Stream auf <b>IMSA.com/tvlive</b> und bei <b>YouTube</b> (IMSAOfficial) mit dem Kommentar von IMSA Radio.",
+        "ch": "<b>Motorvision+</b> (Pay-TV) ist auch in der Schweiz empfangbar und zeigte die Rennen 2026 mit deutschem Kommentar. Wo es keine Live-Übertragung im Fernsehen gibt, zeigt IMSA die Rennen im Stream auf <b>IMSA.com/tvlive</b> und bei <b>YouTube</b> (IMSAOfficial) mit dem Kommentar von IMSA Radio.",
+        "note": "Stand: offizielle Senderliste „International Coverage“ auf imsa.com, Empfang in Österreich und der Schweiz laut motorvision.tv."
       }
     },
     "carreracup": {

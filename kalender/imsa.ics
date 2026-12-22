@@ -9,6 +9,61 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:apex-imsa1-2027-FP1@apex-motorsport
+DTSTAMP:20261222T152100Z
+DTSTART:20270128T145500Z
+DTEND:20270128T155500Z
+SUMMARY:IMSA · 24 Stunden von Daytona — FP1
+LOCATION:Daytona
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona\nZeitplan und Wertung: https:
+ //apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-imsa1-2027-Qualifying@apex-motorsport
+DTSTAMP:20261222T152100Z
+DTSTART:20270128T191000Z
+DTEND:20270128T201000Z
+SUMMARY:IMSA · 24 Stunden von Daytona — Qualifying
+LOCATION:Daytona
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona\nZeitplan und Wertung: https:
+ //apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-imsa1-2027-FP2@apex-motorsport
+DTSTAMP:20261222T152100Z
+DTSTART:20270128T231500Z
+DTEND:20270129T001500Z
+SUMMARY:IMSA · 24 Stunden von Daytona — FP2
+LOCATION:Daytona
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona\nZeitplan und Wertung: https:
+ //apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-imsa1-2027-FP3@apex-motorsport
+DTSTAMP:20261222T152100Z
+DTSTART:20270129T160500Z
+DTEND:20270129T170500Z
+SUMMARY:IMSA · 24 Stunden von Daytona — FP3
+LOCATION:Daytona
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona\nZeitplan und Wertung: https:
+ //apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-imsa1-2027-Rennen24h@apex-motorsport
+DTSTAMP:20261222T152100Z
+DTSTART:20270130T184000Z
+DTEND:20270131T184000Z
+SUMMARY:IMSA · 24 Stunden von Daytona — Rennen (24h)
+LOCATION:Daytona
+DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona\nZeitplan und Wertung: https:
+ //apexkalender.de/imsa/
+URL:https://apexkalender.de/imsa/
+END:VEVENT
+BEGIN:VEVENT
 UID:apex-imsa1-ganztag@apex-motorsport
 DTSTAMP:20261010T105258Z
 DTSTART;VALUE=DATE:20260122
@@ -143,18 +198,6 @@ LOCATION:Road Atlanta
 DESCRIPTION:APEX · IMSA · Lauf 11 · Road Atlanta — ganztägig\, Sessio
  nzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/im
  sa/
-URL:https://apexkalender.de/imsa/
-END:VEVENT
-BEGIN:VEVENT
-UID:apex-imsa1-2027-ganztag@apex-motorsport
-DTSTAMP:20261010T110341Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270201
-TRANSP:TRANSPARENT
-SUMMARY:IMSA · 24 Stunden von Daytona
-LOCATION:Daytona
-DESCRIPTION:APEX · IMSA · Lauf 1 · Daytona — ganztägig\, Sessionzeite
- n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/imsa/
 URL:https://apexkalender.de/imsa/
 END:VEVENT
 BEGIN:VEVENT

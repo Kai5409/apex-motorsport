@@ -73,11 +73,12 @@
       "titel": "24 Stunden von Daytona",
       "kurz": "24h Daytona",
       "eigenname": "Rolex 24 At Daytona",
-      "seo_titel": "24 Stunden von Daytona {saison} – Termin, Startzeit und TV",
+      "seo_titel": "24h Daytona {saison}: Übertragung, Startzeit und Zeitplan",
+      "seo_text": "24h Daytona {saison}: Start am {start}. Übertragung in Deutschland, Österreich und der Schweiz, Zeitplan in MEZ und Hintergrund.",
       "fakten": [["Ausgabe", "65."], ["Runde", "5,73", "km"], ["Erstes 24h-Rennen", "1966"], ["Termin", "28.–31.", "Jan."]],
       "ueberblick": [
         "Die 24 Stunden von Daytona sind der Auftakt der IMSA WeatherTech SportsCar Championship. Offiziell heißt das Rennen „Rolex 24 At Daytona“. Gefahren wird auf dem 5,73 Kilometer langen Kurs des Daytona International Speedway in Florida.",
-        "Am Start stehen vier Klassen gleichzeitig: GTP und LMP2 für Prototypen, GTD Pro und GTD für GT3-Fahrzeuge."
+        "Am Start stehen vier Klassen gleichzeitig: GTP und LMP2 für Prototypen, GTD Pro und GTD für GT3-Fahrzeuge. In der GTD Pro ist 2027 auch Max Verstappen dabei, in einem Mercedes-AMG."
       ],
       "geschichte": [
         "Das erste Langstreckenrennen in Daytona war 1962 der drei Stunden lange ‚Daytona Continental‘. 1964 und 1965 ging es über 2.000 Kilometer, seit 1966 über 24 Stunden. Rolex ist seit 1992 Namensgeber. Die Sieger erhalten eine Rolex Daytona.",
@@ -94,7 +95,8 @@
           "titel": "2027 – eine Woche später",
           "absaetze": [
             "Die 65. Ausgabe läuft vom 28. bis 31. Januar und damit eine Woche später als 2026. Eine Woche vorher, vom 22. bis 24. Januar, testen alle Teams beim Pflichttest „Roar Before the Rolex 24“."
-          ]
+          ],
+          "antwort_tv": "2026 lief das Rennen auf Motorvision+ (Pay-TV) mit deutschem Kommentar, die Sender für 2027 stehen noch nicht fest."
         }
       }
     },
