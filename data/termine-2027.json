@@ -673,7 +673,13 @@
   {"s": "imsa", "rd": 90, "sz": "2027", "sonder": "test", "name": "Daytona-Test", "loc": "Daytona", "d0": "2027-01-22", "d1": "2027-01-24", "status": "up",
     "sessions": []},
   {"s": "imsa", "rd": 1, "sz": "2027", "name": "24 Stunden von Daytona", "loc": "Daytona", "d0": "2027-01-28", "d1": "2027-01-31", "status": "up",
-    "sessions": []},
+    "sessions": [
+      {"n": "FP1", "day": "Do", "t": "15:55"},
+      {"n": "Qualifying", "day": "Do", "t": "20:10"},
+      {"n": "FP2", "day": "Fr", "t": "00:15"},
+      {"n": "FP3", "day": "Fr", "t": "17:05"},
+      {"n": "Rennen (24h)", "day": "Sa", "t": "19:40"}
+    ]},
   {"s": "imsa", "rd": 2, "sz": "2027", "name": "12 Stunden von Sebring", "loc": "Sebring", "d0": "2027-03-17", "d1": "2027-03-20", "status": "up",
     "sessions": []},
   {"s": "imsa", "rd": 3, "sz": "2027", "name": "Grand Prix von Long Beach", "loc": "Long Beach", "d0": "2027-04-16", "d1": "2027-04-17", "status": "up",
