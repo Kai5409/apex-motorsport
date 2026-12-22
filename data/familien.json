@@ -44,6 +44,7 @@
           "id": "serien",
           "art": "serien",
           "titel": "Die fünf Meisterschaften",
+          "dazu": { "text": "Dazu – eigene Wertung, ebenfalls von der SRO", "serien": ["igtc"] },
           "karten": [
             { "serie": "gtwc", "region": "Europa", "zeilen": [
               ["Format", "Sprint Cup: zwei Rennen über je 60 Minuten. Endurance Cup: Rennen über drei Stunden, 6 Stunden Paul Ricard, 24 Stunden von Spa"],

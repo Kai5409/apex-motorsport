@@ -10,6 +10,9 @@
   "use strict";
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 
+  /* Kleine Schrift in Serienfarbe: aus var(--s-<serie>) die Textabstufung var(--s-<serie>-text) */
+  const schriftFarbe = (c) => String(c).replace(/^var\((--s-[^)]+)\)$/, "var($1-text)");
+
   /* Service Worker: dieses Skript liegt im Hauptordner neben sw.js – Adresse und Bereich daraus, nicht aus der Seite */
   const skriptUrl = document.currentScript && document.currentScript.src;
   if (skriptUrl && "serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
@@ -212,6 +215,18 @@
   const veil = $("#veil"), abo = $("#abo");
   let aboVon = null;   /* Knopf oder Textlink, der die Auswahl geöffnet hat (Fokus kehrt dorthin zurück) */
   function aboZu() { if (veil && veil.classList.contains("on")) { veil.classList.remove("on"); const z = aboVon && aboVon.isConnected ? aboVon : abo; if (z) z.focus(); } }
+  /* Fokus im Fenster halten: Tab nach dem letzten Element zum ersten, Umschalt+Tab umgekehrt */
+  function fokusHalten(ev, fenster) {
+    if (ev.key !== "Tab") return;
+    const els = $$("a[href],button", fenster).filter((x) => x.tabIndex >= 0 && !x.disabled && x.getClientRects().length);
+    if (!els.length) return;
+    const i = els.indexOf(document.activeElement), ende = els.length - 1;
+    const ziel = i < 0 ? (ev.shiftKey ? ende : 0) : ev.shiftKey && i === 0 ? ende : !ev.shiftKey && i === ende ? 0 : -1;
+    if (ziel >= 0) { ev.preventDefault(); els[ziel].focus(); }
+  }
+  /* Android: Hinweiszeile im Fenster zeigen, „iPhone / Apple Kalender“ ausblenden – erkannt nur hier im Browser, nichts wird gesendet */
+  const ANDROID = /android/i.test((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || "");
+  if (veil && ANDROID) { const z = $(".android", veil), i = $("a.opt", veil); if (z) z.hidden = false; if (i) i.hidden = true; }
   /* Umschalter „Alle Sessions | Ohne Trainings“: tauscht alle vier Wege und den Text gemeinsam (data-ohne = Ziel bzw. Text
      ohne Trainings). Beim Öffnen immer „Alle Sessions“, die Wahl wird nicht gespeichert. */
   const umKnoepfe = veil ? $$(".um [data-um]", veil) : [], umZiele = veil ? $$("[data-ohne]", veil) : [];
@@ -274,17 +289,17 @@
       bild.dataset.fuer = url; q.hidden = false;
     }).catch(() => { q.hidden = true; });
   }
-  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); qrZeigen(); const o = $(".opt", veil); if (o) o.focus(); }
+  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); qrZeigen(); const o = $(".opt:not([hidden])", veil); if (o) o.focus(); }
   if (veil && (abo || mehrere)) {
     if (abo) abo.addEventListener("click", (ev) => { ev.preventDefault(); aboAuf(abo); });
     /* Textlink im Hinweis „Kalender … noch nicht veröffentlicht“ (auch in nachgeladenen Karten): dieselbe Auswahl */
     document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.target.closest("a.abolink"); if (a) { ev.preventDefault(); aboAuf(a); } });
     $("#closeabo").addEventListener("click", aboZu);
     veil.addEventListener("click", (ev) => { if (ev.target === veil) aboZu(); });
-    document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") aboZu(); });
+    document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") aboZu(); else if (veil.classList.contains("on")) fokusHalten(ev, veil); });
     $$("a.opt", veil).forEach((a) => a.addEventListener("click", () => setTimeout(aboZu, 300)));
     const kopie = $("#copyabo");
-    if (kopie) kopie.addEventListener("click", () => { kopieren(kopie.dataset.url); veil.classList.remove("on"); });
+    if (kopie) kopie.addEventListener("click", () => { kopieren(kopie.dataset.url); aboZu(); });
   }
   /* Seite „Kalender verbinden“: „Adresse kopieren“ kopiert die https-Adresse (ohne JavaScript ein Link auf die Datei) */
   document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.target.closest("a.kv-copy"); if (a) { ev.preventDefault(); kopieren(a.dataset.url || a.href); } });
@@ -395,7 +410,7 @@
       else if (x[2] === "c") c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="var(--bg)" stroke="var(--faint)" stroke-width="1.5"/><line x1="${cx - 5}" y1="${cy + 5}" x2="${cx + 5}" y2="${cy - 5}" stroke="var(--faint)" stroke-width="1.5"/>`;
       else if (x[2] === "d") c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="${x[5] || "var(--serie)"}"/>`;
       else c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="var(--bg)" stroke="${x[5] || "var(--paper)"}" stroke-width="1.5"/>`;
-      h += `<g class="dot" tabindex="0" role="button" data-i="${i}" aria-label="${esc(x[1])}"><circle cx="${cx}" cy="${cy}" r="14" fill="transparent"/>${c}</g>`;
+      h += `<g class="dot" tabindex="0" role="button" data-i="${i}" aria-label="${esc(x[1])}"><circle cx="${cx}" cy="${cy}" r="14" fill="transparent"/>${c}<circle class="fring" cx="${cx}" cy="${cy}" r="${i === ni ? 18 : 11}"/></g>`;
     });
     if (ni >= 0) h += `<text class="lbl gold" id="linelbl" x="${xs[ni]}" y="${top - 21}" text-anchor="middle">${esc(E[ni][3])}</text>`;
     h += `<text class="lbl" x="${xs[0]}" y="${H - 4}" text-anchor="start">${esc(E[0][4])}</text>`;
@@ -414,7 +429,7 @@
     const tip = $("#tip");
     svg.querySelectorAll(".dot").forEach((g) => {
       const x = E[+g.dataset.i];
-      const zeig = () => { const r = g.getBBox(); tip.textContent = x[1]; tip.style.left = r.x + r.width / 2 + "px"; tip.style.top = r.y - 6 + "px"; tip.classList.add("on"); };
+      const zeig = () => { const r = g.querySelector("circle").getBBox(); tip.textContent = x[1]; tip.style.left = r.x + r.width / 2 + "px"; tip.style.top = r.y - 6 + "px"; tip.classList.add("on"); };
       const weg = () => tip.classList.remove("on");
       g.addEventListener("mouseenter", zeig); g.addEventListener("focus", zeig);
       g.addEventListener("mouseleave", weg); g.addEventListener("blur", weg);
@@ -1012,7 +1027,7 @@
     /* Liste */
     function zeileHTML(z) { const hs = S[z.haupt];
       const rest = z.serien.slice(1).map((sk) => S[sk].short).join(" · ");
-      return `<li><time datetime="${z.d0}">${datum(z.d0, z.d1)}</time><a href="../${(N.klseiten && N.klseiten[z.name]) || hs.seite + "/"}"><span class="sk" style="color:${hs.color}">${esc(hs.short)}${rest ? ` <small>· ${esc(rest)}</small>` : ""}</span><span class="en">${esc(z.name)}</span></a></li>`; }
+      return `<li><time datetime="${z.d0}">${datum(z.d0, z.d1)}</time><a href="../${(N.klseiten && N.klseiten[z.name]) || hs.seite + "/"}"><span class="sk" style="color:${schriftFarbe(hs.color)}">${esc(hs.short)}${rest ? ` <small>· ${esc(rest)}</small>` : ""}</span><span class="en">${esc(z.name)}</span></a></li>`; }
     function listeZeichnen() {
       const bands = [[300, "Bis 300 km"], [600, "300 bis 600 km"], [1000, "600 bis 1.000 km"], [3000, "1.000 bis 3.000 km"], [1e9, "Über 3.000 km"]];
       let h = "", b = -1;
@@ -1046,7 +1061,7 @@
     function infoZeigen() { const i = byId("info"), o = LISTE.find((q) => q.id === AUSGEWAEHLT);
       if (!o) { i.hidden = true; return; } const z = o.zeilen[0], hs = S[z.haupt];
       i.innerHTML = `<button class="zu" type="button" aria-label="Schließen">×</button><h3>${esc(o.name)}</h3><p class="m">${START ? `<b>${kmText(o.d)}</b> Luftlinie · ` : ""}${esc(o.land)}</p>
-    <p class="n"><b style="color:${hs.color}">${esc(hs.short)}</b> ${esc(z.name)} · ${datum(z.d0, z.d1)}</p><div class="akt"><button class="alle" type="button">${o.zeilen.length > 1 ? "Alle " + o.zeilen.length + " Termine" : "In der Liste"}</button><a href="${route(o)}" target="_blank" rel="noopener noreferrer">Route planen ↗</a></div>${o.slug ? `<a class="zurs" href="../strecken/${o.slug}/">Zur Streckenseite <span aria-hidden="true">→</span></a>` : ""}`;
+    <p class="n"><b style="color:${schriftFarbe(hs.color)}">${esc(hs.short)}</b> ${esc(z.name)} · ${datum(z.d0, z.d1)}</p><div class="akt"><button class="alle" type="button">${o.zeilen.length > 1 ? "Alle " + o.zeilen.length + " Termine" : "In der Liste"}</button><a href="${route(o)}" target="_blank" rel="noopener noreferrer">Route planen ↗</a></div>${o.slug ? `<a class="zurs" href="../strecken/${o.slug}/">Zur Streckenseite <span aria-hidden="true">→</span></a>` : ""}`;
       ordnerLinks(i); i.hidden = false; }
     function auswaehlen(id, { scroll = false, zentrieren = false } = {}) { AUSGEWAEHLT = id;
       $$(".ort.aktiv").forEach((e) => e.classList.remove("aktiv"));
@@ -1256,7 +1271,7 @@
     const quelleHTML = (a) => (a.quelle && a.quelle.url ? `<p class="aq">Quelle: <a href="${escH(a.quelle.url)}" rel="noopener" target="_blank">${escH(a.quelle.name || a.quelle.url)}</a>${a.quelle.datum ? ` · Mitteilung vom ${datumLang(a.quelle.datum)}` : ""}</p>` : "");
     const ausHTML = (a, aus) => (aus ? `<p class="aaus">In der Zeitleiste ausgeblendet · <button type="button" data-zeigen="${escH(a.id)}">wieder zeigen</button></p>` : "");
     function serienZeile(a, sks) {
-      return sks.map((sk) => `<a href="../${SER[sk].seite.includes("#") ? SER[sk].seite : SER[sk].seite + "/"}" style="color:${SER[sk].color}">${escH(SER[sk].name)}</a>`).join(`<i aria-hidden="true">·</i>`);
+      return sks.map((sk) => `<a href="../${SER[sk].seite.includes("#") ? SER[sk].seite : SER[sk].seite + "/"}" style="color:${schriftFarbe(SER[sk].color)}">${escH(SER[sk].name)}</a>`).join(`<i aria-hidden="true">·</i>`);
     }
     function datumWort(s) { const d = pd(s); return d.getDate() + ". " + ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][d.getMonth()] + " " + d.getFullYear(); }
 

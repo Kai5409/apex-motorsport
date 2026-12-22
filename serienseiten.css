@@ -159,6 +159,9 @@ h1 .h1zus{display:block;margin:10px 0 0;font:500 17px/1.3 var(--text);letter-spa
 .dot:hover circle.core,.dot:focus-visible circle.core{r:7}
 .dot:focus{outline:none}
 .dot:focus-visible circle.halo{stroke:var(--paper)}
+/* Fokusrahmen wie an den Punkten der Saisonkarte (.spunkt:focus-visible) */
+.dot .fring{fill:none;stroke:none;pointer-events:none}
+.dot:focus-visible .fring{stroke:var(--gold);stroke-width:2}
 .lbl{font:500 12px var(--mono);fill:var(--muted)}
 .lbl.gold{fill:var(--gold)}
 .linecap{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin-top:2px}
@@ -254,7 +257,7 @@ h2.sec .abg[hidden]{display:none}
 /* Ortsname → Streckenseite (liegt über der Klickfläche der Zeile) */
 .ortl{position:relative;z-index:1;color:inherit;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .ortl:hover{color:var(--paper);text-decoration-color:var(--paper)}
-.tag{display:inline-block;font-size:11.5px;font-weight:600;color:var(--serie);border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;color:var(--sct,var(--serie));border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
 .start{font:500 14px var(--mono);text-align:right;white-space:nowrap}
 .start small{display:block;font:12px var(--text);color:var(--muted);margin-top:2px}
 .start small.i{display:inline;margin:0 0 0 5px}
@@ -368,6 +371,9 @@ footer a:hover{color:var(--paper)}
 .sheet p{color:var(--muted);font-size:14px;margin:8px 0 16px}
 .opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;margin:0 0 8px;cursor:pointer;font-size:15px;text-align:left;color:var(--paper);text-decoration:none}
 .opt:hover{border-color:var(--muted)}
+.opt[hidden]{display:none}
+.sheet .android{margin:0 0 12px;color:var(--paper)}
+.sheet .android a{color:var(--gold);text-underline-offset:3px;white-space:nowrap}
 /* Fenster „Mit Kalender verbinden“: Umschalter „Alle Sessions | Ohne Trainings“ und Hinweis zum Wechsel (nur mit JavaScript) */
 .um{display:grid;grid-template-columns:1fr 1fr;gap:3px;border:1px solid var(--rule);border-radius:10px;padding:3px;margin:0 0 14px;background:var(--bg)}
 .um button{border:0;background:none;border-radius:7px;padding:9px 6px;font-size:14px;color:var(--muted);cursor:pointer}
@@ -963,6 +969,8 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .tvintro{font-size:15px;line-height:1.6;color:var(--paper2);max-width:62ch;margin:12px 0 0}
 .tvb{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.04em;border:1px solid currentColor;border-radius:999px;padding:4px 8px;margin:0 8px 0 0;white-space:nowrap;vertical-align:1px}
 .tvb-frei{background:var(--gold-fl);border-color:var(--gold-fl);color:var(--auf-gold)}
+/* helles Design, Kennzeichen in Serienfarbe: Textabstufung als Fläche, damit die kleine Schrift lesbar bleibt (≥ 4,5:1) */
+:root[data-design="hell"] .sc .tvb-frei,:root[data-design="hell"] .sc.tvb-frei{background:var(--sct);border-color:var(--sct);color:var(--bg)}
 .tvb-teilweise{border-color:var(--gold-fl);color:var(--gold)}
 .tvb-bezahl{border-color:var(--muted);color:var(--muted)}
 .tvleg{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 0;padding:0;font-size:13.5px;color:var(--muted)}
@@ -1017,7 +1025,7 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .tgef .tk{opacity:.85}
 /* Datenstand über der Fußzeile */
 .dstand{margin:48px 0 0;font:400 12px/1.5 var(--mono);color:var(--muted)}
-.dstand+footer{margin-top:12px}
+.dstand+footer,main:has(>.dstand:last-child)+footer{margin-top:12px}
 .tvgr .sz-raster{grid-template-columns:1fr}
 @media (min-width:700px){.tvgr .sz-raster{grid-template-columns:1fr 1fr}}
 
@@ -1164,6 +1172,14 @@ a.kv-n:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:600px){.kv-s{grid-template-columns:1fr}.kv-n{grid-row:auto}.kv-w{justify-content:flex-start}}
 /* Familienseiten (z. B. gt-world-challenge/): Karten der Serien, Schaubild, Kalender, Knopf zum Familienkalender, Sender; Links von Serienseiten, serien/ und kalender/ */
 .fam-karten{list-style:none;margin:10px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+/* Abschnitt mit Feld „dazu“ (familien.json): die übrigen Serien in einer Reihe, darunter Zwischenzeile und breite Karten */
+.ge-text p.fam-dazu{margin:14px 0 -2px;font:500 11px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:640px){
+  .fam-karten.fam-reihe{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fam-karten.fam-breit{grid-template-columns:minmax(0,1fr)}
+  .fam-breit .fam-karte dl{grid-template-columns:max-content minmax(0,1fr) max-content minmax(0,1fr);column-gap:14px}
+}
+@media (min-width:1100px){.fam-karten.fam-reihe{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .fam-karte{display:flex;flex-direction:column;gap:2px;height:100%;padding:14px 14px 12px;border:1px solid var(--rule);border-left:3px solid var(--serie);border-radius:10px;background:var(--bg2);color:var(--paper);text-decoration:none}
 .fam-karte:hover{border-color:var(--muted);border-left-color:var(--serie)}
 .fam-karte b{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
@@ -1188,7 +1204,7 @@ a.kv-n:hover{text-decoration:underline;text-underline-offset:3px}
 .fam-tv{list-style:none;margin:6px 0 4px;padding:0;border-top:1px solid var(--rule);max-width:66ch}
 .fam-tv li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
 .fam-tv a{min-width:9.5em;font-weight:600;color:var(--paper);text-underline-offset:3px}
-.fam-tv span{color:var(--paper2)}
+.fam-tv span:not(.tvb){color:var(--paper2)}
 .fam-tv .tvb{margin:0 0 0 auto}
 .famlink{margin:10px 0 0;font:500 12px/1.4 var(--mono);letter-spacing:.04em}
 .famlink a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--serie,var(--gold-fl));padding-bottom:1px}
