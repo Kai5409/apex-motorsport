@@ -1,0 +1,151 @@
+{
+  "familien": {
+    "gtwc": {
+      "saison": 2027,
+      "seo_titel": "GT World Challenge – alle Serien, Kalender und Wertungen",
+      "beschreibung": "Die GT World Challenge im Überblick: vier GT3-Meisterschaften in Europa, Amerika, Asien und Australien und die Intercontinental GT Challenge – Kalender, Format, Klassen und Sender.",
+      "lead": ["Fünf GT3-Meisterschaften", "– vier Kontinente, jede mit eigener Wertung."],
+      "regional": ["gtwc", "gtwcam", "gtwcas", "gtwcau"],
+      "vorher": "gtwc",
+      "abschnitte": [
+        {
+          "id": "ueberblick",
+          "art": "text",
+          "titel": "Was ist die GT World Challenge?",
+          "absaetze": [
+            "Die GT World Challenge ist keine einzelne Rennserie. Unter diesem Namen veranstaltet die SRO Motorsports Group vier eigenständige Meisterschaften für GT3-Sportwagen: in Europa, Nordamerika, Asien und Australien. Jede hat ihren eigenen Kalender, ihr eigenes Rennformat, eigene Teams und Fahrer und vergibt ihre eigenen Titel. Wer in Europa fährt, sammelt keine Punkte für Amerika – und umgekehrt.",
+            "Gemeinsam haben die vier Serien die Fahrzeuge (GT3 nach FIA-Reglement), die Leistungsangleichung durch die SRO (Balance of Performance) und die Fahrer-Einstufung der FIA, nach der die Klassen gebildet werden. {saison} kommen sie zusammen auf {wochenenden} Rennwochenenden. Verbunden sind sie außerdem durch eine weltweite Herstellerwertung: Sie wird aus den Ergebnissen der vier Serien berechnet und richtet sich an die Autohersteller, nicht an Fahrer oder Teams.",
+            "Daneben gibt es die Intercontinental GT Challenge (IGTC): fünf große Langstreckenrennen auf vier Kontinenten mit einer eigenen, weltweiten Wertung. Formal gehört sie nicht zur GT World Challenge, sie wird aber ebenfalls von der SRO veranstaltet und teilt sich zwei Rennen mit ihr. APEX führt deshalb alle fünf Meisterschaften gemeinsam im Filter unter „GT World Challenge“."
+          ]
+        },
+        {
+          "id": "zusammenhang",
+          "art": "zusammenhang",
+          "titel": "Wie es zusammenhängt",
+          "bild": "Vier regionale Serien mit eigener Wertung, darunter die gemeinsame Herstellerwertung; daneben die IGTC mit fünf Rennen, von denen zwei auch zu einer regionalen Serie zählen.",
+          "boxen": {
+            "gtwc": "Sprint Cup und Endurance Cup",
+            "gtwcam": "je ein 3-Stunden-Rennen, in Texas acht Stunden",
+            "gtwcas": "je zwei 1-Stunden-Rennen",
+            "gtwcau": "je zwei 1-Stunden-Rennen"
+          },
+          "pfeil": "alle Rennen zählen zusätzlich für",
+          "global": ["Globale Herstellerwertung der GT World Challenge", "aus den Rennen aller vier Serien – nur für die Hersteller"],
+          "extra": {
+            "serie": "igtc",
+            "text": "eigene Wertung für Hersteller und Fahrer",
+            "zusatz": { "Suzuka": "zusammen mit der japanischen Super GT" }
+          },
+          "absaetze": [
+            "Die zwei geteilten Rennen bringen Punkte in beiden Wertungen: Wer die 24 Stunden von Spa fährt, fährt zugleich einen Lauf zum Endurance Cup der GTWC Europa und einen Lauf zur IGTC; beide Serien werten das Rennen nach ihren eigenen Regeln. Bei APEX stehen diese Rennen nur einmal im Kalender, mit dem Hinweis „zählt auch zur IGTC“. Das 24h-Rennen auf dem Nürburgring gehört zu keiner der fünf Serien; APEX führt es als Klassiker."
+          ]
+        },
+        {
+          "id": "serien",
+          "art": "serien",
+          "titel": "Die fünf Meisterschaften",
+          "karten": [
+            { "serie": "gtwc", "region": "Europa", "zeilen": [
+              ["Format", "Sprint Cup: zwei Rennen über je 60 Minuten. Endurance Cup: Rennen über drei Stunden, 6 Stunden Paul Ricard, 24 Stunden von Spa"],
+              ["Fahrer", "zwei je Auto im Sprint, drei in der Langstrecke"],
+              ["Klassen", "Pro, Gold Cup, Silver Cup, Bronze Cup, in Spa zusätzlich Pro-Am"],
+              ["Titel", "Gesamtwertung, dazu getrennt Sprint Cup und Endurance Cup und je Klasse"],
+              ["Bei APEX", "Gesamtwertung der Fahrer"]
+            ] },
+            { "serie": "gtwcam", "region": "Nordamerika", "zeilen": [
+              ["Format", "seit 2026 ein Rennen über drei Stunden je Wochenende; dazu das Texas 8 Hour, das auch zur IGTC zählt"],
+              ["Fahrer", "zwei je Auto"],
+              ["Klassen", "Pro, Pro-Am, Am – Titel nur je Klasse, keine Gesamtwertung"],
+              ["Bei APEX", "Wertung der Pro-Klasse"]
+            ] },
+            { "serie": "gtwcas", "region": "Asien", "zeilen": [
+              ["Format", "zwei Rennen über je eine Stunde, Strecken in Südostasien, Japan und China"],
+              ["Fahrer", "zwei je Auto"],
+              ["Klassen", "Pro-Am, Silver, Silver-Am, Am – dazu eine Gesamtwertung über alle Klassen"],
+              ["Bei APEX", "Gesamtwertung der Fahrer"]
+            ] },
+            { "serie": "gtwcau", "region": "Australien", "zeilen": [
+              ["Format", "zwei Rennen über je 60 Minuten; 2027 mit einem Lauf in Bathurst"],
+              ["Fahrer", "zwei je Auto"],
+              ["Klassen", "Pro-Am, Am, Trophy – Titel nur je Klasse"],
+              ["Bei APEX", "Wertung der Pro-Am-Klasse"]
+            ] },
+            { "serie": "igtc", "region": "Weltweit", "einheit": "Rennen", "zeilen": [
+              ["Format", "Langstrecke: 12 Stunden, 8 Stunden, zweimal 24 Stunden, 1000 km"],
+              ["Wertung", "Hersteller (je Marke die zwei besten Autos) und Fahrer, dazu ein Independent Cup für Bronze-Fahrer"],
+              ["Bei APEX", "Fahrer- und Herstellerwertung"]
+            ] }
+          ]
+        },
+        {
+          "id": "termine",
+          "art": "kalender",
+          "titel": "Kalender {saison}",
+          "untertitel": "alle fünf Serien zusammen",
+          "hinweis": "Startzeiten veröffentlichen die Serien meist erst wenige Wochen vor dem Rennen. Sie stehen dann auf den Seiten der einzelnen Serien, in deutscher Zeit."
+        },
+        {
+          "id": "verbinden",
+          "art": "verbinden",
+          "titel": "Alle Termine im eigenen Kalender",
+          "absaetze": [
+            "Ein Kalender mit allen Rennen der fünf Serien – geteilte Rennen wie Spa nur einmal. Er aktualisiert sich von selbst, sobald neue Termine oder Startzeiten feststehen."
+          ],
+          "hinweis": "Wer schon einzelne Serien verbunden hat, sollte nicht zusätzlich diesen Kalender verbinden – sonst stehen die Termine doppelt im Kalender."
+        },
+        {
+          "id": "einstufung",
+          "art": "text",
+          "titel": "Profis und Amateure im selben Rennen",
+          "absaetze": [
+            "In der GT World Challenge fahren Werksfahrer neben Amateuren. Damit das fair bleibt, stuft die FIA jeden Fahrer in eine von vier Kategorien ein: Platinum, Gold, Silver und Bronze. Platinum steht für die erfahrensten Spitzenfahrer, Silver oft für junge Fahrer auf dem Weg nach oben, Bronze für Amateure. Grundlage der ersten Einstufung sind Alter und bisherige Erfolge; in den folgenden Jahren kann sie nach den gefahrenen Zeiten und Ergebnissen angepasst werden.",
+            "Aus den Kategorien der Fahrer eines Autos ergibt sich, in welcher Klasse es startet. Die Klassen unterscheiden sich von Serie zu Serie: In Europa gibt es neben der offenen Pro-Klasse den Gold Cup, Silver Cup und Bronze Cup mit festen Kombinationen, in Amerika Pro, Pro-Am und Am, in Asien Pro-Am, Silver, Silver-Am und Am, in Australien Pro-Am, Am und Trophy. So kämpfen Amateure um eigene Titel, ohne direkt gegen Werksfahrer gewertet zu werden – im selben Rennen und auf derselben Strecke."
+          ]
+        },
+        {
+          "id": "gt3",
+          "art": "text",
+          "titel": "GT3 und Balance of Performance",
+          "absaetze": [
+            "Alle fünf Serien fahren mit GT3-Sportwagen. Das sind Rennversionen von Straßensportwagen, die die Hersteller nach einem Reglement der FIA bauen und an Kundenteams verkaufen – die Teams setzen die Autos selbst ein, die Hersteller unterstützen sie. Die Klasse geht auf Stéphane Ratel zurück, den Gründer der SRO; die erste Meisterschaft dafür, die FIA GT3 European Championship, startete 2006.",
+            "Weil Ferrari, Porsche, BMW, Mercedes-AMG und die übrigen Marken sehr unterschiedliche Autos bauen, gleicht die SRO sie über die Balance of Performance an, die je Modell festgelegt und bei Bedarf angepasst wird. Das Ziel ist, dass nicht das Auto, sondern Fahrer, Team und Strategie entscheiden."
+          ]
+        },
+        {
+          "id": "global",
+          "art": "text",
+          "titel": "Die globale Herstellerwertung",
+          "absaetze": [
+            "Seit 2019 gibt es eine Wertung über alle Rennen der regionalen Serien. Sie richtet sich nur an die Hersteller. Seit 2025 gibt es zusätzlich den Customer Performance Award, der die Ergebnisse in den Klassen auf allen Kontinenten berücksichtigt – also die Erfolge der Kundenteams einer Marke.",
+            "Diese Wertung führt APEX nicht als eigene Tabelle – sie ist vor allem für die Hersteller wichtig. Die Fahrer- und Teamtitel werden in den einzelnen Serien vergeben."
+          ]
+        },
+        {
+          "id": "geschichte",
+          "art": "geschichte",
+          "titel": "Geschichte",
+          "liste": [
+            ["2006", "Erste GT3-Meisterschaft: die FIA GT3 European Championship der SRO"],
+            ["2011", "Start der Blancpain Endurance Series – heute der Endurance Cup der GTWC Europa"],
+            ["2016", "Erste Saison der Intercontinental GT Challenge, Auftakt in Bathurst"],
+            ["2017", "Die SRO gründet die Blancpain GT Series Asia, heute GTWC Asien"],
+            ["2018", "Die SRO übernimmt die Pirelli World Challenge in Nordamerika, heute GTWC Amerika"],
+            ["2019", "Die globale Herstellerwertung beginnt"],
+            ["2020", "Amazon Web Services wird Präsentator – seitdem „GT World Challenge powered by AWS“"],
+            ["2021", "Australien kommt als vierter Kontinent dazu"],
+            ["2027", "Neu: Texas 8 Hour in der IGTC, Suzuka 1000 km gemeinsam mit der Super GT, Imola und Budapest zurück in Europa, Watkins Glen in Amerika, Bathurst in Australien"]
+          ]
+        },
+        {
+          "id": "schauen",
+          "art": "sender",
+          "titel": "Wo schauen?",
+          "untertitel": "Deutschland, Österreich, Schweiz",
+          "absaetze": [
+            "Die vier regionalen Serien laufen kostenlos als Livestream auf dem offiziellen YouTube-Kanal GT World, auf Englisch; bei der IGTC ist das bisher für das Rennen in Indianapolis belegt. Die GTWC Europa gibt es zusätzlich mit deutschem Kommentar auf der offiziellen Serienseite, die GTWC Amerika auch auf Twitch. Eine Übertragung im klassischen Fernsehen ist für Deutschland, Österreich und die Schweiz nicht bekannt. Für das 24h-Rennen auf dem Nürburgring gelten eigene Rechte – siehe dort."
+          ]
+        }
+      ]
+    }
+  }
+}

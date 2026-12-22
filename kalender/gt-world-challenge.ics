@@ -1,0 +1,1069 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · GT World Challenge
+X-WR-CALDESC:GT World Challenge — alle Sessions der 5 Serien in deutscher
+  Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-gtwc8-FreiesTraining1@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260918T070000Z
+DTEND:20260918T080000Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Freies Training 1
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-FreiesTraining2@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260918T115000Z
+DTEND:20260918T125000Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Freies Training 2
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Qualifying1GruppeA@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260919T075000Z
+DTEND:20260919T085000Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Qualifying 1 · Gruppe A
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Qualifying1GruppeB@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260919T080500Z
+DTEND:20260919T090500Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Qualifying 1 · Gruppe B
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Rennen1@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260919T124500Z
+DTEND:20260919T134500Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Rennen 1
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Qualifying2GruppeA@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260920T083500Z
+DTEND:20260920T093500Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Qualifying 2 · Gruppe A
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Qualifying2GruppeB@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260920T085000Z
+DTEND:20260920T095000Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Qualifying 2 · Gruppe B
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-Rennen2@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20260920T121500Z
+DTEND:20260920T131500Z
+SUMMARY:GTWC Europa · Zandvoort · Sprint — Rennen 2
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-FreiesTraining1@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261002T070000Z
+DTEND:20261002T080000Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Freies Training 1
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-FreiesTraining2@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261002T115500Z
+DTEND:20261002T125500Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Freies Training 2
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Qualifying1GruppeA@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261003T075000Z
+DTEND:20261003T085000Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 1 · Gruppe A
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Qualifying1GruppeB@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261003T080500Z
+DTEND:20261003T090500Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 1 · Gruppe B
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Rennen1@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261003T120000Z
+DTEND:20261003T130000Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Rennen 1
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Qualifying2GruppeA@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261004T091500Z
+DTEND:20261004T101500Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 2 · Gruppe A
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Qualifying2GruppeB@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261004T093000Z
+DTEND:20261004T103000Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 2 · Gruppe B
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-Rennen2@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261004T140000Z
+DTEND:20261004T150000Z
+SUMMARY:GTWC Europa · Barcelona · Sprint — Rennen 2
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc10-FreiesTraining1@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261016T074500Z
+DTEND:20261016T084500Z
+SUMMARY:GTWC Europa · Portimão · Endurance · Finale — Freies Training
+  1
+LOCATION:Portimão
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 10 · Portimão\nZeit
+ plan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc10-FreiesTraining2@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261016T114500Z
+DTEND:20261016T124500Z
+SUMMARY:GTWC Europa · Portimão · Endurance · Finale — Freies Training
+  2
+LOCATION:Portimão
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 10 · Portimão\nZeit
+ plan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc10-Qualifying@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261016T165500Z
+DTEND:20261016T175500Z
+SUMMARY:GTWC Europa · Portimão · Endurance · Finale — Qualifying
+LOCATION:Portimão
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 10 · Portimão\nZeit
+ plan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc10-Rennen3Stunden@apex-motorsport
+DTSTAMP:20261120T160200Z
+DTSTART:20261017T160000Z
+DTEND:20261017T190000Z
+SUMMARY:GTWC Europa · Portimão · Endurance · Finale — Rennen (3 Stund
+ en)
+LOCATION:Portimão
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 10 · Portimão\nZeit
+ plan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-nls0-Rennen24h@apex-motorsport
+DTSTAMP:20260927T231300Z
+DTSTART:20260516T130000Z
+DTEND:20260517T130000Z
+SUMMARY:NLS · 54. ADAC RAVENOL 24h Nürburgring — Rennen (24h)
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Eigenständiges Renn
+ en – zählt nicht zur NLS-Wertung · Nürburgring\nZeitplan und Wertung:
+  https://apexkalender.de/nls/
+URL:https://apexkalender.de/nls/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-Training1@apex-motorsport
+DTSTAMP:20261120T234500Z
+DTSTART:20261125T215000Z
+DTEND:20261125T225000Z
+SUMMARY:GTWC Australien · Adelaide · Finale — Training 1
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide\nZei
+ tplan und Wertung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-Training2@apex-motorsport
+DTSTAMP:20261120T234500Z
+DTSTART:20261126T015500Z
+DTEND:20261126T025500Z
+SUMMARY:GTWC Australien · Adelaide · Finale — Training 2
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide\nZei
+ tplan und Wertung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-Qualifying1@apex-motorsport
+DTSTAMP:20261120T234500Z
+DTSTART:20261127T004500Z
+DTEND:20261127T014500Z
+SUMMARY:GTWC Australien · Adelaide · Finale — Qualifying 1
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide\nZei
+ tplan und Wertung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-Rennen1@apex-motorsport
+DTSTAMP:20261120T234500Z
+DTSTART:20261127T224000Z
+DTEND:20261128T001000Z
+SUMMARY:GTWC Australien · Adelaide · Finale — Rennen 1
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide\nZei
+ tplan und Wertung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-Rennen2@apex-motorsport
+DTSTAMP:20261120T234500Z
+DTSTART:20261128T224000Z
+DTEND:20261129T001000Z
+SUMMARY:GTWC Australien · Adelaide · Finale — Rennen 2
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide\nZei
+ tplan und Wertung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc1-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · 6 Stunden von Paul Ricard · Endurance
+LOCATION:Paul Ricard
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 1 · Paul Ricard — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc2-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Brands Hatch · Sprint
+LOCATION:Brands Hatch
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 2 · Brands Hatch —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc3-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Monza · Endurance
+LOCATION:Monza
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 3 · Monza — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc4-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · 24 Stunden von Spa · Endurance
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 4 · Spa-Francorchamp
+ s — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
+ ttps://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc5-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Misano · Sprint
+LOCATION:Misano
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 5 · Misano — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc6-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Magny-Cours · Sprint
+LOCATION:Magny-Cours
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 6 · Magny-Cours — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc7-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Nürburgring · Endurance
+LOCATION:Nürburgring
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 7 · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam1-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Sonoma
+LOCATION:Sonoma
+DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam2-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · COTA
+LOCATION:COTA
+DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam3-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260511
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Sebring
+LOCATION:Sebring
+DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Sebring — gan
+ ztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ap
+ exkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam4-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road Atlanta
+LOCATION:Road Atlanta
+DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam5-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road America
+LOCATION:Road America
+DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam6-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Barber
+LOCATION:Barber
+DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam7-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261011
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Indianapolis 8 Hour · Finale
+LOCATION:Indianapolis
+DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas1-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260406
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Sepang
+LOCATION:Sepang
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 1 · Sepang — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas2-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Mandalika
+LOCATION:Mandalika
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 2 · Mandalika — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas3-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260713
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Fuji
+LOCATION:Fuji
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 3 · Fuji — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas4-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Okayama
+LOCATION:Okayama
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 4 · Okayama — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas5-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261005
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Peking
+LOCATION:Peking
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 5 · Peking — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas6-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261102
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Shanghai · Finale
+LOCATION:Shanghai
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 6 · Shanghai — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau1-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Phillip Island
+LOCATION:Phillip Island
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 1 · Phillip Islan
+ d — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
+ ttps://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau2-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260511
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · The Bend
+LOCATION:The Bend
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 2 · The Bend — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau3-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Queensland Raceway
+LOCATION:Queensland Raceway
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 3 · Queensland Ra
+ ceway — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertun
+ g: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau4-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Hidden Valley
+LOCATION:Hidden Valley
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 4 · Hidden Valley
+  — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: ht
+ tps://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau5-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Sydney Motorsport Park
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 5 · Sydney Motors
+ port Park — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und We
+ rtung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-igtc1-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260216
+TRANSP:TRANSPARENT
+SUMMARY:IGTC · Bathurst 12 Hour
+LOCATION:Bathurst
+DESCRIPTION:APEX · Intercontinental GT Challenge · Lauf 1 · Bathurst —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/intercontinental-gt-challenge/
+URL:https://apexkalender.de/intercontinental-gt-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-igtc4-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:IGTC · Suzuka 1000km
+LOCATION:Suzuka
+DESCRIPTION:APEX · Intercontinental GT Challenge · Lauf 4 · Suzuka — g
+ anztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://
+ apexkalender.de/intercontinental-gt-challenge/
+URL:https://apexkalender.de/intercontinental-gt-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc1-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Paul Ricard · Endurance
+LOCATION:Paul Ricard
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 1 · Paul Ricard — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc2-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Brands Hatch · Sprint
+LOCATION:Brands Hatch
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 2 · Brands Hatch —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc3-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Imola · Endurance
+LOCATION:Imola
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 3 · Imola — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc4-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · 24 Stunden von Spa · Endurance
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 4 · Spa-Francorchamp
+ s — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
+ ttps://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc5-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Misano · Sprint
+LOCATION:Misano
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 5 · Misano — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc6-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Magny-Cours · Sprint
+LOCATION:Magny-Cours
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 6 · Magny-Cours — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc7-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Nürburgring · Endurance
+LOCATION:Nürburgring
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 7 · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc8-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Zandvoort · Sprint
+LOCATION:Zandvoort
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 8 · Zandvoort — ga
+ nztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://a
+ pexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc9-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Budapest · Sprint
+LOCATION:Hungaroring
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Hungaroring — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwc10-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T160257Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Europa · Barcelona · Endurance · Finale
+LOCATION:Barcelona
+DESCRIPTION:APEX · GT World Challenge Europe · Lauf 10 · Barcelona — g
+ anztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://
+ apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-ganztag@apex-motorsport
+DTSTAMP:20261212T171650Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalend
+ er.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam1-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Sonoma
+LOCATION:Sonoma
+DESCRIPTION:APEX · GT World Challenge America · Lauf 1 · Sonoma — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam2-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Texas 8 Hour
+LOCATION:COTA
+DESCRIPTION:APEX · GT World Challenge America · Lauf 2 · COTA — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam3-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Watkins Glen
+LOCATION:Watkins Glen
+DESCRIPTION:APEX · GT World Challenge America · Lauf 3 · Watkins Glen 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam4-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road Atlanta
+LOCATION:Road Atlanta
+DESCRIPTION:APEX · GT World Challenge America · Lauf 4 · Road Atlanta 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam5-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Road America
+LOCATION:Road America
+DESCRIPTION:APEX · GT World Challenge America · Lauf 5 · Road America 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam6-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Barber
+LOCATION:Barber
+DESCRIPTION:APEX · GT World Challenge America · Lauf 6 · Barber — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcam7-2027-ganztag@apex-motorsport
+DTSTAMP:20261209T152313Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Amerika · Indianapolis · Finale
+LOCATION:Indianapolis
+DESCRIPTION:APEX · GT World Challenge America · Lauf 7 · Indianapolis 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/gt-world-challenge-america/
+URL:https://apexkalender.de/gt-world-challenge-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas1-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Sepang
+LOCATION:Sepang
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 1 · Sepang — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas2-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Buriram
+LOCATION:Buriram
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 2 · Buriram — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas3-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Suzuka
+LOCATION:Suzuka
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 3 · Suzuka — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas4-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Fuji
+LOCATION:Fuji
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 4 · Fuji — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas5-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Peking
+LOCATION:Peking
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 5 · Peking — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcas6-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Asien · Shanghai · Finale
+LOCATION:Shanghai
+DESCRIPTION:APEX · GT World Challenge Asia · Lauf 6 · Shanghai — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/gt-world-challenge-asia/
+URL:https://apexkalender.de/gt-world-challenge-asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau1-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Phillip Island
+LOCATION:Phillip Island
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 1 · Phillip Islan
+ d — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
+ ttps://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau2-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · The Bend
+LOCATION:The Bend
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 2 · The Bend — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau3-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Sydney Motorsport Park
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 3 · Sydney Motors
+ port Park — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und We
+ rtung: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau4-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Queensland Raceway
+LOCATION:Queensland Raceway
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 4 · Queensland Ra
+ ceway — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertun
+ g: https://apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau5-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Bathurst
+LOCATION:Bathurst
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 5 · Bathurst — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gtwcau6-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+TRANSP:TRANSPARENT
+SUMMARY:GTWC Australien · Adelaide · Finale
+LOCATION:Adelaide
+DESCRIPTION:APEX · GT World Challenge Australia · Lauf 6 · Adelaide — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/gt-world-challenge-australia/
+URL:https://apexkalender.de/gt-world-challenge-australia/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-igtc1-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:IGTC · Bathurst 12 Hour
+LOCATION:Bathurst
+DESCRIPTION:APEX · Intercontinental GT Challenge · Lauf 1 · Bathurst —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/intercontinental-gt-challenge/
+URL:https://apexkalender.de/intercontinental-gt-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-igtc5-2027-ganztag@apex-motorsport
+DTSTAMP:20261120T161855Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:IGTC · Suzuka 1000km
+LOCATION:Suzuka
+DESCRIPTION:APEX · Intercontinental GT Challenge · Lauf 5 · Suzuka — g
+ anztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://
+ apexkalender.de/intercontinental-gt-challenge/
+URL:https://apexkalender.de/intercontinental-gt-challenge/
+END:VEVENT
+END:VCALENDAR

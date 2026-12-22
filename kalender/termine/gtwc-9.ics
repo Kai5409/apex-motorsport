@@ -11,8 +11,8 @@ DTEND:20261002T080000Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Freies Training 1
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-FreiesTraining2@apex-motorsport
@@ -22,8 +22,8 @@ DTEND:20261002T125500Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Freies Training 2
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Qualifying1GruppeA@apex-motorsport
@@ -33,8 +33,8 @@ DTEND:20261003T085000Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 1 · Gruppe A
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Qualifying1GruppeB@apex-motorsport
@@ -44,8 +44,8 @@ DTEND:20261003T090500Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 1 · Gruppe B
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Rennen1@apex-motorsport
@@ -55,8 +55,8 @@ DTEND:20261003T130000Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Rennen 1
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Qualifying2GruppeA@apex-motorsport
@@ -66,8 +66,8 @@ DTEND:20261004T101500Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 2 · Gruppe A
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Qualifying2GruppeB@apex-motorsport
@@ -77,8 +77,8 @@ DTEND:20261004T103000Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Qualifying 2 · Gruppe B
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwc9-Rennen2@apex-motorsport
@@ -88,7 +88,7 @@ DTEND:20261004T150000Z
 SUMMARY:GTWC Europa · Barcelona · Sprint — Rennen 2
 LOCATION:Barcelona
 DESCRIPTION:APEX · GT World Challenge Europe · Lauf 9 · Barcelona\nZeitp
- lan und Wertung: https://apexkalender.de/gt-world-challenge/
-URL:https://apexkalender.de/gt-world-challenge/
+ lan und Wertung: https://apexkalender.de/gt-world-challenge-europe/
+URL:https://apexkalender.de/gt-world-challenge-europe/
 END:VEVENT
 END:VCALENDAR
