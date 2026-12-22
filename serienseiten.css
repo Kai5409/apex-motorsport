@@ -397,7 +397,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 @media (min-width:1080px){.slist{grid-template-columns:1fr 1fr 1fr}}
 .scard{display:flex;flex-direction:column;gap:6px;height:100%;background:var(--bg2);border:1px solid var(--rule);border-left:3px solid var(--serie);border-radius:10px;padding:16px 16px 14px;text-decoration:none;color:var(--paper)}
 .scard:hover{border-color:var(--muted);border-left-color:var(--serie)}
-.sname{font-family:var(--display);font-size:26px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;color:var(--serie)}
+.sname{font-family:var(--display);font-size:26px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;color:var(--sct,var(--serie))}
 .skurz{font-size:14px;color:var(--paper2);line-height:1.45}
 .snext{margin-top:auto;padding-top:8px;font-size:13px;color:var(--muted);line-height:1.45}
 .snext b{display:block;color:var(--gold);font-weight:500}
@@ -969,8 +969,8 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .tvintro{font-size:15px;line-height:1.6;color:var(--paper2);max-width:62ch;margin:12px 0 0}
 .tvb{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.04em;border:1px solid currentColor;border-radius:999px;padding:4px 8px;margin:0 8px 0 0;white-space:nowrap;vertical-align:1px}
 .tvb-frei{background:var(--gold-fl);border-color:var(--gold-fl);color:var(--auf-gold)}
-/* helles Design, Kennzeichen in Serienfarbe: Textabstufung als Fläche, damit die kleine Schrift lesbar bleibt (≥ 4,5:1) */
-:root[data-design="hell"] .sc .tvb-frei,:root[data-design="hell"] .sc.tvb-frei{background:var(--sct);border-color:var(--sct);color:var(--bg)}
+/* Kennzeichen in Serienfarbe: Textabstufung als Fläche und Seitengrund als Schrift, damit die kleine Schrift in beiden Designs lesbar bleibt (≥ 4,5:1) */
+.sc .tvb-frei,.sc.tvb-frei{background:var(--sct);border-color:var(--sct);color:var(--bg)}
 .tvb-teilweise{border-color:var(--gold-fl);color:var(--gold)}
 .tvb-bezahl{border-color:var(--muted);color:var(--muted)}
 .tvleg{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 0;padding:0;font-size:13.5px;color:var(--muted)}

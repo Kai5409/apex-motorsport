@@ -108,7 +108,7 @@
           "art": "text",
           "titel": "GT3 und Balance of Performance",
           "absaetze": [
-            "Alle fünf Serien fahren mit GT3-Sportwagen. Das sind Rennversionen von Straßensportwagen, die die Hersteller nach einem Reglement der FIA bauen und an Kundenteams verkaufen – die Teams setzen die Autos selbst ein, die Hersteller unterstützen sie. Die Klasse geht auf Stéphane Ratel zurück, den Gründer der SRO; die erste Meisterschaft dafür, die FIA GT3 European Championship, startete 2006.",
+            "Alle fünf Serien fahren mit GT3-Sportwagen. Das sind Rennversionen von Straßensportwagen, die die Hersteller nach einem Reglement der FIA bauen und an Kundenteams verkaufen – die Teams setzen die Autos selbst ein, die Hersteller unterstützen sie. Die Klasse geht auf Stéphane Ratel zurück, den Gründer der SRO; die erste Meisterschaft dafür, die FIA GT3 European Championship, startete 2006. 2026 waren in der GTWC Europa Autos von zehn Herstellern am Start; die Reifen liefert dort Pirelli.",
             "Weil Ferrari, Porsche, BMW, Mercedes-AMG und die übrigen Marken sehr unterschiedliche Autos bauen, gleicht die SRO sie über die Balance of Performance an, die je Modell festgelegt und bei Bedarf angepasst wird. Das Ziel ist, dass nicht das Auto, sondern Fahrer, Team und Strategie entscheiden."
           ]
         },
@@ -117,7 +117,7 @@
           "art": "text",
           "titel": "Die globale Herstellerwertung",
           "absaetze": [
-            "Seit 2019 gibt es eine Wertung über alle Rennen der regionalen Serien. Sie richtet sich nur an die Hersteller. Seit 2025 gibt es zusätzlich den Customer Performance Award, der die Ergebnisse in den Klassen auf allen Kontinenten berücksichtigt – also die Erfolge der Kundenteams einer Marke.",
+            "Seit 2019 gibt es eine Wertung über alle Rennen der regionalen Serien. Sie richtet sich nur an die Hersteller. In jedem Rennen zählen je Marke die zwei besten Autos. Die Punkte hängen von der Renndauer ab: Ein Sieg bringt 25 Punkte in Rennen bis 90 Minuten, 50 in längeren Rennen und 100 bei den 24 Stunden von Spa. Seit 2025 gibt es zusätzlich den Customer Performance Award, der die Ergebnisse in den Klassen auf allen Kontinenten berücksichtigt – also die Erfolge der Kundenteams einer Marke.",
             "Diese Wertung führt APEX nicht als eigene Tabelle – sie ist vor allem für die Hersteller wichtig. Die Fahrer- und Teamtitel werden in den einzelnen Serien vergeben."
           ]
         },
@@ -132,7 +132,7 @@
             ["2017", "Die SRO gründet die Blancpain GT Series Asia, heute GTWC Asien"],
             ["2018", "Die SRO übernimmt die Pirelli World Challenge in Nordamerika, heute GTWC Amerika"],
             ["2019", "Die globale Herstellerwertung beginnt"],
-            ["2020", "Amazon Web Services wird Präsentator – seitdem „GT World Challenge powered by AWS“"],
+            ["2020", "Blancpain ist nicht mehr Titelsponsor, die Serien heißen jetzt GT World Challenge; Amazon Web Services wird Präsentator – seitdem „GT World Challenge powered by AWS“"],
             ["2021", "Australien kommt als vierter Kontinent dazu"],
             ["2027", "Neu: Texas 8 Hour in der IGTC, Suzuka 1000 km gemeinsam mit der Super GT, Imola und Budapest zurück in Europa, Watkins Glen in Amerika, Bathurst in Australien"]
           ]
