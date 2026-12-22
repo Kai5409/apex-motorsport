@@ -182,6 +182,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .grp-n-l,.grp-n-s{overflow:hidden;text-overflow:ellipsis}
 .grp-n-s{display:none}
 .grp-z{position:absolute;top:-8px;right:8px;font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:600;line-height:1;padding:2px 4px;border-radius:999px;background:var(--gf,var(--paper));color:#141210;letter-spacing:.02em;pointer-events:none}
+.grp-z::before{content:attr(data-z)}   /* nicht im Text des Knopfs: sein Name beginnt mit dem sichtbaren Wort (Sprachsteuerung) */
 .grp-pf{display:inline-block;flex-shrink:0;margin-left:-1px;font-size:11px;color:var(--muted);transition:transform .2s,color .15s}
 .grp-an:hover .grp-pf{color:var(--paper)}
 .grp.offen{border-color:var(--paper)}
@@ -412,6 +413,29 @@ a.calbtn{line-height:normal;text-decoration:none}
 .abo-box p{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.03em;line-height:1.7;margin:0 0 14px}
 .abo-box p b{color:var(--paper);font-weight:500}
 .abo-box .abo{margin:0 0 12px}
+/* Fenster „Mit Kalender verbinden“ (22.12.2026): Aufbau und Maße wie .veil/.sheet in serienseiten.css, Akzent Gold */
+.veil{position:fixed;inset:0;background:rgba(10,9,8,.72);display:none;align-items:flex-end;justify-content:center;z-index:65}
+.veil.on{display:flex}
+.sheet{background:var(--bg2);border:1px solid var(--rule);border-radius:16px 16px 0 0;width:100%;max-width:460px;max-height:100%;overflow-y:auto;padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));font-size:15px;line-height:1.55}
+.sheet h3{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:26px;text-transform:uppercase}
+.sheet p{color:var(--muted);font-size:14px;margin:8px 0 16px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;margin:0 0 8px;font-size:15px;line-height:1.55;text-align:left;color:var(--paper);text-decoration:none}
+.opt:hover{border-color:var(--muted)}
+.opt[hidden],.um[hidden],.qr[hidden],.sheet p[hidden]{display:none}
+.opt span{color:var(--muted);font-size:13px}
+.um{display:grid;grid-template-columns:1fr 1fr;gap:3px;border:1px solid var(--rule);border-radius:10px;padding:3px;margin:0 0 14px;background:var(--bg)}
+.um button{border-radius:7px;padding:9px 6px;font-size:14px;line-height:1.55;color:var(--muted)}
+.um button[aria-checked="true"]{background:var(--gold-fl);color:#141210;font-weight:600}
+.sheet .umhinweis{font-size:12.5px;line-height:1.45;border-top:1px solid var(--rule);margin:12px 0 0;padding-top:10px}
+.sheet .android{margin:0 0 12px;color:var(--paper)}
+.sheet .android a{color:var(--gold);text-underline-offset:3px;white-space:nowrap}
+.sheet .hilfe{display:inline-block;margin:6px 2px 0;font-size:14px;color:var(--gold);text-underline-offset:3px}
+.qr{display:flex;align-items:center;gap:16px;border-top:1px solid var(--rule);margin:14px 0 0;padding-top:14px}
+.qr-bild{flex:none;width:152px;height:152px;border-radius:8px;overflow:hidden;background:#fff}
+.qr-bild svg{display:block;width:100%;height:100%}
+.sheet .qr p{margin:0;font-size:14px;color:var(--paper)}
+.close{width:100%;color:var(--muted);padding:12px;margin-top:4px;font-size:14px;line-height:1.55}
+@media(min-width:640px){.veil{align-items:center}.sheet{border-radius:14px}}
 .abo-hilfe{display:inline-block;margin:0 0 12px;font-size:13px;color:var(--gold);text-underline-offset:3px}
 /* Verweis „Alle Serien im Überblick“ (Serien-Tab, im Stil des Abo-Kastens) */
 .ueb-box{display:block;padding:13px 14px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;line-height:1.7;color:var(--gold);text-decoration:none;transition:border-color .15s,background .15s}
@@ -569,11 +593,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   .tv-c{display:block;min-width:0;margin-bottom:2px}
   .tv-note{padding-left:0}
   .spoiler .sp-l,.spoiler .sp-sw{display:none}
+  /* Trefferfläche mindestens 24 px breit; der negative Rand hält Auge und Reiter an ihrem Platz (Abstand am letzten Reiter statt am Auge) */
+  .spoiler{padding-left:4px;padding-right:4px;margin:0 -4px} .tab[data-v="rules"]{margin-right:auto}
 }
 /* Sehr schmal (320 px): Tabs und Gruppen etwas kleiner, damit alles in je eine Zeile passt */
 @media(max-width:359px){
   .nav{gap:10px} .tab{font-size:12px;white-space:nowrap}
-  .spoiler svg{width:15px;height:15px}
+  .spoiler svg{width:15px;height:15px} .spoiler{padding-left:5px;padding-right:5px;margin:0 -5px}
   .grp-an{font-size:10px;gap:3px;padding:0 5px}
 }
 
@@ -593,17 +619,17 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   #app{max-width:1440px}
   #app:has(>#seite){display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:44px;align-items:start}
   #app:has(>#seite)>*{grid-column:1/-1}
-  #app:has(>#seite)>#view-upcoming{grid-column:1;grid-row:2}
-  #app:has(>#seite):has(>#view-upcoming.on)>#seite{display:flex;grid-column:2;grid-row:2;margin-top:calc(-1 * var(--fb-h,0px));top:calc(var(--kopf-h,0px) - var(--fb-h,0px) + 4px)}
-  #app:has(>#seite):has(>#view-upcoming.on)>.kopf{background:none;border-bottom:0;pointer-events:none}
-  #app:has(>#seite):has(>#view-upcoming.on)>.kopf::before{bottom:var(--fb-h,0px)}
-  #app:has(>#seite):has(>#view-upcoming.on)>.kopf>*{pointer-events:auto;background:var(--bg)}
-  #app:has(>#seite):has(>#view-upcoming.on)>.kopf>.filterbar{max-width:calc(100% - 384px);border-bottom:1px solid var(--rule)}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>main{grid-column:1;grid-row:2}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>#seite{display:flex;grid-column:2;grid-row:2;margin-top:calc(-1 * var(--fb-h,0px));top:calc(var(--kopf-h,0px) - var(--fb-h,0px) + 4px)}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf{background:none;border-bottom:0;pointer-events:none}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf::before{bottom:var(--fb-h,0px)}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf>*{pointer-events:auto;background:var(--bg)}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf>.filterbar{max-width:calc(100% - 384px);border-bottom:1px solid var(--rule)}
   /* Höhe bis zum unteren Fensterrand, gemessen am eingeklappten Kopf (feste Höhe ohne Filterzeile) */
-  #app:has(>#seite):has(>#view-upcoming.on)>#seite .sl-innen{max-height:calc(100vh - var(--kopf-h,0px) + var(--fb-h,0px) - 24px)}
+  #app:has(>#seite):has(>main>#view-upcoming.on)>#seite .sl-innen{max-height:calc(100vh - var(--kopf-h,0px) + var(--fb-h,0px) - 24px)}
   /* Saison-Link und Änderungen stehen in der Seitenleiste (Kachel „Saison & Änderungen“ eingeblendet) */
-  :root.leiste-aend #app:has(>#seite):has(>#view-upcoming.on) #view-upcoming #szl,
-  :root.leiste-aend #app:has(>#seite):has(>#view-upcoming.on) #view-upcoming #aend{display:none}
+  :root.leiste-aend #app:has(>#seite):has(>main>#view-upcoming.on) #view-upcoming #szl,
+  :root.leiste-aend #app:has(>#seite):has(>main>#view-upcoming.on) #view-upcoming #aend{display:none}
 }
 #seite{position:sticky;flex-direction:column;padding-top:20px}
 .sl-innen{display:flex;flex-direction:column;gap:14px;overflow-y:auto;overscroll-behavior:contain;padding:0 8px 28px 0;scrollbar-width:thin;scrollbar-color:var(--rule-strong) transparent;
@@ -631,7 +657,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-ev:hover .sl-n{text-decoration:underline}
 .sl-n{font-weight:600;font-size:15px;line-height:1.25;color:var(--paper);margin:0}
 .sl-u{font:500 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:2px}
-.sl-u b{color:var(--c);font-weight:600}
+.sl-u b{color:var(--ct);font-weight:600}
 .sl-start{display:flex;justify-content:space-between;gap:10px;margin:12px 0;padding:10px 12px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
 .sl-start span{display:block;font:500 9.5px/1.6 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .sl-start b{font:400 22px/1.1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.02em;color:var(--paper)}
@@ -653,7 +679,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-liste a:hover .sl-ln{text-decoration:underline}
 .sl-d{font:500 11.5px "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap}
 .sl-ln{font-size:13px;line-height:1.3;color:var(--paper)}
-.sl-ln small{display:block;font:600 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.sl-ln small{display:block;font:600 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ct)}
 /* Monatskalender */
 .sl-mon{display:flex;align-items:center;justify-content:space-between;margin:-2px 0 8px}
 .sl-mon b{font:400 20px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--paper)}
@@ -682,10 +708,10 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-wwahl{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px;padding:10px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
 .sl-wwahl[hidden]{display:none}
 .sl-wwahl button{font:600 10.5px "IBM Plex Mono",monospace;color:var(--muted);border:1px solid var(--rule-strong);border-radius:4px;padding:3px 7px}
-.sl-wwahl button[aria-pressed="true"]{color:var(--c);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.sl-wwahl button[aria-pressed="true"]{color:var(--ct);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
 .sl-wwahl p{width:100%;margin:4px 0 0}
 .sl-w{margin:0 0 12px}
-.sl-wk{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:600;font-size:13px;color:var(--c);margin:0 0 4px}
+.sl-wk{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:600;font-size:13px;color:var(--ct);margin:0 0 4px}
 .sl-wk small{font-weight:400;color:var(--muted);font-size:11px;white-space:nowrap}
 .sl-wr{display:grid;grid-template-columns:18px 1fr auto;gap:8px;font-size:12.5px;line-height:1.7}
 .sl-wr .pl{font-family:"IBM Plex Mono",monospace;color:var(--muted)}
@@ -709,7 +735,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-fav .weg{color:var(--muted);font-size:15px;padding:0 2px}
 .sl-fav .weg:hover{color:var(--paper)}
 .sl-fav .zl{display:grid;grid-template-columns:38px 1fr auto;gap:8px;align-items:center;padding:4px 0 4px 8px;border-left:3px solid var(--c);margin:3px 0}
-.sl-fav .pl{font:400 17px "Anton",Impact,"Arial Narrow",sans-serif;color:var(--c)}
+.sl-fav .pl{font:400 17px "Anton",Impact,"Arial Narrow",sans-serif;color:var(--ct)}
 .sl-fav .se{font-size:12.5px;color:var(--paper)}
 .sl-fav .se small{display:block;font-size:11px;color:var(--muted)}
 .sl-fav .pt{text-align:right;font:500 12.5px "IBM Plex Mono",monospace}
@@ -757,13 +783,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-links a:hover b{text-decoration:underline}
 /* Kalender verbinden */
 .sl-abo{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
-.sl-abo a{text-decoration:none;font:600 10.5px "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:4px;padding:3px 7px}
+.sl-abo a{text-decoration:none;font:600 10.5px "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--ct);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:4px;padding:3px 7px}
 .sl-abo a:hover{background:color-mix(in srgb,var(--c) 12%,transparent)}
 .sl-abo+.sl-mehr{margin-top:12px}
 /* Wo läuft’s? */
 .sl-tv{display:grid;grid-template-columns:70px 1fr;gap:2px 8px;font-size:12.5px;padding:6px 0;border-top:1px solid var(--rule)}
 .sl-tv:first-of-type{border-top:0}
-.sl-tv b{color:var(--c);font:600 11px "IBM Plex Mono",monospace;padding-top:2px}
+.sl-tv b{color:var(--ct);font:600 11px "IBM Plex Mono",monospace;padding-top:2px}
 .sl-tv span{color:var(--paper)}
 .sl-tv em{grid-column:2;justify-self:start}
 .tvb{font:600 9.5px "IBM Plex Mono",monospace;letter-spacing:.06em;font-style:normal;text-transform:uppercase;border-radius:3px;padding:1px 5px;border:1px solid var(--gold-fl)}
@@ -774,7 +800,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-pr{margin:0 0 10px}
 .sl-pr:last-child{margin:0}
 .sl-pr .o{display:flex;justify-content:space-between;font-size:12px;margin:0}
-.sl-pr .o b{color:var(--c);font:600 11px "IBM Plex Mono",monospace}
+.sl-pr .o b{color:var(--ct);font:600 11px "IBM Plex Mono",monospace}
 .sl-pr .o span{font-family:"IBM Plex Mono",monospace;color:var(--muted)}
 .sl-pr .bal{height:4px;background:var(--rule);border-radius:2px;margin:4px 0 3px;overflow:hidden}
 .sl-pr .bal i{display:block;height:100%;background:var(--c);border-radius:2px}
@@ -844,6 +870,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   </nav>
   <div class="filterbar" id="filterbar"></div>
   </div>
+  <main>
   <section class="view on" id="view-upcoming">
   <!-- statisch:anfang -->
   <div class="statisch">
@@ -889,6 +916,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   <section class="view" id="view-standings"></section>
   <section class="view" id="view-tv"></section>
   <section class="view" id="view-rules"></section>
+  </main>
   <button class="jumpnow" id="jumpnow" onclick="jumpToNow()">↓ Heute</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <footer>
@@ -989,6 +1017,30 @@ function pruefeEvent(e,n){
   /* _jahr: Saisondatei, aus der das Event stammt – die Ergebnislisten liegen in der gleichnamigen Datei */
   return Object.assign({},e,{sessions,_jahr:n.slice(8)});
 }
+/* Textabstufung der hellen Serienfarbe (kleine Schrift ≥ 4,5:1 auf --bg und --bg2) – gleich textAbstufung() in tools/seiten.mjs,
+   das Prüfskript vergleicht beide: in OKLCH die Helligkeit in Schritten von 0,005 senken, bis der Kontrast reicht */
+function textAbstufung(h){
+  const lin=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4);
+  const hell=x=>{const c=lin(x);return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];};
+  const ok=x=>["#f6f3ec","#ece7dd"].every(bg=>{const a=hell(x),b=hell(bg);return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)>=4.5;});
+  if(!/^#[0-9a-f]{6}$/i.test(h)||ok(h))return h.toLowerCase();
+  const [r,g,b]=lin(h);
+  const l=Math.cbrt(0.4122214708*r+0.5363325363*g+0.0514459929*b), m=Math.cbrt(0.2119034982*r+0.6806995451*g+0.1073969566*b), q=Math.cbrt(0.0883024619*r+0.2817188376*g+0.6299787005*b);
+  const L=0.2104542553*l+0.793617785*m-0.0040720468*q, A=1.9779984951*l-2.428592205*m+0.4505937099*q, B=0.0259040371*l+0.7827717662*m-0.808675766*q;
+  const C=Math.hypot(A,B), H=Math.atan2(B,A);
+  const rgb=(Li,c)=>{const a=c*Math.cos(H),bb=c*Math.sin(H),l3=(Li+0.3963377774*a+0.2158037573*bb)**3,m3=(Li-0.1055613458*a-0.0638541728*bb)**3,s3=(Li-0.0894841775*a-1.291485548*bb)**3;
+    return [4.0767416621*l3-3.3077115913*m3+0.2309699292*s3,-1.2684380046*l3+2.6097574011*m3-0.3413193965*s3,-0.0041960863*l3-0.7034186147*m3+1.707614701*s3];};
+  const eng=v=>Math.min(1,Math.max(0,v));
+  const hex=c=>"#"+c.map(eng).map(v=>v<=0.0031308?12.92*v:1.055*v**(1/2.4)-0.055).map(v=>Math.round(eng(v)*255).toString(16).padStart(2,"0")).join("");
+  for(let i=1;i<400;i++){
+    const Li=L-0.005*i; let c=C;
+    while(c>0&&!rgb(Li,c).every(v=>v>=0&&v<=1))c-=0.005;
+    const x=hex(rgb(Li,Math.max(c,0))); if(ok(x))return x;
+  }
+  return h;
+}
+/* Kleine Schrift in Serienfarbe: aus var(--s-<serie>) die Textabstufung var(--s-<serie>-text) (dunkel gleich der Serienfarbe) */
+function schriftFarbe(c){return String(c).replace(/^var\((--s-[^)]+)\)$/,"var($1-text)");}
 /* Serienfarben als Design-Tokens: --s-<serie> und --g-<gruppe> (erste Abstufung der Gruppe) im <style id="serienfarben"> –
    dunkel die Farbe aus serien.json, hell die Abstufung an derselben Stelle aus farben_hell der Gruppe. Die Ansichten nutzen
    nur var(--s-…)/var(--g-…) (SERIES[…].color; die Farbe aus serien.json steht in SERIES[…].hex), so wechselt das Design
@@ -1000,7 +1052,8 @@ function farbenSetzen(){
   Object.keys(SERIES).forEach(k=>{const S=SERIES[k], G=GRUPPEN[S.gruppe], c=S.hex;
     if(!c)return;
     const i=G?G.farben.map(x=>x.toLowerCase()).indexOf(c.toLowerCase()):-1;
-    d.push(`--s-${k}:${c}`); h.push(`--s-${k}:${i>=0&&G.hell[i]||c}`);});
+    const hc=i>=0&&G.hell[i]||c;
+    d.push(`--s-${k}:${c};--s-${k}-text:${c}`); h.push(`--s-${k}:${hc};--s-${k}-text:${textAbstufung(hc)}`);});
   const el=document.getElementById("serienfarben");
   if(el)el.textContent=`:root{${d.join(";")}}:root[data-design="hell"]{${h.join(";")}}`;
 }
@@ -1472,9 +1525,9 @@ function renderFilter(){
       const an=g.serien.filter(sk=>ACTIVE.has(sk)).length, n=g.serien.length;
       const zustand=an===0?"aus":an<n?"teil":"an", offen=FILTER_OFFEN===g.key;
       html+=`<div class="grp ${zustand}${offen?" offen":""}"${g.farbe?` style="--gf:${g.farbe}"`:""}>`+
-        `<button class="grp-an" type="button" data-g="${g.key}" onclick="klappeGruppe('${g.key}')" aria-expanded="${offen}"${offen?' aria-controls="grp-panel"':""} aria-label="${esc(g.name)}: ${an} von ${n} Serien ausgewählt" title="${esc(g.name)}">`+
+        `<button class="grp-an" type="button" data-g="${g.key}" onclick="klappeGruppe('${g.key}')" aria-expanded="${offen}"${offen?' aria-controls="grp-panel"':""} aria-label="${esc(g.name)} – ${an} von ${n} Serien ausgewählt" title="${esc(g.name)}">`+
           `<span class="grp-n-l">${esc(g.name)}</span><span class="grp-n-s">${esc(g.short)}</span><span class="grp-pf" aria-hidden="true">▾</span>`+
-          (zustand==="teil"?`<span class="grp-z" aria-hidden="true">${an}/${n}</span>`:"")+`</button>`+
+          (zustand==="teil"?`<span class="grp-z" aria-hidden="true" data-z="${an}/${n}"></span>`:"")+`</button>`+
         `</div>`;
       /* Auswahl direkt hinter ihrem Knopf (Tab-Reihenfolge); sie liegt über der Zeitleiste unter der ganzen Leiste */
       if(offen){
@@ -2061,7 +2114,7 @@ function eventHTML(e,imBlock,letzt,von,bis){
     `<div><div class="ev" id="ev-${evId}"><div class="ev-row" onclick="toggleEv('${evId}')">`+
       `<span class="ev-bar" style="background:${auchVon(e).length?`linear-gradient(${S0.color} 0 50%,${SERIES[auchVon(e)[0]].color} 50% 100%)`:S0.color}"></span>`+
       `<span class="ev-body"><span class="ev-name">${e.name}</span>`+
-      `<span class="ev-sub">${tag}<span class="ser" style="color:${S0.color}">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser" style="color:${SERIES[a.s].color}">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
+      `<span class="ev-sub">${tag}<span class="ser" style="color:${schriftFarbe(S0.color)}">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser" style="color:${schriftFarbe(SERIES[a.s].color)}">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
       (z.zeiten?`<span class="ev-zeiten">${z.zeiten}</span>`:"")+
       `<button class="ev-teilen" aria-label="Teilen" title="Teilen" onclick="event.stopPropagation();teilen('${e.s}','${e.rd}','${e.sz||""}')">${TEILEN_SVG}</button>`+
       `<button class="ev-toggle" type="button" aria-expanded="false" aria-label="Sessions anzeigen">+</button></div>`+links+
@@ -2090,7 +2143,7 @@ function aendLeisteHTML(id){
   const a=L[0], sks=a.serien.filter(sk=>ACTIVE.has(sk)&&SERIES[sk]), seite=ordnerHref("aenderungen/");
   return `<div class="aend" id="${id||"aend"}" role="region" aria-label="${esc(aendName())}"><span class="aend-lab" aria-hidden="true">${esc(aendName())}</span>`+
     `<a class="aend-ev" href="${seite}#a-${a.id}"><i class="aend-bar" style="background:${SERIES[sks[0]].color}"></i>`+
-    `<span class="aend-sk">${sks.map(sk=>`<span style="color:${SERIES[sk].color}">${esc(SERIES[sk].short)}</span>`).join(" ")}</span>`+
+    `<span class="aend-sk">${sks.map(sk=>`<span style="color:${schriftFarbe(SERIES[sk].color)}">${esc(SERIES[sk].short)}</span>`).join(" ")}</span>`+
     `<span class="aend-tit">${esc(a.titel)}</span><span class="aend-pf" aria-hidden="true">›</span></a>`+
     (L.length>1?`<a class="aend-mehr" href="${seite}" aria-label="Alle ${L.length} Meldungen">+${L.length-1}<span class="aend-mw"> weitere</span></a>`:"")+
     `<button class="aend-x" type="button" aria-label="Meldung ausblenden" title="Meldung ausblenden" onclick="aendAusblenden('${a.id}')">×</button></div>`;
@@ -2302,12 +2355,112 @@ function siegerSerie(e){
 /* Kalender-Abos: apex-2026.ics (alle Serien) und kalender/<serie>.ics erzeugt das Prüfskript.
    webcal:// öffnet den Abo-Dialog der Kalender-App; „Link kopieren“ für Kalender, die eine Adresse brauchen. */
 function aboUrl(datei){return location.href.split("#")[0].split("?")[0].replace(/[^/]*$/,"")+datei;}
-/* seite: Ordner der Serienseite – daneben der Link „Zur Serienseite“ */
-function aboHTML(datei,text,seite){
+/* seite: Ordner der Serienseite – daneben der Link „Zur Serienseite“. sk: Serie, deren Fenster der Knopf öffnet ("" = alle Serien) */
+function aboHTML(datei,text,seite,sk){
   const url=aboUrl(datei);
-  return `<div class="abo"><a class="abo-a" href="${esc(url.replace(/^https?:/,"webcal:"))}">＋ ${esc(text)}</a>`+
+  return `<div class="abo"><a class="abo-a" href="${esc(url.replace(/^https?:/,"webcal:"))}" data-abo="${sk||""}" aria-haspopup="dialog" onclick="aboAuf(this);return false">＋ ${esc(text)}</a>`+
     `<button class="abo-k" onclick="kopieren('${esc(url)}')">Link kopieren</button>`+
     (seite?`<a class="abo-a abo-s" href="${ordnerHref(seite+"/")}">Zur Serienseite <span aria-hidden="true">→</span></a>`:"")+`</div>`;
+}
+/* Fenster „Mit Kalender verbinden“ (22.12.2026) wie auf den Serienseiten: Aufbau, Reihenfolge und Texte gleich dem
+   Generator (tools/seiten.mjs), Bedienung wie in serienseiten.js – das Prüfskript vergleicht das HTML je Serie. sk "" = alle Serien
+   (apex-2026.ics, ohne Umschalter, Hilfe ohne Anker). */
+/* Trainings wie TRAINING in tools/seiten.mjs (Prüfskript vergleicht): Umschalter nur, wenn die Fassung ohne Trainings anders ist */
+const TRAINING=/^(FP\s*\d|Free Practice|Freies Training|Practice|Training\b|Warm[\s-]?up|Shakedown)|\bTest/i;
+function aboMitUm(sk){return EVENTS.some(e=>gehoertZu(e,sk)&&e.status!=="cancel"&&!istTest(e)&&e.sessions.some(x=>x.t&&TRAINING.test(x.n)));}
+function aboFensterHTML(sk){
+  const S0=SERIES[sk]||null, um=!!S0&&aboMitUm(sk), web=u=>u.replace(/^https?:/,"webcal:"), anker=S0?"#"+sk:"";
+  const voll=aboUrl(S0?"kalender/"+sk+".ics":"apex-2026.ics"), kurz=aboUrl("kalender/"+sk+"-ohne-training.ics");
+  const was=S0?(S0.name.split(" ").length>=3?S0.short:S0.name.replace(/ /g,"-"))+"-Sessions":"Sessions";
+  const text=ohne=>`Alle ${esc(was)}${ohne?" außer den Trainings":""} erscheinen in deinem Kalender und aktualisieren sich automatisch, wenn sich Startzeiten ändern.`;
+  const google=u=>"https://calendar.google.com/calendar/render?cid="+encodeURIComponent(web(u));
+  const outlook=(u,zusatz)=>"https://outlook.live.com/calendar/0/addfromweb?url="+encodeURIComponent(u)+"&amp;name="+encodeURIComponent((S0?"APEX · "+S0.name:"APEX Motorsport-Kalender")+zusatz);
+  const ohne=w=>um?` data-ohne="${w}"`:"", hilfe=ordnerHref("kalender/");
+  return `<h3 id="h-abo">Mit Kalender verbinden</h3>
+    <p${um?` id="abotext"${ohne(text(true))}`:""}>${text(false)}</p>${um?`
+    <div class="um" role="radiogroup" aria-label="Umfang des Kalenders"><button type="button" role="radio" aria-checked="true" data-um="alle">Alle Sessions</button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-um="ohne">Ohne Trainings</button></div>`:""}
+    <p class="android" hidden>Android: Google Kalender kann Kalender nur am Computer hinzufügen – am einfachsten am PC über „Google Kalender“ oder mit „Link kopieren“. <a href="${hilfe}#android">Anleitung <span aria-hidden="true">→</span></a></p>
+    <a class="opt" href="${web(voll)}"${ohne(web(kurz))}>iPhone / Apple Kalender <span>öffnet den Kalender</span></a>
+    <a class="opt" href="${google(voll)}"${ohne(google(kurz))} target="_blank" rel="noopener noreferrer">Google Kalender <span>im Browser</span></a>
+    <a class="opt" href="${outlook(voll,"")}"${ohne(outlook(kurz," (ohne Trainings)"))} target="_blank" rel="noopener noreferrer">Outlook <span>im Browser</span></a>
+    <button class="opt" type="button" id="copyabo" data-url="${voll}"${ohne(kurz)}>Link kopieren <span>für andere Kalender</span></button>
+    <a class="hilfe" href="${hilfe}${anker}">Hilfe zum Verbinden <span aria-hidden="true">→</span></a>
+    <div class="qr" hidden data-qr="https://apexkalender.de/kalender/${anker}"><div class="qr-bild" role="img" aria-label="QR-Code zur Anleitung „Kalender verbinden“"></div><p>Mit dem Handy scannen</p></div>${um?`
+    <p class="umhinweis">Schon verbunden? Für den Wechsel den bisherigen APEX-Kalender in der Kalender-App entfernen, sonst stehen Termine doppelt.</p>`:S0?"":`
+    <p class="umhinweis">Schon einzelne Serien verbunden? Dann diesen Kalender nicht zusätzlich verbinden, sonst stehen Termine doppelt.</p>`}
+    <button class="close" type="button" id="closeabo">Schließen</button>`;
+}
+/* Android nur hier im Browser erkannt, nichts wird gesendet: Hinweiszeile zeigen, „iPhone / Apple Kalender“ ausblenden */
+function istAndroid(){return /android/i.test((navigator.userAgentData&&navigator.userAgentData.platform)||navigator.userAgent||"");}
+let ABO_VON=null, ABO_QR=null;   /* auslösender Knopf (Fokus kehrt zurück), geladenes QR-Skript */
+function aboFenster(){
+  let v=document.getElementById("veil"); if(v)return v;
+  v=document.createElement("div"); v.className="veil"; v.id="veil";
+  v.setAttribute("role","dialog"); v.setAttribute("aria-modal","true"); v.setAttribute("aria-labelledby","h-abo");
+  v.innerHTML=`<div class="sheet"></div>`; document.body.appendChild(v);
+  v.addEventListener("click",ev=>{
+    const t=ev.target, um=t.closest("[data-um]"), kopie=t.closest("#copyabo");
+    if(t===v||t.closest("#closeabo"))aboZu();
+    else if(um)aboUmfang(um.dataset.um==="ohne");
+    else if(kopie){kopieren(kopie.dataset.url);aboZu();}
+    else if(t.closest("a.opt"))setTimeout(aboZu,300);
+  });
+  document.addEventListener("keydown",ev=>{
+    if(!v.classList.contains("on"))return;
+    if(ev.key==="Escape"){aboZu();return;}
+    const um=ev.target.closest&&ev.target.closest("#veil [data-um]");
+    if(um&&/^Arrow/.test(ev.key)){ev.preventDefault();aboUmfang(um.dataset.um!=="ohne");v.querySelector('[data-um][aria-checked="true"]').focus();return;}
+    fokusHalten(ev,v);
+  });
+  return v;
+}
+/* Fokus im Fenster halten: Tab nach dem letzten Element zum ersten, Umschalt+Tab umgekehrt (wie in serienseiten.js) */
+function fokusHalten(ev,fenster){
+  if(ev.key!=="Tab")return;
+  const els=[...fenster.querySelectorAll("a[href],button")].filter(x=>x.tabIndex>=0&&!x.disabled&&x.getClientRects().length);
+  if(!els.length)return;
+  const i=els.indexOf(document.activeElement), ende=els.length-1;
+  const ziel=i<0?(ev.shiftKey?ende:0):ev.shiftKey&&i===0?ende:!ev.shiftKey&&i===ende?0:-1;
+  if(ziel>=0){ev.preventDefault();els[ziel].focus();}
+}
+/* „Alle Sessions | Ohne Trainings“: tauscht alle Wege und den Text gemeinsam; beim Öffnen immer „Alle Sessions“ */
+function aboUmfang(ohne){
+  const v=document.getElementById("veil");
+  v.querySelectorAll("[data-um]").forEach(b=>{const an=(b.dataset.um==="ohne")===ohne;b.setAttribute("aria-checked",String(an));b.tabIndex=an?0:-1;});
+  v.querySelectorAll("[data-ohne]").forEach(x=>{
+    const art=x.id==="abotext"?"text":x.id==="copyabo"?"url":"href";
+    if(x.dataset.alle==null)x.dataset.alle=art==="text"?x.textContent:art==="url"?x.dataset.url:x.getAttribute("href");
+    const w=ohne?x.dataset.ohne:x.dataset.alle;
+    if(art==="text")x.textContent=w; else if(art==="url")x.dataset.url=w; else x.setAttribute("href",w);
+  });
+}
+function aboAuf(von){
+  const v=aboFenster(); ABO_VON=von;
+  v.querySelector(".sheet").innerHTML=aboFensterHTML(von.dataset.abo);
+  if(istAndroid()){v.querySelector(".android").hidden=false;v.querySelector("a.opt").hidden=true;}
+  v.classList.add("on"); aboQR(v);
+  const o=v.querySelector(".opt:not([hidden])"); if(o)o.focus();
+}
+function aboZu(){
+  const v=document.getElementById("veil"); if(!v||!v.classList.contains("on"))return;
+  v.classList.remove("on");
+  const z=ABO_VON&&(ABO_VON.isConnected?ABO_VON:document.querySelector(`a[data-abo="${ABO_VON.dataset.abo}"]`)); if(z)z.focus();
+}
+/* QR-Code nur am PC (breite Ansicht mit Maus, wie qrMQ in serienseiten.js): Adresse der Anleitung zum Scannen mit dem Handy.
+   qr/qrcode.js (MIT-Lizenz, qr/LIZENZ.txt) liegt im eigenen Ordner und wird erst beim ersten Öffnen am PC geladen. */
+function aboQR(v){
+  const q=v.querySelector(".qr"); if(!q||!matchMedia("(min-width: 768px) and (hover: hover) and (pointer: fine)").matches)return;
+  if(typeof window.qrcode==="function")ABO_QR=Promise.resolve();
+  if(!ABO_QR)ABO_QR=new Promise((ok,nein)=>{
+    const s=document.createElement("script"); s.src="qr/qrcode.js"; s.onload=ok; s.onerror=()=>{ABO_QR=null;nein();}; document.head.appendChild(s);
+  });
+  ABO_QR.then(()=>{
+    const qr=window.qrcode(0,"M"); qr.addData(q.dataset.qr); qr.make();
+    const n=qr.getModuleCount(), r=4, g=n+2*r; let d="";
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x))d+="M"+(x+r)+" "+(y+r)+"h1v1h-1z";
+    q.querySelector(".qr-bild").innerHTML=`<svg viewBox="0 0 ${g} ${g}" width="152" height="152" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect width="${g}" height="${g}" fill="#fff"/><path d="${d}" fill="#141210"/></svg>`;
+    q.hidden=false;
+  }).catch(()=>{});
 }
 /* Ergebnis einer gefahrenen Runde im Serien-Tab: alle Listen des Events (bei mehreren mit Überschrift).
    Geladen wird wie in der Zeitleiste erst beim Aufklappen. */
@@ -2341,7 +2494,7 @@ function renderSeries(){
     const fam=SERIES[sk].familie;
     if(fam&&famSeite(fam)&&sks.find(x=>SERIES[x].familie===fam)===sk)html+=`<a class="fam-ueb fam-ueb-s" href="${ordnerHref(famSeite(fam)+"/")}">Alle ${esc(FAMILIEN[fam].name)} im Überblick <span aria-hidden="true">→</span></a>`;
     const S0=SERIES[sk],evs=EVENTS.filter(e=>gehoertZu(e,sk)&&inSeason(e)).sort((a,b)=>startW(a)-startW(b));
-    const abo=aboHTML("kalender/"+sk+".ics","Mit Kalender verbinden",S0.seite);
+    const abo=aboHTML("kalender/"+sk+".ics","Mit Kalender verbinden",S0.seite,sk);
     if(!evs.length){html+=`<div class="ser-block" id="ser-${sk}"><div class="ser-title" style="color:${S0.color}">${serienName(sk)}</div><div class="ser-meta">${leer}</div>${abo}</div>`;return;}
     /* Eigenständige Rennen (sonder) zählen nicht als Lauf */
     const lauf=evs.filter(e=>e.s!==sk||!e.sonder);
@@ -2421,7 +2574,7 @@ function renderRules(){
     html+=`<div class="rl-block ${open?'open':''}" id="rl-${sk}">
       <button class="rl-head" onclick="toggleRule('${sk}')" aria-expanded="${open}">
         <span class="rl-chev">${open?'▾':'▸'}</span>
-        <span class="rl-name" style="color:${S0.color}">${esc(S0.name)}</span>
+        <span class="rl-name" style="color:${schriftFarbe(S0.color)}">${esc(S0.name)}</span>
         <span class="rl-kurz">${esc(R.kurz)}</span>
       </button>`;
     if(open){
@@ -2441,7 +2594,7 @@ function renderRules(){
       html+=`<div class="rl-block ${open?'open':''}" id="rl-${key}">
       <button class="rl-head" onclick="toggleRule('${key}')" aria-expanded="${open}">
         <span class="rl-chev">${open?'▾':'▸'}</span>
-        <span class="rl-name" style="color:${F}">${esc(g.titel)}</span>
+        <span class="rl-name" style="color:${schriftFarbe(F)}">${esc(g.titel)}</span>
         <span class="rl-kurz">${esc(g.regeln.kurz)}</span>
       </button>`;
       if(open){html+=`<div class="rl-body">`;
@@ -2466,7 +2619,7 @@ function renderTV(){
   const aus=serienGruppiert(sk=>!istKl(sk)&&!ACTIVE.has(sk)).reduce((n,x)=>n+x.sks.length,0);
   serienGruppiert(sk=>ACTIVE.has(sk)&&!istKl(sk)).forEach(({g,sks})=>{html+=gruppenKopf(g);sks.forEach(sk=>{
     const S0=SERIES[sk];
-    html+=`<div class="tv-row"><span class="tn" style="color:${S0.color}">${serienName(sk)}</span><span class="tb">`;
+    html+=`<div class="tv-row"><span class="tn" style="color:${schriftFarbe(S0.color)}">${serienName(sk)}</span><span class="tb">`;
     if(!S0.tvd){
       html+=`<span class="tv-open">Für diese Serie ist die Senderlage noch nicht geprüft — hier steht bewusst nichts, statt etwas Falsches.</span>`;
     } else {
@@ -2794,10 +2947,12 @@ function laufendeSessions(){
   return L.sort((x,y)=>x.a-y.a||serienRang(x.e.s)-serienRang(y.e.s));
 }
 const slFarbe=sk=>SERIES[sk]?SERIES[sk].color:"var(--muted)";
+/* --c: Serienfarbe für Flächen und Balken, --ct: für Schrift (Textabstufung) */
+const slStil=sk=>`--c:${slFarbe(sk)};--ct:${schriftFarbe(slFarbe(sk))}`;
 const slKopf=(t,rechts)=>`<h2 class="sl-k">${t}${rechts?`<small>${rechts}</small>`:""}</h2>`;
 /* Eintrag einer Liste (Datum, Kürzel, Name) – Link zum Event in der Zeitleiste */
 function slZeile(e,zusatz){
-  return `<li style="--c:${slFarbe(e.s)}"><a href="${evHref(e)}" data-ev="${evKey(e)}"><span class="sl-d">${evZeitraum(e)}</span>`+
+  return `<li style="${slStil(e.s)}"><a href="${evHref(e)}" data-ev="${evKey(e)}"><span class="sl-d">${evZeitraum(e)}</span>`+
     `<span class="sl-ln"><small>${esc(kuerzel(e))}${zusatz?" · "+zusatz:""}</small>${esc(e.name)}</span></a></li>`;
 }
 
@@ -2891,7 +3046,7 @@ function favKastenListe(){
   return `<h2 class="fk-k">★ Favoriten <small>${FAV.length?FAV.length:"– noch keine"}</small></h2>`+FAV.map(n=>{
     const v=favVorkommen(n,tabs);
     return `<div class="fk-z"><b>${esc(n)}</b>`+
-      `<span class="fk-wo">${v.length?v.map(o=>`<span><i style="color:${slFarbe(o.x.sk)}">${esc(o.x.name)}</i> ${verborgen("wertung-"+o.x.sk)?"verborgen":"P"+o.p}</span>`).join(""):"<span>in keiner aktuellen Wertung</span>"}</span>`+
+      `<span class="fk-wo">${v.length?v.map(o=>`<span><i style="color:${schriftFarbe(slFarbe(o.x.sk))}">${esc(o.x.name)}</i> ${verborgen("wertung-"+o.x.sk)?"verborgen":"P"+o.p}</span>`).join(""):"<span>in keiner aktuellen Wertung</span>"}</span>`+
       `<button type="button" class="fk-weg" data-favz="${esc(n)}" title="Favorit entfernen" aria-label="${esc(n)}: Favorit entfernen">×</button></div>`;
   }).join("");
 }
@@ -2945,7 +3100,7 @@ function favSuchen(inp){
   const p=inp.id==="fk-favin"?"fk":"sl", ul=document.getElementById(p+"-favtreffer"); if(!ul)return;
   const t=favTreffer(inp.value);
   if(!t){ul.hidden=true;ul.innerHTML="";inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant");return;}
-  ul.innerHTML=t.length?t.slice(0,8).map((x,i)=>`<li role="option" id="${p}-ft-${i}" data-favadd="${esc(x.n)}" aria-selected="${i===0}" class="${i===0?"akt":""}" style="--c:${slFarbe(x.sk)}">`+
+  ul.innerHTML=t.length?t.slice(0,8).map((x,i)=>`<li role="option" id="${p}-ft-${i}" data-favadd="${esc(x.n)}" aria-selected="${i===0}" class="${i===0?"akt":""}" style="${slStil(x.sk)}">`+
       `<b>${esc(x.n)}</b><small>${esc((SPOILER?x.woOhne:x.wo).join(" · ")||"in keiner aktuellen Wertung")}</small></li>`).join("")+
       (t.length>8?`<li class="mehr" role="presentation">${t.length-8} weitere – weitertippen</li>`:"")
     :`<li class="mehr" role="presentation">Nichts gefunden</li>`;
@@ -2992,7 +3147,7 @@ SL.naechst=()=>{
   if(!ks.length&&!L.length)return "";
   let html="";
   if(L.length)html+=`<p class="sl-livekopf"><span class="sl-puls" aria-hidden="true"></span>Jetzt live</p>`+L.map(x=>
-    `<a class="sl-live" href="${evHref(x.e)}" data-ev="${evKey(x.e)}" data-si="${x.e.sessions.indexOf(x.s)}" style="--c:${slFarbe(x.e.s)}"><span class="sl-bar"></span><span><b>${esc(x.s.n)}</b><small>${esc(kuerzel(x.e))} · ${esc(x.e.name)}</small></span></a>`).join("");
+    `<a class="sl-live" href="${evHref(x.e)}" data-ev="${evKey(x.e)}" data-si="${x.e.sessions.indexOf(x.s)}" style="${slStil(x.e.s)}"><span class="sl-bar"></span><span><b>${esc(x.s.n)}</b><small>${esc(kuerzel(x.e))} · ${esc(x.e.name)}</small></span></a>`).join("");
   /* Läuft ein Wochenende mit weiteren Sessions: das Event mit der nächsten Session; sonst das nächste kommende Event */
   const naechsteZeit=e=>{const z=mitZeit(e).map(s=>sessionInstant(e,s).getTime()).filter(t=>t>jetzt);return z.length?Math.min(...z):null;};
   const laufend=ks.filter(e=>e.d0<=h).map(e=>({e,z:naechsteZeit(e)})).filter(x=>x.z!=null).sort((a,b)=>a.z-b.z||serienRang(a.e.s)-serienRang(b.e.s));
@@ -3001,7 +3156,7 @@ SL.naechst=()=>{
   const S0=SERIES[e.s], rs=slRennen(e), kommend=mitZeit(e).map(s=>({s,z:sessionInstant(e,s).getTime()})).filter(x=>x.z>jetzt).sort((a,b)=>a.z-b.z);
   const k=KARTE_ORT.get(e.loc), ort=e.loc&&!e.name.includes(e.loc)?e.loc:k&&k.ort&&!e.name.includes(k.ort)?k.ort:"";
   html+=slKopf("Als Nächstes",evZeitraum(e))+
-    `<a class="sl-ev" href="${evHref(e)}" data-ev="${evKey(e)}" style="--c:${slFarbe(e.s)}"><span class="sl-bar"></span><span><span class="sl-n">${esc(e.name)}</span>`+
+    `<a class="sl-ev" href="${evHref(e)}" data-ev="${evKey(e)}" style="${slStil(e.s)}"><span class="sl-bar"></span><span><span class="sl-n">${esc(e.name)}</span>`+
     `<span class="sl-u"><b>${esc(kuerzel(e))}</b>${ort?" · "+esc(ort):""}</span></span></a>`;
   if(kommend.length){
     const n=kommend[0], ct=convTime(e,n.s), istR=n.s===rs;
@@ -3034,10 +3189,10 @@ SL.wertung=()=>{
   const alle=slTabellen(true), wahl=wertungWahl(), tabs=wahl.map(slTabelle).filter(Boolean);
   if(!alle.length)return "";
   let html=slKopf("Wertungen",`<button type="button" class="sl-wahlk" data-wahl aria-expanded="${LEISTE.wahlOffen}" aria-controls="sl-wwahl">Auswahl ${LEISTE.wahlOffen?"▴":"▾"}</button>`);
-  html+=`<div class="sl-wwahl" id="sl-wwahl"${LEISTE.wahlOffen?"":" hidden"}>`+alle.map(x=>`<button type="button" data-ws="${x.key}" aria-pressed="${wahl.includes(x.key)}" style="--c:${slFarbe(x.sk)}">${esc(x.name)}</button>`).join("")+
+  html+=`<div class="sl-wwahl" id="sl-wwahl"${LEISTE.wahlOffen?"":" hidden"}>`+alle.map(x=>`<button type="button" data-ws="${x.key}" aria-pressed="${wahl.includes(x.key)}" style="${slStil(x.sk)}">${esc(x.name)}</button>`).join("")+
     `<p class="sl-leise">Bis zu drei – eine vierte ersetzt die zuerst gewählte.</p></div>`;
   tabs.forEach(x=>{
-    html+=`<div class="sl-w" style="--c:${slFarbe(x.sk)}"><p class="sl-wk">${esc(x.lang)}<small>${esc(x.stand)}</small></p>`;
+    html+=`<div class="sl-w" style="${slStil(x.sk)}"><p class="sl-wk">${esc(x.lang)}<small>${esc(x.stand)}</small></p>`;
     if(verborgen("wertung-"+x.sk)){html+=`<button type="button" class="aufdecken" data-aufdecken="${x.sk}">Wertung anzeigen</button></div>`;return;}
     const zeilen=x.rows.slice(0,5).map((r,i)=>[i,r]);
     x.rows.forEach((r,i)=>{if(i>=5&&favTrifft(r[0],x.sk,FAV,FV))zeilen.push([i,r]);});
@@ -3062,7 +3217,7 @@ SL.favoriten=()=>{
     let z=`<div class="sl-fav"><p class="kp"><b>${esc(n)}</b><button type="button" class="weg" data-fav="${esc(n)}" title="Favorit entfernen" aria-label="${esc(n)}: Favorit entfernen">×</button></p>`;
     if(!v.length)return z+`<p class="sl-leise">In keiner aktuellen Wertung.</p></div>`;
     return z+v.map(o=>{const verb=verborgen("wertung-"+o.x.sk), ab=Math.round((o.x.rows[0][2]-o.r[2])*10)/10;
-      return `<div class="zl" style="--c:${slFarbe(o.x.sk)}"><span class="pl">${verb?"–":"P"+o.p}</span><span class="se">${esc(o.x.name)}${o.r[1]?`<small>${esc(o.r[1])}</small>`:""}</span>`+
+      return `<div class="zl" style="${slStil(o.x.sk)}"><span class="pl">${verb?"–":"P"+o.p}</span><span class="se">${esc(o.x.name)}${o.r[1]?`<small>${esc(o.r[1])}</small>`:""}</span>`+
         `<span class="pt">${verb?`<small>verborgen</small>`:zahlDE(o.r[2])+`<small>${o.p===1?"führt":"−"+zahlDE(ab)}</small>`}</span></div>`;}).join("")+`</div>`;
   }).join("");
   return html+favSucheHTML();
@@ -3091,7 +3246,7 @@ SL.links=()=>{
 SL.abo=()=>{
   const sks=Object.keys(SERIES).filter(k=>ACTIVE.has(k)&&!istKl(k)), web=d=>esc(aboUrl(d).replace(/^https?:/,"webcal:"));
   return slKopf("Kalender verbinden",sks.length===1?"1 Serie":sks.length+" Serien")+`<p class="sl-leise">Termine aktualisieren sich im Kalender von selbst.</p>`+
-    `<div class="sl-abo">${sks.map(k=>`<a href="${web("kalender/"+k+".ics")}" style="--c:${slFarbe(k)}" title="${esc(SERIES[k].name)} mit dem Kalender verbinden">＋ ${esc(SERIES[k].short)}</a>`).join("")}</div>`+
+    `<div class="sl-abo">${sks.map(k=>`<a href="${web("kalender/"+k+".ics")}" style="${slStil(k)}" title="${esc(SERIES[k].name)} mit dem Kalender verbinden">＋ ${esc(SERIES[k].short)}</a>`).join("")}</div>`+
     `<p class="sl-zweilinks"><a class="sl-mehr" href="${web("apex-2026.ics")}">Alle Serien in einem Kalender →</a><a class="sl-mehr" href="${ordnerHref("kalender/")}">Hilfe zum Verbinden →</a></p>`;
 };
 SL.tv=()=>{
@@ -3102,7 +3257,7 @@ SL.tv=()=>{
   if(!sks.length)return "";
   return slKopf("Wo läuft’s?","Deutschland")+sks.map(k=>{const S0=SERIES[k], fr=S0.tvd&&S0.tvd.frei&&S0.tvd.frei.de;
     const kz=tvKz(fr);
-    return `<div class="sl-tv" style="--c:${slFarbe(k)}"><b>${esc(S0.short)}</b><span>${esc(S0.tv||"Sender noch nicht geprüft")}</span>${kz}</div>`;}).join("")+
+    return `<div class="sl-tv" style="${slStil(k)}"><b>${esc(S0.short)}</b><span>${esc(S0.tv||"Sender noch nicht geprüft")}</span>${kz}</div>`;}).join("")+
     `<a class="sl-mehr" href="${ordnerHref("motorsport-im-tv/")}">Motorsport im TV →</a>`;
 };
 SL.saison=()=>{
@@ -3115,7 +3270,7 @@ SL.saison=()=>{
     const evs=EVENTS.filter(e=>e._jahr===J&&gehoertZu(e,k)&&!istTest(e)&&e.status!=="cancel"&&rdVon(e)>=1&&rdVon(e)<=89);
     if(!evs.length)return;
     const vorbei=e=>e.d1<h||e.status==="done"&&e.d1<=h, gef=evs.filter(vorbei).length, nx=evs.filter(e=>!vorbei(e)).sort(chronoRang)[0];
-    html+=`<div class="sl-pr" style="--c:${slFarbe(k)}"><p class="o"><b>${esc(SERIES[k].short)}</b><span>${gef} / ${evs.length}</span></p>`+
+    html+=`<div class="sl-pr" style="${slStil(k)}"><p class="o"><b>${esc(SERIES[k].short)}</b><span>${gef} / ${evs.length}</span></p>`+
       `<div class="bal" role="img" aria-label="${gef} von ${evs.length} Läufen gefahren"><i style="width:${Math.round(gef/evs.length*100)}%"></i></div>`+
       (nx?`<a class="sl-prn" href="${evHref(nx)}" data-ev="${evKey(nx)}">${gef===0?"Auftakt":"Als Nächstes"}: ${esc(nx.name)} · ${evZeitraum(nx)}</a>`:`<p class="sl-leise">Saison beendet</p>`)+`</div>`;
   });
@@ -3147,7 +3302,7 @@ function slFokus(sel){const el=document.querySelector&&document.querySelector("#
 /* ── Zeichnen ── */
 function leisteAnlegen(){
   let seite=document.querySelector("#app>#seite"); if(seite)return seite;
-  const view=document.getElementById("view-upcoming"); if(!view||!view.parentNode)return null;
+  const view=document.querySelector("#app>main"); if(!view||!view.parentNode)return null;
   seite=document.createElement("aside"); seite.id="seite"; seite.setAttribute("aria-label","Seitenleiste");
   seite.innerHTML=`<div class="sl-innen" id="sl-innen"></div><button type="button" class="sl-mehrhin" id="sl-mehrhin" tabindex="-1">↓ weiter in der Leiste</button>`;
   view.parentNode.insertBefore(seite,view.nextSibling);

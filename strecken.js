@@ -75,7 +75,7 @@
     if (i < 0) { info.hidden = true; return; }
     const p = X.pkt[i];
     info.style.setProperty("--pc", p.c);
-    info.innerHTML = `<button class="zu" type="button" aria-label="Schließen">×</button><h3>${escH(p.n)}</h3><p class="m"><b>${escH(p.km)}</b> Luftlinie · ${escH(p.land)} · ${p.anz} ${p.anz === 1 ? "Termin" : "Termine"}</p><p class="n"><b style="color:${p.c}">${escH(p.ns)}</b>${escH(p.nn)}<small>${escH(p.nd)}</small></p><a href="${ordner("../" + p.slug + "/")}">Zur Streckenseite <span aria-hidden="true">→</span></a>`;
+    info.innerHTML = `<button class="zu" type="button" aria-label="Schließen">×</button><h3>${escH(p.n)}</h3><p class="m"><b>${escH(p.km)}</b> Luftlinie · ${escH(p.land)} · ${p.anz} ${p.anz === 1 ? "Termin" : "Termine"}</p><p class="n"><b style="color:${String(p.c).replace(/^var\((--s-[^)]+)\)$/, "var($1-text)")}">${escH(p.ns)}</b>${escH(p.nn)}<small>${escH(p.nd)}</small></p><a href="${ordner("../" + p.slug + "/")}">Zur Streckenseite <span aria-hidden="true">→</span></a>`;
     info.hidden = false;
   }
   svg.addEventListener("click", (ev) => { const t = ev.target.closest("[data-i]"); zeigen(t ? +t.dataset.i : -1); });
