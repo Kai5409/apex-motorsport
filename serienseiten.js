@@ -83,6 +83,16 @@ function navigation(o){
     if(strecke>24)zeigen(false);else if(strecke<-12)zeigen(true);
   },{passive:true});
 
+  /* Kommt die Seite an einem anderen Tag wieder in den Vordergrund als sie geladen wurde (installierte App, offener Tab), lädt sie
+     einmal frisch – sonst stünde „Heute“ auf dem alten Datum. Am selben Tag und ohne Netz nicht */
+  const tag=()=>new Date().toDateString(), geladenAm=tag(); let frisch=false;
+  function neuerTag(){
+    if(frisch||document.visibilityState!=="visible"||navigator.onLine===false||tag()===geladenAm)return;
+    frisch=true; location.reload();
+  }
+  document.addEventListener("visibilitychange",neuerTag);
+  window.addEventListener("pageshow",e=>{if(e.persisted)neuerTag();});
+
   /* Ziele der Navigation beim Überfahren bzw. Antippen vorladen */
   if(typeof HTMLScriptElement==="function"&&HTMLScriptElement.supports&&HTMLScriptElement.supports("speculationrules")){
     const s=document.createElement("script"); s.type="speculationrules";
@@ -95,7 +105,8 @@ function navigation(o){
       geladen.add(u); const l=document.createElement("link"); l.rel="prefetch"; l.href=u; document.head.appendChild(l);
     },{passive:true}));
   }
-  return {markiere,zeigen};
+  /* von außen gezeigt („Zurück“ in der App): das Scrollen an die alte Stelle zählt nicht als von Hand */
+  return {markiere,zeigen(an){ruhe();zeigen(an);}};
 }
 /* ═══ Navigation: Ende ═══ */
 

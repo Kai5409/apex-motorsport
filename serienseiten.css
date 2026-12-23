@@ -89,11 +89,14 @@ html,body{overscroll-behavior-y:none}
 .gbar-nav .an,.anav-unten .an{color:var(--paper);font-weight:600}
 .gbar-nav .an svg,.anav-unten .an svg{--n-f:var(--nav-gold)}
 @media (max-width:699px){
-  html{scroll-padding-bottom:88px}
-  body{padding-bottom:88px}
-  .anav-unten{position:fixed;z-index:45;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 12px));display:flex;justify-content:space-around;align-items:stretch;padding:4px 6px;border:1px solid var(--rule);border-radius:30px;background:var(--bg2);box-shadow:0 10px 30px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.08);color:var(--muted);font:500 11px/1.1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:anav;transition:transform .3s cubic-bezier(.2,.8,.3,1),opacity .2s linear,visibility 0s}
+  /* Platz für die Pille (knapp 64 px), etwas Luft und ihren Abstand vom Rand. Auf Android ändert sich der Rand beim Scrollen, sein
+     Höchstwert (max-inset) nicht – mit ihm behält die Seite ihre Höhe */
+  html{scroll-padding-bottom:calc(78px + max(10px,env(safe-area-inset-bottom,0px),env(safe-area-max-inset-bottom,0px)))}
+  body{padding-bottom:calc(78px + max(10px,env(safe-area-inset-bottom,0px),env(safe-area-max-inset-bottom,0px)))}
+  /* --rand: Abstand vom unteren Rand, auf Android über der Gestenleiste */
+  .anav-unten{--rand:max(10px,env(safe-area-inset-bottom,0px));position:fixed;z-index:45;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:var(--rand);display:flex;justify-content:space-around;align-items:stretch;padding:4px 6px;border:1px solid var(--rule);border-radius:30px;background:var(--bg2);box-shadow:0 10px 30px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.08);color:var(--muted);font:500 11px/1.1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:anav;transition:transform .3s cubic-bezier(.2,.8,.3,1),opacity .2s linear,visibility 0s}
   /* beim Runterscrollen gleitet sie nach unten weg und wird durchsichtig, damit nichts hinter der Leiste des Browsers hervorschaut */
-  .anav-unten.weg{transform:translateY(calc(100% + 16px));opacity:0;visibility:hidden;transition:transform .24s cubic-bezier(.5,0,.9,.6),opacity .18s linear .06s,visibility 0s linear .24s}
+  .anav-unten.weg{transform:translateY(calc(100% + 6px + var(--rand)));opacity:0;visibility:hidden;transition:transform .24s cubic-bezier(.5,0,.9,.6),opacity .18s linear .06s,visibility 0s linear .24s}
   .anav-unten a,.anav-unten button{flex:1 1 0;min-width:0;min-height:52px;flex-direction:column;justify-content:center;gap:3px;padding:5px 0 4px}
   .anav-unten span{font-size:10.5px;letter-spacing:-.005em}
   .anav-unten svg{box-sizing:content-box;width:22px;height:22px;padding:4px 14px;border-radius:999px;transition:background .2s,stroke .2s}
@@ -102,6 +105,12 @@ html,body{overscroll-behavior-y:none}
 }
 @supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))) and (color:color-mix(in srgb,red,blue)){.anav-unten{background:color-mix(in srgb,var(--bg2) 88%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}}
 @media (prefers-reduced-transparency:reduce){.anav-unten{background:var(--bg2)}}
+/* iPhone: Der Strich am unteren Rand ist schmal, sein Bereich hoch – die Pille ragt 12 px hinein */
+@supports (-webkit-touch-callout:none){@media (max-width:699px){
+  html{scroll-padding-bottom:calc(78px + max(10px,calc(env(safe-area-inset-bottom,0px) - 12px)))}
+  body{padding-bottom:calc(78px + max(10px,calc(env(safe-area-inset-bottom,0px) - 12px)))}
+  .anav-unten{--rand:max(10px,calc(env(safe-area-inset-bottom,0px) - 12px))}
+}}
 /* Safari auf dem iPhone zeichnet feststehende Elemente nur bis zum unteren Rand seines Fensters, nicht hinter der schwebenden Adressleiste.
    Der Schatten endet deshalb vorher, sonst stünde eine Kante unter der Pille. Und sie blendet am Platz aus und ein: Berührt sie den Rand,
    hält Safari sie für eine Leiste und füllt den Streifen hinter der Adressleiste einfarbig statt mit der Seite */
@@ -116,6 +125,8 @@ html,body{overscroll-behavior-y:none}
   .gbar-nav{flex:1 1 auto;min-width:0;height:100%;display:flex;align-items:stretch;gap:2px;overflow:hidden;color:var(--muted)}
   .gbar-nav a,.gbar-nav button{position:relative;flex:none;gap:7px;padding:0 11px}
   .gbar-nav svg{width:17px;height:17px}
+  /* der markierte Reiter ist fetter: jeder hält die Breite seiner fetten Fassung frei, sonst rückten die übrigen beim Wechsel */
+  .gbar-nav span::after{content:attr(data-t);display:block;height:0;overflow:hidden;visibility:hidden;font-weight:600}
   .gbar-nav a:hover,.gbar-nav button:hover{color:var(--paper)}
   .gbar-nav .an::after{content:"";position:absolute;left:11px;right:11px;bottom:-1px;height:2px;border-radius:2px;background:var(--nav-gold)}
   .gbar-nav a:focus-visible,.gbar-nav button:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-6px;border-radius:10px}
