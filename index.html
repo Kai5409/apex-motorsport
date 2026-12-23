@@ -877,9 +877,11 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 </style>
 <style id="serienfarben"></style>
 <style>
-/* Feste Terminliste (ohne JavaScript sichtbar; mit JavaScript übernimmt die Zeitleiste) */
-.js .statisch{display:none}
+/* Feste Terminliste (ohne JavaScript sichtbar; mit JavaScript übernimmt die Zeitleiste). Bis die Daten geladen sind, halten sie
+   und die leere Filterzeile unsichtbar den Platz frei – sonst stünde die Fußzeile erst oben und spränge dann weg */
 .statisch{padding:30px 0 10px;max-width:980px}
+.js .statisch{visibility:hidden;height:100vh;margin-top:16px;padding:0;overflow:hidden}
+.js .filterbar:empty::before{content:"";height:34px}
 .st-intro{font-size:15px;line-height:1.65;color:var(--paper);max-width:66ch;margin:0 0 30px}
 .st-h{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(28px,5vw,44px);line-height:1;text-transform:uppercase;margin:0}
 .st-stand{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.05em;color:var(--muted);margin:8px 0 14px}
