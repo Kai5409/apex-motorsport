@@ -52,7 +52,7 @@
   /* Text mindestens --muted (5,2:1 auf --bg); --faint (2,3:1) nur für Linien, Punkte und Deko */
   --bg:#141210; --bg2:#1b1916; --bg3:#221f1b; --paper:#ece7dd; --muted:#8d8678; --faint:#55504a;
   --rule:rgba(236,231,221,.13); --rule-strong:rgba(236,231,221,.32);
-  /* --sig = Signalrot für „jetzt“ (Live, Heute) und den rot-weißen Randstein des Logos, --auf-sig Schrift darauf */
+  /* --sig = Signalrot für „jetzt“ (Live, Heute), --auf-sig Schrift darauf */
   --green:#3fae62; --sig:#ff1f4b; --auf-sig:#fff;
   /* Gold zweigeteilt: --gold für Schrift, --gold-fl für Flächen, Balken, Ringe, Abzeichen, Schalter und Punkte in Grafiken */
   --gold:#d8a84b; --gold-fl:#d8a84b; --gold-kante:#d8a84b;
@@ -670,7 +670,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf::before{bottom:var(--fb-h,0px)}
   #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf>*{pointer-events:auto;background:var(--bg)}
   #app:has(>#seite):has(>main>#view-upcoming.on)>.kopf>.filterbar{max-width:calc(100% - 384px);border-bottom:1px solid var(--rule)}
-  /* Höhe bis zum unteren Fensterrand, gemessen am eingeklappten Kopf (feste Höhe ohne Filterzeile) */
+  /* Höhe bis zum unteren Fensterrand, gemessen ab der Kopfleiste (ohne Filterzeile) */
   #app:has(>#seite):has(>main>#view-upcoming.on)>#seite .sl-innen{max-height:calc(100vh - var(--kopf-h,0px) + var(--fb-h,0px) - 24px)}
   /* Saison-Link und Änderungen stehen in der Seitenleiste (Kachel „Saison & Änderungen“ eingeblendet) */
   :root.leiste-aend #app:has(>#seite):has(>main>#view-upcoming.on) #view-upcoming #szl,
@@ -2931,7 +2931,7 @@ function renderStandings(){
 
 /* ═══════ SEITENLEISTE ═══════
    Am PC (ab 1.180 px Fensterbreite) steht in der Ansicht „Kalender“ rechts neben der Zeitleiste eine Seitenleiste aus Kacheln
-   (seit 10.12.2026). Sie beginnt direkt unter den Reitern, klebt dort und scrollt für sich. Die Leiste entsteht
+   (seit 10.12.2026). Sie beginnt direkt unter der Kopfleiste, klebt dort und scrollt für sich. Die Leiste entsteht
    erst, wenn das Fenster breit genug ist – Handy und Tablet bleiben unverändert. Reihenfolge und Sichtbarkeit der Kacheln
    und die gewählten Wertungen liegen nur lokal unter apex_leiste, die Favoriten (Namen wie in den Wertungstabellen) unter
    apex_favoriten. Überall: nur die im Filter gewählten Serien (Favoriten: alle Wertungen), keine abgesagten Events, keine
