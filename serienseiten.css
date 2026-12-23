@@ -63,6 +63,8 @@ button{font:inherit;color:inherit}
 html,body{overscroll-behavior-y:none}
 /* Kopfleiste: Logo, Reiter, runde Knöpfe und Jahr */
 .gbar{z-index:48;height:var(--gbar-ges);padding-top:env(safe-area-inset-top,0px);background:var(--bg);font:500 14px/1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:gbar}
+/* Tab-Taste: Die Leiste steht immer im Bild – ohne den Versatz schöbe der Browser die Seite unter ihr nach oben (scroll-padding) */
+.gbar :is(a,button){scroll-margin:-200px 0 200px}
 .gbar-in{display:flex;align-items:center;gap:12px;max-width:1440px;height:100%;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
 .gbar h1{flex:none;margin:0;line-height:0}
 .gbar-logo{flex:none;display:block;line-height:0}

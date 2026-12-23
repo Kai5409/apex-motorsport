@@ -89,6 +89,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 html,body{overscroll-behavior-y:none}
 /* Kopfleiste: Logo, Reiter, runde Knöpfe und Jahr */
 .gbar{z-index:48;height:var(--gbar-ges);padding-top:env(safe-area-inset-top,0px);background:var(--bg);font:500 14px/1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:gbar}
+/* Tab-Taste: Die Leiste steht immer im Bild – ohne den Versatz schöbe der Browser die Seite unter ihr nach oben (scroll-padding) */
+.gbar :is(a,button){scroll-margin:-200px 0 200px}
 .gbar-in{display:flex;align-items:center;gap:12px;max-width:1440px;height:100%;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
 .gbar h1{flex:none;margin:0;line-height:0}
 .gbar-logo{flex:none;display:block;line-height:0}
@@ -190,6 +192,7 @@ html,body{overscroll-behavior-y:none}
 .kopf::before{content:"";position:absolute;inset:0 0 -1px;z-index:-1;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg),0 1px 0 100vmax var(--kopf-linie);clip-path:inset(0 -100vmax -1px)}
 /* Text im festen Kopf nicht markierbar: Markieren ließ die Seite in Chromium um 500–1.300 px nach oben springen */
 #kopf{-webkit-user-select:none;user-select:none}
+.kopf button{scroll-margin:-200px 0 200px}
 /* Text der Hauptüberschrift: für Sehende unsichtbar (das Logo steht dafür), für Screenreader und Suchmaschinen lesbar */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;text-transform:none}
 /* Jahresumschalter: Platz der Pfeile bis renderSeason(), damit das Jahr nicht springt; „vorläufiger Kalender“ steht unter der
@@ -1708,7 +1711,7 @@ function nurSerieLaden(){
 }
 function nurBeenden(){
   FILTER_NUR=null; filterLaden();
-  try{history.replaceState(null,"",location.pathname+location.hash);}catch(err){}
+  try{history.replaceState(history.state,"",location.pathname+location.hash);}catch(err){}
 }
 function nurZuruecksetzen(){
   nurBeenden(); renderFilter(); renderOnAir(); rerender();
@@ -1949,8 +1952,8 @@ function ankerMerken(){
   return {ids:alle.slice(i).map(el=>el.id),top:alle[i].getBoundingClientRect().top};
 }
 function ankerHalten(a){
-  if(!a)return;
-  for(const id of a.ids){const el=document.getElementById(id); if(el){scrollen((window.scrollY||0)+el.getBoundingClientRect().top-a.top,false);return;}}
+  for(const id of (a&&a.ids)||[]){const el=document.getElementById(id); if(el){scrollen((window.scrollY||0)+el.getBoundingClientRect().top-a.top,false);return true;}}
+  return false;
 }
 
 
@@ -2178,10 +2181,9 @@ function weZusatz(e){
   const wert=wertungVon(e.s,+e._jahr)&&!e.sonder?`<a class="we-link" href="#v=standings" onclick="event.preventDefault();zuWertung('${e.s}',${+e._jahr})">Wertung <span aria-hidden="true">→</span></a>`:"";
   return {zeiten,links:seite||wert?`<div class="we-links">${seite}${wert}</div>`:""};
 }
-/* Zur Wertung der Serie (Tab „Wertung“), kurz hervorgehoben; j: Saison, die der Jahresumschalter dafür zeigen soll */
+/* Zur Wertung der Serie (Ansicht „Wertung“), kurz hervorgehoben; j: Saison, die der Jahresumschalter dafür zeigen soll */
 function zuWertung(sk,j){
-  if(j!=null&&j!==SEASON&&seasonsAll().includes(j)){SEASON=j;OPEN_RES=null;renderSeason();}
-  setView("standings");
+  setView("standings",j);
   const el=document.getElementById("std-"+sk); if(!el)return;
   ohneAnimation(()=>{try{el.scrollIntoView({behavior:"instant",block:"start"});}catch(err){el.scrollIntoView(true);}});
   SNAV_SPERRE=Date.now()+600; snavMarke("standings",sk);
@@ -3585,7 +3587,10 @@ const REITER={upcoming:"kal",standings:"wer",rules:"reg",series:"ser",tv:"tv"};
 function navTipp(p){
   const v={kal:"upcoming",wer:"standings",reg:"rules"}[p]; if(!v)return false;
   if(v!==currentView)setView(v);
-  else if(!springeZuHeute(true))scrollen(0,true);
+  else{
+    if(v==="upcoming"&&/^#ev=/.test(location.hash))try{history.replaceState(history.state,"","#v="+v);}catch(err){}
+    if(!springeZuHeute(true))scrollen(0,true);
+  }
   return true;
 }
 const NAV=navigation({fokus:fokusHalten,klick:navTipp});
@@ -3598,32 +3603,83 @@ function rerender(){if(!BEREIT)return;OPEN_RES=null;
   else if(currentView==="standings")renderStandings();
   else if(currentView==="rules")renderRules();
   else renderTV();}
-function setView(v){currentView=v;FILTER_OFFEN=null;
+/* saison: der Jahresumschalter zeigt danach diese Saison */
+function setView(v,saison){
+  /* Eine andere Ansicht ist ein eigener Schritt im Verlauf – außer die Adresse nennt sie schon oder „Zurück“ führt hierher */
+  const schritt=v!==currentView&&!AUS_VERLAUF&&adressAnsicht()!==v;
+  if(schritt)merken();
+  if(saison!=null&&saison!==SEASON&&seasonsAll().includes(saison)){SEASON=saison;renderSeason();}
+  currentView=v;FILTER_OFFEN=null;
+  if(schritt){WIEDER=null;try{history.pushState({ansicht:v,saison:SEASON,tag:aendHeute(),y:0},"","#v="+v);}catch(err){}}
   NAV.markiere(REITER[v]);
   document.querySelectorAll(".view").forEach(x=>x.classList.remove("on"));
   document.getElementById("view-"+v).classList.add("on");
-  renderFilter();rerender();try{history.replaceState(null,"","#v="+v);}catch(err){}
+  renderFilter();rerender();
   kopfMessen();   /* Filterzeile ein/aus ändert die Kopfhöhe – vor dem Sprung messen */
   snavMessen();
   if(v==="upcoming")zumStart(); else scrollen(0,false);
   updateJumpBtn();}
 
+/* ═══════ VERLAUF („ZURÜCK“) ═══════
+   Kalender, Wertung und Regeln sind eigene Schritte im Verlauf; Filter, Saison und Aufklappen nicht. history.state merkt je
+   Schritt Ansicht, Saison und Stelle (erstes sichtbares Event, sonst scrollY) – beim Verlassen über einen Link, vor dem Wechsel
+   der Ansicht und 400 ms nach dem letzten Scrollen (Safari begrenzt replaceState). „Zurück“ stellt sie wieder her. */
+let AUS_VERLAUF=false, MERK_UHR=0;
+/* Neu geladen durch „Zurück“ (die Seite lag nicht mehr im Zwischenspeicher des Browsers): Schritt, der nach dem Start
+   wiederhergestellt wird. Nur vom selben Tag – holt der Browser später einen alten Tab hervor, beginnt der Kalender bei „Heute“ */
+let WIEDER=null;
+try{
+  const s=history.state, art=(performance.getEntriesByType("navigation")[0]||{}).type;
+  if(art==="back_forward"&&s&&s.ansicht&&s.tag===aendHeute())WIEDER=s;
+}catch(err){}
+/* Ansicht, die die Adresse nennt (#v=…); ohne Angabe und bei Event-Links der Kalender */
+function adressAnsicht(){const m=/^#v=(\w+)$/.exec(location.hash);return m?m[1]:"upcoming";}
+function lage(){
+  const a=ankerMerken();
+  return {ansicht:currentView,saison:SEASON,tag:aendHeute(),y:window.scrollY||0,ids:a?a.ids.slice(0,9):[],top:a?a.top:0};
+}
+function merken(){
+  clearTimeout(MERK_UHR);
+  if(BEREIT)try{history.replaceState(lage(),"");}catch(err){}
+}
+function stelleHer(s){
+  AUS_VERLAUF=true;
+  try{if(s.ansicht!==currentView||s.saison!==SEASON)setView(s.ansicht,s.saison);}finally{AUS_VERLAUF=false;}
+  if(s.start&&currentView==="upcoming")zumStart(); else if(!ankerHalten(s))scrollen(s.y||0,false);
+  updateJumpBtn();
+}
+if(typeof window!=="undefined"&&window.addEventListener){
+  window.addEventListener("popstate",ev=>{
+    WIEDER=null; SELBST_GESCROLLT=true;
+    if(ev.state&&ev.state.ansicht)stelleHer(ev.state);
+    /* Schritt ohne gemerkte Stelle: Anfang der Ansicht. Event-Links und Weiterleitungen übernimmt applyHash() */
+    else if(/^(#v=(upcoming|standings|rules))?$/.test(location.hash))stelleHer({ansicht:adressAnsicht(),saison:SEASON,start:true});
+    else return;
+    merken(); NAV.zeigen(true);
+  });
+  /* Nach „Zurück“ feuert zusätzlich hashchange – die Ansicht steht dann schon */
+  window.addEventListener("hashchange",()=>{if(!(history.state&&history.state.ansicht))applyHash();});
+  window.addEventListener("pageshow",ev=>{const s=history.state;if(ev.persisted&&s&&s.ansicht)stelleHer(s);});
+  window.addEventListener("scroll",()=>{clearTimeout(MERK_UHR);MERK_UHR=setTimeout(merken,400);},{passive:true});
+  document.addEventListener("click",ev=>{if(ev.target.closest&&ev.target.closest("a[href]"))merken();},true);
+}
 
 /* ═══════ DEEP-LINKS ═══════ */
 /* si: Index einer Session – sie wird statt des ganzen Events hervorgehoben und ins Bild geholt */
 function gotoEvent(sk,rd,sz,sofort,si){
   const e=findEv(sk,rd,sz); if(!e)return;
-  if(evYear(e)!==SEASON){SEASON=evYear(e);renderSeason();renderTimeline();}
-  if(currentView!=="upcoming")setView("upcoming");
+  if(currentView!=="upcoming")setView("upcoming",evYear(e));
+  else if(evYear(e)!==SEASON){SEASON=evYear(e);renderSeason();renderTimeline();}
   if(FILTER_NUR&&FILTER_NUR!==e.s){nurBeenden();renderFilter();renderTimeline();}
-  let el=document.getElementById("ev-"+evDomId(e));
+  let el=document.getElementById("ev-"+evDomId(e)), ziel={};
   if(!el&&!sichtbar(e)){
     ACTIVE.add(e.s);
     renderFilter();renderTimeline();
     el=document.getElementById("ev-"+evDomId(e));
   }
   if(el){klappen(el,true);
-    const w=el.closest(".wknd")||el, sess=si!=null?document.getElementById("s-"+evDomId(e)+"-s"+si):null;
+    const w=el.closest(".wknd")||el; ziel={ids:[el.id],top:(KOPF.fest||0)+12+el.getBoundingClientRect().top-w.getBoundingClientRect().top};
+    const sess=si!=null?document.getElementById("s-"+evDomId(e)+"-s"+si):null;
     if(sess){
       /* Oberkante des Events knapp unter den festen Kopf; läge die Session dann unter dem Fensterrand, weiter bis zu ihr */
       const y0=window.scrollY||0, oben=(KOPF.fest||0)+12, r=sess.getBoundingClientRect();
@@ -3636,7 +3692,8 @@ function gotoEvent(sk,rd,sz,sofort,si){
     else w.scrollIntoView({behavior:"smooth",block:"start"});
     const hl=sess||el; document.querySelectorAll("#view-upcoming .flash").forEach(x=>x.classList.remove("flash"));
     void hl.offsetWidth; hl.classList.add("flash");}
-  try{history.replaceState(null,"","#ev="+sk+"-"+rd+(sz?"-"+sz:""));}catch(err){}
+  /* gemerkte Stelle: das Event selbst – das weiche Scrollen hat erst begonnen */
+  try{history.replaceState(Object.assign(lage(),ziel),"","#ev="+sk+"-"+rd+(sz?"-"+sz:""));}catch(err){}
 }
 /* Teilen: Handy (Touch) → System-Teilen-Menü mit dem Event-Link; sonst oder wenn das nicht geht:
    Link in die Zwischenablage und kurz „Link kopiert“ einblenden. Es wird nichts übertragen. */
@@ -3683,7 +3740,6 @@ function applyHash(sofort){
   const seite={series:"serien/",tv:"motorsport-im-tv/"}[m[1]];
   if(seite)location.replace(ordnerHref(seite)); else if(document.getElementById("view-"+m[1]))setView(m[1]);
 }
-if(typeof window!=="undefined"&&window.addEventListener)window.addEventListener("hashchange",applyHash);
 
 /* ═══════ PWA ═══════ */
 let DEFERRED_INSTALL=null;
@@ -3781,7 +3837,7 @@ function ordnerLinks(){document.querySelectorAll("a.ordner,:is(.gbar,.anav-unten
 function start(){
   BEREIT=true;
   filterLaden(); nurSerieLaden(); spoilerLaden();
-  [ordnerLinks,saisonFuss,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,favLaden,favStarten,rerender,kopfMessen,leisteStarten,()=>applyHash(true),startPosition]
+  [ordnerLinks,saisonFuss,renderDatenstand,kopfJahre,injectEventSchema,tagNext,()=>{SEASON=defaultSeason();},renderSeason,renderSpoiler,renderFilter,renderOnAir,favLaden,favStarten,rerender,kopfMessen,leisteStarten,()=>{if(!WIEDER)applyHash(true);},startPosition]
     .forEach(f=>{try{f();}catch(err){console.error(err);}});
   window.addEventListener("scroll",updateJumpBtn,{passive:true});
   window.addEventListener("resize",updateJumpBtn,{passive:true});
@@ -3799,10 +3855,11 @@ function start(){
   updateJumpBtn();
   setInterval(()=>{tagNext();renderOnAir();},30000);
 }
-/* Beim Öffnen: Event-Link (#ev=…) hat Vorrang, sonst Heute-Linie der laufenden Saison */
+/* Beim Öffnen: Event-Link (#ev=…) hat Vorrang, sonst Heute-Linie der laufenden Saison; nach „Zurück“ die alte Stelle */
 let SELBST_GESCROLLT=false;
 function evLinkZiel(){const m=(location.hash||"").match(/^#ev=([a-z0-9]+)-(\d+)(?:-(\w+))?$/);return m?findEv(m[1],m[2],m[3]):null;}
 function startPosition(){
+  if(WIEDER){stelleHer(WIEDER);return;}
   if(evLinkZiel())return;            /* gotoEvent übernimmt */
   if(location.hash==="#datenschutz"){zeigeDatenschutz();return;}
   if(currentView==="upcoming")zumStart();
