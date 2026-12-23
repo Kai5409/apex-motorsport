@@ -59,7 +59,11 @@
   /* Goldene Knöpfe: Grund, Rand, Grund beim Darüberfahren (--gknopf-hover2: Verweis „Alle Serien im Überblick“) */
   --gknopf:transparent; --gknopf-rand:rgba(236,231,221,.32); --gknopf-hover:rgba(216,168,75,.08); --gknopf-hover2:rgba(216,168,75,.05);
   --paper-rgb:236,231,221;   /* Schriftfarbe als Zahlen für halbtransparente Flächen */
-  --hervor:#fff; --kopf-linie:#302e2b; --grp-deckung:60%;
+  --hervor:#fff; --kopf-linie:#302e2b;
+  /* Karten der Zeitleiste: Grund, Band der Überschrift, kleine Schrift darauf (≥ 4,5:1), Schatten (auch „Nächstes Event“, „Dieses Wochenende“
+     und Seitenleiste); --paper-blass: Schrift gefahrener Wochenenden */
+  --karte:var(--bg2); --band:color-mix(in srgb,var(--paper) 7%,var(--bg2)); --auf-band:color-mix(in srgb,var(--paper) 10%,var(--muted));
+  --schatten:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.35); --paper-blass:color-mix(in srgb,var(--paper) 85%,var(--bg2));
 }
 /* Helles Design (Knopf ☀/☾, sonst wie Gerät bzw. Browser) – Schrift mindestens 4,5:1 auf --bg, --bg2 und --bg3 */
 :root[data-design="hell"]{
@@ -69,7 +73,8 @@
   --gold:#875800; --gold-fl:#e0a82e; --gold-kante:#c08a12;
   --gknopf:rgba(224,168,46,.13); --gknopf-rand:rgba(192,138,18,.5); --gknopf-hover:rgba(224,168,46,.22); --gknopf-hover2:rgba(224,168,46,.22);
   --paper-rgb:27,25,22;
-  --hervor:#1b1916; --kopf-linie:#d8d1c4; --grp-deckung:70%;
+  --hervor:#1b1916; --kopf-linie:#d8d1c4;
+  --karte:transparent; --band:var(--bg2); --auf-band:var(--muted); --schatten:0 1px 2px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.07);
   color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -217,27 +222,27 @@ html,body{overscroll-behavior-y:none}
 /* Handy: über der Pille; ist sie weggeglitten (.tief), rutscht der Knopf nach */
 @media(max-width:699px){.jumpnow{bottom:calc(94px + env(safe-area-inset-bottom,0px));transition:opacity .18s,transform .28s cubic-bezier(.2,.8,.3,1)}.jumpnow.on.tief{transform:translateX(-50%) translateY(72px)}}
 .onair::-webkit-scrollbar{display:none}
-.onair-lab{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:13px;letter-spacing:.1em;display:flex;align-items:center;gap:7px;flex-shrink:0;text-transform:uppercase}
+.onair-lab{font-family:"Inter",system-ui,sans-serif;font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px;flex-shrink:0}
 .seasonnote{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.03em;line-height:1.7;margin:22px 0 6px;padding:10px 12px;border:1px dashed var(--rule-strong);border-radius:4px}
 .seasonnote b{color:var(--paper);font-weight:500}
 .linkbtn{background:none;border:0;padding:0;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
 .nextseason{display:block;width:100%;margin:34px 0 10px;padding:18px;background:none;border:1px solid var(--rule-strong);border-radius:6px;color:var(--paper);cursor:pointer;font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
 .nextseason span{color:var(--gold)}
 .nextseason:hover{border-color:var(--gold-fl)}
-.onair-lab.live{color:var(--sig)} .onair-lab.soon{color:var(--gold)} .onair-lab.idle{color:var(--muted)}
+.onair-lab.live{color:var(--sig)} .onair-lab.soon{color:var(--gold);font-weight:500} .onair-lab.idle{color:var(--muted)}
 .pulse{width:8px;height:8px;border-radius:50%;background:var(--sig);animation:pulse 1.4s infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.65)}}
 .onair-ev{display:inline-flex;align-items:baseline;gap:9px;font-size:12.5px;color:inherit;text-decoration:none;border-radius:3px}
 .onair-ev .nm{font-weight:600}
 .onair-ev:hover .nm,.onair-ev:focus-visible .nm{text-decoration:underline;text-decoration-color:var(--muted);text-underline-offset:3px}
-.onair-ev .meta{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
+.onair-ev .meta{font:400 12.5px "Inter",system-ui,sans-serif;color:var(--muted)}
 .onair-bar{display:inline-block;width:4px;height:13px;vertical-align:middle;margin-right:7px;border-radius:1px}
-.onair-we{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;color:var(--gold);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
+.onair-we{font:500 13px "Inter",system-ui,sans-serif;color:var(--muted);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
 .onair-we:hover,.onair-we:focus-visible{color:var(--paper);text-decoration-color:currentColor}
 
 /* Filterbar */
 .filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px 0 2px}
-.filterbar .fl-lab{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-right:4px}
+.filterbar .fl-lab{font-family:"Inter",system-ui,sans-serif;font-size:12px;color:var(--muted);margin-right:4px}
 .chip{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;padding:5px 11px 5px 9px;border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);display:inline-flex;align-items:center;gap:7px;transition:opacity .15s,border-color .15s,background .15s}
 .chip .cdot{width:8px;height:8px;border-radius:50%;flex-shrink:0;background:var(--c)}
 .chip{white-space:nowrap} .chip .cn-s{display:none}
@@ -252,18 +257,18 @@ html,body{overscroll-behavior-y:none}
    damit die Zeile am Handy nicht breiter wird. */
 .filterbar{position:relative;flex-wrap:nowrap;padding:14px 0 12px}
 .grp-leiste{display:flex;gap:6px;min-width:0}
-.grp{position:relative;display:inline-flex;align-items:stretch;min-width:0;border:1px solid var(--rule-strong);border-color:color-mix(in srgb,var(--gf,var(--paper)) var(--grp-deckung),transparent);border-radius:999px;transition:opacity .15s,border-color .15s}
+.grp{position:relative;display:inline-flex;align-items:stretch;min-width:0;border:1px solid var(--rule-strong);border-radius:999px;transition:opacity .15s,border-color .15s}
 .grp-an{display:inline-flex;align-items:center;gap:7px;min-width:0;height:32px;padding:0 12px 0 12px;border-radius:999px;font-family:"Inter",system-ui,sans-serif;font-size:12px;font-weight:600;color:var(--paper);white-space:nowrap}
 .grp-an::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gf,var(--muted));flex-shrink:0}
 .grp-n-l,.grp-n-s{overflow:hidden;text-overflow:ellipsis}
 .grp-n-s{display:none}
-.grp-z{position:absolute;top:-8px;right:8px;font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:600;line-height:1;padding:2px 4px;border-radius:999px;background:var(--gf,var(--paper));color:#141210;letter-spacing:.02em;pointer-events:none}
+.grp-z{position:absolute;top:-8px;right:8px;font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:500;line-height:1;padding:2px 4px;border-radius:999px;background:var(--bg);color:var(--muted);box-shadow:0 0 0 1px var(--rule-strong);letter-spacing:.02em;pointer-events:none}
 .grp-z::before{content:attr(data-z)}   /* nicht im Text des Knopfs: sein Name beginnt mit dem sichtbaren Wort (Sprachsteuerung) */
 .grp-pf{display:inline-block;flex-shrink:0;margin-left:-1px;font-size:11px;color:var(--muted);transition:transform .2s,color .15s}
 .grp-an:hover .grp-pf{color:var(--paper)}
+.grp.aus{border-color:var(--rule)}
 .grp.offen{border-color:var(--paper)}
 .grp.offen .grp-pf{color:var(--paper);transform:rotate(180deg)}
-.grp.aus{border-color:var(--rule)}
 .grp.aus .grp-an{color:var(--muted)}
 .grp.aus .grp-an::before{background:none;box-shadow:inset 0 0 0 1.5px var(--gf,var(--muted))}
 .grp-panel{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:12px;background:var(--bg2);border:1px solid var(--rule-strong);border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
@@ -294,69 +299,60 @@ html,body{overscroll-behavior-y:none}
 .emptyhint{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);padding:30px 0;text-align:center}
 
 /* Timeline */
-.month{margin-top:42px}
-.month-head{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:clamp(44px,11vw,90px);line-height:.86;text-transform:uppercase;display:flex;align-items:baseline;gap:18px}
-.month-head .yr{font-size:.28em;color:var(--gold);letter-spacing:.1em;-webkit-text-stroke:0}
-.month.past .month-head,.month.future .month-head{color:transparent;-webkit-text-stroke:1.4px var(--faint)}
-.month.current .month-head{color:var(--paper)}
-.tl{position:relative;margin:22px 0 0;padding-left:30px}
-.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--rule-strong)}
-.wknd{position:relative;padding:18px 0;border-bottom:1px solid var(--rule)}
-.wknd::before{content:"";position:absolute;left:-26.5px;top:26px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
-.wknd.done::before{background:var(--faint)}
-.wknd.live::before{border-color:var(--sig);background:var(--sig);box-shadow:0 0 0 4px color-mix(in srgb,var(--sig) 20%,transparent)}
-.wknd.next::before{border-color:var(--gold-fl)}
+.month{margin-top:40px}
+.month-head{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:clamp(30px,6vw,44px);line-height:1;text-transform:uppercase;display:flex;align-items:baseline;gap:18px;color:var(--paper)}
+.month.past .month-head{color:var(--muted)}
+.tl{position:relative;margin:16px 0 0}
+/* Ein Event in seiner Karte; zwischen zwei Events eine Linie, eingerückt ab dem Text */
+.wknd{position:relative;padding:4px 0}
+.wknd+.wknd{background:linear-gradient(var(--rule),var(--rule)) 17px 0/calc(100% - 17px) 1px no-repeat}
 .wk-top{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:start}
 .wk-top>div{min-width:0}
 /* Heute-Linie: trennt Vergangenheit und Zukunft; am Handy steht darunter die Live-Info */
-.heute{position:relative;margin:16px 0 0 -30px;border-top:1px solid color-mix(in srgb,var(--sig) 55%,transparent);scroll-margin-top:calc(var(--kopf-h,0px) + 18px)}
-.heute::before{content:"";position:absolute;left:2px;top:-5px;width:9px;height:9px;border-radius:50%;background:var(--sig)}
-.heute-lab{position:absolute;left:24px;top:-8px;padding:0 8px 0 6px;background:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:9.5px;line-height:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--sig)}
-.tl-heute{margin-top:26px;padding-bottom:4px}
-/* Leiste „Änderungen“: eine Zeile direkt über der Heute-Linie, Beschriftung auf dem Rahmen (wie „Heute“ auf der Linie) */
-.aend{position:relative;display:flex;align-items:center;gap:6px;margin:24px 0 0;padding:9px 4px 7px 12px;border:1px solid var(--rule-strong);border-radius:6px;scroll-margin-top:calc(var(--kopf-h,0px) + 26px)}
-.aend-lab{position:absolute;left:8px;top:-8px;padding:0 6px;background:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:9.5px;line-height:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;white-space:nowrap}
-.aend-ev{display:flex;align-items:center;gap:10px;flex:1;min-width:0;min-height:34px;color:inherit;text-decoration:none;border-radius:4px}
-.aend-bar{width:4px;height:20px;border-radius:1px;flex:none}
+.heute{position:relative;margin:16px 0 0;border-top:1px solid color-mix(in srgb,var(--sig) 55%,transparent);scroll-margin-top:calc(var(--kopf-h,0px) + 18px)}
+.heute::before{content:"";position:absolute;left:0;top:-5px;width:9px;height:9px;border-radius:50%;background:var(--sig)}
+.heute-lab{position:absolute;left:16px;top:-8px;padding:0 8px 0 6px;background:var(--bg);font-family:"Inter",system-ui,sans-serif;font-size:12px;font-weight:600;line-height:15px;color:var(--sig)}
+.tl-heute{padding-bottom:4px}
+/* Hinweis „Änderungen“: eine schmale Zeile unter der Karte „Nächstes Event“ bzw. „Dieses Wochenende“ */
+.aend{position:relative;display:flex;align-items:center;gap:6px;margin:12px 0 0;scroll-margin-top:calc(var(--kopf-h,0px) + 26px)}
+.aend+.aend{margin-top:0}
+.aend-lab{flex:none;padding:0 4px 0 0;font-family:"Inter",system-ui,sans-serif;font-size:12.5px;line-height:15px;color:var(--muted);font-weight:500;white-space:nowrap}
+.aend-ev{display:flex;align-items:center;gap:10px;flex:1;min-width:0;min-height:32px;color:inherit;text-decoration:none;border-radius:4px}
+.aend-bar{width:4px;height:16px;border-radius:1px;flex:none}
 .aend-sk{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.04em;white-space:nowrap;flex:none}
-.aend-tit{min-width:0;font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aend-tit{min-width:0;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .aend-pf{color:var(--muted);font-size:16px;line-height:1;transition:transform .15s,color .15s;flex:none}
 .aend-ev:hover .aend-tit{text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .aend-ev:hover .aend-pf,.aend-ev:focus-visible .aend-pf{color:var(--gold);transform:translateX(2px)}
 .aend a:focus-visible,.aend button:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
 .aend-mehr{flex:none;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--rule-strong);border-radius:999px;padding:4px 10px;white-space:nowrap}
 .aend-mehr:hover{color:var(--paper);border-color:var(--paper)}
-.aend-x{flex:none;width:34px;height:34px;border-radius:50%;color:var(--muted);font-size:20px;line-height:1}
+.aend-x{flex:none;width:30px;height:30px;border-radius:50%;color:var(--muted);font-size:18px;line-height:1}
 .aend-x:hover{color:var(--paper);background:rgba(var(--paper-rgb),.06)}
-.aend+.heute{margin-top:26px}
-/* Leiste „Saison“ (Winterpause, bis zum Datum aus a.st-saison): direkt vor der Leiste „Änderungen“, Gold, ganz ein Link */
-.szl{gap:10px;min-height:34px;padding:7px 12px 7px 12px;color:inherit;text-decoration:none;border-color:var(--gold-fl)}
+/* Hinweis „Saison“ (Winterpause, bis zum Datum aus a.st-saison): direkt vor „Änderungen“, ganz ein Link */
+.szl{gap:10px;min-height:34px;color:inherit;text-decoration:none}
 .szl .aend-bar{background:var(--gold)}
-.szl .aend-tit{font-weight:400;color:var(--muted)}
+.szl .aend-tit{color:var(--muted)}
 .szl .aend-tit b{color:var(--paper);font-weight:600}
 .szl:hover .aend-tit{text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .szl:hover .aend-pf,.szl:focus-visible .aend-pf{color:var(--gold);transform:translateX(2px)}
 .szl:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
-.szl+.aend{margin-top:22px}
-.szl+.heute{margin-top:26px}
-@media(max-width:640px){.szl{gap:7px}.szl .aend-tit{font-size:13px;white-space:normal;overflow:visible;text-overflow:clip}}
+@media(max-width:640px){.szl{gap:7px}.szl .aend-tit{white-space:normal;overflow:visible;text-overflow:clip}}
 @media(max-width:640px){.aend-mw{display:none}.aend-mehr{padding:4px 8px}.aend-ev{gap:8px}}
-.tl-heute::before{top:-8px;bottom:0}
 /* Live-Info („Als Nächstes“ / „Jetzt live“): steht nicht mehr im Kopf, sondern auf allen Bildschirmen in der Zeitleiste –
-   im Block „Dieses Wochenende“, ohne Rennen am Wochenende unter der Heute-Linie */
-.jetzt{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:16px 0 8px}
+   im Block „Dieses Wochenende“, ohne Rennen am Wochenende als eigene Karte unter der Heute-Linie */
+.jetzt{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.heute+.jetzt{margin:20px 0 0;padding:16px 18px 14px;gap:8px;background:var(--bg2);border-radius:16px;box-shadow:var(--schatten)}
 .jetzt>*{white-space:normal}
 
 /* Dieses Wochenende: alle Events des Wochenendes (Zeitraum wie die Seite „Dieses Wochenende“, nach Serienfilter)
    als Block in der Zeitleiste, direkt unter der Heute-Linie. Die Zeitleiste bleibt das ganze Jahr nach oben und unten scrollbar. */
-.we-block{position:relative;margin:22px 0 0 -30px;padding:16px 16px 4px 30px;background:var(--bg2);border:1px solid var(--rule-strong);border-radius:6px}
-.we-block::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:1px;background:var(--rule-strong)}
+.we-block{position:relative;margin:20px 0 0;padding:16px 18px 4px;background:var(--bg2);border-radius:16px;box-shadow:var(--schatten)}
 .we-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.we-lab{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
-.we-anz{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.we-titel{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:clamp(30px,5vw,44px);line-height:.95;text-transform:uppercase;margin-top:6px}
+.we-lab{font-family:"Inter",system-ui,sans-serif;font-size:13px;color:var(--gold);font-weight:500}
+.we-anz{font-family:"Inter",system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
+.we-titel{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:clamp(28px,5vw,36px);line-height:.95;text-transform:uppercase;margin-top:6px}
 .we-block .jetzt{padding:12px 0 6px}
-.we-block .wknd.we-letzt{border-bottom:none}
 /* Startzeiten der Rennen: rechts neben dem Event, am Handy unter dem Namen */
 .ev-zeiten{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--paper);text-align:right}
 .ev-zeiten-m{display:none;flex-wrap:wrap;gap:3px 16px;margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--paper)}
@@ -366,36 +362,31 @@ html,body{overscroll-behavior-y:none}
 /* Sessionzeilen am PC: feste Spalte (66 px) – der Mond steht links neben der Uhrzeit, ohne Umbruch und ohne die Spalte zu verbreitern */
 @media(min-width:641px){.sess-t .nacht{position:absolute;margin-left:-1.16em;margin-top:.3em}}
 .we-z span{color:var(--muted);margin-right:6px;font-size:.92em}
-.we-z.we-leer{color:var(--muted)}
+.we-z.we-leer{font-family:"Inter",system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
 .ev-tag{color:var(--paper)}
 .wk-top.oh{grid-template-columns:minmax(0,1fr)}
-.we-links{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px 17px}
-.we-link{display:inline-flex;align-items:center;gap:6px;min-height:30px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--paper);border:1px solid var(--rule-strong);border-radius:999px;padding:5px 12px;text-decoration:none;transition:border-color .15s,background .15s}
-.we-link:hover,.we-link:focus-visible{border-color:var(--paper);background:rgba(var(--paper-rgb),.06)}
+/* „Serienseite →“ und „Wertung →“: erst im aufgeklappten Event */
+.we-links{display:none;flex-wrap:wrap;gap:2px 18px;padding:0 0 10px 17px} .ev.open .we-links{display:flex}
+.we-link{display:inline-flex;align-items:center;gap:6px;min-height:30px;font:500 13px "Inter",system-ui,sans-serif;color:var(--muted);text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
+.we-link:hover,.we-link:focus-visible{color:var(--paper);text-decoration-color:currentColor}
 .we-fuss{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px;padding:14px 0 12px;border-top:1px solid var(--rule)}
-.we-aus{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.04em;color:var(--muted)}
+.we-aus{font-family:"Inter",system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
 .std-block.flash{animation:evflash 1.8s ease-out}
-/* Zeitleiste nach Wochenenden gegliedert: Kopf je Wochenende mit dem Punkt auf der Linie, die Events darunter ohne eigenen Punkt */
-.wgrp{position:relative}
-.wg-kopf{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:22px 0 8px;border-bottom:1px solid var(--rule-strong)}
-.wg-kopf::before,.we-kopf::before{content:"";position:absolute;left:-26.5px;top:28px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
-.we-kopf{position:relative}
-.we-kopf::before{top:1px;border-color:var(--gold-fl);background:var(--bg2)}
-.wgrp.done .wg-kopf::before{background:var(--faint)}
-.wgrp.live .wg-kopf::before{border-color:var(--sig);background:var(--sig);box-shadow:0 0 0 4px color-mix(in srgb,var(--sig) 20%,transparent)}
-.wgrp.next .wg-kopf::before{border-color:var(--gold-fl)}
-.wg-tit{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:22px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
-.wgrp.done .wg-tit{color:var(--muted)}
+/* Zeitleiste nach Wochenenden gegliedert: je Wochenende eine Karte ohne Rand mit leichtem Schatten, der Zeitraum auf dem Band oben.
+   Gefahrene Wochenenden etwas blasser – nicht mit Deckkraft für alles, sonst wäre die kleine Schrift (--muted) zu schwach */
+.wgrp{position:relative;padding:0 16px 2px;overflow:hidden;background:var(--karte);border:1px solid transparent;border-radius:16px;box-shadow:var(--schatten)}
+.wgrp.done{--paper:var(--paper-blass);color:var(--paper)} .wgrp.done .ev-bar,.wgrp.done .ev-win::before{opacity:.85}
+.wg-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 -16px;padding:13px 16px 10px;background:var(--band);border-bottom:1px solid var(--rule)}
+.wg-tit{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:21px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.wgrp.done .wg-tit{color:var(--auf-band)}
 .wgrp.udw .wg-tit{white-space:nowrap}
-.wg-anz{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
-.wgrp .wknd::before,.we-block .wknd::before{display:none}
-.wgrp .wknd:last-child{border-bottom:none}
-.wgrp+.wgrp,.we-block+.wgrp,.wgrp+.we-block{margin-top:8px}
-.wluecke{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;margin-top:8px;padding:12px 0 11px;border-bottom:1px dashed var(--rule-strong);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.wluecke::before{content:"";position:absolute;left:-24.5px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--bg);border:1.5px solid var(--faint)}
+.wg-anz{font-family:"Inter",system-ui,sans-serif;font-size:12.5px;color:var(--auf-band);white-space:nowrap}
+.wluecke{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;margin-top:8px;padding:12px 16px;border:1px dashed var(--rule-strong);border-radius:16px;font-family:"Inter",system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
+.wgrp+.wgrp,.we-block+.wgrp,.wgrp+.we-block,.wluecke+.wgrp,.wgrp+.wluecke{margin-top:14px}
+.heute+.wgrp{margin-top:20px}
 .wluecke+.heute{margin-top:22px}
-/* Kommendes leeres Wochenende: im Filter ausgeblendete Serien, die dort fahren – eigene Zeile, ohne Großbuchstaben */
-.wl-aus{flex-basis:100%;text-transform:none;letter-spacing:.04em}
+/* Kommendes leeres Wochenende: im Filter ausgeblendete Serien, die dort fahren – eigene Zeile */
+.wl-aus{flex-basis:100%;letter-spacing:.04em}
 /* Handy: Tag und Uhrzeit vorne in fester Breite, danach „Event — Session“ und die Serie */
 .jetzt .onair-ev{display:grid;grid-template-columns:8.2ch 4px minmax(0,1fr);column-gap:9px;align-items:start;width:100%;line-height:1.45}
 .onair-zt{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;color:var(--paper);white-space:nowrap;padding-top:1px}
@@ -406,18 +397,24 @@ html,body{overscroll-behavior-y:none}
 .jetzt .onair-ev.breit{grid-template-columns:10.5ch 4px minmax(0,1fr)}
 .onair-zt small{display:block;font-size:11px;color:var(--muted);font-weight:400}
 .onair-lab.mit-abstand{width:100%}
-.onair-rel{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;color:var(--paper);border:1px solid var(--rule-strong);border-radius:999px;padding:1px 9px}
+.onair-rel{margin-left:auto;font-size:12.5px;color:var(--muted)}
+/* Karte „Nächstes Event“: der Name groß, darunter Ort und Zeit ohne Farbbalken */
+.heute+.jetzt .onair-ev.breit{grid-template-columns:minmax(0,1fr);row-gap:6px}
+.heute+.jetzt .onair-ev.breit .onair-bar{display:none}
+.heute+.jetzt .onair-ev.breit .onair-tx{grid-row:1}
+.heute+.jetzt .onair-ev.breit .onair-zt{grid-row:2;font-size:13px;color:var(--muted)}
+.heute+.jetzt .onair-ev.breit .nm{display:block;font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:28px;line-height:1.05;text-transform:uppercase}
+.heute+.jetzt .onair-ev.breit .meta{display:block;margin-top:4px;font-size:14px}
 
-.ev{border-top:1px solid var(--rule)} .ev:first-child{border-top:none}
 .ev-row{display:flex;align-items:center;gap:13px;padding:9px 0;cursor:pointer}
-.ev-bar{width:4px;align-self:stretch;min-height:30px;border-radius:1px;flex-shrink:0}
+.ev-bar{width:4px;align-self:stretch;min-height:30px;border-radius:4px;flex-shrink:0}
 .ev-body{flex:1;min-width:0}
 .ev-name{display:block;font-size:16px;font-weight:600;line-height:1.2}
-.ev-sub{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);letter-spacing:.04em;margin-top:6px;text-transform:uppercase}
-.ev-sub .ser{font-weight:600}
+.ev-sub{display:block;font:400 13px/1.4 "Inter",system-ui,sans-serif;color:var(--muted);margin-top:3px}
+.ev-sub .ser{color:var(--paper);font-weight:600}
 .ev-sub .sonder{color:var(--paper)}
-.ev-win{display:inline-flex;align-items:center;gap:6px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--gold);margin-top:4px}
-.ev-note{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);margin-top:4px}
+.ev-win{display:inline-flex;align-items:center;gap:6px;font:400 13px/1.4 "Inter",system-ui,sans-serif;color:var(--paper);margin-top:4px}
+.ev-note{display:block;font:400 13px/1.4 "Inter",system-ui,sans-serif;color:var(--muted);margin-top:4px}
 .ev-win .nw,.ser-round .nw{white-space:nowrap}
 .ev-win .vorl,.ser-round .vorl{font-size:8.5px;border:1px solid currentColor;padding:0 4px;border-radius:2px;white-space:nowrap;opacity:.8}
 .ev-win::before{content:"P1";font-size:8.5px;background:var(--gold-fl);color:#241a06;padding:1px 4px;border-radius:2px;font-weight:600;white-space:nowrap;flex-shrink:0;overflow-wrap:normal}
@@ -429,7 +426,7 @@ html,body{overscroll-behavior-y:none}
 .ev-teilen{display:flex;align-items:center;justify-content:center;width:32px;height:32px;flex-shrink:0;margin-right:-6px;border-radius:50%;color:var(--muted);transition:color .15s,background .15s}
 .ev-teilen:hover,.ev-teilen:focus-visible{color:var(--paper);background:rgba(var(--paper-rgb),.08)}
 .ev-teilen svg{width:17px;height:17px}
-.toast{position:fixed;left:50%;bottom:78px;z-index:70;transform:translateX(-50%) translateY(8px);background:var(--paper);color:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;border-radius:999px;box-shadow:0 6px 22px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+.toast{position:fixed;left:50%;bottom:78px;z-index:70;transform:translateX(-50%) translateY(8px);background:var(--paper);color:var(--bg);font-family:"Inter",system-ui,sans-serif;font-size:11px;font-weight:600;padding:10px 16px;border-radius:999px;box-shadow:0 6px 22px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 .ev.open .ev-toggle{transform:rotate(45deg);color:var(--paper)}
 .sessions{display:none;padding:2px 0 14px 17px} .ev.open .sessions{display:block}
@@ -439,7 +436,7 @@ html,body{overscroll-behavior-y:none}
 .sess-row{display:grid;grid-template-columns:20px 1fr 66px 74px 24px;gap:10px;align-items:center;padding:7px 0;font-family:"IBM Plex Mono",monospace;font-size:11.5px}
 .scal{font-family:"IBM Plex Mono",monospace;font-size:14px;line-height:1;color:var(--muted);text-align:center;width:24px;height:20px;border-radius:5px;border:1px solid var(--rule);transition:color .15s,border-color .15s,background .15s}
 .scal:hover{color:var(--gold);border-color:var(--gold-fl);background:var(--gknopf-hover)}
-.calbtn{display:inline-flex;align-items:center;gap:6px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gknopf-rand);background:var(--gknopf);border-radius:999px;padding:6px 12px;margin:2px 0 12px;transition:border-color .15s,background .15s}
+.calbtn{display:inline-flex;align-items:center;gap:6px;font-family:"Inter",system-ui,sans-serif;font-size:13px;font-weight:500;color:var(--gold);border:1px solid var(--gknopf-rand);background:var(--gknopf);border-radius:999px;padding:6px 12px;margin:2px 0 12px;transition:border-color .15s,background .15s}
 .calbtn:hover{border-color:var(--gold-fl);background:var(--gknopf-hover)}
 a.calbtn{line-height:normal;text-decoration:none}
 .sess-row.clk{cursor:pointer}
@@ -606,7 +603,7 @@ a.calbtn{line-height:normal;text-decoration:none}
 .rl-x{font-size:13.5px;color:var(--muted);line-height:1.72;max-width:66ch}
 /* Verweis am Ende der aufgeklappten Regeln (Link wie „Zur Serienseite“ bei den Kalender-Abos) */
 .rl-seite{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 0 0;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;color:var(--muted)}
-.legal-link{background:none;border:0;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.legal-link{background:none;border:0;color:var(--muted);font-family:"Inter",system-ui,sans-serif;font-size:10px;letter-spacing:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
 .legal-link:hover{color:var(--paper)}
 .tv-open{display:block;color:var(--muted);font-style:italic}
 
@@ -634,7 +631,6 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   .sess-t{white-space:nowrap}
   .sess-meta{display:block;font-size:9.5px}
   .sess-date{display:none}
-  .month-head{font-size:42px}
   .ser-round{grid-template-columns:30px 1fr auto 12px;gap:10px} .ser-round .dt{display:none}
   .ser-round.kl{grid-template-columns:58px 1fr auto} .ser-round.kl .dt{display:block}
   .ser-erg{padding-left:0}
@@ -689,12 +685,12 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-mehrhin.an{display:block}
 .sl-mehrhin:hover{border-color:var(--gold-fl)}
 #seite a:focus-visible,#seite button:focus-visible,#seite input:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
-.sl-oben{display:flex;justify-content:space-between;align-items:center;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.sl-oben button{border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);font:500 11.5px "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:4px 11px}
+.sl-oben{display:flex;justify-content:flex-end}
+.sl-oben button{border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);font:500 11.5px "Inter",system-ui,sans-serif;padding:4px 11px}
 .sl-oben button:hover{border-color:var(--gold-fl)}
-.sl-box{background:var(--bg2);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
-.sl-k{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.sl-k small{font-size:10px;letter-spacing:.06em;color:var(--muted);text-transform:none;white-space:nowrap;text-align:right}
+.sl-box{background:var(--bg2);border-radius:10px;padding:14px 16px;box-shadow:var(--schatten)}
+.sl-k{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font:500 13px/1.4 "Inter",system-ui,sans-serif;color:var(--gold)}
+.sl-k small{font-size:12px;color:var(--muted);white-space:nowrap;text-align:right}
 .sl-leise{font-size:12.5px;color:var(--muted);margin:0}
 .sl-mehr{display:inline-block;margin-top:10px;font-size:12px;color:var(--gold);text-decoration:none;padding:0}
 .sl-mehr:hover{text-decoration:underline}
@@ -705,16 +701,17 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-ev>span:last-child{display:flex;flex-direction:column}
 .sl-ev:hover .sl-n{text-decoration:underline}
 .sl-n{font-weight:600;font-size:15px;line-height:1.25;color:var(--paper);margin:0}
-.sl-u{font:500 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:2px}
-.sl-u b{color:var(--ct);font-weight:600}
+.sl-ev .sl-n{font:400 24px/1.05 "Anton",Impact,"Arial Narrow",sans-serif;text-transform:uppercase}
+.sl-u{font:500 12.5px/1.5 "Inter",system-ui,sans-serif;color:var(--muted);margin-top:2px}
+.sl-u b{color:var(--paper);font-weight:600}
 .sl-start{display:flex;justify-content:space-between;gap:10px;margin:12px 0;padding:10px 12px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
-.sl-start span{display:block;font:500 9.5px/1.6 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sl-start span{display:block;font:500 12px/1.6 "Inter",system-ui,sans-serif;color:var(--muted)}
 .sl-start b{font:400 22px/1.1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.02em;color:var(--paper)}
 .sl-start .r{text-align:right}
 .sl-start .r b{font:600 14px/1.6 "Inter",system-ui,sans-serif;color:var(--gold)}
 .sl-rennen,.sl-zeiten{margin:0 0 4px}
 .sl-zeiten{margin-top:10px}
-.sl-livekopf{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:600 10.5px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--sig)}
+.sl-livekopf{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:600 13px "Inter",system-ui,sans-serif;color:var(--sig)}
 .sl-puls{width:8px;height:8px;border-radius:50%;background:var(--sig);animation:slpuls 1.4s infinite}
 @keyframes slpuls{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sig) 55%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 .sl-live{display:flex;gap:10px;align-items:stretch;padding:8px 10px;margin:0 0 6px;border-radius:6px;background:color-mix(in srgb,var(--sig) 9%,transparent);color:inherit;text-decoration:none}
@@ -722,13 +719,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-live small{display:block;font-size:11.5px;color:var(--muted)}
 .sl-live:hover b{text-decoration:underline}
 .sl-live+.sl-k{margin-top:14px}
-.sl-tag{font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
+.sl-tag{font:500 12.5px/1.4 "Inter",system-ui,sans-serif;color:var(--muted);margin:12px 0 6px}
 .sl-liste{display:flex;flex-direction:column;gap:9px;margin:0;padding:0;list-style:none}
 .sl-liste a{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:baseline;color:inherit;text-decoration:none}
 .sl-liste a:hover .sl-ln{text-decoration:underline}
 .sl-d{font:500 11.5px "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap}
 .sl-ln{font-size:13px;line-height:1.3;color:var(--paper)}
-.sl-ln small{display:block;font:600 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ct)}
+.sl-ln small{display:block;font:600 12px/1.5 "Inter",system-ui,sans-serif;color:var(--paper)}
 /* Monatskalender */
 .sl-mon{display:flex;align-items:center;justify-content:space-between;margin:-2px 0 8px}
 .sl-mon b{font:400 20px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--paper)}
@@ -751,7 +748,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-zahlen{display:flex;gap:8px}
 .sl-zahlen div{flex:1;background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:8px 10px}
 .sl-zahlen b{display:block;font:400 22px/1 "Anton",Impact,"Arial Narrow",sans-serif;color:var(--paper)}
-.sl-zahlen span{font:500 9.5px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sl-zahlen span{font:500 12px "Inter",system-ui,sans-serif;color:var(--muted)}
 /* Wertungen */
 .sl-wahlk{border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);font:500 10.5px "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:2px 9px}
 .sl-wwahl{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px;padding:10px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
@@ -1028,7 +1025,7 @@ const DATEN=["serien","sender","termine-2026","termine-2027","wertungen-2026","w
 /* STAND[jahr][serie]: Wertungen je Saison aus wertungen-<jahr>.json – Saison = Jahr der Termindatei (Formel E mit der
    Saisonkennung S13 steht in termine-2027.json und gehört zu wertungen-2027.json) */
 const SERIES={}, EVENTS=[], STAND={}, REGELN={}, KARTE_ORT=new Map(), KARTE_STRECKEN=[];
-/* Änderungen (data/aenderungen.json): Kalendermeldungen, je Meldung 14 Tage ab „datum“ in der Leiste über der Heute-Linie
+/* Änderungen (data/aenderungen.json): Kalendermeldungen, je Meldung 14 Tage ab „datum“ in der Zeitleiste unter der Karte
    und auf der Seite „Änderungen“ (aenderungen/) */
 const AEND=[];
 /* Fahrerverzeichnis (data/fahrer.json, fvBauen): je Serie Text in den Daten → voller Name. Fehlt die Datei oder ist sie
@@ -1918,10 +1915,7 @@ function scrollen(y,sanft){
   ohneAnimation(()=>{try{window.scrollTo({top:y,behavior:"instant"});}catch(err){window.scrollTo(0,y);}});
 }
 function springeZuHeute(sanft){
-  /* Mit Leiste „Saison“ bzw. „Änderungen“ beginnt der Bereich an der obersten Leiste (direkt über der Heute-Linie) – nur,
-     wenn sie in der Zeitleiste zu sehen ist (am PC kann sie in der Seitenleiste stehen) */
-  const zuSehen=x=>!!x&&!!x.getClientRects&&x.getClientRects().length>0;
-  const el=["szl","aend"].map(id=>document.getElementById(id)).find(zuSehen)||document.getElementById("heute");
+  const el=document.getElementById("heute");
   if(!el||currentView!=="upcoming"||!el.getBoundingClientRect)return false;
   const y=el.getBoundingClientRect().top+(window.scrollY||0)-(KOPF.fest||0)-18;
   if(!isFinite(y))return false;
@@ -2192,16 +2186,16 @@ function zuWertung(sk,j){
 /* Event in der Zeitleiste (immer in einem Wochenende: Gruppe oder Block „Dieses Wochenende“). Statt der Datumsspalte
    rechts die Startzeiten der Rennen (am Handy unter dem Namen); weicht das Event vom Zeitraum des Wochenendes ab
    (z. B. nur Samstag), steht sein Tag in der Unterzeile. Aufklappen zeigt wie bisher alle Sessions.
-   von/bis = Zeitraum des Wochenendes; imBlock: zusätzlich Verweise auf Serienseite und Wertung */
-function eventHTML(e,imBlock,letzt,von,bis){
+   von/bis = Zeitraum des Wochenendes; imBlock: aufgeklappt zusätzlich Verweise auf Serienseite und Wertung */
+function eventHTML(e,imBlock,von,bis){
   const status=st(e),S0=SERIES[e.s],evId=evDomId(e);
   const win=status==="done"?siegerKarte(e):"", z=weZusatz(e), links=imBlock?z.links:"";
   const tag=(von&&(e.d0!==von||e.d1!==bis))?`<span class="ev-tag">${dows(e)} ${dayRange(e)}.</span> · `:"";
-  return `<div class="wknd ${status}${letzt?" we-letzt":""}"><div class="wk-top oh">`+
+  return `<div class="wknd ${status}"><div class="wk-top oh">`+
     `<div><div class="ev" id="ev-${evId}"><div class="ev-row" onclick="toggleEv('${evId}')">`+
       `<span class="ev-bar" style="background:${auchVon(e).length?`linear-gradient(${S0.color} 0 50%,${SERIES[auchVon(e)[0]].color} 50% 100%)`:S0.color}"></span>`+
       `<span class="ev-body"><span class="ev-name">${e.name}</span>`+
-      `<span class="ev-sub">${tag}<span class="ser" style="color:${schriftFarbe(S0.color)}">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser" style="color:${schriftFarbe(SERIES[a.s].color)}">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
+      `<span class="ev-sub">${tag}<span class="ser">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
       (z.zeiten?`<span class="ev-zeiten">${z.zeiten}</span>`:"")+
       `<button class="ev-teilen" aria-label="Teilen" title="Teilen" onclick="event.stopPropagation();teilen('${e.s}','${e.rd}','${e.sz||""}')">${TEILEN_SVG}</button>`+
       `<button class="ev-toggle" type="button" aria-expanded="false" aria-label="Sessions anzeigen">+</button></div>`+links+
@@ -2209,10 +2203,10 @@ function eventHTML(e,imBlock,letzt,von,bis){
   `</div></div>`;
 }
 /* ═══════ ÄNDERUNGEN ═══════
-   Leiste direkt über der Heute-Linie (im scrollenden Bereich, nicht im festen Kopf): die neueste Meldung der letzten
+   Schmale Zeile unter der Karte „Nächstes Event“ bzw. „Dieses Wochenende“: die neueste Meldung der letzten
    14 Tage, deren Serie (bzw. eine ihrer Serien) im Filter eingeblendet ist, dazu „+N weitere“. Tippen führt zur Seite
    „Änderungen“ (zum Eintrag). „×“ blendet die Meldung aus – gemerkt nur lokal (apex_aend_aus, Liste der ids).
-   Ohne passende Meldung keine Leiste. */
+   Ohne passende Meldung keine Zeile. */
 const AEND_TAGE=14, AEND_AUS_SPEICHER="apex_aend_aus";
 /* heutiges Datum in deutscher Zeit */
 const aendHeute=()=>NOW().toLocaleDateString("sv-SE",{timeZone:"Europe/Berlin"});
@@ -2241,15 +2235,13 @@ function aendAusblenden(id){
   try{localStorage.setItem(AEND_AUS_SPEICHER,JSON.stringify(v.filter(x=>gueltig.has(x))));}catch(err){}
   aendNeu();
 }
-/* Leiste neu zeichnen, ohne die Zeitleiste neu aufzubauen. Bleibt sie bestehen, bleibt ihre Oberkante stehen, sonst die Heute-Linie */
+/* Zeile neu zeichnen, ohne die Zeitleiste neu aufzubauen – was gerade im Bild steht, bleibt an seiner Stelle */
 function aendNeu(){
-  const alt=document.getElementById("aend"), heute=document.getElementById("heute"); if(!heute)return;
-  const h=aendLeisteHTML();
-  const anker=alt&&h?alt:heute, vor=anker.getBoundingClientRect().top;
+  const vor=["szl","wochenende","jetzt"].map(id=>document.getElementById(id)).find(Boolean); if(!vor)return;
+  const alt=document.getElementById("aend"), h=aendLeisteHTML(), a=ankerMerken();
   if(alt)alt.remove();
-  if(h)heute.insertAdjacentHTML("beforebegin",h);
-  const neu=anker===alt?document.getElementById("aend"):heute;
-  scrollen((window.scrollY||0)+neu.getBoundingClientRect().top-vor,false);
+  if(h)vor.insertAdjacentHTML("afterend",h);
+  ankerHalten(a);
   leisteZeichnen();   /* dieselbe Meldung in der Seitenleiste */
 }
 /* anderer Tab („×“ oder „wieder zeigen“ auf der Seite „Änderungen“) oder Rückkehr aus dem Browser-Zwischenspeicher */
@@ -2258,10 +2250,12 @@ if(typeof window!=="undefined"&&window.addEventListener){
   window.addEventListener("pageshow",ev=>{if(ev.persisted&&BEREIT&&currentView==="upcoming")aendNeu();});
 }
 
-/* mitJetzt=false: die Live-Info steht im Block „Dieses Wochenende“. Darüber die Leisten „Saison“ und „Änderungen“ (falls vorhanden) */
+/* Hinweise „Saison“ und „Änderungen“ (falls vorhanden): unter der Karte „Nächstes Event“ bzw. „Dieses Wochenende“ */
+const hinweiseHTML=()=>saisonLeisteHTML()+aendLeisteHTML();
+/* mitJetzt=false: die Live-Info steht im Block „Dieses Wochenende“ */
 function heuteHTML(mitJetzt){
   const lab=NOW().toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"}).replace(".,",",");
-  return saisonLeisteHTML()+aendLeisteHTML()+`<div class="heute" id="heute"><span class="heute-lab">Heute · ${lab}</span></div>`+(mitJetzt===false?"":`<div class="jetzt" id="jetzt">${onAirHTML(true,false,true)}</div>`);
+  return `<div class="heute" id="heute"><span class="heute-lab">Heute · ${lab}</span></div>`+(mitJetzt===false?"":`<div class="jetzt" id="jetzt">${onAirHTML(true,false,true)}</div>`+hinweiseHTML());
 }
 /* Unter der Woche: ein Event, das nicht zum Wochenende gehört. Zum Wochenende gehört ein Event, das den Samstag oder
    Sonntag berührt oder den Freitag berührt und frühestens am Donnerstag beginnt (dieselbe Regel hat die Seite
@@ -2302,7 +2296,7 @@ function wochenendHTML(WE){
     `<div class="we-kopf"><span class="we-lab">Dieses Wochenende</span><span class="we-anz">${WE.length} Event${WE.length===1?"":"s"}</span></div>`+
     `<div class="we-titel">${spanneHTML(von,bis)}</div>`+
     `<div class="jetzt" id="jetzt">${onAirHTML(true,true)}</div>`+
-    WE.map((e,i)=>eventHTML(e,true,i===WE.length-1,von,bis)).join("")+
+    WE.map(e=>eventHTML(e,true,von,bis)).join("")+
     `<div class="we-fuss"><a class="onair-we" href="${ordnerHref("dieses-wochenende/")}">Ganzes Wochenende ansehen <span aria-hidden="true">→</span></a>`+
     (aus.length?`<span class="we-aus">Ebenfalls an diesem Wochenende, im Filter ausgeblendet: ${aus.map(esc).join(", ")}</span>`:"")+`</div></div>`;
 }
@@ -2315,8 +2309,7 @@ function wochenGruppen(evs){
   m.forEach(([u,w])=>{if(u.length){u.udw=true;r.push(u);} if(w.length)r.push(w);});
   return r;
 }
-/* Ein Wochenende in der Zeitleiste: Kopf mit Zeitraum und Anzahl, darunter die Events wie bisher.
-   Der Punkt auf der Zeitleiste sitzt am Kopf und zeigt den Stand des Wochenendes (gefahren, läuft, als Nächstes).
+/* Ein Wochenende in der Zeitleiste: Karte mit Zeitraum und Anzahl auf dem Band, darunter die Events (done = alle gefahren).
    Events unter der Woche (g.udw): eigener Kasten, im Kopf „unter der Woche“, ab zwei Events mit Anzahl */
 function gruppeHTML(g){
   let von=g.reduce((a,e)=>e.d0<a?e.d0:a,g[0].d0), bis=g.reduce((a,e)=>e.d1>a?e.d1:a,g[0].d1);
@@ -2326,9 +2319,8 @@ function gruppeHTML(g){
     const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
     if(bis>iso(so))bis=iso(so); if(von<iso(mo))von=iso(mo);
   }
-  const zs=g.map(st), z=zs.includes("live")?"live":zs.includes("next")?"next":zs.every(x=>x==="done")?"done":"";
-  return `<div class="wgrp ${z}${g.udw?" udw":""}"><div class="wg-kopf"><span class="wg-tit">${spanneHTML(von,bis)}</span><span class="wg-anz">${g.udw?"unter der Woche"+(g.length>1?" · ":""):""}${g.udw&&g.length===1?"":g.length+" Event"+(g.length===1?"":"s")}</span></div>`+
-    g.map(e=>eventHTML(e,false,false,von,bis)).join("")+`</div>`;
+  return `<div class="wgrp${g.every(e=>st(e)==="done")?" done":""}${g.udw?" udw":""}"><div class="wg-kopf"><span class="wg-tit">${spanneHTML(von,bis)}</span><span class="wg-anz">${g.udw?"unter der Woche"+(g.length>1?" · ":""):""}${g.udw&&g.length===1?"":g.length+" Event"+(g.length===1?"":"s")}</span></div>`+
+    g.map(e=>eventHTML(e,false,von,bis)).join("")+`</div>`;
 }
 /* Rennfreie Wochenenden: aufeinanderfolgende leere Wochenenden als eine schmale Zeile („2 Wochenenden ohne Rennen · 17.–25. Okt.“).
    Kommende leere Wochenenden (Sonntag heute oder später), an denen im Filter ausgeblendete Serien fahren, stehen einzeln
@@ -2402,7 +2394,7 @@ function monthGroupsHTML(list,heute){
       if(g.some(e=>WE_SET.has(e))){
         if(weDa)return; weDa=true;
         if(offen){offen=false;html+=heuteHTML(false);}
-        html+=wochenendHTML(WE);
+        html+=wochenendHTML(WE)+hinweiseHTML();
         const rest=g.filter(e=>!WE_SET.has(e)); if(rest.length)html+=gruppeHTML(rest);
         return;
       }
@@ -3258,7 +3250,7 @@ SL.naechst=()=>{
   return html;
 };
 SL.aend=()=>{
-  /* dieselben Elemente wie über der Heute-Linie (mit Schließen-Knopf, apex_aend_aus und Links), nur mit eigener id */
+  /* dieselben Elemente wie in der Zeitleiste (mit Schließen-Knopf, apex_aend_aus und Links), nur mit eigener id */
   const t=saisonLeisteHTML("sl-szl")+aendLeisteHTML("sl-aend");
   return t?`<div class="sl-aend">${t}</div>`:"";
 };
@@ -3401,7 +3393,7 @@ function leisteZeichnen(){
   if(!leisteAnlegen())return;
   const innen=document.getElementById("sl-innen"); if(!innen)return;
   FAV_LISTE=null;
-  const oben=`<div class="sl-oben"><span>Seitenleiste</span><button type="button" data-anpassen aria-expanded="${LEISTE.anpassen}">${LEISTE.anpassen?"✕ Schließen":"⚙ Anpassen"}</button></div>`;
+  const oben=`<div class="sl-oben"><button type="button" data-anpassen aria-expanded="${LEISTE.anpassen}">${LEISTE.anpassen?"✕ Schließen":"⚙ Anpassen"}</button></div>`;
   let inhalt;
   if(LEISTE.anpassen)inhalt=anpassenHTML();
   else inhalt=LEISTE.an.map(id=>{
@@ -3411,7 +3403,7 @@ function leisteZeichnen(){
   const pos=innen.scrollTop||0;
   innen.innerHTML=oben+inhalt;
   if(pos)innen.scrollTop=pos;
-  /* Saison-Link und Änderungen stehen dann in der Seitenleiste statt über der Heute-Linie (CSS, nur mit sichtbarer Leiste) */
+  /* Saison-Link und Änderungen stehen dann in der Seitenleiste statt in der Zeitleiste (CSS, nur mit sichtbarer Leiste) */
   if(document.documentElement&&document.documentElement.classList)document.documentElement.classList.toggle("leiste-aend",LEISTE.an.includes("aend"));
   leisteMehr();
 }
