@@ -24,12 +24,12 @@ const MESSEN = `<script>(()=>{
   addEventListener("popstate",()=>setTimeout(()=>sende("Verlauf"),600));
   addEventListener("click",()=>setTimeout(()=>sende("Tipp"),700),true);
   addEventListener("error",e=>post("/__messung",{a:"SKRIPTFEHLER",text:String(e.message)}));
-  const tue={tipp:s=>document.querySelector(s).click(),rolle:d=>{dispatchEvent(new Event("wheel"));scrollBy(0,d)},zu:y=>scrollTo(0,y),zurueck:n=>history.go(-(n||1)),gehe:u=>{location.href=u},miss:()=>sende("Messung")};
+  const tue={tipp:s=>document.querySelector(s).click(),rolle:d=>{dispatchEvent(new Event("wheel"));scrollBy(0,d)},zu:y=>scrollTo(0,y),zurueck:n=>history.go(-(n||1)),gehe:u=>{location.href=u},miss:()=>sende("Messung"),stil:s=>{const e=document.createElement("style");e.textContent=s;document.head.append(e)}};
   let uhr=0,wartet=false;
   const horche=async()=>{
     clearTimeout(uhr); if(wartet||!sichtbar())return; wartet=true; let b=null;
     try{const r=await fetch("/__befehl",{method:"POST",body:k});if(r.status===200)b=await r.json()}catch(e){}
-    wartet=false; uhr=setTimeout(horche,b?(b[0]==="miss"?200:2500):300);
+    wartet=false; uhr=setTimeout(horche,b?(/^(miss|stil)$/.test(b[0])?200:2500):300);
     if(b)try{tue[b[0]](b[1])}catch(e){post("/__messung",{a:"SKRIPTFEHLER",text:"Befehl "+b.join(" ")+": "+e.message})}
   };
   addEventListener("load",()=>setTimeout(horche,900));
