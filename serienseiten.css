@@ -24,7 +24,7 @@
   --display:"Anton",Impact,"Arial Narrow",sans-serif;
   --text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  box-sizing:border-box; padding-bottom:env(safe-area-inset-bottom,0px);
   color-scheme:dark;
 }
 /* Helles Design (Knopf ☀/☾, sonst wie Gerät bzw. Browser) – Schrift mindestens 4,5:1 auf --bg, --bg2 und --bg3 */
@@ -50,27 +50,123 @@ body{margin:0;background:var(--bg);color:var(--paper);font:15px/1.55 var(--text)
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3px}
-.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+/* Seitenränder: iPhone quer nicht unter der Kameraaussparung */
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+/* Sprungziele ab 700 px: unter Kopfleiste und klebender Abschnittsleiste */
+@media (min-width:700px){html{scroll-padding-top:calc(var(--gbar-ges) + 64px)}}
 
-/* Kopf */
-.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0 6px}
-.logo{display:block;line-height:0;border-radius:4px}
-.logo img{height:46px;width:auto;margin:-4px 0 -4px -10px}
-.toplink{display:inline-block;background:none;border:1px solid var(--rule);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--paper);cursor:pointer;text-decoration:none}
-.toplink:hover{border-color:var(--muted)}
-/* Logo: dunkle bzw. helle Fassung */
+/* ═══ Navigation: Anfang – dieser Block steht wortgleich in serienseiten.css und index.html ═══
+   Unter 700 px schwebt die Hauptnavigation als Pille unten, ab 700 px stehen die Reiter in der Kopfleiste – auf jeder Seite an
+   derselben Stelle. Weitere Reiter kommen ab festen Fensterbreiten dazu, darunter stehen sie im Blatt „Mehr“. Die Navigation
+   gehört zu APEX und ist immer gold, auch auf Serienseiten (dort trägt --gold-fl die Serienfarbe). */
+:root{--nav-gold:var(--gold-fl);--gbar-h:48px;--gbar-ges:calc(var(--gbar-h) + env(safe-area-inset-top,0px))}
+html,body{overscroll-behavior-y:none}
+/* Kopfleiste: Logo, Reiter, runde Knöpfe und Jahr */
+.gbar{z-index:48;height:var(--gbar-ges);padding-top:env(safe-area-inset-top,0px);background:var(--bg);font:500 14px/1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:gbar}
+.gbar-in{display:flex;align-items:center;gap:12px;max-width:1440px;height:100%;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+.gbar h1{flex:none;margin:0;line-height:0}
+.gbar-logo{flex:none;display:block;line-height:0}
+.gbar-logo img{display:block;width:auto;height:38px;margin:0 0 0 -9px}
 :root[data-design="hell"] .logo-d,:root:not([data-design="hell"]) .logo-h{display:none}
-/* Design-Knopf ☀/☾ links neben „Alle Serien“ – Sonne im dunklen, Mond im hellen Design; ohne JavaScript kein Knopf */
-.dsw{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;padding:0;border:1px solid var(--rule-strong,var(--rule));border-radius:999px;background:none;color:var(--paper);cursor:pointer;vertical-align:middle;transition:border-color .15s}
-.dsw svg{width:16px;height:16px}
-.dsw:hover{border-color:var(--paper)}
-.dsw:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
-header.top .dsw{margin-left:auto;margin-right:8px}
-:root[data-design="hell"] .dsw-sonne,:root:not([data-design="hell"]) .dsw-mond,html:not(.js) .dsw{display:none}
+.gbar-r{flex:none;display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-left:auto}
+.dsw,.spoiler{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;margin:0;padding:0;border:1px solid var(--rule-strong,var(--rule));border-radius:50%;background:none;color:var(--muted);cursor:pointer;transition:color .15s,border-color .15s}
+.dsw svg,.spoiler svg{width:16px;height:16px}
+.dsw:hover,.spoiler:hover{color:var(--paper);border-color:var(--paper)}
+.dsw:focus-visible,.spoiler:focus-visible{outline:2px solid var(--nav-gold);outline-offset:2px}
+.spoiler.an{color:var(--gold);border-color:var(--gold)}
+/* im dunklen Design die Sonne, im hellen der Mond; offenes bzw. durchgestrichenes Auge; ohne JavaScript keine Knöpfe */
+:root[data-design="hell"] .dsw-sonne,:root:not([data-design="hell"]) .dsw-mond,.spoiler.an .sp-auf,.spoiler:not(.an) .sp-zu,html:not(.js) .dsw,html:not(.js) .spoiler,html:not(.js) [data-p="mehr"]{display:none}
+.season,.jahrnav{position:relative;flex:none;display:inline-flex;align-items:center;white-space:nowrap}
+.ss-yr,.jn-jahr{padding:0 3px;font:400 23px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.03em;color:var(--gold)}
+/* Reiter und Symbole (<symbol id="n-…">, .n-f = gefüllte Teile) */
+.n-sym{position:absolute}
+.n-f{fill:var(--n-f,currentColor);stroke:none}
+.gbar-nav,.anav-unten,.amehr,.amehr-hg{display:none}
+.gbar-nav a,.gbar-nav button,.anav-unten a,.anav-unten button{display:flex;align-items:center;margin:0;border:0;background:none;color:inherit;font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer}
+.gbar-nav svg,.anav-unten svg,.amehr ul svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gbar-nav .an,.anav-unten .an{color:var(--paper);font-weight:600}
+.gbar-nav .an svg,.anav-unten .an svg{--n-f:var(--nav-gold)}
+@media (max-width:699px){
+  body{padding-bottom:88px}
+  .anav-unten{position:fixed;z-index:45;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 12px));display:flex;justify-content:space-around;align-items:stretch;padding:4px 6px;border:1px solid var(--rule);border-radius:30px;background:var(--bg2);box-shadow:0 10px 30px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.08);color:var(--muted);font:500 11px/1.1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:anav;transition:transform .3s cubic-bezier(.2,.8,.3,1),opacity .2s linear,visibility 0s}
+  /* beim Runterscrollen gleitet sie nach unten weg und wird durchsichtig, damit nichts hinter der Leiste des Browsers hervorschaut */
+  .anav-unten.weg{transform:translateY(calc(100% + 16px));opacity:0;visibility:hidden;transition:transform .24s cubic-bezier(.5,0,.9,.6),opacity .18s linear .06s,visibility 0s linear .24s}
+  .anav-unten a,.anav-unten button{flex:1 1 0;min-width:0;min-height:52px;flex-direction:column;justify-content:center;gap:3px;padding:5px 0 4px}
+  .anav-unten span{font-size:10.5px;letter-spacing:-.005em}
+  .anav-unten svg{box-sizing:content-box;width:22px;height:22px;padding:4px 14px;border-radius:999px;transition:background .2s,stroke .2s}
+  .anav-unten .an svg{stroke:var(--nav-gold);stroke-width:2.1;background:color-mix(in srgb,var(--nav-gold) 16%,transparent)}
+  .anav-unten a:focus-visible,.anav-unten button:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-3px;border-radius:14px}
+}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))) and (color:color-mix(in srgb,red,blue)){.anav-unten{background:color-mix(in srgb,var(--bg2) 88%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}}
+@media (prefers-reduced-transparency:reduce){.anav-unten{background:var(--bg2)}}
+/* sehr schmal: Platz nach Wortlänge verteilen */
+@media (max-width:345px){.anav-unten a,.anav-unten button{flex:0 0 19%}.anav-unten [data-p="we"]{flex-basis:26%}.anav-unten [data-p="ser"],.anav-unten [data-p="mehr"]{flex-basis:18%}.anav-unten svg{padding-left:9px;padding-right:9px}}
+@media (min-width:700px){
+  :root{--gbar-h:64px}
+  .gbar{position:sticky;top:0;border-bottom:1px solid var(--rule)}
+  .gbar-in{gap:24px;padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .gbar-logo img{height:44px;margin-left:-10px}
+  .gbar-nav{flex:1 1 auto;min-width:0;height:100%;display:flex;align-items:stretch;gap:2px;overflow:hidden;color:var(--muted)}
+  .gbar-nav a,.gbar-nav button{position:relative;flex:none;gap:7px;padding:0 11px}
+  .gbar-nav svg{width:17px;height:17px}
+  .gbar-nav a:hover,.gbar-nav button:hover{color:var(--paper)}
+  .gbar-nav .an::after{content:"";position:absolute;left:11px;right:11px;bottom:-1px;height:2px;border-radius:2px;background:var(--nav-gold)}
+  .gbar-nav a:focus-visible,.gbar-nav button:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-6px;border-radius:10px}
+  .gbar-r{gap:10px;min-width:200px}
+  .season,.jahrnav{margin-right:4px}
+}
+@media (min-width:700px) and (max-width:899px){.gbar-in{gap:10px}.gbar-nav svg{display:none}.gbar-nav a,.gbar-nav button{padding:0 6px}.gbar-nav .an::after{left:6px;right:6px}}
+/* Handy quer: flachere Kopfleiste */
+@media (min-width:700px) and (max-height:480px){:root{--gbar-h:48px}.gbar-logo img{height:34px;margin-left:-8px}.dsw,.spoiler{width:30px;height:30px}}
+/* Stufen: feste Fensterbreiten, nichts wird gemessen – der rechte Block ist überall gleich breit. Was in der Leiste steht, entfällt im Blatt */
+.gbar-nav .zus{display:none}
+@media (min-width:1004px){.gbar-nav .zus[data-p="str"]{display:flex}.amehr li[data-k="str"]{display:none}}
+@media (min-width:1130px){.gbar-nav .zus[data-p="nah"]{display:flex}.amehr li[data-k="nah"]{display:none}}
+@media (min-width:1224px){.gbar-nav .zus[data-p="reg"]{display:flex}.amehr li[data-k="reg"]{display:none}}
+@media (min-width:1360px){.gbar-nav .zus[data-p="tv"]{display:flex}.amehr li[data-k="tv"]{display:none}}
+/* Blatt „Mehr“: am Handy von unten, ab 700 px Klappmenü rechts unter der Kopfleiste */
+.mehr-offen .amehr-hg,.mehr-offen .amehr{display:block}
+.amehr-hg{position:fixed;inset:0;z-index:120;background:rgba(10,9,8,.5);touch-action:none}
+.amehr{position:fixed;z-index:121;left:0;right:0;bottom:0;max-height:86vh;overflow:auto;overscroll-behavior:contain;padding:10px 18px calc(18px + env(safe-area-inset-bottom,0px));border-radius:22px 22px 0 0;background:var(--bg);color:var(--paper);box-shadow:0 -10px 40px rgba(0,0,0,.3);font:400 15px/1.4 "Inter",system-ui,sans-serif}
+.amehr-griff{width:40px;height:5px;margin:0 auto 10px;border-radius:5px;background:var(--rule-strong,var(--faint))}
+.amehr-kopf{display:flex;align-items:center;justify-content:space-between;margin:0 0 4px}
+.amehr-kopf h2{margin:0;font:400 26px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.01em;text-transform:uppercase}
+.amehr-zu{width:40px;height:40px;margin:0;padding:0;border:1px solid var(--rule);border-radius:50%;background:none;color:var(--paper);font:400 20px/1 "Inter",system-ui,sans-serif;cursor:pointer}
+.amehr h3{margin:14px 0 6px;font:600 12.5px/1 "Inter",system-ui,sans-serif;color:var(--muted)}
+.amehr ul{display:flex;flex-direction:column;gap:1px;margin:0;padding:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden;list-style:none;background:linear-gradient(var(--rule),var(--rule)),var(--bg2)}
+.amehr li{background:var(--bg2)}
+.amehr ul a{display:flex;align-items:center;gap:14px;min-height:52px;padding:6px 14px;color:var(--paper);line-height:1.3;text-decoration:none}
+.amehr ul a:hover,.amehr ul a:focus-visible{background:color-mix(in srgb,var(--paper) 6%,transparent)}
+.amehr ul a:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-2px;border-radius:14px}
+.amehr ul a::after{content:"›";margin-left:auto;color:var(--faint);font-size:22px}
+.amehr ul svg{width:22px;height:22px;stroke:var(--nav-gold)}
+.amehr ul b{display:block;font-size:15px;font-weight:600}
+.amehr ul small{display:block;font-size:12.5px;color:var(--muted)}
+.amehr .klein{margin:14px 2px 0;font-size:13px}
+.amehr .klein a{color:var(--muted)}
+/* die Seite hinter dem Blatt scrollt nicht mit */
+@media (max-width:699px){.mehr-offen{overflow:hidden}.mehr-offen body{overflow:visible}}
+@media (min-width:700px){
+  .amehr-hg{background:none}
+  .amehr{left:auto;right:max(20px,env(safe-area-inset-right,0px),calc((100vw - 1440px)/2 + 20px));bottom:auto;top:calc(var(--gbar-ges) + 8px);width:380px;max-height:calc(100vh - var(--gbar-ges) - 24px);padding:8px 14px 14px;border:1px solid var(--rule);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.22)}
+  .amehr-griff,.amehr-kopf{display:none}
+}
+/* Seitenwechsel: kurz überblenden, Kopfleiste und Pille bleiben stehen */
+@view-transition{navigation:auto}
+::view-transition-group(gbar),::view-transition-group(anav){animation:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+/* ═══ Navigation: Ende ═══ */
+/* Jahres-Pfeile (Serien- und Archivseiten): in der Kopfleiste neben dem Hell/Dunkel-Knopf wie die Saisonpfeile der App (gleiche
+   Größe und Schrift), das Jahr in Gold; am Anfang bzw. Ende ausgegraut */
+.jn-p{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;background:none;border:0;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
+.jn-z{font-size:21px;line-height:1}
+a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
+.jn-p[aria-disabled]{color:var(--faint);opacity:.3;cursor:default}
+/* Sprungmarken (Übersicht strecken/) */
 .crumbs{font-size:13px;color:var(--muted);margin:4px 0 0}
 .crumbs a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .crumbs a:hover{color:var(--paper)}
-.crumbs span[aria-current]{color:var(--paper)}
 .crumbs i{font-style:normal;color:var(--faint);margin:0 6px}
 
 /* Seitenraster */
@@ -86,7 +182,7 @@ header.top .dsw{margin-left:auto;margin-right:8px}
   .side{display:block;grid-column:2;grid-row:1 / span 3;align-self:stretch;padding-top:26px}
   .side .next{position:static}
   /* fest stehen bleibt die Karte nur, wenn sie ganz auf den Bildschirm passt (setzt serienseiten.js) */
-  .side .next.fest{position:sticky;top:18px}
+  .side .next.fest{position:sticky;top:calc(var(--gbar-ges) + 18px)}
   /* Saisonkarte unter „Nächstes Rennen“: steht mit, wenn beide zusammen passen (top setzt serienseiten.js);
      sonst deckt die stehende Karte sie beim Scrollen ab */
   .side .skarte{margin-top:22px}
@@ -209,6 +305,8 @@ h1 .h1zus{display:block;margin:10px 0 0;font:500 17px/1.3 var(--text);letter-spa
 .subnav a{display:block;padding:14px 12px 12px;font-size:14px;color:var(--muted);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
 .subnav a:hover{color:var(--paper)}
 .subnav a.on{color:var(--paper);border-bottom-color:var(--serie)}
+/* ab 700 px klebt sie unter der Kopfleiste */
+@media (min-width:700px){.subnav{top:var(--gbar-ges);padding-top:0}}
 @media (min-width:1000px){.subnav{margin:30px 0 0;padding:0}}
 
 /* Abschnitte */
@@ -385,6 +483,8 @@ html:not(.js) .um,html:not(.js) .umhinweis{display:none}
 
 .toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,14px);background:var(--paper);color:var(--bg);font-size:14px;font-weight:500;padding:11px 16px;border-radius:10px;max-width:min(92vw,440px);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:60;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+/* Handy: über der Pille */
+@media (max-width:699px){.toast{bottom:calc(140px + env(safe-area-inset-bottom,0px))}}
 
 /* Ohne JavaScript: alles aufgeklappt, Bedienelemente ohne Funktion ausgeblendet */
 html:not(.js) .rb{display:block}
@@ -417,6 +517,8 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 @media (max-width:380px){.subnav a{padding-left:9px;padding-right:9px}}
 @media (max-width:340px){.subnav a{padding-left:6px;padding-right:6px;font-size:13px}}
 @media (min-width:1000px){.hero+.subnav{margin-top:30px}}
+/* Serienübersicht am Handy: fünf Gruppen (mit Klassiker) in einer Zeile */
+@media (max-width:699px){.ser-uebersicht .subnav ul{justify-content:space-between}.ser-uebersicht .subnav a{padding-left:5px;padding-right:5px;font-size:13.5px}}
 
 /* Serienübersicht: Verweise auf „Dieses Wochenende“ und „In der Nähe“ */
 .wlink{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
@@ -535,6 +637,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 /* Tage im Zeitplan. Schmal: Umschalter (bleibt beim Scrollen oben stehen), gezeigt wird ein Tag */
 .wtag.weg{display:none}
 .wtagwahl{position:sticky;top:0;z-index:15;background:var(--bg);padding:10px 0 8px;margin:0 0 2px;padding-top:max(10px,env(safe-area-inset-top,0px))}
+@media (min-width:700px){.wtagwahl{top:var(--gbar-ges);padding-top:10px}}
 .wtagwahl .seg{display:flex;width:100%;box-sizing:border-box}
 .wtagwahl .seg button{flex:1 1 0;min-width:0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 4px;line-height:1.15}
 .wtagwahl .seg button b{font-weight:600;font-size:14.5px}
@@ -552,8 +655,9 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .wr-zeile.luecke .wr-std,.wr-zeile.luecke .wr-zelle{border-top-color:var(--faint);border-top-style:dashed}
 .wr-spalt{grid-column:1/-1;height:9px;border-top:1px dashed var(--faint)}
 .wr-zelle.heute,.wr-tag.heute{background:color-mix(in srgb,var(--gold-fl) 4.5%,transparent)}
-/* Kopf der Spalten bleibt beim Scrollen oben stehen */
+/* Kopf der Spalten bleibt beim Scrollen oben stehen (ab 700 px unter der Kopfleiste) */
 .wr-kopfzeile>*{position:sticky;top:0;z-index:3;background:var(--bg)}
+@media (min-width:700px){.wr-kopfzeile>*{top:var(--gbar-ges)}}
 .wr-kopfzeile .wr-std{border-top:0}
 .wr-tag{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:10px 10px 10px 12px;border-left:1px solid var(--rule);border-bottom:2px solid var(--paper)}
 .wr-tag.heute{background:linear-gradient(color-mix(in srgb,var(--gold-fl) 8%,transparent),color-mix(in srgb,var(--gold-fl) 8%,transparent)),var(--bg)}
@@ -628,7 +732,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .nah .bereich{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:24px}
 @media (min-width:980px){
   .nah .bereich{grid-template-columns:minmax(0,1fr) minmax(320px,390px);align-items:start;column-gap:30px}
-  .nah .kartenspalte{position:sticky;top:14px}
+  .nah .kartenspalte{position:sticky;top:calc(var(--gbar-ges) + 14px)}
 }
 @media (max-width:979px){
   .nah .steuer{display:contents}
@@ -809,12 +913,12 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .maplink{display:inline-block;margin:14px 0 0;color:var(--gold);font-size:14.5px;text-underline-offset:3px}
 @media (max-width:560px){.nn small{display:block;margin:2px 0 0}}
 
-/* Seite „Nicht gefunden“ (404.html): Kopf mit Logo groß in der Mitte, Design-Knopf links, „Alle Serien“ rechts */
-.wrap.f404{max-width:900px}
+/* Seite „Nicht gefunden“ (404.html): eigener Kopf statt der Kopfleiste – Logo groß in der Mitte, Design-Knopf links */
+.wrap.f404{max-width:900px;padding-top:env(safe-area-inset-top,0px)}
 .top.mitte{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 0 4px}
-.top.mitte .dsw{margin:0}
-.top.mitte .logo img{height:clamp(78px,20vw,110px);margin:0}
-.top.mitte .re{display:flex;justify-content:flex-end}
+.logo{display:block;line-height:0;border-radius:4px}
+.logo img{height:clamp(78px,20vw,110px);width:auto}
+.top.mitte .dsw{width:32px;height:32px;color:var(--paper)}
 .f404 .held{display:block;padding:34px 0 40px}
 .f404 .code{display:flex;align-items:center;gap:10px;margin:0;font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .f404 .code::before{content:"";width:18px;height:3px;background:var(--gold-fl)}
@@ -1029,17 +1133,6 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .tvgr .sz-raster{grid-template-columns:1fr}
 @media (min-width:700px){.tvgr .sz-raster{grid-template-columns:1fr 1fr}}
 
-/* Jahres-Pfeile (Serien- und Archivseiten): im Kopf rechts neben dem Hell/Dunkel-Knopf wie die Saisonpfeile der App (gleiche Größe
-   und Schrift), das Jahr in Gold; am Anfang bzw. Ende ausgegraut. Wo Logo, Pfeile, Hell/Dunkel und „Alle Serien“ nicht in eine Zeile
-   passen, entfällt „Alle Serien“ (die Brotkrumen darunter verlinken „Serien“) */
-.jahrnav{display:inline-flex;align-items:center;flex:none;white-space:nowrap}
-header.top .jahrnav{margin-right:14px}
-.jn-jahr{font-family:var(--display);font-size:23px;line-height:1;font-weight:400;letter-spacing:.03em;color:var(--gold);padding:0 3px}
-.jn-p{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;background:none;border:0;color:var(--paper);font:inherit;text-decoration:none;cursor:pointer}
-.jn-z{font-size:21px;line-height:1}
-a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
-.jn-p[aria-disabled]{color:var(--faint);opacity:.3;cursor:default}
-@media (max-width:419px){header.top.mitpfeil .toplink{display:none}header.top.mitpfeil .jahrnav{margin-right:4px}}
 /* Wertung einer archivierten Saison: Link auf ihre Archivseite */
 .warchiv{display:block;width:fit-content;margin-top:14px;font-size:13.5px;color:var(--gold);text-underline-offset:3px}
 .warchiv[hidden]{display:none}
@@ -1120,7 +1213,6 @@ a.jn-p:hover,button.jn-p:hover{color:var(--paper)}
 .ge-band b{font-family:var(--display);font-weight:400;font-size:22px;text-transform:uppercase;letter-spacing:.01em}
 .ge-bz{font:500 13px var(--mono);color:var(--muted);white-space:nowrap}
 .vchips{margin-top:16px}
-.vchips .ge-sprung{border-color:var(--gold-fl);color:var(--paper)}
 .ge-karten{list-style:none;margin:8px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .ge-karte{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 14px 12px;border:1px solid var(--rule);border-left:3px solid var(--serie);border-radius:10px;background:var(--bg2);color:var(--paper);text-decoration:none}
 .ge-karte:hover{border-color:var(--muted);border-left-color:var(--serie)}

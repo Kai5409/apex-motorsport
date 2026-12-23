@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#141210">
 <script>/* Design vor dem ersten Zeichnen: eigene Wahl (apex_design), sonst wie Gerät bzw. Browser */(function(){document.documentElement.classList.add("js");var d=null;try{d=localStorage.getItem("apex_design")}catch(e){}var h=d==="hell"||d!=="dunkel"&&!!window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches;document.documentElement.setAttribute("data-design",h?"hell":"dunkel");if(h){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#f6f3ec")}})();</script>
 <link rel="manifest" href="manifest.webmanifest">
@@ -59,7 +59,7 @@
   /* Goldene Knöpfe: Grund, Rand, Grund beim Darüberfahren (--gknopf-hover2: Verweis „Alle Serien im Überblick“) */
   --gknopf:transparent; --gknopf-rand:rgba(236,231,221,.32); --gknopf-hover:rgba(216,168,75,.08); --gknopf-hover2:rgba(216,168,75,.05);
   --paper-rgb:236,231,221;   /* Schriftfarbe als Zahlen für halbtransparente Flächen */
-  --hervor:#fff; --kopf-linie:#302e2b; --grp-deckung:60%; --schalter-an:transparent;
+  --hervor:#fff; --kopf-linie:#302e2b; --grp-deckung:60%;
 }
 /* Helles Design (Knopf ☀/☾, sonst wie Gerät bzw. Browser) – Schrift mindestens 4,5:1 auf --bg, --bg2 und --bg3 */
 :root[data-design="hell"]{
@@ -69,7 +69,7 @@
   --gold:#875800; --gold-fl:#e0a82e; --gold-kante:#c08a12;
   --gknopf:rgba(224,168,46,.13); --gknopf-rand:rgba(192,138,18,.5); --gknopf-hover:rgba(224,168,46,.22); --gknopf-hover2:rgba(224,168,46,.22);
   --paper-rgb:27,25,22;
-  --hervor:#1b1916; --kopf-linie:#d8d1c4; --grp-deckung:70%; --schalter-an:var(--gold-fl);
+  --hervor:#1b1916; --kopf-linie:#d8d1c4; --grp-deckung:70%;
   color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -78,64 +78,143 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(var(--kopf-h,0px) + var(--sn
 body{background:var(--bg);color:var(--paper);font-family:"Inter",system-ui,sans-serif;font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-#app{max-width:1240px;margin:0 auto;padding:0 26px 130px}
+/* Seitenränder: iPhone quer nicht unter der Kameraaussparung */
+#app{max-width:1240px;margin:0 auto;padding:0 max(26px,env(safe-area-inset-right,0px)) 130px max(26px,env(safe-area-inset-left,0px))}
 
-/* Kopfbereich: bleibt oben stehen. Beim Scrollen gleitet er um die Höhe der großen Logozeile
-   nach oben (top wird per JS gesetzt), das Logo schrumpft dabei auf die kompakte Version. */
-.kopf{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--rule)}
+/* ═══ Navigation: Anfang – dieser Block steht wortgleich in serienseiten.css und index.html ═══
+   Unter 700 px schwebt die Hauptnavigation als Pille unten, ab 700 px stehen die Reiter in der Kopfleiste – auf jeder Seite an
+   derselben Stelle. Weitere Reiter kommen ab festen Fensterbreiten dazu, darunter stehen sie im Blatt „Mehr“. Die Navigation
+   gehört zu APEX und ist immer gold, auch auf Serienseiten (dort trägt --gold-fl die Serienfarbe). */
+:root{--nav-gold:var(--gold-fl);--gbar-h:48px;--gbar-ges:calc(var(--gbar-h) + env(safe-area-inset-top,0px))}
+html,body{overscroll-behavior-y:none}
+/* Kopfleiste: Logo, Reiter, runde Knöpfe und Jahr */
+.gbar{z-index:48;height:var(--gbar-ges);padding-top:env(safe-area-inset-top,0px);background:var(--bg);font:500 14px/1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:gbar}
+.gbar-in{display:flex;align-items:center;gap:12px;max-width:1440px;height:100%;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+.gbar h1{flex:none;margin:0;line-height:0}
+.gbar-logo{flex:none;display:block;line-height:0}
+.gbar-logo img{display:block;width:auto;height:38px;margin:0 0 0 -9px}
+:root[data-design="hell"] .logo-d,:root:not([data-design="hell"]) .logo-h{display:none}
+.gbar-r{flex:none;display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-left:auto}
+.dsw,.spoiler{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;margin:0;padding:0;border:1px solid var(--rule-strong,var(--rule));border-radius:50%;background:none;color:var(--muted);cursor:pointer;transition:color .15s,border-color .15s}
+.dsw svg,.spoiler svg{width:16px;height:16px}
+.dsw:hover,.spoiler:hover{color:var(--paper);border-color:var(--paper)}
+.dsw:focus-visible,.spoiler:focus-visible{outline:2px solid var(--nav-gold);outline-offset:2px}
+.spoiler.an{color:var(--gold);border-color:var(--gold)}
+/* im dunklen Design die Sonne, im hellen der Mond; offenes bzw. durchgestrichenes Auge; ohne JavaScript keine Knöpfe */
+:root[data-design="hell"] .dsw-sonne,:root:not([data-design="hell"]) .dsw-mond,.spoiler.an .sp-auf,.spoiler:not(.an) .sp-zu,html:not(.js) .dsw,html:not(.js) .spoiler,html:not(.js) [data-p="mehr"]{display:none}
+.season,.jahrnav{position:relative;flex:none;display:inline-flex;align-items:center;white-space:nowrap}
+.ss-yr,.jn-jahr{padding:0 3px;font:400 23px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.03em;color:var(--gold)}
+/* Reiter und Symbole (<symbol id="n-…">, .n-f = gefüllte Teile) */
+.n-sym{position:absolute}
+.n-f{fill:var(--n-f,currentColor);stroke:none}
+.gbar-nav,.anav-unten,.amehr,.amehr-hg{display:none}
+.gbar-nav a,.gbar-nav button,.anav-unten a,.anav-unten button{display:flex;align-items:center;margin:0;border:0;background:none;color:inherit;font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer}
+.gbar-nav svg,.anav-unten svg,.amehr ul svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gbar-nav .an,.anav-unten .an{color:var(--paper);font-weight:600}
+.gbar-nav .an svg,.anav-unten .an svg{--n-f:var(--nav-gold)}
+@media (max-width:699px){
+  body{padding-bottom:88px}
+  .anav-unten{position:fixed;z-index:45;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 12px));display:flex;justify-content:space-around;align-items:stretch;padding:4px 6px;border:1px solid var(--rule);border-radius:30px;background:var(--bg2);box-shadow:0 10px 30px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.08);color:var(--muted);font:500 11px/1.1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:anav;transition:transform .3s cubic-bezier(.2,.8,.3,1),opacity .2s linear,visibility 0s}
+  /* beim Runterscrollen gleitet sie nach unten weg und wird durchsichtig, damit nichts hinter der Leiste des Browsers hervorschaut */
+  .anav-unten.weg{transform:translateY(calc(100% + 16px));opacity:0;visibility:hidden;transition:transform .24s cubic-bezier(.5,0,.9,.6),opacity .18s linear .06s,visibility 0s linear .24s}
+  .anav-unten a,.anav-unten button{flex:1 1 0;min-width:0;min-height:52px;flex-direction:column;justify-content:center;gap:3px;padding:5px 0 4px}
+  .anav-unten span{font-size:10.5px;letter-spacing:-.005em}
+  .anav-unten svg{box-sizing:content-box;width:22px;height:22px;padding:4px 14px;border-radius:999px;transition:background .2s,stroke .2s}
+  .anav-unten .an svg{stroke:var(--nav-gold);stroke-width:2.1;background:color-mix(in srgb,var(--nav-gold) 16%,transparent)}
+  .anav-unten a:focus-visible,.anav-unten button:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-3px;border-radius:14px}
+}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))) and (color:color-mix(in srgb,red,blue)){.anav-unten{background:color-mix(in srgb,var(--bg2) 88%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}}
+@media (prefers-reduced-transparency:reduce){.anav-unten{background:var(--bg2)}}
+/* sehr schmal: Platz nach Wortlänge verteilen */
+@media (max-width:345px){.anav-unten a,.anav-unten button{flex:0 0 19%}.anav-unten [data-p="we"]{flex-basis:26%}.anav-unten [data-p="ser"],.anav-unten [data-p="mehr"]{flex-basis:18%}.anav-unten svg{padding-left:9px;padding-right:9px}}
+@media (min-width:700px){
+  :root{--gbar-h:64px}
+  .gbar{position:sticky;top:0;border-bottom:1px solid var(--rule)}
+  .gbar-in{gap:24px;padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .gbar-logo img{height:44px;margin-left:-10px}
+  .gbar-nav{flex:1 1 auto;min-width:0;height:100%;display:flex;align-items:stretch;gap:2px;overflow:hidden;color:var(--muted)}
+  .gbar-nav a,.gbar-nav button{position:relative;flex:none;gap:7px;padding:0 11px}
+  .gbar-nav svg{width:17px;height:17px}
+  .gbar-nav a:hover,.gbar-nav button:hover{color:var(--paper)}
+  .gbar-nav .an::after{content:"";position:absolute;left:11px;right:11px;bottom:-1px;height:2px;border-radius:2px;background:var(--nav-gold)}
+  .gbar-nav a:focus-visible,.gbar-nav button:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-6px;border-radius:10px}
+  .gbar-r{gap:10px;min-width:200px}
+  .season,.jahrnav{margin-right:4px}
+}
+@media (min-width:700px) and (max-width:899px){.gbar-in{gap:10px}.gbar-nav svg{display:none}.gbar-nav a,.gbar-nav button{padding:0 6px}.gbar-nav .an::after{left:6px;right:6px}}
+/* Handy quer: flachere Kopfleiste */
+@media (min-width:700px) and (max-height:480px){:root{--gbar-h:48px}.gbar-logo img{height:34px;margin-left:-8px}.dsw,.spoiler{width:30px;height:30px}}
+/* Stufen: feste Fensterbreiten, nichts wird gemessen – der rechte Block ist überall gleich breit. Was in der Leiste steht, entfällt im Blatt */
+.gbar-nav .zus{display:none}
+@media (min-width:1004px){.gbar-nav .zus[data-p="str"]{display:flex}.amehr li[data-k="str"]{display:none}}
+@media (min-width:1130px){.gbar-nav .zus[data-p="nah"]{display:flex}.amehr li[data-k="nah"]{display:none}}
+@media (min-width:1224px){.gbar-nav .zus[data-p="reg"]{display:flex}.amehr li[data-k="reg"]{display:none}}
+@media (min-width:1360px){.gbar-nav .zus[data-p="tv"]{display:flex}.amehr li[data-k="tv"]{display:none}}
+/* Blatt „Mehr“: am Handy von unten, ab 700 px Klappmenü rechts unter der Kopfleiste */
+.mehr-offen .amehr-hg,.mehr-offen .amehr{display:block}
+.amehr-hg{position:fixed;inset:0;z-index:120;background:rgba(10,9,8,.5);touch-action:none}
+.amehr{position:fixed;z-index:121;left:0;right:0;bottom:0;max-height:86vh;overflow:auto;overscroll-behavior:contain;padding:10px 18px calc(18px + env(safe-area-inset-bottom,0px));border-radius:22px 22px 0 0;background:var(--bg);color:var(--paper);box-shadow:0 -10px 40px rgba(0,0,0,.3);font:400 15px/1.4 "Inter",system-ui,sans-serif}
+.amehr-griff{width:40px;height:5px;margin:0 auto 10px;border-radius:5px;background:var(--rule-strong,var(--faint))}
+.amehr-kopf{display:flex;align-items:center;justify-content:space-between;margin:0 0 4px}
+.amehr-kopf h2{margin:0;font:400 26px/1 "Anton",Impact,"Arial Narrow",sans-serif;letter-spacing:.01em;text-transform:uppercase}
+.amehr-zu{width:40px;height:40px;margin:0;padding:0;border:1px solid var(--rule);border-radius:50%;background:none;color:var(--paper);font:400 20px/1 "Inter",system-ui,sans-serif;cursor:pointer}
+.amehr h3{margin:14px 0 6px;font:600 12.5px/1 "Inter",system-ui,sans-serif;color:var(--muted)}
+.amehr ul{display:flex;flex-direction:column;gap:1px;margin:0;padding:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden;list-style:none;background:linear-gradient(var(--rule),var(--rule)),var(--bg2)}
+.amehr li{background:var(--bg2)}
+.amehr ul a{display:flex;align-items:center;gap:14px;min-height:52px;padding:6px 14px;color:var(--paper);line-height:1.3;text-decoration:none}
+.amehr ul a:hover,.amehr ul a:focus-visible{background:color-mix(in srgb,var(--paper) 6%,transparent)}
+.amehr ul a:focus-visible{outline:2px solid var(--nav-gold);outline-offset:-2px;border-radius:14px}
+.amehr ul a::after{content:"›";margin-left:auto;color:var(--faint);font-size:22px}
+.amehr ul svg{width:22px;height:22px;stroke:var(--nav-gold)}
+.amehr ul b{display:block;font-size:15px;font-weight:600}
+.amehr ul small{display:block;font-size:12.5px;color:var(--muted)}
+.amehr .klein{margin:14px 2px 0;font-size:13px}
+.amehr .klein a{color:var(--muted)}
+/* die Seite hinter dem Blatt scrollt nicht mit */
+@media (max-width:699px){.mehr-offen{overflow:hidden}.mehr-offen body{overflow:visible}}
+@media (min-width:700px){
+  .amehr-hg{background:none}
+  .amehr{left:auto;right:max(20px,env(safe-area-inset-right,0px),calc((100vw - 1440px)/2 + 20px));bottom:auto;top:calc(var(--gbar-ges) + 8px);width:380px;max-height:calc(100vh - var(--gbar-ges) - 24px);padding:8px 14px 14px;border:1px solid var(--rule);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.22)}
+  .amehr-griff,.amehr-kopf{display:none}
+}
+/* Seitenwechsel: kurz überblenden, Kopfleiste und Pille bleiben stehen */
+@view-transition{navigation:auto}
+::view-transition-group(gbar),::view-transition-group(anav){animation:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+/* ═══ Navigation: Ende ═══ */
+/* Startseite: Die Kopfleiste klebt in jeder Breite, direkt darunter die Filterzeile (--kopf-h = Höhe beider, setzt kopfMessen()) */
+.gbar{position:sticky;top:0}
+.kopf{position:sticky;top:var(--gbar-ges);z-index:50;background:var(--bg);border-bottom:1px solid var(--rule)}
 /* Hintergrund und Linie über die ganze Fensterbreite: als Schatten, damit die Seite nicht breiter wird */
 .kopf::before{content:"";position:absolute;inset:0 0 -1px;z-index:-1;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg),0 1px 0 100vmax var(--kopf-linie);clip-path:inset(0 -100vmax -1px)}
 /* Text im festen Kopf nicht markierbar: Markieren ließ die Seite in Chromium um 500–1.300 px nach oben springen */
 #kopf{-webkit-user-select:none;user-select:none}
-.kopf.ohne-filter .nav{border-bottom-color:transparent}
-
-/* Masthead */
-.mast{position:relative;display:flex;align-items:flex-end;justify-content:space-between;padding:32px 0 14px;border-bottom:3px solid var(--paper)}
-.mast h1{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:clamp(42px,7.5vw,72px);line-height:.9;text-transform:uppercase;position:relative;width:max-content;padding-bottom:.62em;transform-origin:0 0}
-/* Wortmarke: Buchstaben folgen der Ideallinie */
-.mk-word{display:flex;align-items:flex-end;letter-spacing:.012em}
-.mk-word i{font-style:normal;display:inline-block;transform-origin:50% 60%}
-.mk-word i:nth-child(1){transform:rotate(10.1deg) translateY(-.036em)}
-.mk-word i:nth-child(2){transform:rotate(3.2deg)  translateY(.036em)}
-.mk-word i:nth-child(3){transform:rotate(-3.2deg) translateY(.036em)}
-.mk-word i:nth-child(4){transform:rotate(-10.1deg) translateY(-.036em)}
-.mk-line{position:absolute;left:0;top:1.04em;width:100%;height:auto;aspect-ratio:234/30;overflow:visible}
 /* Text der Hauptüberschrift: für Sehende unsichtbar (das Logo steht dafür), für Screenreader und Suchmaschinen lesbar */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;text-transform:none}
-.mast-r{text-align:right;font-size:10.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;line-height:1.7}
-.mast-r b{color:var(--paper);font-weight:600}
-.mast-z2{min-height:1.7em}
-/* Design-Knopf ☀/☾: links neben der Jahreszahl, in einer Zeile mit ihr (bleibt im kompakten Kopf sichtbar).
-   Im dunklen Design die Sonne, im hellen der Mond; der Rand oben und unten gleicht die Höhe der Zeile aus (Jahreszahl bleibt, wo sie war) */
-.dsw{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;padding:0;border:1px solid var(--rule-strong);border-radius:999px;background:none;color:var(--paper);cursor:pointer;vertical-align:middle;transition:border-color .15s}
-.dsw svg{width:16px;height:16px}
-.dsw:hover{border-color:var(--paper)}
-.dsw:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
-:root[data-design="hell"] .dsw-sonne,:root:not([data-design="hell"]) .dsw-mond{display:none}
-.dswz{display:inline-flex;align-items:center;white-space:nowrap;vertical-align:middle}
-.mast-r .dsw{width:26px;height:26px;margin:-2px 8px -2px 6px;color:var(--muted)}
-.mast-r .dsw svg{width:15px;height:15px}
-.mast-r .dsw:hover{color:var(--paper)}
+/* Jahresumschalter: Platz der Pfeile bis renderSeason(), damit das Jahr nicht springt; „vorläufiger Kalender“ steht unter der
+   Jahreszahl, ohne die Kopfleiste breiter oder höher zu machen */
+.js .season>.ss-yr:only-child{margin:0 26px}
+.ss-btn{background:none;border:0;color:var(--paper);font-size:21px;line-height:1;cursor:pointer;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;font-family:inherit}
+.ss-btn:not(:disabled):hover{color:var(--paper)}
+.ss-btn:disabled{color:var(--faint);opacity:.3;cursor:default}
+.season.ss-off .ss-btn{visibility:hidden}
+.ss-prov{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:1px;font-size:8px;line-height:1;letter-spacing:.06em;color:var(--gold)}
 
 /* On-Air */
 .onair{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-bottom:1px solid var(--rule);min-height:50px}
 .onair>*{white-space:nowrap}
 @media(max-width:640px){.onair{flex-direction:column;align-items:flex-start;gap:7px}.onair>*{white-space:normal}}
 .onair::-webkit-scrollbar{display:none}
-.jumpnow{position:fixed;left:50%;bottom:22px;z-index:60;transform:translateX(-50%) translateY(14px);
+.jumpnow{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:60;transform:translateX(-50%) translateY(14px);
   background:var(--sig);color:var(--auf-sig);border:0;border-radius:999px;padding:11px 20px;cursor:pointer;
   font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.09em;text-transform:uppercase;
   box-shadow:0 6px 22px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
 .jumpnow.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+/* Handy: über der Pille; ist sie weggeglitten (.tief), rutscht der Knopf nach */
+@media(max-width:699px){.jumpnow{bottom:calc(94px + env(safe-area-inset-bottom,0px));transition:opacity .18s,transform .28s cubic-bezier(.2,.8,.3,1)}.jumpnow.on.tief{transform:translateX(-50%) translateY(72px)}}
 .onair::-webkit-scrollbar{display:none}
 .onair-lab{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:13px;letter-spacing:.1em;display:flex;align-items:center;gap:7px;flex-shrink:0;text-transform:uppercase}
-.season{display:inline-flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;vertical-align:middle}
-.mast-r .ss-yr{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:23px;line-height:1;color:var(--gold);font-weight:400;letter-spacing:.03em;padding:0 3px}
-.ss-btn{background:none;border:0;color:var(--paper);font-size:21px;line-height:1;cursor:pointer;min-width:34px;min-height:36px;margin:-9px -4px;padding:0;font-family:inherit}
-.ss-btn:not(:disabled):hover{color:var(--paper)}
-.ss-btn:disabled{color:var(--faint);opacity:.3;cursor:default}
-.season.ss-off .ss-btn{visibility:hidden}
-.ss-prov{flex-basis:100%;text-align:right;font-size:9px;letter-spacing:.14em;color:var(--gold);margin-top:3px}
 .seasonnote{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.03em;line-height:1.7;margin:22px 0 6px;padding:10px 12px;border:1px dashed var(--rule-strong);border-radius:4px}
 .seasonnote b{color:var(--paper);font-weight:500}
 .linkbtn{background:none;border:0;padding:0;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
@@ -152,12 +231,6 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .onair-bar{display:inline-block;width:4px;height:13px;vertical-align:middle;margin-right:7px;border-radius:1px}
 .onair-we{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;color:var(--gold);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
 .onair-we:hover,.onair-we:focus-visible{color:var(--paper);text-decoration-color:currentColor}
-
-/* Nav */
-.nav{display:flex;gap:26px;padding:14px 0 0;border-bottom:1px solid var(--rule)}
-.tab{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:0 0 12px;position:relative;transition:color .15s}
-.tab:hover{color:var(--paper)} .tab.on{color:var(--paper)}
-.tab.on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--gold-fl)}
 
 /* Filterbar */
 .filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px 0 2px}
@@ -388,16 +461,7 @@ a.calbtn{line-height:normal;text-decoration:none}
 .res-note{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);padding:7px 0 2px;letter-spacing:.04em}
 .sess-flat{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);padding:6px 0 0 30px;letter-spacing:.03em}
 
-/* Spoilerschutz: Schalter in der Tab-Zeile, verdeckte Sieger und Wertungen */
-.spoiler{margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:0 0 12px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap;transition:color .15s}
-.spoiler:hover{color:var(--paper)}
-.spoiler svg{width:17px;height:17px;flex-shrink:0}
-.spoiler .sp-zu{display:none}
-.spoiler.an{color:var(--gold)} .spoiler.an .sp-auf{display:none} .spoiler.an .sp-zu{display:inline}
-.sp-sw{position:relative;width:24px;height:13px;border-radius:999px;border:1px solid currentColor;flex-shrink:0}
-.sp-sw::after{content:"";position:absolute;top:2px;left:2px;width:7px;height:7px;border-radius:50%;background:currentColor;transition:transform .15s}
-.spoiler.an .sp-sw{background:var(--schalter-an)}
-.spoiler.an .sp-sw::after{transform:translateX(11px)}
+/* Spoilerschutz: verdeckte Sieger und Wertungen */
 .aufdecken{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gknopf-rand);background:var(--gknopf);border-radius:12px;padding:3px 9px;margin-top:5px;text-align:left;transition:border-color .15s,background .15s}
 .aufdecken:hover{border-color:var(--gold-fl);background:var(--gknopf-hover)}
 .ser-round .aufdecken,.std-block .aufdecken{margin-top:0}
@@ -545,8 +609,7 @@ a.calbtn{line-height:normal;text-decoration:none}
 
 footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);letter-spacing:.05em;line-height:1.9}
 
-/* Schmale (und sehr niedrige) Bildschirme: fest bleiben nur Logozeile, Tabs und Filter.
-   Datumszeile und Beschriftung blenden beim Scrollen aus, die Live-Info steht in der Zeitleiste. */
+/* Schmale (und sehr niedrige) Bildschirme: Filterzeile flacher, ohne Beschriftung */
 @media(max-width:899px),(max-height:599px){
   .filterbar{padding:8px 0 6px}
   .filterbar .fl-lab{display:none}
@@ -555,23 +618,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   .grp-an{flex:1 1 auto;justify-content:center;gap:5px;padding:0 7px;font-size:11px}
   .grp-an::before{display:none}
   .grp-z{right:4px}
-  .mast{padding:22px 0 12px}
-  .kopf .onair{display:none}
   .jetzt{display:flex}
-  .nav{padding-top:8px}
-  .tab{padding-bottom:8px}
 }
-/* Breit, aber niedrig (Handy quer): Tabs und Gruppen nebeneinander in einer Zeile */
-@media(max-height:599px) and (min-width:700px){
-  .kopf{display:flex;flex-wrap:wrap;align-items:stretch}
-  .kopf>.mast,.kopf>.onair{flex:0 0 100%}
-  .kopf>.nav{flex:0 0 auto;padding-right:18px}
-  .kopf>.filterbar{flex:1 1 0;min-width:0;border-bottom:1px solid var(--rule)}
-  .grp-n-l{display:none} .grp-n-s{display:inline}
-}
+/* Breit, aber niedrig (Handy quer): kurze Gruppennamen */
+@media(max-height:599px) and (min-width:700px){.grp-n-l{display:none} .grp-n-s{display:inline}}
 
 @media(max-width:640px){
-  #app{padding:0 16px 110px} .nav{gap:18px} .tab{font-size:13px}
+  #app{padding:0 max(16px,env(safe-area-inset-right,0px)) 110px max(16px,env(safe-area-inset-left,0px))}
   .wk-top{grid-template-columns:58px 1fr}
   .ev-name{font-size:15px}
   .sess-row{grid-template-columns:16px minmax(0,1fr) auto auto 24px;gap:7px;font-size:10.5px}
@@ -592,28 +645,21 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   .rl-x{font-size:13px}
   .tv-c{display:block;min-width:0;margin-bottom:2px}
   .tv-note{padding-left:0}
-  .spoiler .sp-l,.spoiler .sp-sw{display:none}
-  /* Trefferfläche mindestens 24 px breit; der negative Rand hält Auge und Reiter an ihrem Platz (Abstand am letzten Reiter statt am Auge) */
-  .spoiler{padding-left:4px;padding-right:4px;margin:0 -4px} .tab[data-v="rules"]{margin-right:auto}
 }
-/* Sehr schmal (320 px): Tabs und Gruppen etwas kleiner, damit alles in je eine Zeile passt */
+/* Sehr schmal (320 px): Gruppen etwas kleiner, damit alle in eine Zeile passen */
 @media(max-width:359px){
-  .nav{gap:10px} .tab{font-size:12px;white-space:nowrap}
-  .spoiler svg{width:15px;height:15px} .spoiler{padding-left:5px;padding-right:5px;margin:0 -5px}
   .grp-an{font-size:10px;gap:3px;padding:0 5px}
 }
 
 /* ── Deep-Link / PWA ── */
-.installbtn{display:none;margin-top:7px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--paper);border:1px solid var(--rule-strong);padding:4px 9px;align-items:center;gap:6px}
-.installbtn:hover{border-color:var(--paper)}
 .calbtn+.calbtn{margin-left:8px}
 .ev.flash,.sess.flash{animation:evflash 1.8s ease-out}
 @keyframes evflash{0%{background:color-mix(in srgb,var(--sig) 16%,transparent)}100%{background:transparent}}
-/* ═══ Seitenleiste am PC (ab 1.180 px, nur Reiter „Aktuell“) ═══
+/* ═══ Seitenleiste am PC (ab 1.180 px, nur Ansicht „Kalender“) ═══
    Die App wird bis 1.440 px breit. Die Leiste (#seite) entsteht per Skript erst ab 1.180 px; mit ihr ist #app ein Raster:
-   links die Zeitleiste, rechts 340 px Seitenleiste, 44 px Abstand. Andere Reiter: eine Spalte über die volle Breite.
-   Die Leiste beginnt direkt unter den Reitern – die Filterzeile im Kopf bleibt in der linken Spalte, rechts davon ist der
-   Kopf durchsichtig und lässt Klicks durch. --fb-h (Höhe der Filterzeile) setzt kopfMessen(). */
+   links die Zeitleiste, rechts 340 px Seitenleiste, 44 px Abstand. Andere Ansichten: eine Spalte über die volle Breite.
+   Die Leiste beginnt direkt unter der Kopfleiste – die Filterzeile bleibt in der linken Spalte, rechts davon ist sie
+   durchsichtig und lässt Klicks durch. --fb-h (Höhe der Filterzeile) setzt kopfMessen(). */
 #seite{display:none}
 @media(min-width:1180px){
   #app{max-width:1440px}
@@ -855,20 +901,30 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 </style>
 </head>
 <body>
+<!-- navkopf:anfang -->
+<header class="gbar"><div class="gbar-in">
+  <svg class="n-sym" width="0" height="0" aria-hidden="true"><symbol id="n-kal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol><symbol id="n-we" viewBox="0 0 24 24"><path d="M5 21.5V3.5"/><rect x="5" y="4" width="14" height="9.5" rx=".5"/><path class="n-f" d="M5 4h3.5v4.75H5zM12 4h3.5v4.75H12zM8.5 8.75H12v4.75H8.5zM15.5 8.75H19v4.75h-3.5z"/></symbol><symbol id="n-ser" viewBox="0 0 24 24"><path d="M12 3.5 21 8l-9 4.5L3 8z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16l9 4.5 9-4.5"/></symbol><symbol id="n-wer" viewBox="0 0 24 24"><path d="M3.5 20.5h17M9 20.5V9.5h6v11M3.5 20.5v-7h5.5M15 20.5v-5h5.5v5"/></symbol><symbol id="n-mehr" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></symbol><symbol id="n-str" viewBox="0 0 24 24"><path d="M3 15V9c0-1.7 1.3-3 3-3h12c1.7 0 3 1.3 3 3s-1.3 3-3 3h-4.5c-1.1 0-2 .9-2 2s.9 2 2 2H18c.8 0 1.5.7 1.5 1.5S18.8 19 18 19H7c-2.2 0-4-1.8-4-4z"/><path d="M8 17.3v3.4"/></symbol><symbol id="n-nah" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="n-reg" viewBox="0 0 24 24"><path d="M6 3.5h9l3 3v14H6z"/><path d="M9 10h6M9 14h6M9 18h3"/></symbol><symbol id="n-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M8 21h8M12 17v4"/></symbol><symbol id="n-kv" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></symbol><symbol id="n-test" viewBox="0 0 24 24"><path d="M4 12h3l2-5 4 10 2-5h5"/></symbol><symbol id="n-sz" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="n-aen" viewBox="0 0 24 24"><path d="M4 7h12l-3-3M20 17H8l3 3"/></symbol></svg>
+  <h1><a class="gbar-logo" href="./"><img class="logo-d" src="logo-apex-klein.png" alt="" width="480" height="270"><img class="logo-h" src="logo-apex-klein-hell.png" alt="" width="480" height="270"><span class="vh" id="kopf-h1">APEX – Motorsport-Kalender 2027</span></a></h1>
+  <nav class="gbar-nav" aria-label="Hauptnavigation">
+    <a href="./" data-p="kal" class="an" aria-current="page"><svg aria-hidden="true"><use href="#n-kal"/></svg><span>Kalender</span></a>
+    <a href="dieses-wochenende/" data-p="we"><svg aria-hidden="true"><use href="#n-we"/></svg><span>Wochenende</span></a>
+    <a href="serien/" data-p="ser"><svg aria-hidden="true"><use href="#n-ser"/></svg><span>Serien</span></a>
+    <a href="#v=standings" data-p="wer"><svg aria-hidden="true"><use href="#n-wer"/></svg><span>Wertung</span></a>
+    <a href="strecken/" data-p="str" class="zus"><svg aria-hidden="true"><use href="#n-str"/></svg><span>Strecken</span></a>
+    <a href="in-der-naehe/" data-p="nah" class="zus"><svg aria-hidden="true"><use href="#n-nah"/></svg><span>In der Nähe</span></a>
+    <a href="#v=rules" data-p="reg" class="zus"><svg aria-hidden="true"><use href="#n-reg"/></svg><span>Regeln</span></a>
+    <a href="motorsport-im-tv/" data-p="tv" class="zus"><svg aria-hidden="true"><use href="#n-tv"/></svg><span>Wo schauen?</span></a>
+    <button type="button" data-p="mehr" aria-haspopup="dialog" aria-expanded="false"><svg aria-hidden="true"><use href="#n-mehr"/></svg><span>Mehr</span></button>
+  </nav>
+  <div class="gbar-r">
+      <button class="spoiler" id="spoiler" role="switch" type="button" aria-checked="false" aria-label="Ergebnisse verbergen" title="Ergebnisse verbergen" onclick="spoilerUmschalten()"><svg class="sp-auf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><svg class="sp-zu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 8.2C3 10 2 12 2 12s3.6 6.5 10 6.5c1.9 0 3.5-.6 4.9-1.4M9.6 5.8c.8-.2 1.6-.3 2.4-.3 6.4 0 10 6.5 10 6.5s-.9 1.6-2.5 3.3M3 3l18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="dsw" id="dsw" onclick="designUmschalten()" type="button" aria-label="Helles Design" title="Helles Design"><svg class="dsw-sonne" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="dsw-mond" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button>
+      <span class="season" id="season"><b class="ss-yr">2027</b></span>
+  </div>
+</div></header>
+<!-- navkopf:ende -->
 <div id="app">
   <div class="kopf" id="kopf">
-  <header class="mast">
-    <h1><span class="mk-word" aria-hidden="true"><i>A</i><i>P</i><i>E</i><i>X</i></span><svg class="mk-line" viewBox="3 3 234 30" aria-hidden="true"><g fill="none" stroke-width="7.4" stroke-linecap="butt"><path d="M5.00,8.00 L5.74,8.25 L6.47,8.51 L7.21,8.76 L7.95,9.01 L8.69,9.25 L9.43,9.50 L10.17,9.74 L10.91,9.99 L11.65,10.23 L12.39,10.46 L13.14,10.70 L13.88,10.94 L14.63,11.17 L15.38,11.40" stroke="var(--sig)"/><path d="M15.38,11.40 L16.13,11.63 L16.87,11.86 L17.62,12.09 L18.38,12.31 L19.13,12.53 L19.88,12.75 L20.63,12.97 L21.39,13.19 L22.14,13.41 L22.90,13.62 L23.65,13.84 L24.41,14.05 L25.17,14.26 L25.93,14.46" stroke="var(--paper)"/><path d="M25.93,14.46 L26.69,14.67 L27.45,14.87 L28.21,15.07 L28.97,15.27 L29.73,15.47 L30.50,15.67 L31.26,15.87 L32.03,16.06 L32.79,16.25 L33.56,16.44 L34.33,16.63 L35.09,16.82 L35.86,17.00 L36.63,17.18" stroke="var(--sig)"/><path d="M36.63,17.18 L37.40,17.37 L38.17,17.54 L38.94,17.72 L39.72,17.90 L40.49,18.07 L41.26,18.25 L42.04,18.42 L42.81,18.59 L43.59,18.75 L44.36,18.92 L45.14,19.08 L45.92,19.25 L46.69,19.41 L47.47,19.56" stroke="var(--paper)"/><path d="M47.47,19.56 L48.25,19.72 L49.03,19.88 L49.81,20.03 L50.59,20.18 L51.37,20.33 L52.16,20.48 L52.94,20.63 L53.72,20.77 L54.51,20.92 L55.29,21.06 L56.07,21.20 L56.86,21.33 L57.65,21.47 L58.43,21.61" stroke="var(--sig)"/><path d="M58.43,21.61 L59.22,21.74 L60.01,21.87 L60.79,22.00 L61.58,22.13 L62.37,22.25 L63.16,22.38 L63.95,22.50 L64.74,22.62 L65.53,22.74 L66.32,22.85 L67.11,22.97 L67.90,23.08 L68.70,23.20 L69.49,23.31" stroke="var(--paper)"/><path d="M69.49,23.31 L70.28,23.41 L71.08,23.52 L71.87,23.63 L72.67,23.73 L73.46,23.83 L74.26,23.93 L75.05,24.03 L75.85,24.13 L76.64,24.22 L77.44,24.31 L78.24,24.40 L79.03,24.49 L79.83,24.58 L80.63,24.67" stroke="var(--sig)"/><path d="M80.63,24.67 L81.43,24.75 L82.23,24.83 L83.03,24.91 L83.82,24.99 L84.62,25.07 L85.42,25.15 L86.22,25.22 L87.02,25.29 L87.83,25.36 L88.63,25.43 L89.43,25.50 L90.23,25.56 L91.03,25.63 L91.83,25.69" stroke="var(--paper)"/><path d="M91.83,25.69 L92.64,25.75 L93.44,25.81 L94.24,25.86 L95.04,25.92 L95.85,25.97 L96.65,26.02 L97.45,26.07 L98.26,26.12 L99.06,26.16 L99.86,26.21 L100.67,26.25 L101.47,26.29 L102.28,26.33 L103.08,26.37" stroke="var(--sig)"/><path d="M103.08,26.37 L103.89,26.40 L104.69,26.44 L105.50,26.47 L106.30,26.50 L107.11,26.53 L107.91,26.55 L108.72,26.58 L109.52,26.60 L110.33,26.63 L111.13,26.65 L111.94,26.66 L112.75,26.68 L113.55,26.69 L114.36,26.71" stroke="var(--paper)"/><path d="M114.36,26.71 L115.16,26.72 L115.97,26.73 L116.78,26.74 L117.58,26.74 L118.39,26.75 L119.19,26.75 L120.00,26.75 L120.81,26.75 L121.61,26.75 L122.42,26.74 L123.22,26.74 L124.03,26.73 L124.84,26.72 L125.64,26.71" stroke="var(--sig)"/><path d="M125.64,26.71 L126.45,26.69 L127.25,26.68 L128.06,26.66 L128.87,26.65 L129.67,26.63 L130.48,26.60 L131.28,26.58 L132.09,26.55 L132.89,26.53 L133.70,26.50 L134.50,26.47 L135.31,26.44 L136.11,26.40 L136.92,26.37" stroke="var(--paper)"/><path d="M136.92,26.37 L137.72,26.33 L138.53,26.29 L139.33,26.25 L140.14,26.21 L140.94,26.16 L141.74,26.12 L142.55,26.07 L143.35,26.02 L144.15,25.97 L144.96,25.92 L145.76,25.86 L146.56,25.81 L147.36,25.75 L148.17,25.69" stroke="var(--sig)"/><path d="M148.17,25.69 L148.97,25.63 L149.77,25.56 L150.57,25.50 L151.37,25.43 L152.17,25.36 L152.98,25.29 L153.78,25.22 L154.58,25.15 L155.38,25.07 L156.18,24.99 L156.97,24.91 L157.77,24.83 L158.57,24.75 L159.37,24.67" stroke="var(--paper)"/><path d="M159.37,24.67 L160.17,24.58 L160.97,24.49 L161.76,24.40 L162.56,24.31 L163.36,24.22 L164.15,24.13 L164.95,24.03 L165.74,23.93 L166.54,23.83 L167.33,23.73 L168.13,23.63 L168.92,23.52 L169.72,23.41 L170.51,23.31" stroke="var(--sig)"/><path d="M170.51,23.31 L171.30,23.20 L172.10,23.08 L172.89,22.97 L173.68,22.85 L174.47,22.74 L175.26,22.62 L176.05,22.50 L176.84,22.38 L177.63,22.25 L178.42,22.13 L179.21,22.00 L179.99,21.87 L180.78,21.74 L181.57,21.61" stroke="var(--paper)"/><path d="M181.57,21.61 L182.35,21.47 L183.14,21.33 L183.93,21.20 L184.71,21.06 L185.49,20.92 L186.28,20.77 L187.06,20.63 L187.84,20.48 L188.63,20.33 L189.41,20.18 L190.19,20.03 L190.97,19.88 L191.75,19.72 L192.53,19.56" stroke="var(--sig)"/><path d="M192.53,19.56 L193.31,19.41 L194.08,19.25 L194.86,19.08 L195.64,18.92 L196.41,18.75 L197.19,18.59 L197.96,18.42 L198.74,18.25 L199.51,18.07 L200.28,17.90 L201.06,17.72 L201.83,17.54 L202.60,17.37 L203.37,17.18" stroke="var(--paper)"/><path d="M203.37,17.18 L204.14,17.00 L204.91,16.82 L205.67,16.63 L206.44,16.44 L207.21,16.25 L207.97,16.06 L208.74,15.87 L209.50,15.67 L210.27,15.47 L211.03,15.27 L211.79,15.07 L212.55,14.87 L213.31,14.67 L214.07,14.46" stroke="var(--sig)"/><path d="M214.07,14.46 L214.83,14.26 L215.59,14.05 L216.35,13.84 L217.10,13.62 L217.86,13.41 L218.61,13.19 L219.37,12.97 L220.12,12.75 L220.87,12.53 L221.62,12.31 L222.38,12.09 L223.13,11.86 L223.87,11.63 L224.62,11.40" stroke="var(--paper)"/><path d="M224.62,11.40 L225.37,11.17 L226.12,10.94 L226.86,10.70 L227.61,10.46 L228.35,10.23 L229.09,9.99 L229.83,9.74 L230.57,9.50 L231.31,9.25 L232.05,9.01 L232.79,8.76 L233.53,8.51 L234.26,8.25 L235.00,8.00" stroke="var(--sig)"/></g><circle cx="120.0" cy="26.8" r="4.4" fill="none" stroke="var(--gold-fl)" stroke-width="1.7"/><circle cx="120.0" cy="26.8" r="1.9" fill="var(--gold-fl)"/></svg> <span class="vh" id="kopf-h1">APEX – Motorsport-Kalender 2027</span></h1>
-    <div class="mast-r"><span class="mast-lab">Motorsport-Kalender</span> <span class="dswz"><button class="dsw" id="dsw" type="button" aria-label="Helles Design" title="Helles Design" onclick="designUmschalten()"><svg class="dsw-sonne" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="dsw-mond" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button><span class="season" id="season"><b class="ss-yr">2027</b></span></span><div class="mast-z2"><span id="mast-date"></span><button class="installbtn" id="installbtn" onclick="installApp()">⤓ APEX installieren</button></div></div>
-  </header>
-  <nav class="nav">
-    <button class="tab on" data-v="upcoming" onclick="setView('upcoming')">Aktuell</button>
-    <button class="tab" data-v="series" onclick="setView('series')">Serien</button>
-    <button class="tab" data-v="standings" onclick="setView('standings')">Wertung</button>
-    <button class="tab" data-v="tv" onclick="setView('tv')">Wo schauen?</button>
-    <button class="tab" data-v="rules" onclick="setView('rules')">Regeln</button>
-    <button class="spoiler" id="spoiler" role="switch" aria-checked="false" aria-label="Ergebnisse verbergen" title="Ergebnisse verbergen" onclick="spoilerUmschalten()"><svg class="sp-auf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><svg class="sp-zu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 8.2C3 10 2 12 2 12s3.6 6.5 10 6.5c1.9 0 3.5-.6 4.9-1.4M9.6 5.8c.8-.2 1.6-.3 2.4-.3 6.4 0 10 6.5 10 6.5s-.9 1.6-2.5 3.3M3 3l18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sp-l">Ergebnisse verbergen</span><span class="sp-sw" aria-hidden="true"></span></button>
-  </nav>
   <div class="filterbar" id="filterbar"></div>
   </div>
   <main>
@@ -924,9 +980,40 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 APEX · Saison <span id="fuss-saison">2027</span> · 26 Serien<span id="datenstand"></span><br>
     Alle Zeiten in deutscher Zeit (MEZ/MESZ), ohne Gewähr — Startzeiten künftiger Rennen können sich noch verschieben.<br>
     <a class="legal-link ordner" href="serien/">Alle Serien</a> · <a class="legal-link ordner" href="strecken/">Alle Strecken</a> · <a class="legal-link ordner" href="dieses-wochenende/">Dieses Wochenende</a> · <a class="legal-link ordner" href="in-der-naehe/">In der Nähe</a> · <a class="legal-link ordner" href="aenderungen/">Änderungen</a> · <a class="legal-link ordner" href="kalender/">Kalender verbinden</a> ·
-    <span id="fuss-sz" hidden><a class="legal-link"></a> · </span><a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a>
+    <span id="fuss-sz" hidden><a class="legal-link"></a> · </span><a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a><span id="installbtn" hidden> · <button class="legal-link" type="button" onclick="installApp()">APEX installieren</button></span>
   </footer>
 </div>
+<!-- navende:anfang -->
+<nav class="anav-unten" aria-label="Hauptnavigation">
+  <a href="./" data-p="kal" class="an" aria-current="page"><svg aria-hidden="true"><use href="#n-kal"/></svg><span>Kalender</span></a>
+  <a href="dieses-wochenende/" data-p="we"><svg aria-hidden="true"><use href="#n-we"/></svg><span>Wochenende</span></a>
+  <a href="serien/" data-p="ser"><svg aria-hidden="true"><use href="#n-ser"/></svg><span>Serien</span></a>
+  <a href="#v=standings" data-p="wer"><svg aria-hidden="true"><use href="#n-wer"/></svg><span>Wertung</span></a>
+  <button type="button" data-p="mehr" aria-haspopup="dialog" aria-expanded="false"><svg aria-hidden="true"><use href="#n-mehr"/></svg><span>Mehr</span></button>
+</nav>
+<div class="amehr-hg"></div>
+<div class="amehr" role="dialog" aria-modal="true" aria-label="Mehr">
+  <div class="amehr-griff" aria-hidden="true"></div>
+  <div class="amehr-kopf"><h2>Mehr</h2><button class="amehr-zu" type="button" aria-label="Schließen">×</button></div>
+  <ul>
+    <li><a href="kalender/"><svg aria-hidden="true"><use href="#n-kv"/></svg><span><b>Kalender verbinden</b><small>Alle Termine im eigenen Kalender</small></span></a></li>
+  </ul>
+  <h3>Entdecken</h3>
+  <ul>
+    <li data-k="str"><a href="strecken/"><svg aria-hidden="true"><use href="#n-str"/></svg><span><b>Strecken</b><small>Alle Rennstrecken mit ihren Terminen</small></span></a></li>
+    <li data-k="nah"><a href="in-der-naehe/"><svg aria-hidden="true"><use href="#n-nah"/></svg><span><b>In der Nähe</b><small>Strecken nach Entfernung (Luftlinie)</small></span></a></li>
+    <li><a href="testfahrten/"><svg aria-hidden="true"><use href="#n-test"/></svg><span><b>Testfahrten</b><small>Alle Tests der Saison</small></span></a></li>
+  </ul>
+  <h3>Wissen</h3>
+  <ul>
+    <li data-k="tv"><a href="motorsport-im-tv/"><svg aria-hidden="true"><use href="#n-tv"/></svg><span><b>Wo schauen?</b><small>Motorsport im TV und Stream</small></span></a></li>
+    <li data-k="reg"><a href="#v=rules"><svg aria-hidden="true"><use href="#n-reg"/></svg><span><b>Regeln</b><small>Die Regeln jeder Serie kurz erklärt</small></span></a></li>
+    <li><a href="saison-2027/"><svg aria-hidden="true"><use href="#n-sz"/></svg><span><b>Saison 2027</b><small>Saisonstarts und Neuerungen</small></span></a></li>
+    <li><a href="aenderungen/"><svg aria-hidden="true"><use href="#n-aen"/></svg><span><b>Änderungen</b><small>Verschobene und neue Termine</small></span></a></li>
+  </ul>
+  <p class="klein"><a href="datenschutz/" rel="nofollow">Datenschutz</a></p>
+</div>
+<!-- navende:ende -->
 
 <script>
 /* ═══════ DATEN ═══════
@@ -1254,9 +1341,6 @@ function renderSeason(){
     (seasonIsProv(SEASON)?`<span class="ss-prov">vorläufiger Kalender</span>`:"");
   /* Fußzeile: nur die gezeigte Saison, keine Doppelangabe der Jahre */
   const fs=document.getElementById("fuss-saison"); if(fs)fs.textContent=String(SEASON);
-  /* Der Hinweis „vorläufiger Kalender“ ändert die Höhe des festen Bands – sofort neu messen,
-     damit Sprünge danach (zumStart, gotoEvent) schon mit der neuen Kopfhöhe rechnen */
-  if(BEREIT)kopfMessen();
 }
 function stepSeason(d){
   const ys=seasonsAll(), i=ys.indexOf(SEASON), n=ys[i+d];
@@ -1812,7 +1896,7 @@ function onAirHTML(schmal,ohneLink,frei){
     return `<span class="onair-lab idle">${fehlt?"Termine gerade nicht verfügbar":"Saison beendet"}</span>`+(frei?saisonZeile():"");
   }
 }
-/* „Als Nächstes“ / „Jetzt live“: zum Event in der Zeitleiste springen – vorher Tab „Aktuell“ und die Saison
+/* „Als Nächstes“ / „Jetzt live“: zum Event in der Zeitleiste springen – vorher Ansicht „Kalender“ und die Saison
    des Events –, aufklappen und die Session kurz hervorheben (i = Index der Session, null = ganzes Event) */
 function zuSession(sk,rd,sz,i){ gotoEvent(sk,rd,sz||undefined,false,i); }
 
@@ -2067,7 +2151,7 @@ function ergNeuZeichnen(e,rid){
 }
 function toggleEv(id){const el=document.getElementById("ev-"+id);klappen(el,!el.classList.contains("open"));}
 
-/* ═══════ TIMELINE (Aktuell) ═══════ */
+/* ═══════ TIMELINE (Kalender) ═══════ */
 const TEILEN_SVG='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 10.7 16.5 5.9M7.5 13.3l9 4.8" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="18" cy="5" r="2.7" fill="currentColor"/><circle cx="6" cy="12" r="2.7" fill="currentColor"/><circle cx="18" cy="19" r="2.7" fill="currentColor"/></svg>';
 /* Sieger mit mehreren Fahrern („Buemi/Hartley/Hirakawa“): Umbruch nur nach „/“ oder Leerzeichen, nie mitten im Namen
    (auch nicht am Bindestrich wie in „Al-Attiyah“) */
@@ -2393,7 +2477,7 @@ function aboFensterHTML(sk){
 }
 /* Android nur hier im Browser erkannt, nichts wird gesendet: Hinweiszeile zeigen, „iPhone / Apple Kalender“ ausblenden */
 function istAndroid(){return /android/i.test((navigator.userAgentData&&navigator.userAgentData.platform)||navigator.userAgent||"");}
-let ABO_VON=null, ABO_QR=null;   /* auslösender Knopf (Fokus kehrt zurück), geladenes QR-Skript */
+let ABO_VON=null, ABO_QR=null, ABO_WACHT=null;   /* auslösender Knopf (Fokus kehrt zurück), geladenes QR-Skript, Android-Zurück schließt */
 function aboFenster(){
   let v=document.getElementById("veil"); if(v)return v;
   v=document.createElement("div"); v.className="veil"; v.id="veil";
@@ -2439,12 +2523,12 @@ function aboAuf(von){
   const v=aboFenster(); ABO_VON=von;
   v.querySelector(".sheet").innerHTML=aboFensterHTML(von.dataset.abo);
   if(istAndroid()){v.querySelector(".android").hidden=false;v.querySelector("a.opt").hidden=true;}
-  v.classList.add("on"); aboQR(v);
+  v.classList.add("on"); ABO_WACHT=zurueckSchliesst(()=>{ABO_WACHT=null;aboZu();}); aboQR(v);
   const o=v.querySelector(".opt:not([hidden])"); if(o)o.focus();
 }
 function aboZu(){
   const v=document.getElementById("veil"); if(!v||!v.classList.contains("on"))return;
-  v.classList.remove("on");
+  v.classList.remove("on"); if(ABO_WACHT){const w=ABO_WACHT;ABO_WACHT=null;w.destroy();}
   const z=ABO_VON&&(ABO_VON.isConnected?ABO_VON:document.querySelector(`a[data-abo="${ABO_VON.dataset.abo}"]`)); if(z)z.focus();
 }
 /* QR-Code nur am PC (breite Ansicht mit Maus, wie qrMQ in serienseiten.js): Adresse der Anleitung zum Scannen mit dem Handy.
@@ -2850,7 +2934,7 @@ function renderStandings(){
 }
 
 /* ═══════ SEITENLEISTE ═══════
-   Am PC (ab 1.180 px Fensterbreite) steht im Reiter „Aktuell“ rechts neben der Zeitleiste eine Seitenleiste aus Kacheln
+   Am PC (ab 1.180 px Fensterbreite) steht in der Ansicht „Kalender“ rechts neben der Zeitleiste eine Seitenleiste aus Kacheln
    (seit 10.12.2026). Sie beginnt direkt unter den Reitern, klebt dort und scrollt für sich. Die Leiste entsteht
    erst, wenn das Fenster breit genug ist – Handy und Tablet bleiben unverändert. Reihenfolge und Sichtbarkeit der Kacheln
    und die gewählten Wertungen liegen nur lokal unter apex_leiste, die Favoriten (Namen wie in den Wertungstabellen) unter
@@ -3391,64 +3475,120 @@ function leisteEreignisse(seite){
 }
 
 /* ═══════ KOPFBEREICH ═══════
-   Der Kopf klebt oben (position:sticky) mit negativem top: Beim Scrollen gleitet die große
-   Logozeile nach oben, bis nur noch ein schmales Band übrig ist. Logo und Jahresumschalter
-   wandern dabei in dieses Band, das Logo schrumpft. Beschriftung und Datumszeile blenden aus
-   (gehören nicht in den festen Bereich); der Hinweis „vorläufiger Kalender“ bleibt sichtbar.
-   Die Höhe des Bands ergibt sich aus dem gemessenen Inhalt (Logo, Jahreszahl, Hinweis) plus
-   Abstand oben und unten – nichts wird abgeschnitten, der Kopf wird aber nicht höher als nötig.
-   Breit bleibt alles bis zum Serienfilter stehen, schmal die Logozeile, Tabs und Filter.
-   Nur transform/opacity – die Höhe des Kopfes ändert sich beim Scrollen nicht. */
-const KOMPAKT_MQ=(typeof window!=="undefined"&&window.matchMedia)?window.matchMedia("(max-width: 899px), (max-height: 599px)"):null;
-function istKompakt(){return !!(KOMPAKT_MQ&&KOMPAKT_MQ.matches);}
-const KOPF={D:0,dyLogo:0,sLogo:1,dyR:0,p:-1,fest:0};
-const KOPF_LUFT=8;                  /* Abstand im Band zum oberen Fensterrand und zur Linie darunter */
+   Oben klebt die Kopfleiste (.gbar), direkt darunter die Filterzeile (#kopf). KOPF.fest und --kopf-h = Höhe beider (Sprünge,
+   klebende Serienleiste), --fb-h = Höhe der Filterzeile: Die Seitenleiste beginnt am PC neben ihr, direkt unter der Kopfleiste. */
+const KOPF={fest:0};
 function kopfMessen(){
-  const kopf=document.getElementById("kopf"); if(!kopf||!kopf.querySelector)return;
-  const mast=kopf.querySelector(".mast"), logo=mast&&mast.querySelector("h1"), rechts=mast&&mast.querySelector(".mast-r"), ss=document.getElementById("season");
-  if(!mast||!logo||!rechts||!ss||!(mast.offsetHeight>0))return;
-  const kompakt=istKompakt();
-  const rand=3, zielLogo=kompakt?26:40;   /* Linie unter der Logozeile; sichtbare Höhe des Logos im Band */
-  /* Lage ohne Verschiebung messen (relativ zur Oberkante der Logozeile) */
-  logo.style.transform=""; rechts.style.transform="";
-  const m0=mast.getBoundingClientRect().top, lr=logo.getBoundingClientRect();
-  /* Umfang mehrerer Elemente (gedrehte Buchstaben ragen über das h1 hinaus) */
-  const umfang=els=>els.filter(Boolean).map(el=>el.getBoundingClientRect()).filter(r=>r.height>0)
-    .reduce((u,r)=>u?{top:Math.min(u.top,r.top),bottom:Math.max(u.bottom,r.bottom)}:{top:r.top,bottom:r.bottom},null);
-  const lv=umfang([...logo.querySelectorAll(".mk-word i,.mk-line")])||{top:lr.top,bottom:lr.bottom};
-  /* Im Band bleiben Jahreszahl (mit Pfeilen) und in vorläufigen Saisons der Hinweis darunter */
-  const rv=umfang([ss.querySelector(".ss-yr"),ss.querySelector(".ss-prov")])||ss.getBoundingClientRect();
-  const lh=lv.bottom-lv.top, rh=rv.bottom-rv.top, s=Math.min(1,zielLogo/lh);
-  const band=Math.ceil(rand+2*KOPF_LUFT+Math.max(lh*s,rh));  /* Höhe der festen Logozeile inkl. Linie */
-  const mh=mast.offsetHeight, D=Math.max(0,mh-band);
-  const mitte=D+(band-rand)/2;
-  /* Logo skaliert von seiner linken oberen Ecke aus; die Mitte seines sichtbaren Umfangs kommt auf die Bandmitte */
-  KOPF.D=D; KOPF.sLogo=s; KOPF.dyLogo=mitte-(lr.top-m0)-((lv.top-lr.top)+lh/2)*s;
-  KOPF.dyR=mitte-(rv.top-m0)-rh/2;
-  KOPF.kompakt=kompakt; KOPF.p=-1;
-  kopf.style.top=(-D)+"px";
-  KOPF.fest=kopf.offsetHeight-D;                     /* Höhe des festen Teils */
-  document.documentElement.style.setProperty("--kopf-h",KOPF.fest+"px");
-  /* Höhe der Filterzeile: Die Seitenleiste beginnt direkt unter den Reitern, rechts neben der Filterzeile */
-  const fb=document.getElementById("filterbar");
-  document.documentElement.style.setProperty("--fb-h",(fb&&fb.style.display!=="none"?fb.offsetHeight||0:0)+"px");
-  kopfScroll();
+  const kopf=document.getElementById("kopf"), leiste=document.querySelector(".gbar"), fb=document.getElementById("filterbar");
+  if(!kopf||!leiste||!(leiste.offsetHeight>0))return;
+  KOPF.fest=leiste.offsetHeight+kopf.offsetHeight;
+  const stil=document.documentElement.style;
+  stil.setProperty("--kopf-h",KOPF.fest+"px");
+  stil.setProperty("--fb-h",(fb&&fb.style.display!=="none"?fb.offsetHeight||0:0)+"px");
 }
-function kopfScroll(){
-  const kopf=document.getElementById("kopf"); if(!kopf||!kopf.querySelector)return;
-  const p=KOPF.D>0?Math.min(1,Math.max(0,(window.scrollY||0)/KOPF.D)):1;
-  if(p===KOPF.p)return; KOPF.p=p;
-  const mast=kopf.querySelector(".mast"), logo=mast.querySelector("h1"), rechts=mast.querySelector(".mast-r");
-  logo.style.transform=`translateY(${(KOPF.dyLogo*p).toFixed(2)}px) scale(${(1-(1-KOPF.sLogo)*p).toFixed(4)})`;
-  rechts.style.transform=`translateY(${(KOPF.dyR*p).toFixed(2)}px)`;
-  const aus=Math.min(1,p*2);
-  mast.querySelectorAll(".mast-lab,.mast-z2").forEach(el=>{el.style.opacity=String(1-aus);el.style.visibility=aus>=1?"hidden":"";});
+
+/* ═══ Navigation: Anfang – dieser Block steht wortgleich in serienseiten.js und index.html ═══
+   Kopfleiste, Pille und Blatt „Mehr“ stehen fest im HTML jeder Seite; das Skript ergänzt nur die Bedienung. */
+/* Android-Zurück (und Zurück-Wischen) schließt ein offenes Fenster, statt die Seite zu verlassen (CloseWatcher, wo es ihn gibt).
+   zu = schließt das Fenster; beim Schließen auf anderem Weg destroy() aufrufen */
+function zurueckSchliesst(zu){
+  if(typeof CloseWatcher!=="function")return null;
+  try{const w=new CloseWatcher();w.onclose=zu;return w;}catch(e){return null;}
 }
-let KOPF_RAF=0;
-function kopfBeimScrollen(){
-  if(KOPF_RAF)return;
-  KOPF_RAF=requestAnimationFrame(()=>{KOPF_RAF=0;kopfScroll();});
+/* o.fokus(ev,fenster) = Tab im Fenster halten; o.klick(p) = Reiter selbst erledigen (App: Ansichten), true = erledigt.
+   p: Kürzel des Reiters (data-p). Rückgabe: markiere(p) setzt den aktiven Reiter, zeigen(true) holt die Pille zurück */
+function navigation(o){
+  const h=document.documentElement, leiste=document.querySelector(".gbar-nav"), pille=document.querySelector(".anav-unten"), blatt=document.querySelector(".amehr"), grund=document.querySelector(".amehr-hg");
+  const breit=matchMedia("(min-width:700px)"), sichtbar=x=>x.getClientRects().length>0;
+  /* Zusatz-Reiter stehen ab diesen Fensterbreiten in der Kopfleiste (Stufen im CSS), sonst im Blatt – dann ist „Mehr“ markiert */
+  const STUFEN={str:1004,nah:1130,reg:1224,tv:1360}, stufe={};
+  let aktiv=(document.querySelector(".gbar-nav .an,.anav-unten .an")||{dataset:{}}).dataset.p;
+  function setze(nav,p){
+    if(nav)nav.querySelectorAll("[data-p]").forEach(x=>{const an=x.dataset.p===p;x.classList.toggle("an",an);if(an)x.setAttribute("aria-current","page");else x.removeAttribute("aria-current");});
+  }
+  function markiere(p){
+    if(p)aktiv=p;
+    setze(leiste,stufe[aktiv]&&!stufe[aktiv].matches?"mehr":aktiv); setze(pille,stufe[aktiv]?"mehr":aktiv);
+  }
+  Object.keys(STUFEN).forEach(k=>{stufe[k]=matchMedia("(min-width:"+STUFEN[k]+"px)");if(stufe[k].addEventListener)stufe[k].addEventListener("change",()=>markiere());});
+  markiere();
+
+  /* Blatt „Mehr“: Esc, Tipp daneben und Android-Zurück schließen, der Fokus kehrt zum Knopf zurück */
+  const knoepfe=[...document.querySelectorAll('[data-p="mehr"]')], offen=()=>h.classList.contains("mehr-offen");
+  let von=null, waechter=null;
+  function schalte(an){h.classList.toggle("mehr-offen",an);knoepfe.forEach(b=>b.setAttribute("aria-expanded",String(an)));}
+  function auf(knopf){
+    von=knopf; schalte(true); waechter=zurueckSchliesst(()=>{waechter=null;zu();});
+    const ziel=breit.matches?[...blatt.querySelectorAll("a")].find(sichtbar):blatt.querySelector(".amehr-zu"); if(ziel)ziel.focus({preventScroll:true});
+  }
+  function zu(still){
+    if(!offen())return;
+    schalte(false); if(waechter){const w=waechter;waechter=null;w.destroy();}
+    const ziel=von&&sichtbar(von)?von:knoepfe.find(sichtbar); if(!still&&ziel)ziel.focus({preventScroll:true});
+  }
+  if(grund)grund.addEventListener("click",()=>zu());
+  if(blatt)blatt.querySelector(".amehr-zu").addEventListener("click",()=>zu());
+  document.addEventListener("keydown",e=>{if(offen()){if(e.key==="Escape")zu();else o.fokus(e,blatt);}});
+  /* aus dem Zwischenspeicher des Browsers zurück: Blatt geschlossen */
+  window.addEventListener("pagehide",()=>zu(true));
+
+  /* Tippen auf Reiter, Einträge und Logo. Der Reiter der gezeigten Seite führt an ihren Anfang */
+  const LINKS=":is(.gbar-nav,.anav-unten,.amehr) a,.gbar-logo", ohneDatei=u=>u.split("#")[0].split("?")[0].replace(/index\.html$/,"");
+  document.querySelectorAll(LINKS).forEach(a=>{if(ohneDatei(a.href)===ohneDatei(location.href))a.dataset.hier="";});
+  document.addEventListener("click",e=>{
+    const x=e.target.closest&&e.target.closest(LINKS+',[data-p="mehr"]'); if(!x||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    const p=x.dataset.p||(x.closest("li")||{dataset:{}}).dataset.k||(x.classList.contains("gbar-logo")?"kal":"");
+    if(p==="mehr"){if(offen())zu();else auf(x);return;}
+    if(o.klick&&o.klick(p)){e.preventDefault();zu(true);}
+    else if(x.dataset.hier!=null&&!x.hash){e.preventDefault();zu(true);window.scrollTo({top:0});}
+  });
+
+  /* Handy: Beim Runterscrollen gleitet die Pille weg (und der Knopf „Heute“ rutscht nach), beim Hochscrollen kommt sie zurück.
+     Es zählt nur, was von Hand gescrollt wird – Sprünge und die Tab-Taste zeigen sie, ebenso Anfang und Ende der Seite */
+  let weg=false, y0=window.scrollY||0, strecke=0, vonHand=false;
+  function zeigen(an){
+    if(weg===!an||!pille)return; weg=!an; pille.classList.toggle("weg",weg);
+    const heute=document.getElementById("jumpnow"); if(heute)heute.classList.toggle("tief",weg);
+  }
+  const hand=()=>{vonHand=true;}, ruhe=()=>{vonHand=false;strecke=0;};
+  window.addEventListener("touchmove",hand,{passive:true});
+  window.addEventListener("wheel",hand,{passive:true});
+  document.addEventListener("keydown",e=>{if(e.key==="Tab")zeigen(true);else if(/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key))hand();});
+  document.addEventListener("click",ruhe,true);
+  window.addEventListener("pageshow",()=>{ruhe();y0=window.scrollY||0;zeigen(true);});
+  window.addEventListener("scroll",()=>{
+    const ende=h.scrollHeight-window.innerHeight, y=Math.max(0,Math.min(window.scrollY||0,ende)), d=y-y0; y0=y;
+    if(breit.matches||!vonHand||y<40||y>ende-24){strecke=0;zeigen(true);return;}
+    if(d*strecke<0)strecke=0;
+    strecke+=d;
+    if(strecke>24)zeigen(false);else if(strecke<-12)zeigen(true);
+  },{passive:true});
+
+  /* Ziele der Navigation beim Überfahren bzw. Antippen vorladen */
+  if(typeof HTMLScriptElement==="function"&&HTMLScriptElement.supports&&HTMLScriptElement.supports("speculationrules")){
+    const s=document.createElement("script"); s.type="speculationrules";
+    s.textContent=JSON.stringify({prerender:[{where:{selector_matches:":is(.gbar,.anav-unten,.amehr) a:not([data-hier])"},eagerness:matchMedia("(hover:hover)").matches?"moderate":"conservative"}]});
+    document.head.appendChild(s);
+  }else{
+    const geladen=new Set();
+    ["pointerdown","mouseover","focusin"].forEach(t=>document.addEventListener(t,e=>{
+      const a=e.target.closest&&e.target.closest(LINKS), u=a&&a.href.split("#")[0]; if(!u||a.dataset.hier!=null||geladen.has(u))return;
+      geladen.add(u); const l=document.createElement("link"); l.rel="prefetch"; l.href=u; document.head.appendChild(l);
+    },{passive:true}));
+  }
+  return {markiere,zeigen};
 }
+/* ═══ Navigation: Ende ═══ */
+/* Reiter je Ansicht. „Kalender“, „Wertung“ und „Regeln“ sind Ansichten dieser Seite: Tippen wechselt sie, ohne neu zu laden; ist die
+   Ansicht schon zu sehen, springt der Kalender zu „Heute“, die anderen an den Anfang. Das Logo wirkt wie „Kalender“ */
+const REITER={upcoming:"kal",standings:"wer",rules:"reg",series:"ser",tv:"tv"};
+function navTipp(p){
+  const v={kal:"upcoming",wer:"standings",reg:"rules"}[p]; if(!v)return false;
+  if(v!==currentView)setView(v);
+  else if(!springeZuHeute(true))scrollen(0,true);
+  return true;
+}
+const NAV=navigation({fokus:fokusHalten,klick:navTipp});
 
 /* ═══════ NAV / INIT ═══════ */
 let currentView="upcoming";
@@ -3459,11 +3599,11 @@ function rerender(){if(!BEREIT)return;OPEN_RES=null;
   else if(currentView==="rules")renderRules();
   else renderTV();}
 function setView(v){currentView=v;FILTER_OFFEN=null;
-  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.v===v));
+  NAV.markiere(REITER[v]);
   document.querySelectorAll(".view").forEach(x=>x.classList.remove("on"));
   document.getElementById("view-"+v).classList.add("on");
   renderFilter();rerender();try{history.replaceState(null,"","#v="+v);}catch(err){}
-  kopfMessen();   /* Filterleiste ein/aus ändert die Kopfhöhe – vor dem Sprung messen */
+  kopfMessen();   /* Filterzeile ein/aus ändert die Kopfhöhe – vor dem Sprung messen */
   snavMessen();
   if(v==="upcoming")zumStart(); else scrollen(0,false);
   updateJumpBtn();}
@@ -3538,8 +3678,10 @@ function applyHash(sofort){
   if(h==="datenschutz"){zeigeDatenschutz();return;}
   let m=h.match(/^ev=([a-z0-9]+)-(\d+)(?:-(\w+))?$/);
   if(m&&findEv(m[1],m[2],m[3])){setTimeout(()=>gotoEvent(m[1],m[2],m[3],sofort===true),80);return;}
-  m=h.match(/^v=(\w+)$/);
-  if(m&&document.getElementById("view-"+m[1]))setView(m[1]);
+  m=h.match(/^v=(\w+)$/); if(!m)return;
+  /* „Serien“ und „Wo schauen?“ sind eigene Seiten (alte Links und Lesezeichen) */
+  const seite={series:"serien/",tv:"motorsport-im-tv/"}[m[1]];
+  if(seite)location.replace(ordnerHref(seite)); else if(document.getElementById("view-"+m[1]))setView(m[1]);
 }
 if(typeof window!=="undefined"&&window.addEventListener)window.addEventListener("hashchange",applyHash);
 
@@ -3549,10 +3691,10 @@ if(typeof navigator!=="undefined"&&"serviceWorker" in navigator&&/^https?:$/.tes
   window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{});});
 }
 if(typeof window!=="undefined"&&window.addEventListener){
-  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DEFERRED_INSTALL=e;const b=document.getElementById("installbtn");if(b)b.style.display="inline-flex";});
-  window.addEventListener("appinstalled",()=>{const b=document.getElementById("installbtn");if(b)b.style.display="none";});
+  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DEFERRED_INSTALL=e;const b=document.getElementById("installbtn");if(b)b.hidden=false;});
+  window.addEventListener("appinstalled",()=>{const b=document.getElementById("installbtn");if(b)b.hidden=true;});
 }
-function installApp(){ if(!DEFERRED_INSTALL)return; DEFERRED_INSTALL.prompt(); DEFERRED_INSTALL.userChoice.finally(()=>{DEFERRED_INSTALL=null;const b=document.getElementById("installbtn");if(b)b.style.display="none";}); }
+function installApp(){ if(!DEFERRED_INSTALL)return; DEFERRED_INSTALL.prompt(); DEFERRED_INSTALL.userChoice.finally(()=>{DEFERRED_INSTALL=null;const b=document.getElementById("installbtn");if(b)b.hidden=true;}); }
 
 /* ═══════ SEO: JAHRESZAHLEN IN TITEL UND BESCHREIBUNG ═══════
    Regel wie titelJahre() im Seitengenerator: das laufende Jahr, solange es dort noch kommende Termine gibt (nicht
@@ -3627,7 +3769,6 @@ function injectEventSchema(){
 /* ═══════ START ═══════
    Erst wenn alle Datendateien geladen (oder als fehlend erkannt) sind, wird gerendert.
    Jeder Schritt läuft für sich – ein Fehler in einem Teil hält die übrigen nicht auf. */
-document.getElementById("mast-date").textContent=NOW().toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"long",year:"numeric"});
 /* Fußzeile „Stand …“ = Datum der jüngsten Datendatei (vom Server gemeldet); ohne Angabe entfällt der Zusatz */
 function renderDatenstand(){
   const el=document.getElementById("datenstand"); if(!el)return;
@@ -3635,8 +3776,8 @@ function renderDatenstand(){
   const d=new Date(DATEN_STAND);
   el.textContent=" · Stand "+d.getDate()+". "+MON[d.getMonth()]+" "+d.getFullYear();
 }
-/* Feste Verweise auf Seitenordner (Fußzeile): in der Vorschau ohne Ordneradressen mit index.html */
-function ordnerLinks(){document.querySelectorAll("a.ordner").forEach(a=>a.setAttribute("href",ordnerHref(a.getAttribute("href"))));}
+/* Feste Verweise auf Seitenordner (Navigation, Fußzeile): in der Vorschau ohne Ordneradressen mit index.html */
+function ordnerLinks(){document.querySelectorAll("a.ordner,:is(.gbar,.anav-unten,.amehr) a[href$='/']").forEach(a=>a.setAttribute("href",ordnerHref(a.getAttribute("href"))));}
 function start(){
   BEREIT=true;
   filterLaden(); nurSerieLaden(); spoilerLaden();
@@ -3644,12 +3785,11 @@ function start(){
     .forEach(f=>{try{f();}catch(err){console.error(err);}});
   window.addEventListener("scroll",updateJumpBtn,{passive:true});
   window.addEventListener("resize",updateJumpBtn,{passive:true});
-  window.addEventListener("scroll",kopfBeimScrollen,{passive:true});
   window.addEventListener("scroll",()=>requestAnimationFrame(snavBeimScrollen),{passive:true});
   window.addEventListener("resize",snavMessen,{passive:true});
   window.addEventListener("resize",kopfMessen,{passive:true});
   try{
-    if(typeof ResizeObserver!=="undefined")new ResizeObserver(kopfMessen).observe(document.getElementById("kopf"));
+    if(typeof ResizeObserver!=="undefined"){const ro=new ResizeObserver(kopfMessen);[document.getElementById("kopf"),document.querySelector(".gbar")].forEach(x=>ro.observe(x));}
     /* Nach dem Laden der Schriften verschieben sich die Höhen – Sprung wiederholen, solange
        noch nicht selbst gescrollt wurde */
     const fr=document.fonts&&document.fonts.ready;
