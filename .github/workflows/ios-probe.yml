@@ -1,0 +1,28 @@
+# Probe der Seite in Safari auf dem iPhone-Simulator. Läuft nur bei einem Push auf den Probe-Branch.
+name: iOS-Probe
+on:
+  push:
+    branches: [claude/ios-probe]
+permissions:
+  contents: read
+concurrency:
+  group: ios-probe
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Umgebung
+        run: |
+          sw_vers; xcodebuild -version; node --version; npm --version
+          xcrun simctl list runtimes | tail -8
+          xcrun simctl list devicetypes | grep iPhone | tail -8
+      - name: Probe
+        run: node .github/ios-probe/probe.mjs "$PWD" "$RUNNER_TEMP/probe"
