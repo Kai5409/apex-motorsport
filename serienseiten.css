@@ -709,6 +709,8 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
 .nah .suche input{width:100%;background:var(--bg2);border:1px solid var(--rule);border-radius:999px;padding:11px 42px 11px 40px;font-size:15px;outline:none}
 .nah .suche input:focus{border-color:var(--gold)}
 .nah .suche input::placeholder{color:var(--muted)}
+/* Touch-Geräte: ab 16 px, sonst zoomt das iPhone beim Antippen */
+@media (max-width:699px),(pointer:coarse){.nah .suche input{font-size:16px}}
 .nah .suche svg{position:absolute;left:14px;top:50%;width:16px;height:16px;transform:translateY(-50%);color:var(--gold);pointer-events:none}
 .nah .suche .weg{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer;font-size:18px;line-height:1}
 .nah .suche .weg:hover{color:var(--paper)}
@@ -1037,7 +1039,8 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .sz-ul .u-e{grid-column:4;grid-row:1;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sz-ul .u-cd{grid-column:5;grid-row:1}
 .sz-ul a:hover .u-s{text-decoration:underline;text-underline-offset:3px}
-@media (max-width:520px){.sz-ul .u-e{display:none}.sz-ul a{grid-template-columns:11.5ch 3px 1fr auto}.sz-ul .u-cd{grid-column:4}}
+@media (max-width:520px){.sz-ul .u-e{display:none}.sz-ul a{grid-template-columns:11.5ch 3px minmax(0,1fr) auto;gap:8px}.sz-ul .u-s{overflow:hidden;text-overflow:ellipsis}.sz-ul .u-cd{grid-column:4}}
+@media (max-width:380px){.sz-ul .u-cd{padding:5px 7px;font-size:10.5px}}
 .sz-start{display:flex;gap:14px;align-items:center;margin:12px 0 0;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .sz-dat{display:flex;flex-direction:column;align-items:center;min-width:58px;padding:6px 8px;border-left:4px solid var(--sf);background:var(--bg2)}
 .sz-dat .t{font-family:var(--display);font-size:34px;line-height:1}

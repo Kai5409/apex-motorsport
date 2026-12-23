@@ -789,6 +789,8 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-favsuche{position:relative;margin-top:10px}
 .sl-favin{width:100%;background:var(--bg);color:var(--paper);border:1px solid var(--rule-strong);border-radius:6px;padding:7px 10px;font:inherit;font-size:13px}
 .sl-favin:focus{outline:none;border-color:var(--gold-fl)}
+/* Touch-Geräte: ab 16 px, sonst zoomt das iPhone beim Antippen */
+@media(max-width:699px),(pointer:coarse){.sl-favin{font-size:16px}}
 .sl-favtreffer{list-style:none;margin:4px 0 0;padding:4px;background:var(--bg3);border:1px solid var(--rule-strong);border-radius:6px}
 .sl-favtreffer[hidden]{display:none}
 .sl-favtreffer li{padding:6px 8px;border-radius:4px;cursor:pointer;border-left:3px solid var(--c)}
