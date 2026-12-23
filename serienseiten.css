@@ -102,6 +102,9 @@ html,body{overscroll-behavior-y:none}
 }
 @supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))) and (color:color-mix(in srgb,red,blue)){.anav-unten{background:color-mix(in srgb,var(--bg2) 88%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}}
 @media (prefers-reduced-transparency:reduce){.anav-unten{background:var(--bg2)}}
+/* Safari auf dem iPhone zeichnet feststehende Elemente nur bis zum unteren Rand seines Fensters, nicht hinter der schwebenden Adressleiste.
+   Der Schatten endet deshalb vorher, sonst stünde eine Kante unter der Pille */
+@supports (-webkit-touch-callout:none){@media (max-width:699px) and (display-mode:browser){.anav-unten{box-shadow:0 2px 8px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.08)}}}
 /* sehr schmal: Platz nach Wortlänge verteilen */
 @media (max-width:345px){.anav-unten a,.anav-unten button{flex:0 0 19%}.anav-unten [data-p="we"]{flex-basis:26%}.anav-unten [data-p="ser"],.anav-unten [data-p="mehr"]{flex-basis:18%}.anav-unten svg{padding-left:9px;padding-right:9px}}
 @media (min-width:700px){
