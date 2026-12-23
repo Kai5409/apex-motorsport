@@ -120,6 +120,7 @@ html,body{overscroll-behavior-y:none}
 .gbar-nav .an,.anav-unten .an{color:var(--paper);font-weight:600}
 .gbar-nav .an svg,.anav-unten .an svg{--n-f:var(--nav-gold)}
 @media (max-width:699px){
+  html{scroll-padding-bottom:88px}
   body{padding-bottom:88px}
   .anav-unten{position:fixed;z-index:45;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 12px));display:flex;justify-content:space-around;align-items:stretch;padding:4px 6px;border:1px solid var(--rule);border-radius:30px;background:var(--bg2);box-shadow:0 10px 30px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.08);color:var(--muted);font:500 11px/1.1 "Inter",system-ui,sans-serif;-webkit-user-select:none;user-select:none;view-transition-name:anav;transition:transform .3s cubic-bezier(.2,.8,.3,1),opacity .2s linear,visibility 0s}
   /* beim Runterscrollen gleitet sie nach unten weg und wird durchsichtig, damit nichts hinter der Leiste des Browsers hervorschaut */
