@@ -40,9 +40,9 @@
 @font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/inter-latin-500-normal.woff2") format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/inter-latin-600-normal.woff2") format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/inter-latin-700-normal.woff2") format("woff2")}
-.fam .fam-pf{font-size:9px;color:var(--muted);margin-left:2px}.fam .fam-z{font-size:9.5px;color:var(--gold)}.fam.fam-offen{border-color:var(--paper);color:var(--paper)}
+.fam .fam-pf{font-size:9px;color:var(--muted);margin-left:2px}.fam .fam-z{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--gold)}.fam.fam-offen{border-color:var(--paper);color:var(--paper)}
 .fam-panel{display:flex;flex-direction:column;gap:10px;align-self:stretch;margin:-2px 0 0 12px;padding:10px 0 2px 12px;border-left:2px solid var(--rule-strong)}
-.fam-ueb{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.04em;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-fl);padding-bottom:1px}
+.fam-ueb{align-self:flex-start;font-size:12.5px;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-fl);padding-bottom:1px}
 .fam-ueb:hover{color:var(--paper)}
 .fam-ueb-s{display:inline-block;margin:22px 0 -4px}
 .auch{color:var(--muted)}
@@ -233,14 +233,14 @@ html,body{overscroll-behavior-y:none}
 .onair::-webkit-scrollbar{display:none}
 .jumpnow{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:60;transform:translateX(-50%) translateY(14px);
   background:var(--sig);color:var(--auf-sig);border:0;border-radius:999px;padding:11px 20px;cursor:pointer;
-  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:600;
   box-shadow:0 6px 22px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
 .jumpnow.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
 /* Handy: über der Pille; ist sie weggeglitten (.tief), rutscht der Knopf nach */
 @media(max-width:699px){.jumpnow{bottom:calc(94px + env(safe-area-inset-bottom,0px));transition:opacity .18s,transform .28s cubic-bezier(.2,.8,.3,1)}.jumpnow.on.tief{transform:translateX(-50%) translateY(72px)}}
 .onair::-webkit-scrollbar{display:none}
 .onair-lab{font-family:"Inter",system-ui,sans-serif;font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px;flex-shrink:0}
-.seasonnote{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.03em;line-height:1.7;margin:22px 0 6px;padding:10px 12px;border:1px dashed var(--rule-strong);border-radius:4px}
+.seasonnote{font-size:12.5px;color:var(--muted);line-height:1.6;margin:22px 0 6px;padding:10px 12px;border:1px dashed var(--rule-strong);border-radius:4px}
 .seasonnote b{color:var(--paper);font-weight:500}
 .linkbtn{background:none;border:0;padding:0;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
 .nextseason{display:block;width:100%;margin:34px 0 10px;padding:18px;background:none;border:1px solid var(--rule-strong);border-radius:6px;color:var(--paper);cursor:pointer;font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
@@ -260,13 +260,13 @@ html,body{overscroll-behavior-y:none}
 /* Filterbar */
 .filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px 0 2px}
 .filterbar .fl-lab{font-family:"Inter",system-ui,sans-serif;font-size:12px;color:var(--muted);margin-right:4px}
-.chip{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.03em;padding:5px 11px 5px 9px;border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);display:inline-flex;align-items:center;gap:7px;transition:opacity .15s,border-color .15s,background .15s}
+.chip{font-family:"Inter",system-ui,sans-serif;font-size:12.5px;padding:5px 11px 5px 9px;border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);display:inline-flex;align-items:center;gap:7px;transition:opacity .15s,border-color .15s,background .15s}
 .chip .cdot{width:8px;height:8px;border-radius:50%;flex-shrink:0;background:var(--c)}
 .chip{white-space:nowrap} .chip .cn-s{display:none}
 /* ausgeschaltet: Text voll lesbar (--muted), Chip nur umrandet, Farbpunkt als leerer Ring – keine Deckkraft */
 .chip.off{border-color:var(--rule);color:var(--muted)}
 .chip.off .cdot{background:none;box-shadow:inset 0 0 0 1.5px var(--c)}
-.chip.allbtn{border-color:var(--paper);color:var(--paper);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:10px}
+.chip.allbtn{border-color:var(--paper);color:var(--paper);font-weight:600}
 .chip.nur{min-width:0;overflow:hidden}
 
 /* Gruppenfilter: Tippen auf den Gruppenknopf klappt die Auswahl auf (--gf = Farbe der Gruppe) – oben der
@@ -291,7 +291,7 @@ html,body{overscroll-behavior-y:none}
 .grp-panel{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:12px;background:var(--bg2);border:1px solid var(--rule-strong);border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
 .grp-chips{display:flex;flex-wrap:wrap;gap:8px}
 /* Schalter „Alle …-Serien“: an = alle Serien der Gruppe an, aus = alle aus */
-.grp-alle{display:inline-flex;align-items:center;gap:10px;min-height:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);transition:color .15s}
+.grp-alle{display:inline-flex;align-items:center;gap:10px;min-height:28px;font-size:13px;font-weight:600;color:var(--muted);transition:color .15s}
 .grp-alle:hover,.grp-alle[aria-checked="true"]{color:var(--paper)}
 .grp-sw{position:relative;width:30px;height:17px;border-radius:999px;border:1px solid var(--rule-strong);background:var(--bg);flex-shrink:0;transition:background .15s,border-color .15s}
 .grp-sw::after{content:"";position:absolute;top:2px;left:2px;width:11px;height:11px;border-radius:50%;background:var(--muted);transition:transform .15s,background .15s}
@@ -307,13 +307,13 @@ html,body{overscroll-behavior-y:none}
 
 /* Strecken-Infos */
 .trackinfo{display:flex;flex-wrap:wrap;gap:5px 16px;padding:0 0 12px;margin-bottom:4px;border-bottom:1px solid var(--rule)}
-.trackinfo .tcircuit{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--paper);font-weight:500;width:100%}
-.trackinfo .tfact{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);letter-spacing:.03em}
+.trackinfo .tcircuit{font-size:12.5px;color:var(--paper);font-weight:500;width:100%}
+.trackinfo .tfact{font-size:12.5px;color:var(--muted)}
 .trackinfo .tfact b{color:var(--paper);font-weight:600}
 
 .view{display:none} .view.on{display:block}
 
-.emptyhint{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);padding:30px 0;text-align:center}
+.emptyhint{font-size:12.5px;color:var(--muted);padding:30px 0;text-align:center}
 
 /* Timeline */
 .month{margin-top:40px}
@@ -336,13 +336,13 @@ html,body{overscroll-behavior-y:none}
 .aend-lab{flex:none;padding:0 4px 0 0;font-family:"Inter",system-ui,sans-serif;font-size:12.5px;line-height:15px;color:var(--muted);font-weight:500;white-space:nowrap}
 .aend-ev{display:flex;align-items:center;gap:10px;flex:1;min-width:0;min-height:32px;color:inherit;text-decoration:none;border-radius:4px}
 .aend-bar{width:4px;height:16px;border-radius:1px;flex:none}
-.aend-sk{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.04em;white-space:nowrap;flex:none}
+.aend-sk{font-size:12.5px;font-weight:600;white-space:nowrap;flex:none}.aend-sk span+span{margin-left:3px}
 .aend-tit{min-width:0;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .aend-pf{color:var(--muted);font-size:16px;line-height:1;transition:transform .15s,color .15s;flex:none}
 .aend-ev:hover .aend-tit{text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
 .aend-ev:hover .aend-pf,.aend-ev:focus-visible .aend-pf{color:var(--gold);transform:translateX(2px)}
 .aend a:focus-visible,.aend button:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
-.aend-mehr{flex:none;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--rule-strong);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.aend-mehr{flex:none;font-size:12px;color:var(--muted);text-decoration:none;border:1px solid var(--rule-strong);border-radius:999px;padding:4px 10px;white-space:nowrap}
 .aend-mehr:hover{color:var(--paper);border-color:var(--paper)}
 .aend-x{flex:none;width:30px;height:30px;border-radius:50%;color:var(--muted);font-size:18px;line-height:1}
 .aend-x:hover{color:var(--paper);background:rgba(var(--paper-rgb),.06)}
@@ -482,7 +482,7 @@ a.calbtn{line-height:normal;text-decoration:none}
 .sess-flat{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);padding:6px 0 0 30px;letter-spacing:.03em}
 
 /* Spoilerschutz: verdeckte Sieger und Wertungen */
-.aufdecken{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gknopf-rand);background:var(--gknopf);border-radius:12px;padding:3px 9px;margin-top:5px;text-align:left;transition:border-color .15s,background .15s}
+.aufdecken{font-size:12px;font-weight:500;color:var(--gold);border:1px solid var(--gknopf-rand);background:var(--gknopf);border-radius:12px;padding:3px 9px;margin-top:5px;text-align:left;transition:border-color .15s,background .15s}
 .aufdecken:hover{border-color:var(--gold-fl);background:var(--gknopf-hover)}
 .ser-round .aufdecken,.std-block .aufdecken{margin-top:0}
 .std-block .aufdecken{margin:12px 0 10px}
@@ -623,11 +623,11 @@ a.calbtn{line-height:normal;text-decoration:none}
 .rl-x{font-size:13.5px;color:var(--muted);line-height:1.72;max-width:66ch}
 /* Verweis am Ende der aufgeklappten Regeln (Link wie „Zur Serienseite“ bei den Kalender-Abos) */
 .rl-seite{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 0 0;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;color:var(--muted)}
-.legal-link{background:none;border:0;color:var(--muted);font-family:"Inter",system-ui,sans-serif;font-size:10px;letter-spacing:0;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.legal-link{background:none;border:0;color:var(--muted);font:inherit;white-space:nowrap;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
 .legal-link:hover{color:var(--paper)}
 .tv-open{display:block;color:var(--muted);font-style:italic}
 
-footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--muted);letter-spacing:.05em;line-height:1.9}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted);line-height:1.6}
 
 /* Schmale (und sehr niedrige) Bildschirme: Filterzeile flacher, ohne Beschriftung */
 @media(max-width:899px),(max-height:599px){
@@ -701,7 +701,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   -webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
 .sl-innen::-webkit-scrollbar{width:6px}
 .sl-innen::-webkit-scrollbar-thumb{background:var(--rule-strong);border-radius:3px}
-.sl-mehrhin{display:none;position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:var(--bg3);border:1px solid var(--rule-strong);color:var(--paper);border-radius:999px;padding:5px 12px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.06em;white-space:nowrap}
+.sl-mehrhin{display:none;position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:var(--bg3);border:1px solid var(--rule-strong);color:var(--paper);border-radius:999px;padding:5px 12px;font:500 12.5px "Inter",system-ui,sans-serif;white-space:nowrap}
 .sl-mehrhin.an{display:block}
 .sl-mehrhin:hover{border-color:var(--gold-fl)}
 #seite a:focus-visible,#seite button:focus-visible,#seite input:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
@@ -773,7 +773,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-wahlk{border:1px solid var(--rule-strong);border-radius:999px;color:var(--paper);font:500 10.5px "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:2px 9px}
 .sl-wwahl{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px;padding:10px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
 .sl-wwahl[hidden]{display:none}
-.sl-wwahl button{font:600 10.5px "IBM Plex Mono",monospace;color:var(--muted);border:1px solid var(--rule-strong);border-radius:4px;padding:3px 7px}
+.sl-wwahl button{font:600 12px "Inter",system-ui,sans-serif;color:var(--muted);border:1px solid var(--rule-strong);border-radius:4px;padding:3px 7px}
 .sl-wwahl button[aria-pressed="true"]{color:var(--ct);border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
 .sl-wwahl p{width:100%;margin:4px 0 0}
 .sl-w{margin:0 0 12px}
@@ -851,16 +851,16 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-links a:hover b{text-decoration:underline}
 /* Kalender verbinden */
 .sl-abo{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
-.sl-abo a{text-decoration:none;font:600 10.5px "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--ct);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:4px;padding:3px 7px}
+.sl-abo a{text-decoration:none;font:600 12px "Inter",system-ui,sans-serif;color:var(--ct);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:4px;padding:3px 7px}
 .sl-abo a:hover{background:color-mix(in srgb,var(--c) 12%,transparent)}
 .sl-abo+.sl-mehr{margin-top:12px}
 /* Wo läuft’s? */
 .sl-tv{display:grid;grid-template-columns:70px 1fr;gap:2px 8px;font-size:12.5px;padding:6px 0;border-top:1px solid var(--rule)}
 .sl-tv:first-of-type{border-top:0}
-.sl-tv b{color:var(--ct);font:600 11px "IBM Plex Mono",monospace;padding-top:2px}
+.sl-tv b{color:var(--ct);font:600 12px "Inter",system-ui,sans-serif;padding-top:2px}
 .sl-tv span{color:var(--paper)}
 .sl-tv em{grid-column:2;justify-self:start}
-.tvb{font:600 9.5px "IBM Plex Mono",monospace;letter-spacing:.06em;font-style:normal;text-transform:uppercase;border-radius:3px;padding:1px 5px;border:1px solid var(--gold-fl)}
+.tvb{font:600 11px "Inter",system-ui,sans-serif;font-style:normal;border-radius:3px;padding:1px 5px;border:1px solid var(--gold-fl)}
 .tvb.frei{background:var(--gold-fl);color:var(--bg)}
 :root[data-design="hell"] .tvb.frei{color:#241a06}
 .tvb.teil{color:var(--gold)}
@@ -869,7 +869,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 .sl-pr{margin:0 0 10px}
 .sl-pr:last-child{margin:0}
 .sl-pr .o{display:flex;justify-content:space-between;font-size:12px;margin:0}
-.sl-pr .o b{color:var(--ct);font:600 11px "IBM Plex Mono",monospace}
+.sl-pr .o b{color:var(--ct);font:600 12px "Inter",system-ui,sans-serif}
 .sl-pr .o span{font-family:"IBM Plex Mono",monospace;color:var(--muted)}
 .sl-pr .bal{height:4px;background:var(--rule);border-radius:2px;margin:4px 0 3px;overflow:hidden}
 .sl-pr .bal i{display:block;height:100%;background:var(--c);border-radius:2px}
@@ -1002,10 +1002,10 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
   <button class="jumpnow" id="jumpnow" onclick="jumpToNow()">↓ Heute</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <footer>
-APEX · Saison <span id="fuss-saison">2027</span> · 26 Serien<span id="datenstand"></span><br>
+APEX&nbsp;· Saison <span id="fuss-saison">2027</span>&nbsp;· 26 Serien<span id="datenstand"></span><br>
     Alle Zeiten in deutscher Zeit (MEZ/MESZ), ohne Gewähr — Startzeiten künftiger Rennen können sich noch verschieben.<br>
-    <a class="legal-link ordner" href="serien/">Alle Serien</a> · <a class="legal-link ordner" href="strecken/">Alle Strecken</a> · <a class="legal-link ordner" href="dieses-wochenende/">Dieses Wochenende</a> · <a class="legal-link ordner" href="in-der-naehe/">In der Nähe</a> · <a class="legal-link ordner" href="aenderungen/">Änderungen</a> · <a class="legal-link ordner" href="kalender/">Kalender verbinden</a> ·
-    <span id="fuss-sz" hidden><a class="legal-link"></a> · </span><a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a><span id="installbtn" hidden> · <button class="legal-link" type="button" onclick="installApp()">APEX installieren</button></span>
+    <a class="legal-link ordner" href="serien/">Alle Serien</a>&nbsp;· <a class="legal-link ordner" href="strecken/">Alle Strecken</a>&nbsp;· <a class="legal-link ordner" href="dieses-wochenende/">Dieses Wochenende</a>&nbsp;· <a class="legal-link ordner" href="in-der-naehe/">In der Nähe</a>&nbsp;· <a class="legal-link ordner" href="aenderungen/">Änderungen</a>&nbsp;· <a class="legal-link ordner" href="kalender/">Kalender verbinden</a>&nbsp;·
+    <span id="fuss-sz" hidden><a class="legal-link"></a>&nbsp;· </span><a class="legal-link ordner" href="datenschutz/" rel="nofollow">Datenschutz</a><span id="installbtn" hidden>&nbsp;· <button class="legal-link" type="button" onclick="installApp()">APEX installieren</button></span>
   </footer>
 </div>
 <!-- navende:anfang -->
@@ -3858,7 +3858,7 @@ function renderDatenstand(){
   const el=document.getElementById("datenstand"); if(!el)return;
   if(!DATEN_STAND){el.textContent="";return;}
   const d=new Date(DATEN_STAND);
-  el.textContent=" · Stand "+d.getDate()+". "+MON[d.getMonth()]+" "+d.getFullYear();
+  el.textContent="\u00a0· Stand "+d.getDate()+". "+MON[d.getMonth()]+" "+d.getFullYear();
 }
 /* Feste Verweise auf Seitenordner (Navigation, Fußzeile): in der Vorschau ohne Ordneradressen mit index.html */
 function ordnerLinks(){document.querySelectorAll("a.ordner,:is(.gbar,.anav-unten,.amehr) a[href$='/']").forEach(a=>a.setAttribute("href",ordnerHref(a.getAttribute("href"))));}
