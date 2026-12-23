@@ -199,8 +199,9 @@ html,body{overscroll-behavior-y:none}
 /* Text im festen Kopf nicht markierbar: Markieren ließ die Seite in Chromium um 500–1.300 px nach oben springen */
 #kopf{-webkit-user-select:none;user-select:none}
 .kopf button{scroll-margin:-200px 0 200px}
-/* Text der Hauptüberschrift: für Sehende unsichtbar (das Logo steht dafür), für Screenreader und Suchmaschinen lesbar */
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;text-transform:none}
+/* Text der Hauptüberschrift: für Sehende unsichtbar (das Logo steht dafür), für Screenreader und Suchmaschinen lesbar;
+   normaler Schnitt, damit für unsichtbaren Text keine weitere Schrift geladen wird */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;text-transform:none;font-weight:400}
 /* Jahresumschalter: Platz der Pfeile bis renderSeason(), damit das Jahr nicht springt; „vorläufiger Kalender“ steht unter der
    Jahreszahl, ohne die Kopfleiste breiter oder höher zu machen */
 .js .season>.ss-yr:only-child{margin:0 26px}
@@ -880,7 +881,8 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-fa
 /* Feste Terminliste (ohne JavaScript sichtbar; mit JavaScript übernimmt die Zeitleiste). Bis die Daten geladen sind, halten sie
    und die leere Filterzeile unsichtbar den Platz frei – sonst stünde die Fußzeile erst oben und spränge dann weg */
 .statisch{padding:30px 0 10px;max-width:980px}
-.js .statisch{visibility:hidden;height:100vh;margin-top:16px;padding:0;overflow:hidden}
+.js .statisch{height:100vh;margin-top:16px;padding:0}
+.js .statisch>*{display:none}
 .js .filterbar:empty::before{content:"";height:34px}
 .st-intro{font-size:15px;line-height:1.65;color:var(--paper);max-width:66ch;margin:0 0 30px}
 .st-h{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(28px,5vw,44px);line-height:1;text-transform:uppercase;margin:0}
