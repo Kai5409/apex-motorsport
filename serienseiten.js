@@ -6,6 +6,110 @@
    Serienauswahl und das gewählte Design (gleiche Schlüssel wie in der App), auf der Seite „In der Nähe“ den gewählten
    Startort und auf der Seite „Änderungen“, welche Meldungen in der Zeitleiste ausgeblendet sind. Es meldet den Service Worker der App an (sw.js im Hauptordner, Bereich
    wie in der App), damit die Seiten auch ohne vorherigen Besuch der App offline verfügbar werden. */
+/* ═══ Navigation: Anfang – dieser Block steht wortgleich in serienseiten.js und index.html ═══
+   Kopfleiste, Pille und Blatt „Mehr“ stehen fest im HTML jeder Seite; das Skript ergänzt nur die Bedienung. */
+/* Android-Zurück (und Zurück-Wischen) schließt ein offenes Fenster, statt die Seite zu verlassen (CloseWatcher, wo es ihn gibt).
+   zu = schließt das Fenster; beim Schließen auf anderem Weg destroy() aufrufen */
+function zurueckSchliesst(zu){
+  if(typeof CloseWatcher!=="function")return null;
+  try{const w=new CloseWatcher();w.onclose=zu;return w;}catch(e){return null;}
+}
+/* o.fokus(ev,fenster) = Tab im Fenster halten; o.klick(p) = Reiter selbst erledigen (App: Ansichten), true = erledigt.
+   p: Kürzel des Reiters (data-p). Rückgabe: markiere(p) setzt den aktiven Reiter, zeigen(true) holt die Pille zurück */
+function navigation(o){
+  const h=document.documentElement, leiste=document.querySelector(".gbar-nav"), pille=document.querySelector(".anav-unten"), blatt=document.querySelector(".amehr"), grund=document.querySelector(".amehr-hg");
+  const breit=matchMedia("(min-width:700px)"), sichtbar=x=>x.getClientRects().length>0;
+  /* Zusatz-Reiter stehen ab diesen Fensterbreiten in der Kopfleiste (Stufen im CSS), sonst im Blatt – dann ist „Mehr“ markiert */
+  const STUFEN={str:1004,nah:1130,reg:1224,tv:1360}, stufe={};
+  let aktiv=(document.querySelector(".gbar-nav .an,.anav-unten .an")||{dataset:{}}).dataset.p;
+  function setze(nav,p){
+    if(nav)nav.querySelectorAll("[data-p]").forEach(x=>{const an=x.dataset.p===p;x.classList.toggle("an",an);if(an)x.setAttribute("aria-current","page");else x.removeAttribute("aria-current");});
+  }
+  function markiere(p){
+    if(p)aktiv=p;
+    setze(leiste,stufe[aktiv]&&!stufe[aktiv].matches?"mehr":aktiv); setze(pille,stufe[aktiv]?"mehr":aktiv);
+  }
+  Object.keys(STUFEN).forEach(k=>{stufe[k]=matchMedia("(min-width:"+STUFEN[k]+"px)");if(stufe[k].addEventListener)stufe[k].addEventListener("change",()=>markiere());});
+  markiere();
+
+  /* Blatt „Mehr“: Esc, Tipp daneben und Android-Zurück schließen, der Fokus kehrt zum Knopf zurück */
+  const knoepfe=[...document.querySelectorAll('[data-p="mehr"]')], offen=()=>h.classList.contains("mehr-offen");
+  let von=null, waechter=null;
+  function schalte(an){h.classList.toggle("mehr-offen",an);knoepfe.forEach(b=>b.setAttribute("aria-expanded",String(an)));}
+  function auf(knopf){
+    von=knopf; schalte(true); waechter=zurueckSchliesst(()=>{waechter=null;zu();});
+    const ziel=breit.matches?[...blatt.querySelectorAll("a")].find(sichtbar):blatt.querySelector(".amehr-zu"); if(ziel)ziel.focus({preventScroll:true});
+  }
+  function zu(still){
+    if(!offen())return;
+    schalte(false); if(waechter){const w=waechter;waechter=null;w.destroy();}
+    const ziel=von&&sichtbar(von)?von:knoepfe.find(sichtbar); if(!still&&ziel)ziel.focus({preventScroll:true});
+  }
+  if(grund)grund.addEventListener("click",()=>zu());
+  if(blatt)blatt.querySelector(".amehr-zu").addEventListener("click",()=>zu());
+  document.addEventListener("keydown",e=>{if(offen()){if(e.key==="Escape")zu();else o.fokus(e,blatt);}});
+  /* aus dem Zwischenspeicher des Browsers zurück: Blatt geschlossen */
+  window.addEventListener("pagehide",()=>zu(true));
+
+  /* Tippen auf Reiter, Einträge und Logo. Der Reiter der gezeigten Seite führt an ihren Anfang */
+  const LINKS=":is(.gbar-nav,.anav-unten,.amehr) a,.gbar-logo", ohneDatei=u=>u.split("#")[0].split("?")[0].replace(/index\.html$/,"");
+  document.querySelectorAll(LINKS).forEach(a=>{if(ohneDatei(a.href)===ohneDatei(location.href))a.dataset.hier="";});
+  document.addEventListener("click",e=>{
+    const x=e.target.closest&&e.target.closest(LINKS+',[data-p="mehr"]'); if(!x||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    const p=x.dataset.p||(x.closest("li")||{dataset:{}}).dataset.k||(x.classList.contains("gbar-logo")?"kal":"");
+    if(p==="mehr"){if(offen())zu();else auf(x);return;}
+    if(o.klick&&o.klick(p)){e.preventDefault();zu(true);}
+    else if(x.dataset.hier!=null&&!x.hash){e.preventDefault();zu(true);window.scrollTo({top:0});}
+  });
+
+  /* Handy: Beim Runterscrollen gleitet die Pille weg (und der Knopf „Heute“ rutscht nach), beim Hochscrollen kommt sie zurück.
+     Es zählt nur, was von Hand gescrollt wird – Sprünge und die Tab-Taste zeigen sie, ebenso Anfang und Ende der Seite */
+  let weg=false, y0=window.scrollY||0, strecke=0, vonHand=false;
+  function zeigen(an){
+    if(weg===!an||!pille)return; weg=!an; pille.classList.toggle("weg",weg);
+    const heute=document.getElementById("jumpnow"); if(heute)heute.classList.toggle("tief",weg);
+  }
+  const hand=()=>{vonHand=true;}, ruhe=()=>{vonHand=false;strecke=0;};
+  window.addEventListener("touchmove",hand,{passive:true});
+  window.addEventListener("wheel",hand,{passive:true});
+  document.addEventListener("keydown",e=>{if(e.key==="Tab")zeigen(true);else if(/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key))hand();});
+  document.addEventListener("click",ruhe,true);
+  window.addEventListener("pageshow",()=>{ruhe();y0=window.scrollY||0;zeigen(true);});
+  window.addEventListener("scroll",()=>{
+    const ende=h.scrollHeight-window.innerHeight, y=Math.max(0,Math.min(window.scrollY||0,ende)), d=y-y0; y0=y;
+    if(breit.matches||!vonHand||y<40||y>ende-24){strecke=0;zeigen(true);return;}
+    if(d*strecke<0)strecke=0;
+    strecke+=d;
+    if(strecke>24)zeigen(false);else if(strecke<-12)zeigen(true);
+  },{passive:true});
+
+  /* Kommt die Seite an einem anderen Tag wieder in den Vordergrund als sie geladen wurde (installierte App, offener Tab), lädt sie
+     einmal frisch – sonst stünde „Heute“ auf dem alten Datum. Am selben Tag und ohne Netz nicht */
+  const tag=()=>new Date().toDateString(), geladenAm=tag(); let frisch=false;
+  function neuerTag(){
+    if(frisch||document.visibilityState!=="visible"||navigator.onLine===false||tag()===geladenAm)return;
+    frisch=true; location.reload();
+  }
+  document.addEventListener("visibilitychange",neuerTag);
+  window.addEventListener("pageshow",e=>{if(e.persisted)neuerTag();});
+
+  /* Ziele der Navigation beim Überfahren bzw. Antippen vorladen */
+  if(typeof HTMLScriptElement==="function"&&HTMLScriptElement.supports&&HTMLScriptElement.supports("speculationrules")){
+    const s=document.createElement("script"); s.type="speculationrules";
+    s.textContent=JSON.stringify({prerender:[{where:{selector_matches:":is(.gbar,.anav-unten,.amehr) a:not([data-hier])"},eagerness:matchMedia("(hover:hover)").matches?"moderate":"conservative"}]});
+    document.head.appendChild(s);
+  }else{
+    const geladen=new Set();
+    ["pointerdown","mouseover","focusin"].forEach(t=>document.addEventListener(t,e=>{
+      const a=e.target.closest&&e.target.closest(LINKS), u=a&&a.href.split("#")[0]; if(!u||a.dataset.hier!=null||geladen.has(u))return;
+      geladen.add(u); const l=document.createElement("link"); l.rel="prefetch"; l.href=u; document.head.appendChild(l);
+    },{passive:true}));
+  }
+  /* von außen gezeigt („Zurück“ in der App): das Scrollen an die alte Stelle zählt nicht als von Hand */
+  return {markiere,zeigen(an){ruhe();zeigen(an);}};
+}
+/* ═══ Navigation: Ende ═══ */
+
 (function () {
   "use strict";
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -23,7 +127,7 @@
   const root = document.documentElement;
 
   /* Design hell/dunkel: das Skript im <head> setzt es vor dem ersten Zeichnen (eigene Wahl unter apex_design, sonst wie Gerät
-     bzw. Browser, auch wenn sich das ändert). Der Knopf ☀/☾ im Kopf wechselt sofort, ohne Neuladen; eine Wahl gleich der
+     bzw. Browser, auch wenn sich das ändert). Der Knopf ☀/☾ oben wechselt sofort, ohne Neuladen; eine Wahl gleich der
      Geräteeinstellung löscht den Schlüssel (dann folgt die Seite wieder dem Gerät). Teile mit einer Datei je Design (Karten)
      hören auf das Ereignis „apex-design“. */
   const DESIGN = "apex_design";
@@ -69,6 +173,7 @@
     });
   }
   ordnerLinks();
+  navigation({ fokus: fokusHalten });
 
   /* Kurzer Hinweis unten */
   let uhr = 0;
@@ -132,7 +237,7 @@
     document.dispatchEvent(new CustomEvent("apex-saison", { detail: k }));   /* Saisonkarte folgt der Saison */
   }
   $$(".saisonseg button").forEach((b) => b.addEventListener("click", () => saisonZeigen(b.dataset.saison)));
-  /* Jahres-Pfeile (Serien- und Archivseiten) im Kopf neben dem Hell/Dunkel-Knopf: in der Mitte die gezeigte Saison, ‹ › daneben
+  /* Jahres-Pfeile (Serien- und Archivseiten) in der Kopfleiste neben dem Hell/Dunkel-Knopf: in der Mitte die gezeigte Saison, ‹ › daneben
      (Zieljahr nur in title und aria-label). Saisons auf derselben Seite sind Knöpfe (schalten wie der Umschalter um), archivierte
      Saisons und die Serienseite echte Links; am Ende ausgegraut.
      Nach dem Umschalten baut das Skript die Pfeile aus SEITE.reihe ([Schlüssel, Name, Link oder null]) neu. */
@@ -213,8 +318,12 @@
 
   /* Termine abonnieren */
   const veil = $("#veil"), abo = $("#abo");
-  let aboVon = null;   /* Knopf oder Textlink, der die Auswahl geöffnet hat (Fokus kehrt dorthin zurück) */
-  function aboZu() { if (veil && veil.classList.contains("on")) { veil.classList.remove("on"); const z = aboVon && aboVon.isConnected ? aboVon : abo; if (z) z.focus(); } }
+  let aboVon = null, aboWacht = null;   /* Knopf oder Textlink, der die Auswahl geöffnet hat (Fokus kehrt dorthin zurück); Android-Zurück schließt */
+  function aboZu() {
+    if (!veil || !veil.classList.contains("on")) return;
+    veil.classList.remove("on"); if (aboWacht) { const w = aboWacht; aboWacht = null; w.destroy(); }
+    const z = aboVon && aboVon.isConnected ? aboVon : abo; if (z) z.focus();
+  }
   /* Fokus im Fenster halten: Tab nach dem letzten Element zum ersten, Umschalt+Tab umgekehrt */
   function fokusHalten(ev, fenster) {
     if (ev.key !== "Tab") return;
@@ -289,7 +398,7 @@
       bild.dataset.fuer = url; q.hidden = false;
     }).catch(() => { q.hidden = true; });
   }
-  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); qrZeigen(); const o = $(".opt:not([hidden])", veil); if (o) o.focus(); }
+  function aboAuf(von) { aboVon = von; if (mehrere && von && von.dataset.abo) aboFuellen(von.dataset.abo); if (umKnoepfe.length) umfang(false); veil.classList.add("on"); aboWacht = zurueckSchliesst(() => { aboWacht = null; aboZu(); }); qrZeigen(); const o = $(".opt:not([hidden])", veil); if (o) o.focus(); }
   if (veil && (abo || mehrere)) {
     if (abo) abo.addEventListener("click", (ev) => { ev.preventDefault(); aboAuf(abo); });
     /* Textlink im Hinweis „Kalender … noch nicht veröffentlicht“ (auch in nachgeladenen Karten): dieselbe Auswahl */
@@ -551,18 +660,18 @@
     karteZeigen(an && kartenDat.saisons[an] ? an : (Object.keys(kartenDat.saisons).find((k) => (kartenDat.saisons[k] || []).some((x) => x[0] === NEXT)) || Object.keys(kartenDat.saisons)[0]));
   }
 
-  /* Karte bleibt am PC nur stehen, wenn sie ganz auf den Bildschirm passt. Mit Saisonkarte stehen beide gemeinsam (.klebt):
-     passen sie nicht zusammen auf den Bildschirm, bleiben sie an ihrer Unterkante stehen */
+  /* Karte bleibt am PC nur stehen, wenn sie unter der Kopfleiste ganz auf den Bildschirm passt. Mit Saisonkarte stehen beide
+     gemeinsam (.klebt): passen sie nicht zusammen auf den Bildschirm, bleiben sie an ihrer Unterkante stehen */
   function festPruefen() {
     const n = $(".side .next"); if (!n) return;
-    const breit = window.matchMedia ? matchMedia("(min-width:1000px)").matches : false;
-    n.classList.toggle("fest", breit && n.offsetHeight + 36 <= innerHeight);
+    const breit = window.matchMedia ? matchMedia("(min-width:1000px)").matches : false, leiste = $(".gbar"), kopf = leiste ? leiste.offsetHeight : 0;
+    n.classList.toggle("fest", breit && kopf + n.offsetHeight + 36 <= innerHeight);
     const w = $(".side .klebt"), k = $(".side .skarte");
     if (w) {
       n.classList.remove("fest");
-      const h = w.offsetHeight, passt = breit && h + 36 <= innerHeight, mitKarte = breit && k && !k.hidden;
+      const h = w.offsetHeight, passt = breit && kopf + h + 36 <= innerHeight, mitKarte = breit && k && !k.hidden;
       w.classList.toggle("fest", passt || mitKarte);
-      w.style.top = passt ? "18px" : mitKarte ? innerHeight - h - 18 + "px" : "";
+      w.style.top = passt ? kopf + 18 + "px" : mitKarte ? innerHeight - h - 18 + "px" : "";
     }
   }
   zeichnen(); festPruefen();
@@ -851,7 +960,7 @@
       leiste.addEventListener("click", (ev) => {
         const b = ev.target.closest("button[data-tag]"); if (!b) return;
         tagWahl = b.dataset.tag; tageAnsicht();
-        const l = $(".wtagwahl", plan); if (l && l.getBoundingClientRect().top < 0) l.scrollIntoView({ block: "start" });
+        const l = $(".wtagwahl", plan); if (l && l.getBoundingClientRect().top < parseFloat(getComputedStyle(l).top) - 1) l.scrollIntoView({ block: "start" });
       });
       anker.after(leiste);
     }
