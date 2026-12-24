@@ -743,10 +743,10 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-si
   -webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
 .sl-innen::-webkit-scrollbar{width:6px}
 .sl-innen::-webkit-scrollbar-thumb{background:var(--rule-strong);border-radius:3px}
-.sl-mehrhin{display:none;position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:var(--bg3);border:1px solid var(--rule-strong);color:var(--paper);border-radius:999px;padding:5px 12px;font:500 12.5px "Inter",system-ui,sans-serif;white-space:nowrap}
+.sl-mehrhin{display:none;position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:var(--bg3);border:1px solid var(--rule-strong);color:var(--paper);border-radius:999px;padding:5px 12px;font:500 12.5px "Inter",system-ui,sans-serif;white-space:nowrap}
 .sl-mehrhin.an{display:block}
 /* der Hinweis verdeckt keinen Eintrag: die Leiste läuft darüber aus */
-#seite:has(>.sl-mehrhin.an) .sl-innen{-webkit-mask-image:linear-gradient(#000 calc(100% - 58px),transparent calc(100% - 26px));mask-image:linear-gradient(#000 calc(100% - 58px),transparent calc(100% - 26px))}
+#seite:has(>.sl-mehrhin.an) .sl-innen{-webkit-mask-image:linear-gradient(#000 calc(100% - 64px),transparent calc(100% - 32px));mask-image:linear-gradient(#000 calc(100% - 64px),transparent calc(100% - 32px))}
 .sl-mehrhin:hover{border-color:var(--gold-fl)}
 #seite a:focus-visible,#seite button:focus-visible,#seite input:focus-visible{outline:2px solid var(--gold-fl);outline-offset:2px}
 .sl-oben{display:flex;justify-content:flex-end}
@@ -1490,10 +1490,13 @@ function sessionInstant(e,s){
 function dauerAusName(n){const m=/\((?:(\d+(?:[.,]\d+)?)\s*(?:h|Std\.?|Stunden?))?\s*(?:(\d+)\s*(?:min|Minuten))?\)/i.exec(n);
   if(!m||(m[1]==null&&m[2]==null))return 0;
   return Math.round((m[1]!=null?parseFloat(m[1].replace(",","."))*60:0)+(m[2]!=null?+m[2]:0));}
+/* Renndauer (Minuten) der Serien ohne Angabe im Sessionnamen – gleich in tools/seiten.mjs */
+const RENNDAUER={mxgp:45,idm:45,ssp:45,f4:45,gt4:60,stt:45,etrc:30,tgp:30};
 function sessDuration(e,s){const n=s.n, d=dauerAusName(n);
   if(d)return d;
   if(e.s==="nls"&&n==="Qualifying")return 90;
-  if(/^Rennen/.test(n))return e.s==="f1"?120:(e.s==="mgp"?45:(e.s==="fe"?50:(e.s==="gtwc"?60:90)));
+  if(/^Rennen/.test(n))return e.s==="f1"?120:(e.s==="mgp"?45:(e.s==="fe"?50:(e.s==="gtwc"?60:RENNDAUER[e.s]||90)));
+  if(/^Finale$|^Qualifikationsrennen$/.test(n))return 30;
   if(/Power Stage/.test(n))return 30; if(/Etappe|Shakedown/.test(n))return 150;
   if(/^Sprint$/.test(n))return 45; if(/Hyperpole|Qualifying|Sprint-Quali/.test(n))return 60;
   return 60;}
@@ -1539,10 +1542,13 @@ function circuitFor(e){
   return k.varianten[typeof e.var==="string"?e.var:ks[0]]||null;
 }
 /* Eventkarte: „◗ Kurzname“ (Link auf die Streckenseite, wenn es sie gibt), Länge und Kurven der gefahrenen Variante, Ort aus
-   adresse.ort der Strecke (nicht aus e.loc). Rallye-Zentren und Orte ohne Eintrag in karte.strecken: keine Streckeninfo */
+   adresse.ort der Strecke (nicht aus e.loc). Rallye-Zentren und Orte ohne Eintrag in karte.strecken: keine Streckeninfo;
+   Motocross-Strecken und Stadien (gelaende, stadion – ohne Streckenseite): nur ihr offizieller Name */
+const OHNE_STRECKE=["rallye","gelaende","stadion"];
 function trackInfoHTML(e){
   if(DATEN_FEHLT.has("strecken"))return `<div class="trackinfo"><span class="tfact">Streckeninfo konnte gerade nicht geladen werden</span></div>`;
   const k=KARTE_ORT.get(e.loc); if(!k||k.typ==="rallye")return "";
+  if(OHNE_STRECKE.includes(k.typ))return k.offiziell?`<div class="trackinfo"><span class="tcircuit">◗ ${k.offiziell}</span></div>`:"";
   const c=circuitFor(e);
   let facts="";
   if(c){
@@ -1599,7 +1605,8 @@ const ABBRUCH="Rennen abgebrochen – nicht gewertet";
    kein Lauf, keine Wertung, kein Sieger – ohne Sessionzeiten ganztägig */
 function istTest(e){return e.sonder==="test";}
 function sonderText(e){return istTest(e)?"Test – keine Wertung":SERIES[e.s].kl?"Eigenständiges Rennen":"Eigenständiges Rennen – zählt nicht zur "+SERIES[e.s].short+"-Wertung";}
-function isRaceName(n){return /^Rennen|^Sprint$|^Rennen \(|^Power Stage/.test(n);}
+/* „Finale“: das Rennen des Abends im US-Supercross */
+function isRaceName(n){return /^Rennen|^Sprint$|^Finale$|^Power Stage/.test(n);}
 /* Familien (serien.json → familien) und „zählt auch zu“ (Event-Feld auch: [{s, rd}]) – ein Event ist sichtbar, wenn seine Serie oder eine der auch-Serien eingeblendet ist */
 let FAMILIEN={};
 const auchListe=e=>(Array.isArray(e.auch)?e.auch:[]).filter(a=>a&&SERIES[a.s]);
@@ -1811,9 +1818,10 @@ if(typeof document!=="undefined"&&document.addEventListener){
 }
 
 /* ═══════ ON-AIR ═══════ */
+/* nächste Session eines Events – ohne vorab abgesagte, wie die Seitenleiste (mitZeit) */
 function nextSessOf(e){
   const now=Date.now(); let best=null;
-  e.sessions.forEach(x=>{ if(!x.t)return;
+  e.sessions.forEach(x=>{ if(!x.t||x.abgesagt)return;
     const inst=sessionInstant(e,x).getTime();
     if(inst>now && (!best||inst<best.inst)) best={inst,s:x};
   });
@@ -2136,7 +2144,7 @@ function ergZeile(e,rid,kopf,panel,laden){
 /* Rallyes mit Wertungsprüfungen (WRC, ERC – nicht die Dakar): das Ergebnis steht als Zeile „Gesamtwertung (Rallye)“
    über den Sessions, die Power Stage ist keine eigene Ergebniszeile (nur mit eigener Liste) und bekommt keinen Hinweis
    „Wertung noch nicht erfasst“ */
-const RALLYE_GESAMT=["wrc","erc"];
+const RALLYE_GESAMT=["wrc","erc","drm"];
 function buildSessions(e,evId,status){
   let out="";
   out+=trackInfoHTML(e);
@@ -3122,8 +3130,8 @@ const slEvent=e=>sichtbar(e)&&e.status!=="cancel"&&!istTest(e);
 /* kommende Events (laufende eingeschlossen), nach Datum und Rangfolge */
 function slKommende(){const h=slHeute();return EVENTS.filter(e=>slEvent(e)&&e.d1>=h).sort(chronoRang);}
 const mitZeit=e=>e.sessions.filter(s=>s.t&&!s.abgesagt);
-/* Hauptrennen: erste Session „Rennen…“, sonst „Sprint“ oder „Power Stage“, sonst die letzte mit Uhrzeit */
-function slRennen(e){const m=mitZeit(e);return m.find(s=>/^Rennen/.test(s.n))||m.find(s=>/^Sprint$|^Power Stage/.test(s.n))||m[m.length-1]||null;}
+/* Hauptrennen: erste Session „Rennen…“ bzw. „Finale“, sonst „Sprint“ oder „Power Stage“, sonst die letzte mit Uhrzeit */
+function slRennen(e){const m=mitZeit(e);return m.find(s=>/^Rennen|^Finale$/.test(s.n))||m.find(s=>/^Sprint$|^Power Stage/.test(s.n))||m[m.length-1]||null;}
 /* Live-Erkennung wie die Kalender der App: Beginn bis Beginn + Dauer (dauerAusName bzw. Standarddauer, sessDuration) */
 function sessionLaeuft(e,s,jetzt){const a=sessionInstant(e,s).getTime();return jetzt>=a&&jetzt<a+sessDuration(e,s)*60000;}
 /* mitTests: auch Testfahrten mit Uhrzeiten („Jetzt live“ in der Zeitleiste) – die Seitenleiste zeigt keine Tests */
@@ -3367,10 +3375,10 @@ SL.aend=()=>{
   const t=saisonLeisteHTML("sl-szl")+aendLeisteHTML("sl-aend");
   return t?`<div class="sl-aend">${t}</div>`:"";
 };
-/* immer die Strecke des nächsten Rennens (kein Rallye-Zentrum); ohne Varianten-Daten (keine Länge, var null) statt der Zahlen
+/* immer die Strecke des nächsten Rennens (kein Rallye-Zentrum, keine Motocross-Strecke, kein Stadion); ohne Varianten-Daten (keine Länge, var null) statt der Zahlen
    „Länge und Kurven folgen“ und der offizielle Name an Stelle der Variante – nichts schätzen */
 SL.strecke=()=>{
-  const e=slKommende().find(x=>{const k=KARTE_ORT.get(x.loc);return k&&k.typ!=="rallye";}); if(!e)return "";
+  const e=slKommende().find(x=>{const k=KARTE_ORT.get(x.loc);return k&&!OHNE_STRECKE.includes(k.typ);}); if(!e)return "";
   const k=KARTE_ORT.get(e.loc), c=circuitFor(e), slug=streckeSlug(e.loc);
   return slKopf("Die Strecke",esc(kuerzel(e))+" · "+evZeitraum(e))+
     `<p class="sl-n">${esc(k.name)}</p><p class="sl-leise sl-ort">${[k.ort&&k.ort!==k.name?k.ort:"",c?c.name:k.offiziell].filter(Boolean).map(esc).join(" · ")}</p>`+
