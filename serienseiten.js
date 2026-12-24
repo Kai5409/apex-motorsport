@@ -1122,7 +1122,7 @@ function navigation(o){
           const eigen = (q) => Math.abs((q[0] + q[2]) / 2 - x) < 0.01 && Math.abs((q[1] + q[3]) / 2 - y) < 0.01;
           if (belegt.some((q) => !eigen(q) && b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1])) continue; belegt.push(b);
           const tx = el("text", { x: x + dx, y: y + fs * 0.35, "text-anchor": anchor, "font-family": "Inter, system-ui, sans-serif", "font-weight": o.id === sel ? 700 : 600, "font-size": fs, fill: o.id === sel ? "var(--paper)" : "var(--paper2)", "paint-order": "stroke", stroke: "var(--meer)", "stroke-width": 3.2 * u, "stroke-linejoin": "round" });
-          tx.append(document.createTextNode(o.name + (mitKm ? " " : ""))); if (mitKm) tx.append(el("tspan", { "font-family": "IBM Plex Mono, monospace", "font-weight": 500, fill: "var(--gold)" }, kmText(o.d).replace("≈ ", "")));
+          tx.append(document.createTextNode(o.name + (mitKm ? " " : ""))); if (mitKm) tx.append(el("tspan", { "font-weight": 500, fill: "var(--gold)" }, kmText(o.d).replace("≈ ", "")));
           dyn.append(tx); break; } });
       /* Startort */
       if (!ich || !imRand(ANSICHT, ich, 40)) return;
@@ -1130,7 +1130,7 @@ function navigation(o){
       dyn.append(el("circle", { cx: ix, cy: iy, r: 11 * u, fill: "var(--gold-fl)", "fill-opacity": 0.16 }));
       dyn.append(el("circle", { cx: ix, cy: iy, r: 5.5 * u, fill: "var(--bg)", stroke: "var(--gold-fl)", "stroke-width": 2.4 * u }));
       dyn.append(el("circle", { cx: ix, cy: iy, r: 1.8 * u, fill: "var(--gold-fl)" }));
-      if (!welt) dyn.append(el("text", { x: ix, y: iy - 15 * u, "text-anchor": "middle", "font-family": "IBM Plex Mono, monospace", "font-weight": 600, "font-size": 11.5 * u, "letter-spacing": 0.6 * u, fill: "var(--gold)", "paint-order": "stroke", stroke: "var(--meer)", "stroke-width": 3.2 * u }, START.n.toUpperCase()));
+      if (!welt) dyn.append(el("text", { x: ix, y: iy - 15 * u, "text-anchor": "middle", "font-family": "Inter, system-ui, sans-serif", "font-weight": 700, "font-size": 12 * u, fill: "var(--gold)", "paint-order": "stroke", stroke: "var(--meer)", "stroke-width": 3.2 * u }, START.n));
     }
 
     /* Liste */
