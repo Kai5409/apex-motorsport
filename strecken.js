@@ -42,7 +42,7 @@
     const B = X.box, u = B[2] / w; dyn.textContent = "";
     const fs = 11.5 * u, sw = 3 * u;
     const text = (x, y, t, anchor, extra) => el("text", Object.assign({ x, y, "text-anchor": anchor, "font-family": "Inter, system-ui, sans-serif", "font-weight": 600, "font-size": fs, fill: "var(--paper2)", "paint-order": "stroke", stroke: "var(--meer)", "stroke-width": sw, "stroke-linejoin": "round" }, extra || {}), t);
-    const [nx, ny] = X.np, titel = X.name.toUpperCase(), tw = titel.length * 12 * u * 0.62;
+    const [nx, ny] = X.np, titel = X.name, tw = titel.length * 12 * u * 0.62;
     const belegt = [[nx - tw / 2, ny - 27 * u, nx + tw / 2, ny - 13 * u], [nx - 11 * u, ny - 11 * u, nx + 11 * u, ny + 11 * u]];
     X.pkt.forEach((p, i) => {
       belegt.push([p.x - 4 * u, p.y - 4 * u, p.x + 4 * u, p.y + 4 * u]);
@@ -66,7 +66,7 @@
     /* die Strecke selbst */
     dyn.append(el("circle", { cx: nx, cy: ny, r: 11 * u, fill: "var(--gold-fl)", "fill-opacity": 0.2 }));
     dyn.append(el("circle", { cx: nx, cy: ny, r: 5.6 * u, fill: "var(--gold-fl)", stroke: "var(--paper)", "stroke-width": 1.6 * u }));
-    dyn.append(text(nx, ny - 15 * u, titel, "middle", { "font-family": "IBM Plex Mono, monospace", "letter-spacing": 0.6 * u, fill: "var(--paper)", "font-size": 12 * u }));
+    dyn.append(text(nx, ny - 15 * u, titel, "middle", { "font-weight": 700, "font-size": 12.5 * u, fill: "var(--paper)" }));
   }
   /* Punkt oder Name antippen: Infokarte mit nächstem Termin und Link zur Streckenseite (wie auf „In der Nähe“) */
   const escH = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
