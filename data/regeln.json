@@ -159,7 +159,7 @@
       ["Reifen", "Seit 2004 gibt es einen Einheitsreifen-Lieferanten, um Kosten zu senken. 2026 ist die letzte Saison mit Pirelli, ab 2027 liefert Michelin."],
       ["Strafen", "Die Rennleitung aus FIM und Veranstalter kann eine Long-Lap-Strafe verhängen — der Fahrer muss einen markierten, längeren Bogen fahren — oder eine Durchfahrt durch die Boxengasse mit 60 km/h. Auch Frühstarts werden bestraft."],
       ["Testbeschränkung", "Zwischen zwei Saisons dürfen Teams höchstens zehn private Testtage nutzen. In den elf Tagen vor einem Rennwochenende sind Tests auf der jeweiligen Strecke verboten, zwischen dem 21. Dezember und dem 4. Januar ruht der Testbetrieb ganz."],
-      ["Klassen", "Neben der Superbike-WM fahren am Wochenende kleinere Klassen im Rahmenprogramm: die Supersport-WM (WorldSSP) mit mittelgroßen Motorrädern, die Sportbike-WM (WorldSPB, seit 2026 Nachfolger der Supersport 300) als Zwischenstufe zwischen den leichten Einsteigerklassen und der Supersport-WM und die Frauen-WM WorldWCR mit einheitlichen Yamaha R7. Nicht jede Klasse ist an jedem Wochenende dabei. APEX zeigt die Termine und Zeiten der Superbike-WM. In der Superbike-WM gilt ein Mindestalter von 18 Jahren."]
+      ["Klassen", "Neben der Superbike-WM fahren am Wochenende kleinere Klassen im Rahmenprogramm: die Supersport-WM (WorldSSP) mit mittelgroßen Motorrädern, die Sportbike-WM (WorldSPB, seit 2026 Nachfolger der Supersport 300) als Zwischenstufe zwischen den leichten Einsteigerklassen und der Supersport-WM und die Frauen-WM WorldWCR mit einheitlichen Yamaha R7. Nicht jede Klasse ist an jedem Wochenende dabei. APEX zeigt die Termine und Zeiten der Superbike-WM und der Supersport-WM. In der Superbike-WM gilt ein Mindestalter von 18 Jahren."]
     ]
   },
   "moto2": {
@@ -209,7 +209,7 @@
       ["Klassen", "Gewertet wird in getrennten Klassen: Autos (Ultimate), Motorräder, seriennahe Autos (Stock), leichte Prototypen (Challenger), SSV, Lkw sowie die Dakar Classic für historische Fahrzeuge. In der Mission 1000 fahren Fahrzeuge mit alternativen Antrieben."],
       ["Navigation", "Gefahren wird nach dem Roadbook des Veranstalters, nicht auf abgesperrten Rundstrecken. Wer sich verfährt oder einen Wegpunkt verpasst, verliert viel Zeit — Navigation zählt deshalb so viel wie Tempo. In der Motorradklasse „Original by Motul“ fahren Teilnehmer zudem fast ohne Unterstützung eines Teams."],
       ["Marathon-Etappen", "An Marathon-Etappen übernachten die Teilnehmer in einem einfachen Biwak ohne die gewohnte Hilfe ihrer Teams und müssen ihre Fahrzeuge weitgehend selbst in Schuss halten."],
-      ["2027", "Die 49. Dakar läuft vom 9. bis 23. Januar 2027 – nach der Lage in Saudi-Arabien ausnahmsweise in Portugal und Marokko: Prolog und erste Wertungsprüfung an der Algarve (Loulé-Faro), danach elf Etappen in Marokko mit einem Ruhetag in Agadir, Ziel in Marrakesch. Die Strecke ist 7824 Kilometer lang, davon 4341 Kilometer Wertungsprüfungen. Die Termine muss der FIA-Motorsport-Weltrat noch bestätigen. Die Dakar ist zugleich erster Lauf der Rallye-Raid-Weltmeisterschaft (W2RC)."]
+      ["2027", "Die 49. Dakar läuft vom 9. bis 23. Januar 2027 – nach der Lage in Saudi-Arabien ausnahmsweise in Portugal und Marokko: Prolog und erste Etappe in Portimão an der Algarve, danach elf Etappen in Marokko mit einem Ruhetag in Agadir, Ziel in Marrakesch. Die Strecke ist 7824 Kilometer lang, davon 4341 Kilometer Wertungsprüfungen. Die Dakar ist zugleich der erste Lauf der Rally-Raid-WM."]
     ]
   },
   "imsa": {
@@ -283,6 +283,127 @@
       ["Serie", "Die Intercontinental GT Challenge umfasst fünf Langstreckenrennen auf vier Kontinenten: das 12-Stunden-Rennen in Bathurst, die 24-Stunden-Rennen am Nürburgring und in Spa, die 1000 km von Suzuka und ein Acht-Stunden-Rennen in Amerika. Einige Rennen stehen für sich, andere gehören zugleich zu einer anderen Serie – APEX führt sie dort mit dem Hinweis „zählt auch zur IGTC“."],
       ["Hersteller", "Die Serie richtet sich an die Hersteller: Sie setzen keine eigenen Werksautos ein, sondern unterstützen Kundenteams. Der Herstellertitel ist der wichtigste Titel. Je Hersteller zählen in jedem Rennen nur die beiden bestplatzierten Autos."],
       ["Fahrer", "Die Fahrer bekommen Punkte nach dem Gesamtergebnis, unabhängig von ihrer Klasse; gewertet werden die ersten zehn. Für als Bronze eingestufte Fahrer gibt es eine eigene Wertung, den Independent Cup."]
+    ]
+  },
+  "mxgp": {
+    "kurz": "Motocross-WM mit den Klassen MXGP und MX2: Qualifikationsrennen am Samstag, zwei Rennen am Sonntag.",
+    "bloecke": [
+      ["Klassen", "Die MXGP ist die Königsklasse, gefahren wird mit Viertakt-Motorrädern bis 450 Kubikzentimeter. In der MX2 sind es höchstens 250 Kubikzentimeter, und die Fahrer dürfen höchstens 23 Jahre alt sein. Beide Klassen haben eine eigene Weltmeisterschaft."],
+      ["Wochenende", "Am Samstag gibt es ein freies Training und ein Zeittraining über je 25 Minuten, danach das Qualifikationsrennen über 20 Minuten und zwei Runden. Am Sonntag folgen nach dem Warm-up zwei Rennen über je 30 Minuten und zwei Runden."],
+      ["Start", "Bis zu 40 Fahrer starten gleichzeitig nebeneinander aus einer Reihe. Wer im Qualifikationsrennen weiter vorne lag, darf sich seinen Platz am Startgatter früher aussuchen."],
+      ["Punkte", "Jedes der beiden Rennen am Sonntag bringt 25, 22, 20, 18, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2 und 1 Punkt für die ersten 20. Im Qualifikationsrennen gibt es 10 bis 1 Punkt für die ersten zehn – sie zählen für die WM, aber nicht für den Sieg beim Grand Prix."],
+      ["Grand-Prix-Sieg", "Den Grand Prix gewinnt, wer in beiden Rennen am Sonntag zusammen die meisten Punkte holt, bei Gleichstand entscheidet das zweite Rennen. APEX nennt als Sieger den Gewinner der MXGP."]
+    ]
+  },
+  "idm": {
+    "kurz": "Internationale Deutsche Motorradmeisterschaft: ab 2027 drei Superbike-Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Serie", "Die IDM ist das höchste deutsche Prädikat im Motorrad-Rundstreckensport. 2026 lief sie unter dem Namen Euro Moto, ab 2027 richtet der ADAC sie aus und kehrt zum traditionellen Namen zurück. Drei der sieben Wochenenden finden im Ausland statt: in Brünn, Most und Assen."],
+      ["Klassen", "Es gibt drei Klassen: Superbike als Hauptklasse, Supersport und Sportbike, die vor allem den Nachwuchs fördern soll. APEX zeigt die Superbike-Klasse."],
+      ["Wochenende", "Ab 2027 fährt die Superbike-Klasse drei Rennen: Rennen 1 schon am Samstag, am Sonntag einen Sprint über die halbe Distanz und Rennen 2 über die volle Distanz. Die Startplätze werden in einem Qualifying vergeben, die Superpole entfällt."],
+      ["Motorräder", "Gefahren wird mit seriennahen Superbikes. Ab 2027 sinken die erlaubten Höchstdrehzahlen, über die Balance of Performance werden die Marken mit Drehzahlgrenzen aneinander angeglichen. Auf teure Spezialteile wird weitgehend verzichtet."],
+      ["Reifen", "Alle drei Klassen fahren auf Einheitsreifen von Pirelli."]
+    ]
+  },
+  "ewc": {
+    "kurz": "Motorrad-Langstrecken-WM: Rennen über 8 und 24 Stunden, drei Fahrer teilen sich ein Motorrad.",
+    "bloecke": [
+      ["Rennen", "Zur WM gehören zwei Rennen über 24 Stunden – Le Mans und der Bol d'Or in Le Castellet – und die Acht-Stunden-Rennen in Spa-Francorchamps und Suzuka. In Spa folgt 2027 am Sonntag noch ein Rennen über sechs Stunden."],
+      ["Teams", "In der Spitzenklasse wechseln sich drei Fahrer auf einem Motorrad ab, ein vierter steht als Ersatz bereit. Beim Boxenstopp dürfen höchstens vier Helfer am Motorrad arbeiten, in der Boxengasse gilt Tempo 60."],
+      ["Start", "Gestartet wird nach alter Le-Mans-Art: Die Fahrer stehen auf der einen Seite der Strecke, laufen zu ihren Motorrädern auf der anderen Seite und fahren los."],
+      ["Klassen", "Die Formula EWC ist die Spitzenklasse und fährt um die WM-Titel für Teams und Hersteller. Hier sind Umbauten an Fahrwerk, Bremsen und Motor erlaubt, die Reifen sind frei wählbar. Die Superstock-Klasse mit fast serienmäßigen Motorrädern fährt um den Weltcup, seit 2026 gibt es dazu die noch seriennähere Klasse Production. Beide fahren auf Einheitsreifen von Dunlop."],
+      ["Punkte", "Nach acht Stunden gibt es 30, 24, 21, 19, 17, 15, 14, 13, 12, 11 und dann 10 bis 1 Punkt für die ersten 20, nach 24 Stunden 40, 33, 28, 24, 21, 19, 17, 15, 13, 11 und dann 10 bis 1 Punkt. Bei den 24-Stunden-Rennen kommen nach 8 und nach 16 Stunden je 10 bis 1 Punkt für die ersten zehn dazu, im Qualifying 5 bis 1 Punkt für die schnellsten fünf Teams."]
+    ]
+  },
+  "ssp": {
+    "kurz": "Mittlere Klasse im Rahmen der Superbike-WM: zwei Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Wochenende", "Die Supersport-WM fährt 2027 an allen zwölf Wochenenden der Superbike-WM. Im Ablauf von 2026 gibt es freitags ein freies Training und die Superpole, Rennen 1 folgt am Samstag und Rennen 2 am Sonntag, jeweils nach einem Warm-up."],
+      ["Punkte", "In beiden Rennen gibt es 25, 20, 16, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2 und 1 Punkt für die ersten 15."],
+      ["Motorräder", "Gefahren wird mit seriennahen Motorrädern unterschiedlicher Bauart: vier Zylinder mit 400 bis 800, drei Zylinder mit 500 bis 900 oder zwei Zylinder mit 600 bis 990 Kubikzentimetern. Für 2027 sind acht Marken gemeldet, neu dabei sind Modelle von Suzuki, Triumph und ZXMOTO."],
+      ["Angleichung", "Damit die verschiedenen Motorräder gleich gute Chancen haben, begrenzt die Serie je Modell Drehmoment und Drehzahl, legt ein Mindestgewicht fest und gibt bestimmte Motorteile frei."],
+      ["Reifen", "Den Einheitsreifen liefert ab 2027 wie in der Superbike-WM Michelin, bis 2026 war es Pirelli."]
+    ]
+  },
+  "sx": {
+    "kurz": "Supercross in den Stadien der USA: Vorläufe und Finale an einem Abend, in Deutschland meist mitten in der Nacht.",
+    "bloecke": [
+      ["Rennabend", "Gefahren wird auf eigens angelegten Erdstrecken, meist in Football- und Baseballstadien. Nach dem Qualifying folgen je Klasse zwei Vorläufe über sechs Minuten und eine Runde, die ersten neun kommen direkt ins Finale. Die letzten vier Plätze vergibt der „Last Chance Qualifier“. Das Finale der 450er-Klasse geht über 20 Minuten und eine Runde."],
+      ["Uhrzeit", "In Deutschland läuft das Abendprogramm meist in der Nacht zum Sonntag zwischen 1 und 4 Uhr. 2026 startete das Finale der 450er-Klasse rund zweieinhalb Stunden nach dem Beginn des Abendprogramms."],
+      ["Triple Crown", "Drei Runden laufen im Triple-Crown-Format, 2027 Anaheim 2, Arlington und Foxborough. Statt der Vorläufe und eines Finals gibt es dort drei Finals. Die Platzierungen werden zusammengezählt, die niedrigste Summe gewinnt den Abend."],
+      ["Punkte", "Für das Finale – bei der Triple Crown für das Gesamtergebnis – gibt es 25, 22, 20, 18 und 17 Punkte für die ersten fünf, danach mit jedem Platz einen Punkt weniger."],
+      ["Klassen", "Die 450er-Klasse ist die Königsklasse, sie zeigt APEX. In der 250er-Klasse fahren vor allem junge Fahrer, getrennt in eine West- und eine Ost-Meisterschaft."],
+      ["Supercross und SMX", "Auf die 17 Supercross-Runden folgen im Sommer elf Läufe der Pro-Motocross-Meisterschaft. Danach fahren die Besten aus beiden Serien in zwei Playoffs und einem Finale um den Titel der SuperMotocross-WM (SMX). Supercross und Pro Motocross haben daneben jeweils einen eigenen Meister."]
+    ]
+  },
+  "etrc": {
+    "kurz": "Europameisterschaft der Renntrucks: rund 1200 PS, mehr als fünf Tonnen, vier Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Wochenende", "An jedem Wochenende gibt es vier Rennen, zwei am Samstag und zwei am Sonntag. Die Startplätze für Rennen 1 und Rennen 3 vergibt ein Qualifying in drei Teilen: Erst fahren alle, dann die schnellsten zwölf, zuletzt die schnellsten sechs. In Rennen 2 und Rennen 4 starten die ersten acht des vorigen Rennens in umgekehrter Reihenfolge."],
+      ["Trucks", "Die Renntrucks leisten rund 1200 PS bei etwa 6000 Newtonmetern Drehmoment und wiegen mindestens 5300 Kilogramm. Aus Sicherheitsgründen ist die Geschwindigkeit auf 160 km/h begrenzt."],
+      ["Punkte", "Rennen 1 und Rennen 3 bringen 20, 15, 12, 10, 8, 6, 4, 3, 2 und 1 Punkt für die ersten zehn, Rennen 2 und Rennen 4 bringen 10 bis 1 Punkt. APEX nennt als Sieger die Gewinner von Rennen 1 und Rennen 3."],
+      ["Wertungen", "Die Fahrer sind als Titan oder als Chrome eingestuft. FIA-Titel gibt es in der Gesamtwertung, in der Chrome-Wertung, für Fahrer unter 30 Jahren und für Teams."],
+      ["Kraftstoff und Reifen", "Seit 2021 fahren die Trucks mit nachhaltigem Biokraftstoff (HVO). Die Einheitsreifen von Goodyear bestehen seit 2025 zu 55 Prozent aus nachhaltigen Materialien."]
+    ]
+  },
+  "tgp": {
+    "kurz": "Deutsche Truck-Meisterschaft, auch TGP-Meisterschaft genannt: drei Wochenenden mit je vier Rennen.",
+    "bloecke": [
+      ["Serie", "Die Truck-Grand-Prix-Meisterschaft, kurz TGP-Meisterschaft, ist die deutsche Serie der Renntrucks. Es gibt sie seit 2026, damals hieß sie nur TGP-Meisterschaft; ab 2027 trägt sie zusätzlich den DMSB-Titel Deutsche Truck Racing Meisterschaft. Veranstalter ist die ETRA Promotion GmbH, das Finale ist der Truck-Grand-Prix am Nürburgring."],
+      ["Wochenende", "Nach dem Reglement von 2026 gibt es am ersten Tag drei freie Trainings, ein Qualifying über 30 Minuten und zwei Rennen, am zweiten Tag ein weiteres Qualifying und noch zwei Rennen. Jedes Rennen geht über rund 45 Kilometer. In Rennen 2 und Rennen 4 starten die ersten acht des vorigen Rennens in umgekehrter Reihenfolge."],
+      ["Punkte", "In jedem Rennen gibt es 20, 15, 12, 10, 8, 6, 4, 3, 2 und 1 Punkt für die ersten zehn. 2026 zählten die besten acht von zwölf Ergebnissen. APEX nennt als Sieger die Gewinner von Rennen 1 und Rennen 3."],
+      ["Wertungen", "Neben der Gesamtwertung gibt es eigene Wertungen für Fahrer der Kategorien Silber und Bronze."],
+      ["Tempo", "Wie in der Europameisterschaft sind die Renntrucks auf 160 km/h begrenzt, in der Boxengasse auf 60 km/h."]
+    ]
+  },
+  "f4": {
+    "kurz": "Neue deutsche Formel-4-Meisterschaft: die erste Stufe nach dem Kart, mit drei Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Serie", "Die F4 German Championship ist die deutsche Formel-4-Meisterschaft mit Zertifikat der FIA, ausgerichtet von GEDLICH Racing zusammen mit dem Deutschen Motor Sport Bund (DMSB). Sie startet 2027 und ist die erste deutsche Formel 4 seit der Saison 2022."],
+      ["Sprungbrett", "Die Formel 4 ist die Einstiegsklasse nach dem Kart. Wer vorne landet, bekommt Punkte für die Superlizenz, die man für die Formel 1 braucht. In der früheren deutschen Formel 4 wurden Oliver Bearman (2021) und Andrea Kimi Antonelli (2022) Meister."],
+      ["Wochenende", "Geplant sind je Wochenende zwei Qualifyings und drei Rennen. Viermal fährt die Serie im Rahmen der DTM, dreimal beim ADAC Racing Weekend."],
+      ["Autos", "Alle fahren dasselbe Auto: ein Tatuus-Chassis der zweiten Formel-4-Generation mit Turbomotor von Autotecnica Motori, Reifen von Pirelli und Bremsen von TM Performance."],
+      ["Noch offen", "Punktesystem, Renndauer und die Regeln für die Startaufstellung hat die Serie noch nicht veröffentlicht."]
+    ]
+  },
+  "gt4": {
+    "kurz": "GT4-Serie des ADAC für Talente und ambitionierte Amateure: zwei Fahrer je Auto, zwei Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Serie", "Die ADAC GT4 Germany fährt 2027 ihre neunte Saison. Alle sechs Wochenenden laufen im Rahmen der DTM."],
+      ["Fahrer", "Starten dürfen Fahrer, die von der FIA als Silber oder Bronze eingestuft sind. Zwei von ihnen teilen sich ein Auto."],
+      ["Rennen", "Rennen 1 läuft am Samstag, Rennen 2 am Sonntag, jeweils über rund eine Stunde. Zur Rennmitte wechseln die Fahrer."],
+      ["Autos", "Gefahren wird mit GT4-Sportwagen verschiedener Marken, eine Balance of Performance gleicht sie aneinander an. Porsche bringt 2027 den neuen 911 GT4 R mit bis zu 520 PS, der den 718 Cayman ablöst."],
+      ["Road to DTM", "Die Serie gehört zum Nachwuchsprogramm „Road to DTM“. 2027 gibt es dafür eine eigene Wertung, in der neben den Rennen auch Qualifying und Fairness zählen. Der Sieger bekommt Preise im Wert von 235.000 Euro, vor allem für eine Saison im ADAC GT Masters."]
+    ]
+  },
+  "stt": {
+    "kurz": "Serie für GT-Autos, Tourenwagen und Sportprototypen in vier Divisionen: drei Rennen an jedem Wochenende.",
+    "bloecke": [
+      ["Serie", "Die Spezial Tourenwagen Trophy feierte 2026 ihr 40-jähriges Bestehen. 2027 fährt sie an fünf Wochenenden, alle beim ADAC Racing Weekend."],
+      ["Wochenende", "Ab 2027 gibt es drei statt zwei Rennen über je 40 Minuten. Das Qualifying hat zwei Teile von je 20 Minuten: Die beste Zeit aus dem ersten zählt für die Startaufstellung von Rennen 1, die aus dem zweiten für Rennen 2, beide zusammen für Rennen 3."],
+      ["Boxenstopp", "Zwischen der 15. und der 25. Minute muss jedes Auto für drei Minuten an die Box. Ein Auto fahren ein oder zwei Fahrer."],
+      ["Divisionen", "Die Autos sind nach ihrem Leistungsgewicht in vier Divisionen eingeteilt, von GT3-Sportwagen bis zu Tourenwagen mit Frontantrieb. Sportprototypen wie LMP3-Autos bekommen 2027 eine eigene Wertung. Reifen von Michelin sind für alle vorgeschrieben."],
+      ["Punkte", "Punkte gibt es für den Platz in der eigenen Division: 20, 18, 16, 14, 12, 10, 8, 6, 4 und 2, dazu 0,25 Punkte für jeden geschlagenen Gegner. So kann auch ein Fahrer aus einer kleineren Klasse die Gesamtwertung gewinnen. Es zählen die besten 13 von 15 Rennen, am letzten Wochenende gibt es doppelte Grundpunkte."]
+    ]
+  },
+  "drm": {
+    "kurz": "Deutsche Rallye-Meisterschaft: sechs Rallyes von März bis Oktober, an der Spitze Rally2-Autos.",
+    "bloecke": [
+      ["Rallyes", "Die DRM besteht 2027 aus sechs Rallyes, vom Erzgebirge im März bis zum Finale im Saarland Ende Oktober. Gefahren wird auf gesperrten Straßen in mehreren Wertungsprüfungen, deren Zeiten addiert werden."],
+      ["Wertung", "In der DRM zählen nur Autos der Klassen RC1 bis RC6 und R-GT mit den vorgeschriebenen Reifen. An den Rallyes nehmen auch andere teil, deshalb kann der Gesamtsieger einer Rallye ein anderer sein als der DRM-Sieger. APEX nennt den DRM-Sieger."],
+      ["Punkte", "Für die ersten 15 gibt es 30, 24, 21, 19, 17, 15, 13, 11, 9, 7, 5, 4, 3, 2 und 1 Punkt, auf der Power Stage zusätzlich 5 bis 1 Punkt für die schnellsten fünf. Beim letzten Lauf zählen alle Punkte anderthalbfach; dort punktet nur, wer in der Saison schon bei einem anderen Lauf gestartet ist."],
+      ["Autos", "An der Spitze fahren Rally2-Autos wie Škoda Fabia RS und Toyota GR Yaris. Eigene Wertungen gibt es für Rally3-Autos (DRM3), Rally4-Autos (DRM4) und nationale Fahrzeuge, dazu für Junioren und für Masters der Jahrgänge 1977 und älter."],
+      ["Reifen", "In den Klassen RC1 bis RC6 sind Reifen von Hankook vorgeschrieben. Bis zur Klasse RC4 sind je Rallye höchstens zwölf Stück erlaubt, Regen- und Winterreifen zählen nicht mit."]
+    ]
+  },
+  "w2rc": {
+    "kurz": "Weltmeisterschaft der Marathon-Rallyes für Autos und Motorräder: fünf Läufe, den Auftakt macht die Dakar.",
+    "bloecke": [
+      ["Serie", "Die Rally-Raid-Weltmeisterschaft gibt es seit 2022. Veranstalter ist die A.S.O. zusammen mit den Weltverbänden FIA (Autos) und FIM (Motorräder). Bisher war ihr Kürzel W2RC, ab 2027 heißt sie offiziell RRWC (Rally-Raid World Championship)."],
+      ["Rallyes", "Ein Lauf dauert mehrere Tage und führt über lange Wertungsprüfungen durch Wüste und Gelände, navigiert wird nach Roadbook. Es gewinnt, wer nach allen Etappen die kürzeste Gesamtzeit hat."],
+      ["Klassen", "Bei den Autos ist Ultimate die Spitzenklasse, bei den Motorrädern RallyGP. APEX nennt zu jedem Lauf den Sieger bei den Autos und bei den Motorrädern."],
+      ["Punkte", "Autos: 30, 25, 20, 17, 15, 13, 11, 9, 8, 7, 6, 5, 4, 3 und 2 Punkte für die ersten 15, bei der Dakar 50, 40, 30, 26, 23, 20, 17, 15, 13, 11, 9, 7, 6, 5 und 4. Dazu kommen je Etappe 5 bis 1 Punkt für die schnellsten fünf. Motorräder: 25, 20, 16, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2 und 1 Punkt für die ersten 15, bei der Dakar mal 1,5 – Etappenpunkte gibt es hier nicht."],
+      ["2027", "Auf die Dakar in Portugal und Marokko folgen die Abu Dhabi Desert Challenge im März, die South African Safari Rally durch Südafrika und Botswana im Juni, die Rally-Raid Portugal im September und zum Finale die Rallye du Maroc im Oktober."]
     ]
   }
 }

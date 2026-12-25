@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx4-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270130T170000Z
+DTEND:20270130T180000Z
+SUMMARY:Supercross · San Antonio — Qualifying
+LOCATION:Alamodome
+DESCRIPTION:APEX · US-Supercross · Lauf 4 · Alamodome\nZeitplan und Wert
+ ung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx4-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270131T000000Z
+DTEND:20270131T013000Z
+SUMMARY:Supercross · San Antonio — Vorläufe
+LOCATION:Alamodome
+DESCRIPTION:APEX · US-Supercross · Lauf 4 · Alamodome\nZeitplan und Wert
+ ung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

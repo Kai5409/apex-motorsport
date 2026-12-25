@@ -1,12 +1,13 @@
 {
   "gruppen": {
-    "formel": {"name": "Formel", "short": "Formel", "farben": ["#ff3000", "#ff8fb8", "#ffc93c", "#e2477c", "#ffb070", "#d9875e", "#e0cfa0"], "farben_hell": ["#ff3000", "#d56a93", "#af860a", "#e2477c", "#c67b3a", "#c8784f", "#9a8a5d"]},
-    "motorrad": {"name": "Motorrad", "short": "Motorrad", "farben": ["#e172db", "#9b82ff", "#ff3f9e", "#f7cbff", "#d950aa", "#d18fbe", "#e0cfa0"], "farben_hell": ["#d062ca", "#9279f5", "#fb3b9b", "#a77faf", "#d950aa", "#b878a6", "#9a8a5d"]},
-    "sportwagen": {"name": "Sportwagen & GT", "short": "Sportwagen", "farben": ["#3a86ff", "#a9bcf2", "#00c2b8", "#4493a1", "#02a9f7", "#8b79ae", "#788ba1", "#9a73b8", "#a0d8f8", "#5fe0d4", "#00a3ab", "#9eeee6", "#2ab4d6", "#e0cfa0"], "farben_hell": ["#3a86ff", "#798abd", "#0c9d95", "#4493a1", "#0294d9", "#8b79ae", "#788ba1", "#9a73b8", "#5c92b0", "#199c92", "#0b9ca4", "#499992", "#1498b6", "#9a8a5d"]},
-    "rallye": {"name": "Rallye", "short": "Rallye", "farben": ["#37b24d", "#c8ea4a", "#3fdcae", "#9fcd85", "#99be03", "#2fd281"], "farben_hell": ["#20a23d", "#7d9507", "#019e79", "#6c9752", "#7a970a", "#10a15f"]}
+    "formel": {"name": "Formel", "short": "Formel", "farben": ["#ff3000", "#ff8fb8", "#ffc93c", "#e2477c", "#ffb070", "#d9875e", "#fd8c7b", "#e0cfa0"], "farben_hell": ["#ff3000", "#d56a93", "#af860a", "#e2477c", "#c67b3a", "#c8784f", "#d86b5c", "#9a8a5d"]},
+    "motorrad": {"name": "Motorrad", "short": "Motorrad", "farben": ["#e172db", "#9b82ff", "#ff3f9e", "#f7cbff", "#f20dad", "#c144f9", "#b07897", "#c99caf", "#ce8fff", "#e0cfa0"], "farben_hell": ["#d062ca", "#9279f5", "#fb3b9b", "#a77faf", "#f20dad", "#c144f9", "#b07897", "#ac8193", "#b071df", "#9a8a5d"]},
+    "sportwagen": {"name": "Sportwagen & GT", "short": "Sportwagen", "farben": ["#3a86ff", "#a9bcf2", "#00c2b8", "#4493a1", "#02a9f7", "#8b79ae", "#788ba1", "#9a73b8", "#a0d8f8", "#5fe0d4", "#00a3ab", "#9eeee6", "#2ab4d6", "#9c97ce", "#c0a4d8", "#2fa094", "#7aa7de", "#e0cfa0"], "farben_hell": ["#3a86ff", "#798abd", "#0c9d95", "#4493a1", "#0294d9", "#8b79ae", "#788ba1", "#9a73b8", "#5c92b0", "#199c92", "#0b9ca4", "#499992", "#1498b6", "#8b86bc", "#9e82b4", "#289b8f", "#628ec4", "#9a8a5d"]},
+    "rallye": {"name": "Rallye", "short": "Rallye", "farben": ["#37b24d", "#c8ea4a", "#3fdcae", "#9fcd85", "#99be03", "#838b4b"], "farben_hell": ["#20a23d", "#7d9507", "#019e79", "#6c9752", "#7a970a", "#838b4b"]}
   },
   "familien": {
-    "gtwc": {"name": "GT World Challenge", "short": "GTWC", "seite": "gt-world-challenge"}
+    "gtwc": {"name": "GT World Challenge", "short": "GTWC", "seite": "gt-world-challenge"},
+    "truck": {"name": "Truck Racing", "short": "Trucks"}
   },
   "serien": {
     "f1": {"name": "Formel 1", "short": "F1", "seite": "formel-1", "gruppe": "formel", "color": "#ff3000"},
@@ -16,11 +17,17 @@
     "f2": {"name": "Formel 2", "short": "F2", "seite": "formel-2", "gruppe": "formel", "color": "#e2477c", "ausgeblendet": true},
     "f3": {"name": "Formel 3", "short": "F3", "seite": "formel-3", "gruppe": "formel", "color": "#ffb070", "ausgeblendet": true},
     "f1academy": {"name": "F1 Academy", "short": "F1 Academy", "seite": "f1-academy", "gruppe": "formel", "color": "#d9875e", "ausgeblendet": true},
+    "f4": {"name": "Formel 4", "lang": "Formel 4 Germany", "short": "F4", "seite": "formel-4", "gruppe": "formel", "color": "#fd8c7b", "ausgeblendet": true},
     "mgp": {"name": "MotoGP", "short": "MotoGP", "seite": "motogp", "gruppe": "motorrad", "color": "#e172db"},
     "wsbk": {"name": "Superbike-WM", "short": "WSBK", "seite": "superbike-wm", "gruppe": "motorrad", "color": "#9b82ff", "titel": "Superbike-WM Kalender {jahre} – WorldSBK Termine & Zeitplan"},
+    "mxgp": {"name": "Motocross-WM", "short": "MXGP", "seite": "motocross-wm", "gruppe": "motorrad", "color": "#f20dad", "titel": "Motocross-WM Kalender {jahre} – MXGP Termine & Zeitplan"},
+    "idm": {"name": "IDM", "lang": "Internationale Deutsche Motorradmeisterschaft", "short": "IDM", "seite": "idm", "gruppe": "motorrad", "color": "#c144f9", "titel": "IDM Kalender {jahre} – Superbike-Meisterschaft Termine & Zeitplan"},
+    "ewc": {"name": "Langstrecken-WM", "lang": "Motorrad-Langstrecken-WM", "short": "EWC", "seite": "motorrad-langstrecken-wm", "gruppe": "motorrad", "color": "#b07897"},
     "klmoto": {"name": "Klassiker", "short": "Klassiker", "gruppe": "motorrad", "color": "#e0cfa0", "klassiker": true},
     "moto2": {"name": "Moto2", "short": "Moto2", "seite": "moto2", "gruppe": "motorrad", "color": "#ff3f9e", "ausgeblendet": true},
     "moto3": {"name": "Moto3", "short": "Moto3", "seite": "moto3", "gruppe": "motorrad", "color": "#f7cbff", "ausgeblendet": true},
+    "ssp": {"name": "Supersport-WM", "short": "SSP", "seite": "supersport-wm", "gruppe": "motorrad", "color": "#c99caf", "titel": "Supersport-WM Kalender {jahre} – WorldSSP Termine & Zeitplan", "ausgeblendet": true},
+    "sx": {"name": "US-Supercross", "lang": "AMA Supercross", "short": "Supercross", "seite": "us-supercross", "gruppe": "motorrad", "color": "#ce8fff", "titel": "US-Supercross Kalender {jahre} – AMA Supercross Termine & Zeitplan", "ausgeblendet": true},
     "wec": {"name": "WEC", "short": "WEC", "seite": "wec", "gruppe": "sportwagen", "color": "#3a86ff"},
     "elms": {"name": "European Le Mans Series", "short": "ELMS", "seite": "european-le-mans-series", "gruppe": "sportwagen", "color": "#788ba1"},
     "imsa": {"name": "IMSA", "short": "IMSA", "seite": "imsa", "gruppe": "sportwagen", "color": "#a9bcf2", "titel": "IMSA Kalender {jahre} – WeatherTech Termine und Zeitplan"},
@@ -32,11 +39,17 @@
     "dtm": {"name": "DTM", "short": "DTM", "seite": "dtm", "gruppe": "sportwagen", "color": "#4493a1"},
     "gtmasters": {"name": "ADAC GT Masters", "short": "GT Masters", "seite": "adac-gt-masters", "gruppe": "sportwagen", "color": "#a0d8f8"},
     "nls": {"name": "Nürburgring Langstrecken-Serie", "short": "NLS", "seite": "nls", "gruppe": "sportwagen", "color": "#02a9f7", "titel": "NLS Kalender {jahre} – Zeitplan der Nürburgring Langstrecken-Serie"},
+    "etrc": {"name": "Truck-EM", "lang": "Truck-Europameisterschaft", "short": "Truck-EM", "seite": "truck-em", "gruppe": "sportwagen", "color": "#9c97ce", "familie": "truck", "fam_label": "Europa"},
+    "tgp": {"name": "Truck-DM", "lang": "Deutsche Truck-Meisterschaft", "short": "Truck-DM", "seite": "deutsche-truck-meisterschaft", "gruppe": "sportwagen", "color": "#c0a4d8", "titel": "Truck-DM Kalender {jahre} – TGP-Meisterschaft Termine & Zeitplan", "familie": "truck", "fam_label": "Deutschland"},
     "klsport": {"name": "Klassiker", "short": "Klassiker", "gruppe": "sportwagen", "color": "#e0cfa0", "klassiker": true},
     "supercup": {"name": "Porsche Supercup", "short": "Supercup", "seite": "porsche-supercup", "gruppe": "sportwagen", "color": "#8b79ae", "ausgeblendet": true},
     "carreracup": {"name": "Porsche Carrera Cup Deutschland", "short": "Carrera Cup", "seite": "porsche-carrera-cup-deutschland", "gruppe": "sportwagen", "color": "#9a73b8", "ausgeblendet": true},
+    "gt4": {"name": "ADAC GT4 Germany", "short": "GT4", "seite": "adac-gt4-germany", "gruppe": "sportwagen", "color": "#2fa094", "ausgeblendet": true},
+    "stt": {"name": "Spezial Tourenwagen Trophy", "short": "STT", "seite": "spezial-tourenwagen-trophy", "gruppe": "sportwagen", "color": "#7aa7de", "ausgeblendet": true},
     "wrc": {"name": "WRC", "short": "WRC", "seite": "wrc", "gruppe": "rallye", "color": "#37b24d", "titel": "WRC Kalender {jahre} – Rallye-WM Termine und Zeitplan"},
     "erc": {"name": "ERC", "short": "ERC", "seite": "erc", "gruppe": "rallye", "color": "#c8ea4a"},
-    "dakar": {"name": "Rallye Dakar", "short": "Dakar", "seite": "rallye-dakar", "gruppe": "rallye", "color": "#3fdcae"}
+    "drm": {"name": "DRM", "lang": "Deutsche Rallye-Meisterschaft", "short": "DRM", "seite": "drm", "gruppe": "rallye", "color": "#9fcd85", "titel": "DRM Kalender {jahre} – Deutsche Rallye-Meisterschaft Zeitplan"},
+    "dakar": {"name": "Rallye Dakar", "short": "Dakar", "seite": "rallye-dakar", "gruppe": "rallye", "color": "#3fdcae"},
+    "w2rc": {"name": "Rally-Raid-WM", "short": "Rally-Raid", "seite": "rally-raid-wm", "gruppe": "rallye", "color": "#838b4b", "titel": "Rally-Raid-WM Kalender {jahre} – W2RC Termine und TV-Sender"}
   }
 }

@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Truck-DM
+X-WR-CALDESC:Truck-DM — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-tgp1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260518
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Hockenheimring
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Truck-DM · Lauf 1 · Hockenheimring — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-tgp2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260622
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Lausitzring
+LOCATION:Lausitzring
+DESCRIPTION:APEX · Truck-DM · Lauf 2 · Lausitzring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-tgp3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Truck-Grand-Prix Nürburgring · Finale
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Truck-DM · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-tgp1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Hockenheimring
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Truck-DM · Lauf 1 · Hockenheimring — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-tgp2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Lausitzring
+LOCATION:Lausitzring
+DESCRIPTION:APEX · Truck-DM · Lauf 2 · Lausitzring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-tgp3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:Truck-DM · Truck-Grand-Prix Nürburgring · Finale
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Truck-DM · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /deutsche-truck-meisterschaft/
+URL:https://apexkalender.de/deutsche-truck-meisterschaft/
+END:VEVENT
+END:VCALENDAR

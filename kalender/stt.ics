@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Spezial Tourenwagen Trophy
+X-WR-CALDESC:Spezial Tourenwagen Trophy — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-stt1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:STT · Hockenheimring
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 1 · Hockenheimring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:STT · Oschersleben
+LOCATION:Oschersleben
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 2 · Oschersleben 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:STT · Nürburgring I
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 3 · Nürburgring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+TRANSP:TRANSPARENT
+SUMMARY:STT · Red Bull Ring
+LOCATION:Red Bull Ring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 4 · Red Bull Ring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:STT · Spa-Francorchamps
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 5 · Spa-Francorcham
+ ps — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: 
+ https://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt6-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261019
+TRANSP:TRANSPARENT
+SUMMARY:STT · Nürburgring II · Finale
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 6 · Nürburgring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:STT · Hockenheimring I
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 1 · Hockenheimring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:STT · Nürburgring I
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 2 · Nürburgring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:STT · Spa-Francorchamps
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 3 · Spa-Francorcham
+ ps — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: 
+ https://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:STT · Hockenheimring II
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 4 · Hockenheimring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-stt5-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:STT · Nürburgring II · Finale
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Spezial Tourenwagen Trophy · Lauf 5 · Nürburgring 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/spezial-tourenwagen-trophy/
+URL:https://apexkalender.de/spezial-tourenwagen-trophy/
+END:VEVENT
+END:VCALENDAR

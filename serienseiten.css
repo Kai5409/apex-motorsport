@@ -617,6 +617,7 @@ html:not(.js) .chev,html:not(.js) .switch,html:not(.js) .seg,html:not(.js) .line
   .wstart{grid-column:2;grid-row:1}
 }
 .wsk{font:600 13px var(--text);white-space:nowrap}
+.wsk-mehr{white-space:normal}.wsk-mehr>span:not(.wsk-plus){white-space:nowrap}
 .wel{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .wel li{border-bottom:1px solid var(--rule)}
 /* ganze Zeile führt zur Serienseite; Pfeil am Ende als Hinweis */
@@ -873,6 +874,13 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 .strecke-seite li.race.sc>.rb{padding-left:176px}
 @media (max-width:560px){.strecke-seite li.race.sc>.rb{padding-left:75px}}
 @media (max-width:420px){.strecke-seite li.race.sc>.rb{padding-left:42px}}
+/* Veranstaltungen aus dem Kalender der Strecke (keine APEX-Serie): neutrale Kante, links die Art */
+.strecke-seite li.race.va>.rh{box-shadow:inset 3px 0 0 var(--rule);padding-left:12px}
+.strecke-seite li.race.va>.rb{padding-left:176px}
+@media (min-width:561px){.strecke-seite li.race.va>.rh>.rd{font-size:12px}}
+.strecke-seite li.race.va.next>.rh{box-shadow:inset 3px 0 0 var(--gold-fl)}
+@media (max-width:560px){.strecke-seite li.race.va>.rb{padding-left:75px}}
+@media (max-width:420px){.strecke-seite li.race.va>.rb{padding-left:42px}}
 .rlinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0}
 .rb .rlinks:first-child{margin-top:0}
 .rlinks .allres{margin:0}
@@ -880,6 +888,7 @@ h1 .bar.serien i{display:block;width:30px;height:6px}
 @media (max-width:420px){.strecke-seite .rb{padding-left:32px}}
 /* Karte „Nächster Termin“ */
 .nextcard .where b{font:600 13px var(--text)}
+.nextcard .vatext{margin:14px 0 0;color:var(--paper);font-size:15px;line-height:1.5}
 /* weitere Serien am selben Wochenende, Kürzel in ihrer Farbe */
 .nextcard .auch{margin-top:6px;font-size:13px}
 .nextcard .zur{display:inline-block;margin-top:12px;font-size:14px;color:var(--muted);text-decoration-color:var(--faint);text-underline-offset:3px}

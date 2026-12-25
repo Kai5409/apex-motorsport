@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx12-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270403T160000Z
+DTEND:20270403T170000Z
+SUMMARY:Supercross · Foxborough — Qualifying
+LOCATION:Gillette Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 12 · Gillette Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx12-2027-Finale1@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270403T230000Z
+DTEND:20270403T233000Z
+SUMMARY:Supercross · Foxborough — Finale 1
+LOCATION:Gillette Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 12 · Gillette Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

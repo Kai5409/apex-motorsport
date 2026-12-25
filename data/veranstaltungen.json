@@ -1,0 +1,216 @@
+{
+  "geprueft": "2026-12-25",
+  "strecken": {
+    "hockenheimring": {
+      "kalender": "https://www.hockenheimring.de/events/event-kalender/",
+      "liste": [
+        { "name": "DMV 1000 km Hockenheim", "d0": "2027-03-27", "d1": "2027-03-27", "art": "Motorrad",
+          "text": "Langstreckenrennen für Motorräder am Ostersamstag in den Klassen Superbike, Supersport und Endurance.",
+          "web": "https://www.hockenheimring.de/events/motorsport/1000-km-rennen/" },
+        { "name": "DMV Racing Days", "d0": "2027-04-02", "d1": "2027-04-04", "art": "Tourenwagen",
+          "text": "Saisonauftakt der DMV-Serien mit privaten Tourenwagen- und GT-Teams.",
+          "web": "https://www.hockenheimring.de/events/motorsport/dmv-goodyear-racing-days/" },
+        { "name": "ADAC Hockenheim Historic", "d0": "2027-05-07", "d1": "2027-05-09", "art": "Oldtimer", "wichtig": true,
+          "text": "Oldtimer-Festival mit Rennen historischer Serien, „Das Jim Clark Revival“.",
+          "web": "https://www.hockenheimring.de/events/motorsport/adac-hockenheim-historic/" },
+        { "name": "Young TGP und ADAC Racing Weekend", "d0": "2027-05-14", "d1": "2027-05-16", "art": "Truck", "serien": ["tgp", "stt"],
+          "text": "Saisonauftakt der Truck-DM und des ADAC Racing Weekend mit mehreren Rennserien.",
+          "web": "https://www.hockenheimring.de/events/motorsport/young-tgp-hockenheimring/" },
+        { "name": "Ferrari Challenge", "d0": "2027-06-04", "d1": "2027-06-06", "art": "Markenpokal",
+          "text": "Rennwochenende des Ferrari-Markenpokals.",
+          "web": "https://www.hockenheimring.de/events/event-kalender/" },
+        { "name": "NitrOlympX", "d0": "2027-08-20", "d1": "2027-08-22", "art": "Drag Racing", "wichtig": true,
+          "text": "Beschleunigungsrennen auf der Viertelmeile, 40. Ausgabe. Lauf zur Europameisterschaft im Drag Racing.",
+          "web": "https://www.hockenheimring.de/events/motorsport/nitrolympx/" },
+        { "name": "Hockenheim Classics", "d0": "2027-09-10", "d1": "2027-09-12", "art": "Motorrad",
+          "text": "Historischer Motorsport mit Motorrädern und vielen Seitenwagengespannen, dazu ein offenes Fahrerlager.",
+          "web": "https://www.hockenheimring.de/events/motorsport/hockenheim-classics/" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-10-01", "d1": "2027-10-03", "art": "Tourenwagen", "serien": ["f4", "stt"],
+          "text": "Rennwochenende mit mehreren Serien, darunter Formel 4 und Spezial Tourenwagen Trophy.",
+          "web": "https://www.hockenheimring.de/events/motorsport/adac-racing-weekend/" },
+        { "name": "DMV 1000 km – Super Touring & GT", "d0": "2027-10-22", "d1": "2027-10-24", "art": "Tourenwagen",
+          "text": "Langstreckenrennen für Tourenwagen und GT-Fahrzeuge, dazu das Finale der DMV-Serien.",
+          "web": "https://www.hockenheimring.de/events/motorsport/dmv-1000-km-rennen-hockenheim/" }
+      ]
+    },
+    "nuerburgring": {
+      "kalender": "https://nuerburgring.de/events",
+      "liste": [
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-03-13", "d1": "2027-03-13", "art": "Tourenwagen",
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "ADAC 24h Nürburgring Prolog", "d0": "2027-04-02", "d1": "2027-04-04", "art": "Langstrecke",
+          "text": "Vorbereitung auf das 24h-Rennen: am Samstag und Sonntag je ein Qualifying und ab 13:00 Uhr ein Vier-Stunden-Rennen auf der Nordschleife.",
+          "web": "https://nuerburgring.de/events/categories/automotive/24h-prolog" },
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-04-10", "d1": "2027-04-10", "art": "Tourenwagen",
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "DMV Racing Days", "d0": "2027-04-23", "d1": "2027-04-25", "art": "Tourenwagen",
+          "text": "Rennwochenende der DMV-Serien mit Tourenwagen, Youngtimern und historischen Rennwagen.",
+          "web": "https://nuerburgring.de/events/categories/automotive/dmv" },
+        { "name": "ADAC/DMC Reinoldus Race Weekend", "d0": "2027-05-07", "d1": "2027-05-09", "art": "Motorrad",
+          "text": "Mehrere Motorrad-Cups fahren an einem Wochenende auf der Grand-Prix-Strecke.",
+          "web": "https://nuerburgring.de/events/categories/motorcycle/dmc-race-weekend" },
+        { "name": "Kölner Kurs", "d0": "2027-05-16", "d1": "2027-05-17", "art": "Motorrad",
+          "text": "Historische Rennmotorräder auf der Grand-Prix-Strecke, Lauf zur Deutschen Historischen Motorrad-Meisterschaft.",
+          "web": "https://nuerburgring.de/events/categories/motorcycle/koelner-kurs" },
+        { "name": "ADAC Nürburgring Classic", "d0": "2027-06-11", "d1": "2027-06-13", "art": "Oldtimer",
+          "text": "Historischer Motorsport mit Rennen und Gleichmäßigkeitsläufen auf Nordschleife und Grand-Prix-Kurs.",
+          "web": "https://nuerburgring.de/events/categories/oldtimer/nuerburgring-classic" },
+        { "name": "100 Jahre Nürburgring – Das Fan-Event", "d0": "2027-06-19", "d1": "2027-06-20", "art": "Festival", "wichtig": true,
+          "text": "Jubiläumswochenende zur Eröffnung der Strecke am 18. Juni 1927 mit Motorsport aus verschiedenen Epochen und Ausstellungen. Der Eintritt ist frei.",
+          "web": "https://nuerburgring.de/events/100" },
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-06-26", "d1": "2027-06-26", "art": "Tourenwagen",
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "ADAC Truck-Grand-Prix", "d0": "2027-07-09", "d1": "2027-07-11", "art": "Truck", "serien": ["etrc", "tgp", "gtmasters"],
+          "text": "Truck-EM, Truck-DM und ADAC GT Masters an einem Wochenende.",
+          "web": "https://truck-grand-prix.de/" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-07-16", "d1": "2027-07-18", "art": "Tourenwagen", "serien": ["f4", "stt"],
+          "text": "Rennwochenende mit mehreren Serien, darunter Formel 4 und Spezial Tourenwagen Trophy.",
+          "web": "https://nuerburgring.de/events/categories/automotive/racing-weekend" },
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-07-17", "d1": "2027-07-17", "art": "Tourenwagen", "serien": [],
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "Oldtimer-Grand-Prix", "d0": "2027-08-13", "d1": "2027-08-15", "art": "Oldtimer", "wichtig": true,
+          "text": "Rennwochenende für historische Renn- und Sportwagen auf dem Grand-Prix-Kurs, am Samstag mit Abendrennen und Feuerwerk.",
+          "web": "https://nuerburgring.de/events/categories/oldtimer/oldtimer-grand-prix" },
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-09-04", "d1": "2027-09-04", "art": "Tourenwagen", "serien": [],
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "ADAC 1000-km-Rennen", "d0": "2027-09-17", "d1": "2027-09-19", "art": "Oldtimer",
+          "text": "Langstreckenrennen für Young- und Oldtimer auf Grand-Prix-Kurs und Nordschleife, seit 2021 wieder im Programm.",
+          "web": "https://nuerburgring.de/events/categories/oldtimer/1000-kilometer-race" },
+        { "name": "RCN Rundstrecken-Challenge", "d0": "2027-09-26", "d1": "2027-09-26", "art": "Tourenwagen",
+          "text": "Lauf der Rundstrecken-Challenge auf der Nordschleife: Leistungsprüfung mit über 100 Autos, kein klassisches Rennen. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" },
+        { "name": "ADAC RGB Saisonfinale", "d0": "2027-10-01", "d1": "2027-10-03", "art": "Oldtimer",
+          "text": "Saisonabschluss mehrerer Rennserien aus der Eifel auf der Grand-Prix-Strecke.",
+          "web": "https://nuerburgring.de/events/categories/oldtimer/rgb-season-finale" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-10-15", "d1": "2027-10-17", "art": "Tourenwagen", "serien": ["stt"],
+          "text": "Finale des ADAC Racing Weekend mit der ADAC Westfalen Trophy: historische Rennwagen und moderne Tourenwagen.",
+          "web": "https://nuerburgring.de/events/categories/automotive/westfalen-trophy" },
+        { "name": "RCN Rundstrecken-Challenge · 3-Stunden-Rennen", "d0": "2027-10-23", "d1": "2027-10-23", "art": "Tourenwagen",
+          "text": "Saisonabschluss der Rundstrecken-Challenge auf der Nordschleife mit einem Rennen über drei Stunden. Am selben Tag startet die Gleichmäßigkeitsprüfung GLP.",
+          "web": "https://nuerburgring.de/events/categories/automotive/rcn" }
+      ]
+    },
+    "lausitzring": {
+      "kalender": "https://dekra-lausitzring.de/veranstaltungen/",
+      "liste": [
+        { "name": "660 Minuten Trabirennen", "d0": "2027-06-05", "d1": "2027-06-05", "art": "Trabant", "wichtig": true,
+          "text": "Langstreckenrennen für Trabis über 660 Minuten, dazu ein Treffen für Fahrzeuge aus der DDR.",
+          "web": "https://dekra-lausitzring.de/event/eens-zu-fuffzsch-am-ring/" },
+        { "name": "DMV Racing Days", "d0": "2027-08-27", "d1": "2027-08-29", "art": "Tourenwagen",
+          "text": "Rennwochenende der DMV-Serien mit Tourenwagen, GT-Fahrzeugen und Prototypen, dazu ein offenes Fahrerlager.",
+          "web": "https://dekra-lausitzring.de/event/dmv-goodyear-racing-days/" }
+      ]
+    },
+    "oschersleben": {
+      "kalender": "https://www.motorsportarena.com/Termine",
+      "liste": [
+        { "name": "VfV Klassik GP", "d0": "2027-04-17", "d1": "2027-04-18", "art": "Motorrad",
+          "text": "Historische Rennmotorräder, Lauf zur Deutschen Historischen Motorradmeisterschaft.",
+          "web": "https://www.motorsportarena.com/Termine" },
+        { "name": "ROK Cup Germany", "d0": "2027-05-23", "d1": "2027-05-23", "art": "Kart",
+          "text": "Kartrennen des ROK Cup Germany auf der Kartbahn der Arena.",
+          "web": "https://www.motorsportarena.com/Termine" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-06-25", "d1": "2027-06-27", "art": "Tourenwagen", "wichtig": true,
+          "text": "Rennwochenende mit mehreren Serien des ADAC.",
+          "web": "https://www.adac-motorsport.de/adac-racing-weekend/" },
+        { "name": "Tage des Donners – die Börde bebt", "d0": "2027-08-13", "d1": "2027-08-15", "art": "Festival",
+          "text": "Festival rund um den ostdeutschen Motorsport und die Fahrzeuge der DDR.",
+          "web": "https://www.motorsportarena.com/Erlebnis/Treffen/Tage-des-Donners-2027" },
+        { "name": "ADAC SuperMoto", "d0": "2027-09-18", "d1": "2027-09-19", "art": "Supermoto",
+          "text": "Internationales Supermoto-Wochenende des ADAC: Motorradrennen auf Asphalt und im Gelände.",
+          "web": "https://www.motorsportarena.com/Termine" },
+        { "name": "European Scooter Trophy", "d0": "2027-09-24", "d1": "2027-09-26", "art": "Motorroller",
+          "text": "Lauf der European Scooter Trophy, einer Rennserie für Motorroller.",
+          "web": "https://www.motorsportarena.com/Termine" },
+        { "name": "Sidecar Festival", "d0": "2027-10-01", "d1": "2027-10-03", "art": "Seitenwagen", "wichtig": true,
+          "text": "Rennwochenende für Motorradgespanne in mehreren Klassen.",
+          "web": "https://www.motorsportarena.com/Termine" },
+        { "name": "Deutsche Rallycross Meisterschaft", "d0": "2027-10-09", "d1": "2027-10-10", "art": "Rallycross",
+          "text": "Lauf der Meisterschaft DRX mit kurzen Rennen über vier bis sechs Runden auf Asphalt und Schotter.",
+          "web": "https://www.motorsportarena.com/Automobil/Automobil-Events/DRX-Rallycross" }
+      ]
+    },
+    "sachsenring": {
+      "kalender": "https://www.sachsenring-circuit.com/",
+      "liste": [
+        { "name": "ADAC Sachsenring Classic", "d0": "2027-05-07", "d1": "2027-05-09", "art": "Oldtimer", "wichtig": true,
+          "text": "Historischer Motorsport als Auftakt der Feiern zu 100 Jahren Sachsenring, mit früheren Motorrad-Weltmeistern als Gästen.",
+          "web": "https://www.sachsenring-circuit.com/adac-sachsenring-classic" }
+      ]
+    },
+    "norisring": {
+      "kalender": "https://norisring.de/",
+      "liste": [
+        { "name": "ADAC Norisring Speedweekend", "d0": "2027-07-02", "d1": "2027-07-04", "art": "Tourenwagen", "serien": ["dtm", "gt4", "carreracup"],
+          "text": "Rennwochenende auf dem Nürnberger Stadtkurs mit DTM, ADAC GT4 Germany, Porsche Carrera Cup, BMW M2 Cup und ADAC Tourenwagen Junior Cup.",
+          "web": "https://norisring.de/" }
+      ]
+    },
+    "red-bull-ring": {
+      "kalender": "https://www.redbullring.com/de/events-tickets/eventkalender/",
+      "liste": [
+        { "name": "Porsche Sprint Challenge Central Europe", "d0": "2027-06-03", "d1": "2027-06-05", "art": "Markenpokal",
+          "text": "Rennwochenende des Porsche-Markenpokals für Mitteleuropa.",
+          "web": "https://www.redbullring.com/de/events-tickets/eventkalender/porsche-sprint-challenge-central-europe-pscce/" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-07-30", "d1": "2027-08-01", "art": "Tourenwagen", "serien": ["f4"],
+          "text": "Rennwochenende mit mehreren Serien, darunter Formel 4.",
+          "web": "https://www.adac-motorsport.de/adac-racing-weekend/" },
+        { "name": "Red Bull Ring Classics", "d0": "2027-09-11", "d1": "2027-09-12", "art": "Oldtimer", "wichtig": true,
+          "text": "Historischer Motorsport mit mehreren Rennserien, Fahrzeugausstellungen und Programm im Fahrerlager.",
+          "web": "https://www.redbullring.com/de/events-tickets/red-bull-ring-classics/" }
+      ]
+    },
+    "salzburgring": {
+      "kalender": "https://salzburgring.com/calendar",
+      "liste": [
+        { "name": "Rundstreckentrophy", "d0": "2027-04-16", "d1": "2027-04-18", "art": "Tourenwagen", "wichtig": true,
+          "text": "Rennwochenende mit mehreren Serien, 2026 unter anderem mit der Formel 4 CEZ und der TCR Eastern Europe.",
+          "web": "https://salzburgring.com/calendar" },
+        { "name": "Oldtimer Festival", "d0": "2027-08-21", "d1": "2027-08-22", "art": "Oldtimer",
+          "text": "Klassiker auf und neben der Strecke, 2026 mit Zeitfahren, Gleichmäßigkeitswertungen und Oldtimer-Treffen.",
+          "web": "https://salzburgring.com/calendar" },
+        { "name": "ADAC Racing Weekend", "d0": "2027-09-03", "d1": "2027-09-05", "art": "Tourenwagen", "wichtig": true,
+          "text": "Motorsportfestival mit den Rennserien des ADAC Racing Weekend.",
+          "web": "https://www.adac-motorsport.de/adac-racing-weekend/" },
+        { "name": "Histo Cup", "d0": "2027-10-01", "d1": "2027-10-03", "art": "Oldtimer",
+          "text": "Rennwochenende für historische Fahrzeuge.",
+          "web": "https://salzburgring.com/calendar" }
+      ]
+    },
+    "most": {
+      "kalender": "https://www.autodrom-most.cz/kalendar-zavodu-c1423/",
+      "liste": [
+        { "name": "Porsche Sprint Challenge Central Europe", "d0": "2027-05-20", "d1": "2027-05-22", "art": "Markenpokal",
+          "text": "Rennwochenende des Porsche-Markenpokals für Mitteleuropa.",
+          "web": "https://www.autodrom-most.cz/porsche-sprint-challenge-central-europe-p21386/" },
+        { "name": "VFV GLPpro", "d0": "2027-05-28", "d1": "2027-05-30", "art": "Oldtimer",
+          "text": "Gleichmäßigkeitsprüfung für historische Rennwagen und Motorräder.",
+          "web": "https://www.autodrom-most.cz/vfv-glppro-p21387/" },
+        { "name": "Alpe Adria Championship", "d0": "2027-07-09", "d1": "2027-07-11", "art": "Motorrad",
+          "text": "Internationale Meisterschaft für Straßenrennmotorräder mit mehreren Klassen.",
+          "web": "https://www.autodrom-most.cz/alpe-adria-championship-p21389/" },
+        { "name": "Racing Journal Speed Fest", "d0": "2027-07-30", "d1": "2027-08-01", "art": "Festival",
+          "text": "Formel 4 der Zone Zentraleuropa (F4 CEZ) und Tourenwagen-Rennen an einem Wochenende.",
+          "web": "https://www.autodrom-most.cz/racing-journal-speed-fest-p21390/" },
+        { "name": "Czech Truck & NASCAR Prix", "d0": "2027-08-27", "d1": "2027-08-29", "art": "Truck", "serien": ["etrc"],
+          "text": "Truck-EM und NASCAR Euro Series mit je vier Rennen, dazu ein Truck-Festival.",
+          "web": "https://www.autodrom-most.cz/czech-truck-nascar-prix-2027-p21355/" },
+        { "name": "Histo Cup", "d0": "2027-09-17", "d1": "2027-09-18", "art": "Oldtimer", "wichtig": true,
+          "text": "Rennen für historische Touren- und Sportwagen aus mehreren Jahrzehnten.",
+          "web": "https://www.autodrom-most.cz/histo-cup-2027-p21392/" },
+        { "name": "Czech Drift Series", "d0": "2027-10-22", "d1": "2027-10-24", "art": "Drift", "wichtig": true,
+          "text": "Lauf zur tschechischen Drift-Meisterschaft.",
+          "web": "https://www.autodrom-most.cz/czech-drift-series-p21394/" }
+      ]
+    },
+    "bruenn": {
+      "kalender": "https://www.automotodrombrno.cz/kalendar-akci/zavody/",
+      "liste": []
+    }
+  }
+}

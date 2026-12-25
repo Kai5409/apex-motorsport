@@ -369,6 +369,42 @@
           ["Wertung", "Das Rennen ist ein Lauf der Langstrecken-Weltmeisterschaft (FIM EWC)."]
         ]
       }
+    },
+    {
+      "id": "truck-grand-prix",
+      "adresse": "truck-grand-prix",
+      "serie": "etrc",
+      "dabei": ["tgp"],
+      "muster": { "name": "Truck-Grand-Prix Nürburgring" },
+      "titel": "Truck-Grand-Prix am Nürburgring",
+      "kurz": "Truck-Grand-Prix",
+      "eigenname": "Internationaler ADAC Truck-Grand-Prix",
+      "seo_titel": "Truck-Grand-Prix Nürburgring {saison} – Termin, Zeitplan und TV",
+      "fakten": [["Ausgabe", "41."], ["Runde", "3,629", "km"], ["Erste Ausgabe", "1986"], ["Zuschauer 2026", "135.000"]],
+      "ueberblick": [
+        "Der Truck-Grand-Prix am Nürburgring verbindet Truck-Rennen mit einem Musikfestival und einer Nutzfahrzeugmesse. Er ist der deutsche Lauf der Truck-Europameisterschaft (ETRC) und zugleich das Finale der Deutschen Truck-Meisterschaft, der TGP-Meisterschaft.",
+        "Gefahren wird auf der Sprintstrecke des Nürburgrings. Das Fahrerlager ist für Besucher offen, kurz vor den Rennen auch die Startaufstellung. In der Müllenbachschleife stehen die Festivalbühne und das Trucker-Camp."
+      ],
+      "geschichte": [
+        "Den Truck-Grand-Prix gibt es seit 1986. Zur Ausgabe zum 40-jährigen Bestehen kamen 2026 laut Nürburgring 135.000 Zuschauer.",
+        "2026 endete dort auch die erste Saison der TGP-Meisterschaft, die ab 2027 zusätzlich den Titel Deutsche Truck Racing Meisterschaft trägt."
+      ],
+      "wissen": [
+        ["Offizieller Name", "Int. ADAC Truck-Grand-Prix"],
+        ["Meisterschaften", "FIA Truck-Europameisterschaft (ETRC), Deutsche Truck-Meisterschaft (TGP)"],
+        ["Veranstalter", "ADAC Mittelrhein, Ausrichter ETRA Promotion"],
+        ["Strecke", "Nürburgring, Sprintstrecke, 3,629 km"],
+        ["Rahmenprogramm", "Musikfestival, Nutzfahrzeugmesse, Feuerwerk am Samstagabend"]
+      ],
+      "saisons": {
+        "2027": {
+          "titel": "2027",
+          "absaetze": [
+            "Die 41. Ausgabe läuft vom 9. bis 11. Juli 2027. Die Truck-Europameisterschaft fährt ihren dritten Lauf, die TGP-Meisterschaft ihr Finale. Auch das ADAC GT Masters ist an diesem Wochenende am Nürburgring.",
+            "Der Zeitplan ist noch nicht veröffentlicht. Eintrittskarten gibt es seit Oktober 2026."
+          ]
+        }
+      }
     }
   ]
 }

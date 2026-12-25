@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · DRM (ohne Trainings)
+X-WR-CALDESC:DRM — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-drm1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260329
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Erzgebirge
+LOCATION:Stollberg
+DESCRIPTION:APEX · DRM · Lauf 1 · Stollberg — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260426
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Sulingen
+LOCATION:Sulingen
+DESCRIPTION:APEX · DRM · Lauf 2 · Sulingen — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:DRM · Rallye ADAC Mittelrhein
+LOCATION:Wittlich
+DESCRIPTION:APEX · DRM · Lauf 3 · Wittlich — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260927
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Stemweder Berg
+LOCATION:Lübbecke
+DESCRIPTION:APEX · DRM · Lauf 4 · Lübbecke — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261011
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC 3-Städte-Rallye
+LOCATION:Hauzenberg
+DESCRIPTION:APEX · DRM · Lauf 5 · Hauzenberg — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm6-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261101
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Saarland-Pfalz Rallye
+LOCATION:St. Wendel
+DESCRIPTION:APEX · DRM · Lauf 6 · St. Wendel — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm7-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261108
+TRANSP:TRANSPARENT
+SUMMARY:DRM · Lausitz Rallye · Finale
+LOCATION:Boxberg
+DESCRIPTION:APEX · DRM · Lauf 7 · Boxberg — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Erzgebirge
+LOCATION:Stollberg
+DESCRIPTION:APEX · DRM · Lauf 1 · Stollberg — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Sulingen
+LOCATION:Sulingen
+DESCRIPTION:APEX · DRM · Lauf 2 · Sulingen — ganztägig\, Sessionzeite
+ n liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Mosel-Eifel
+LOCATION:Mosel-Eifel
+DESCRIPTION:APEX · DRM · Lauf 3 · Mosel-Eifel — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270912
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Rallye Ostwestfalen
+LOCATION:Ostwestfalen
+DESCRIPTION:APEX · DRM · Lauf 4 · Ostwestfalen — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm5-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC 3-Städte-Rallye
+LOCATION:Freyung
+DESCRIPTION:APEX · DRM · Lauf 5 · Freyung — ganztägig\, Sessionzeiten
+  liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-drm6-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271031
+TRANSP:TRANSPARENT
+SUMMARY:DRM · ADAC Saarland-Pfalz Rallye · Finale
+LOCATION:St. Wendel
+DESCRIPTION:APEX · DRM · Lauf 6 · St. Wendel — ganztägig\, Sessionzei
+ ten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/drm/
+URL:https://apexkalender.de/drm/
+END:VEVENT
+END:VCALENDAR

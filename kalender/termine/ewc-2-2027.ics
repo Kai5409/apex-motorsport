@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-ewc2-2027-Rennen8h@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270605T110000Z
+DTEND:20270605T190000Z
+SUMMARY:EWC · Spa-Francorchamps — Rennen (8h)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 2 · Spa-Francorchamps\nZeitpla
+ n und Wertung: https://apexkalender.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+END:VCALENDAR

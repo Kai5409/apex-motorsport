@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx3-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270123T170000Z
+DTEND:20270123T180000Z
+SUMMARY:Supercross · Anaheim 2 — Qualifying
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 3 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx3-2027-Finale1@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270124T000000Z
+DTEND:20270124T003000Z
+SUMMARY:Supercross · Anaheim 2 — Finale 1
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 3 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx5-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270206T170000Z
+DTEND:20270206T180000Z
+SUMMARY:Supercross · Tampa — Qualifying
+LOCATION:Raymond James Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 5 · Raymond James Stadium\nZeitp
+ lan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx5-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270207T000000Z
+DTEND:20270207T013000Z
+SUMMARY:Supercross · Tampa — Vorläufe
+LOCATION:Raymond James Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 5 · Raymond James Stadium\nZeitp
+ lan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

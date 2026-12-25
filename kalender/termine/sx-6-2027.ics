@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx6-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270213T170000Z
+DTEND:20270213T180000Z
+SUMMARY:Supercross · Glendale — Qualifying
+LOCATION:State Farm Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 6 · State Farm Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx6-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270214T000000Z
+DTEND:20270214T013000Z
+SUMMARY:Supercross · Glendale — Vorläufe
+LOCATION:State Farm Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 6 · State Farm Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

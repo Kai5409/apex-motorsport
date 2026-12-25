@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx2-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270116T170000Z
+DTEND:20270116T180000Z
+SUMMARY:Supercross · San Diego — Qualifying
+LOCATION:Snapdragon Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 2 · Snapdragon Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx2-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270117T000000Z
+DTEND:20270117T013000Z
+SUMMARY:Supercross · San Diego — Vorläufe
+LOCATION:Snapdragon Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 2 · Snapdragon Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

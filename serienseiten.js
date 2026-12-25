@@ -1038,7 +1038,7 @@ function navigation(o){
         if (!z) { z = { v, d0, d1, ev: [] }; m.set(k, z); } z.d0 = d0 < z.d0 ? d0 : z.d0; z.d1 = d1 > z.d1 ? d1 : z.d1; z.ev.push({ s: sk, n, auch: Array.isArray(auch) ? auch.filter((x) => S[x]) : [] }); });
       return [...m.values()].map((z) => {
         const serien = [...new Set(z.ev.flatMap((e) => [e.s].concat(e.auch)))].sort((a, b) => (S[a].aus - S[b].aus) || (SK.indexOf(a) - SK.indexOf(b)));
-        const haupt = serien[0], namen = z.ev.filter((e) => e.s === haupt).map((e) => e.n);
+        const haupt = serien[0], namen = z.ev.filter((e) => e.s === haupt || e.auch.includes(haupt)).map((e) => e.n);
         let name = namen[0]; if (namen.length > 1) { name = namen[0].replace(/\s+I{1,3}$/, "") + " · " + namen.length + " Rennen"; }
         return { v: z.v, d0: z.d0, d1: z.d1, serien, haupt, name };
       }).sort((a, b) => (a.d0 < b.d0 ? -1 : 1)); })();
@@ -1145,7 +1145,7 @@ function navigation(o){
         if (START && nb !== b) { b = nb; const n = LISTE.filter((q) => bands.findIndex((x) => q.d <= x[0]) === nb).length; h += `<div class="band"><span><b>${bands[nb][1]}</b> Luftlinie</span><span>${n} ${n === 1 ? "Strecke" : "Strecken"}</span></div>`; }
         const offen = OFFEN_MEHR.has(o.id), zs = offen ? o.zeilen : o.zeilen.slice(0, 3);
         const g1 = farbe(o.gruppen[0]), g2 = o.gruppen[1] ? farbe(o.gruppen[1]) : "transparent";
-        const typ = o.typ === "rallye" ? "Rallye-Zentrum" : o.typ === "stadt" ? "Stadtkurs" : "Rennstrecke";
+        const typ = { rallye: "Rallye-Zentrum", stadt: "Stadtkurs", gelaende: "Motocross-Strecke", stadion: "Stadion" }[o.typ] || "Rennstrecke";
         h += `<article class="ort${o.id === AUSGEWAEHLT ? " aktiv" : ""}" id="o-${o.id}" data-id="${o.id}">
       <button class="ort-kopf" type="button" data-id="${o.id}" style="--pc:${g1};--pr:${g2}"><span class="p"></span><b>${esc(o.name)}</b>${START ? `<span class="km">${kmText(o.d)}<small>Luftlinie</small></span>` : ""}</button>
       <p class="ort-meta">${esc(o.land)} · ${typ} · ${o.zeilen.length} ${o.zeilen.length === 1 ? "Termin" : "Termine"}</p>
