@@ -1496,7 +1496,7 @@ function sessDuration(e,s){const n=s.n, d=dauerAusName(n);
   if(d)return d;
   if(e.s==="nls"&&n==="Qualifying")return 90;
   if(/^Rennen/.test(n))return e.s==="f1"?120:(e.s==="mgp"?45:(e.s==="fe"?50:(e.s==="gtwc"?60:RENNDAUER[e.s]||90)));
-  if(/^Finale$|^Qualifikationsrennen$/.test(n))return 30;
+  if(/^Finale( \d)?$|^Qualifikationsrennen$/.test(n))return 30; if(n==="Vorläufe")return 90;
   if(/Power Stage/.test(n))return 30; if(/Etappe|Shakedown/.test(n))return 150;
   if(/^Sprint$/.test(n))return 45; if(/Hyperpole|Qualifying|Sprint-Quali/.test(n))return 60;
   return 60;}
@@ -1543,12 +1543,11 @@ function circuitFor(e){
 }
 /* Eventkarte: „◗ Kurzname“ (Link auf die Streckenseite, wenn es sie gibt), Länge und Kurven der gefahrenen Variante, Ort aus
    adresse.ort der Strecke (nicht aus e.loc). Rallye-Zentren und Orte ohne Eintrag in karte.strecken: keine Streckeninfo;
-   Motocross-Strecken und Stadien (gelaende, stadion – ohne Streckenseite): nur ihr offizieller Name */
+   Motocross-Strecken und Stadien (gelaende, stadion – ohne Streckenseite): offizieller Name und Ort */
 const OHNE_STRECKE=["rallye","gelaende","stadion"];
 function trackInfoHTML(e){
   if(DATEN_FEHLT.has("strecken"))return `<div class="trackinfo"><span class="tfact">Streckeninfo konnte gerade nicht geladen werden</span></div>`;
   const k=KARTE_ORT.get(e.loc); if(!k||k.typ==="rallye")return "";
-  if(OHNE_STRECKE.includes(k.typ))return k.offiziell?`<div class="trackinfo"><span class="tcircuit">◗ ${k.offiziell}</span></div>`:"";
   const c=circuitFor(e);
   let facts="";
   if(c){
@@ -1563,7 +1562,7 @@ function trackInfoHTML(e){
   }
   if(k.ort&&k.ort!==k.name)facts+=`<span class="tfact">Ort <b>${k.ort}</b></span>`;
   const slug=streckeSlug(e.loc);
-  const name=slug?`<a class="ser-link" href="${ordnerHref("strecken/"+slug+"/")}">${k.name}</a>`:k.name;
+  const name=slug?`<a class="ser-link" href="${ordnerHref("strecken/"+slug+"/")}">${k.name}</a>`:esc(OHNE_STRECKE.includes(k.typ)&&k.offiziell||k.name);
   return `<div class="trackinfo"><span class="tcircuit">◗ ${name}</span>${facts}</div>`;
 }
 /* Streckenseite zu einem Ort (Zuordnung loc → karte.strecken wie im Seitengenerator). Eine Seite gibt es nur für
@@ -1605,8 +1604,8 @@ const ABBRUCH="Rennen abgebrochen – nicht gewertet";
    kein Lauf, keine Wertung, kein Sieger – ohne Sessionzeiten ganztägig */
 function istTest(e){return e.sonder==="test";}
 function sonderText(e){return istTest(e)?"Test – keine Wertung":SERIES[e.s].kl?"Eigenständiges Rennen":"Eigenständiges Rennen – zählt nicht zur "+SERIES[e.s].short+"-Wertung";}
-/* „Finale“: das Rennen des Abends im US-Supercross */
-function isRaceName(n){return /^Rennen|^Sprint$|^Finale$|^Power Stage/.test(n);}
+/* „Finale“: das Rennen des Abends im US-Supercross, bei der Triple Crown drei („Finale 1“ bis „Finale 3“) */
+function isRaceName(n){return /^Rennen|^Sprint$|^Finale( \d)?$|^Power Stage/.test(n);}
 /* Familien (serien.json → familien) und „zählt auch zu“ (Event-Feld auch: [{s, rd}]) – ein Event ist sichtbar, wenn seine Serie oder eine der auch-Serien eingeblendet ist */
 let FAMILIEN={};
 const auchListe=e=>(Array.isArray(e.auch)?e.auch:[]).filter(a=>a&&SERIES[a.s]);
@@ -2096,6 +2095,7 @@ function ergPanel(e,n,erg,res,partial){
   if(erg.zustand==="offen"||erg.zustand==="laedt")return `<div class="res-note">Ergebnis wird geladen …</div>`;
   let h=erg.zustand==="fehlt"?`<div class="res-note">Die Ergebnisliste konnte gerade nicht geladen werden.</div>`:"";
   if(res)h+=fmtRes(res,partial);
+  else if(OHNE_SIEGER[e.s]&&OHNE_SIEGER[e.s].test(n))h+=`<div class="res-note">Wertung noch nicht erfasst</div>`;
   else if(e.result)h+=fmtRes([{p:1,who:e.result,gap:e.vorlaeufig?"Sieger (vorläufig)":"Sieger"}],true);
   return h;
 }
@@ -2145,6 +2145,11 @@ function ergZeile(e,rid,kopf,panel,laden){
    über den Sessions, die Power Stage ist keine eigene Ergebniszeile (nur mit eigener Liste) und bekommt keinen Hinweis
    „Wertung noch nicht erfasst“ */
 const RALLYE_GESAMT=["wrc","erc","drm"];
+/* Der Sieger (result) ist der Gesamtsieger, nicht der eines Rennens: Rallyes, Motocross-WM (Grand Prix aus zwei Rennen) und
+   Triple Crown im US-Supercross (drei Finals) – Zeile „Gesamtwertung“, einzelne Rennen nur mit eigener Liste */
+const gesamtSieger=e=>RALLYE_GESAMT.includes(e.s)||e.s==="mxgp"||e.sessions.some(s=>s.n==="Finale 1");
+/* Rennen, die nicht im Sieger (result) stehen: Trucks mit umgekehrter Startaufstellung, Sprint der IDM – gleich in tools/pruefen.mjs */
+const OHNE_SIEGER={etrc:/^Rennen [24]$/,tgp:/^Rennen [24]$/,idm:/^Sprint$/};
 function buildSessions(e,evId,status){
   let out="";
   out+=trackInfoHTML(e);
@@ -2160,14 +2165,14 @@ function buildSessions(e,evId,status){
   /* Ergebnislisten gibt es nur für gewertete Events mit Sieger */
   const fertig=status==="done"&&!!e.result;
   const erg=fertig?ergStand(e):{zustand:"keine",listen:[]};
-  const rg=RALLYE_GESAMT.includes(e.s);
+  const rg=RALLYE_GESAMT.includes(e.s), gs=gesamtSieger(e);
   const namen=new Set(e.sessions.map(s=>s.n)), mitRennen=e.sessions.some(s=>isRaceName(s.n));
   /* Ergebnisse ohne eigene Session: Gesamtwertung (Rallye) bei WRC und ERC und Rennen ohne Zeitplan oben,
      weitere Rennen eines Events mit Zeitplan (z. B. zweites Rennen) unter den Sessions */
   let extra="";
   if(fertig){
     let liste=erg.listen.filter(l=>!namen.has(l.n)).map(l=>l.n);
-    if(!liste.length&&rg)liste=["Gesamtwertung"];
+    if(!liste.length&&gs)liste=["Gesamtwertung"];
     else if(!liste.length&&!mitRennen)liste=["Ergebnis"];
     liste.forEach(n=>{
       const titel=rg&&n==="Gesamtwertung"?"Gesamtwertung (Rallye)":n;
@@ -2183,7 +2188,7 @@ function buildSessions(e,evId,status){
     const rid=evId+"-s"+i;
     const liste=erg.listen.some(l=>l.n===s.n);
     /* Rennen (außer WRC-Wertungsprüfungen ohne Liste) klappen das Ergebnis auf */
-    const rennen=fertig&&isRaceName(s.n)&&(!rg||liste||!!s.res)&&!s.abgesagt;
+    const rennen=fertig&&isRaceName(s.n)&&(!gs||liste||!!s.res)&&!s.abgesagt;
     const ct=convTime(e,s);
     const cal=s.t?`<button class="scal" title="Diese Session in den Kalender" onclick="event.stopPropagation();exportSession('${e.s}','${e.rd}',${i},'${e.sz||""}')">＋</button>`:`<span></span>`;
     const kopf=`<span class="sess-chev">▶</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span><span class="sess-t">${nachtT(ct.t)} Uhr</span>${cal}`;
@@ -2193,7 +2198,7 @@ function buildSessions(e,evId,status){
       out+=ergZeile(e,rid,kopf,fmtRes(s.res,!!s.partial),false);
     } else {
       /* abgesagt: Session ausgefallen (z. B. Rennen wegen des Wetters) – Hinweis mit Grund statt „Wertung noch nicht erfasst“ */
-      const note = s.abgesagt ? `<div class="sess-flat">Abgesagt (${esc(s.abgesagt)})</div>` : (status==="done"&&isRaceName(s.n)&&!rg&&!(e.abbruch&&verborgen(ergKey(e)))) ? `<div class="sess-flat">${e.abbruch?ABBRUCH:"Wertung noch nicht erfasst"}</div>` : "";
+      const note = s.abgesagt ? `<div class="sess-flat">Abgesagt (${esc(s.abgesagt)})</div>` : (status==="done"&&isRaceName(s.n)&&!gs&&!(e.abbruch&&verborgen(ergKey(e)))) ? `<div class="sess-flat">${e.abbruch?ABBRUCH:"Wertung noch nicht erfasst"}</div>` : "";
       out+=`<div class="sess" id="s-${rid}"><div class="sess-row"><span class="sess-chev" style="opacity:.25">·</span><span class="sess-n ${isRaceName(s.n)?'race':''}">${s.n}</span><span class="sess-meta">${ct.day}<span class="sess-date"> ${ct.dt||""}</span></span><span class="sess-t">${nachtT(ct.t)} Uhr</span>${cal}</div>${note}</div>`;
     }
   });
@@ -2256,9 +2261,9 @@ function siegerKarte(e){
   if(verborgen(ergKey(e)))return aufdeckenKnopf(e,"karte");
   return e.result?`<div class="ev-win"><span>${siegerText(e)}</span>${vorlText(e)}</div>`:`<div class="ev-note">${ABBRUCH}</div>`;
 }
-/* Im Block „Dieses Wochenende“ zusätzlich: Startzeiten der Rennen und Verweise auf Serienseite und Wertung */
+/* Im Block „Dieses Wochenende“ zusätzlich: Startzeiten der Rennen (US-Supercross: auch der Vorläufe) und Verweise auf Serienseite und Wertung */
 function weZusatz(e){
-  const S0=SERIES[e.s], rennen=e.sessions.filter(s=>s.t&&isRaceName(s.n));
+  const S0=SERIES[e.s], rennen=e.sessions.filter(s=>s.t&&(isRaceName(s.n)||s.n==="Vorläufe"));
   let zeiten="";
   if(rennen.length)zeiten=rennen.map(s=>{const ct=convTime(e,s);return `<span class="we-z"><span>${esc(s.n)}</span>${ct.day} ${nachtT(ct.t)}</span>`;}).join("");
   else if(!e.sessions.some(s=>s.t))zeiten=`<span class="we-z we-leer">${istTest(e)?"Ganztägig":"Zeiten folgen"}</span>`;
@@ -3130,8 +3135,8 @@ const slEvent=e=>sichtbar(e)&&e.status!=="cancel"&&!istTest(e);
 /* kommende Events (laufende eingeschlossen), nach Datum und Rangfolge */
 function slKommende(){const h=slHeute();return EVENTS.filter(e=>slEvent(e)&&e.d1>=h).sort(chronoRang);}
 const mitZeit=e=>e.sessions.filter(s=>s.t&&!s.abgesagt);
-/* Hauptrennen: erste Session „Rennen…“ bzw. „Finale“, sonst „Sprint“ oder „Power Stage“, sonst die letzte mit Uhrzeit */
-function slRennen(e){const m=mitZeit(e);return m.find(s=>/^Rennen|^Finale$/.test(s.n))||m.find(s=>/^Sprint$|^Power Stage/.test(s.n))||m[m.length-1]||null;}
+/* Hauptrennen: erste Session „Rennen…“, im US-Supercross „Vorläufe“ bzw. „Finale“, sonst „Sprint“ oder „Power Stage“, sonst die letzte mit Uhrzeit */
+function slRennen(e){const m=mitZeit(e);return m.find(s=>/^Rennen|^Vorläufe$|^Finale/.test(s.n))||m.find(s=>/^Sprint$|^Power Stage/.test(s.n))||m[m.length-1]||null;}
 /* Live-Erkennung wie die Kalender der App: Beginn bis Beginn + Dauer (dauerAusName bzw. Standarddauer, sessDuration) */
 function sessionLaeuft(e,s,jetzt){const a=sessionInstant(e,s).getTime();return jetzt>=a&&jetzt<a+sessDuration(e,s)*60000;}
 /* mitTests: auch Testfahrten mit Uhrzeiten („Jetzt live“ in der Zeitleiste) – die Seitenleiste zeigt keine Tests */
