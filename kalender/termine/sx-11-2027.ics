@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx11-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270320T160000Z
+DTEND:20270320T170000Z
+SUMMARY:Supercross · Seattle — Qualifying
+LOCATION:Lumen Field
+DESCRIPTION:APEX · US-Supercross · Lauf 11 · Lumen Field\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx11-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270320T230000Z
+DTEND:20270321T003000Z
+SUMMARY:Supercross · Seattle — Vorläufe
+LOCATION:Lumen Field
+DESCRIPTION:APEX · US-Supercross · Lauf 11 · Lumen Field\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

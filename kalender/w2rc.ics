@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Rally-Raid-WM
+X-WR-CALDESC:Rally-Raid-WM — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-dakar1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260118
+TRANSP:TRANSPARENT
+SUMMARY:Dakar · 48. Rallye Dakar
+LOCATION:Saudi-Arabien
+DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Saudi-Arabien — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/rallye-dakar/
+URL:https://apexkalender.de/rallye-dakar/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260323
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Rally-Raid Portugal
+LOCATION:Portugal
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 2 · Portugal — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260530
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Desafío Ruta 40
+LOCATION:Argentinien
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 3 · Argentinien — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261004
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Rallye du Maroc
+LOCATION:Marokko
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 4 · Marokko — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261128
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Abu Dhabi Desert Challenge
+LOCATION:Vereinigte Arabische Emirate
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 5 · Vereinigte Arabische Emirate
+  — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: ht
+ tps://apexkalender.de/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-dakar1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Dakar · 49. Rallye Dakar
+LOCATION:Portugal / Marokko
+DESCRIPTION:APEX · Rallye Dakar · Lauf 1 · Portugal / Marokko — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/rallye-dakar/
+URL:https://apexkalender.de/rallye-dakar/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Abu Dhabi Desert Challenge
+LOCATION:Vereinigte Arabische Emirate
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 2 · Vereinigte Arabische Emirate
+  — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: ht
+ tps://apexkalender.de/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270620
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · South African Safari Rally
+LOCATION:Südafrika und Botswana
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 3 · Südafrika und Botswana — 
+ ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
+ /apexkalender.de/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Rally-Raid Portugal
+LOCATION:Portugal
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 4 · Portugal — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-w2rc5-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271030
+TRANSP:TRANSPARENT
+SUMMARY:W2RC · Rallye du Maroc
+LOCATION:Marokko
+DESCRIPTION:APEX · Rally-Raid-WM · Lauf 5 · Marokko — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /rally-raid-wm/
+URL:https://apexkalender.de/rally-raid-wm/
+END:VEVENT
+END:VCALENDAR

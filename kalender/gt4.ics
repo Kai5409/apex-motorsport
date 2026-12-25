@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · ADAC GT4 Germany
+X-WR-CALDESC:ADAC GT4 Germany — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-gt41-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Red Bull Ring
+LOCATION:Red Bull Ring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 1 · Red Bull Ring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt42-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260706
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Norisring
+LOCATION:Norisring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 2 · Norisring — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt43-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Oschersleben
+LOCATION:Oschersleben
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 3 · Oschersleben — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt44-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260817
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 4 · Nürburgring — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt45-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Sachsenring
+LOCATION:Sachsenring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 5 · Sachsenring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt46-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261012
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Hockenheimring · Finale
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 6 · Hockenheimring — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt41-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Red Bull Ring
+LOCATION:Red Bull Ring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 1 · Red Bull Ring — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt42-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Oschersleben
+LOCATION:Oschersleben
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 2 · Oschersleben — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt43-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Norisring
+LOCATION:Norisring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 3 · Norisring — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt44-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 4 · Nürburgring — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt45-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Sachsenring
+LOCATION:Sachsenring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 5 · Sachsenring — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-gt46-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:GT4 · Hockenheimring · Finale
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · ADAC GT4 Germany · Lauf 6 · Hockenheimring — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/adac-gt4-germany/
+URL:https://apexkalender.de/adac-gt4-germany/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Langstrecken-WM
+X-WR-CALDESC:Langstrecken-WM — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-ewc1-2027-Rennen24h@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270410T130000Z
+DTEND:20270411T130000Z
+SUMMARY:EWC · 24 Stunden von Le Mans (Motorrad) — Rennen (24h)
+LOCATION:Le Mans
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 1 · Le Mans\nZeitplan und Wert
+ ung: https://apexkalender.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc2-2027-Rennen8h@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270605T110000Z
+DTEND:20270605T190000Z
+SUMMARY:EWC · Spa-Francorchamps — Rennen (8h)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 2 · Spa-Francorchamps\nZeitpla
+ n und Wertung: https://apexkalender.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260420
+TRANSP:TRANSPARENT
+SUMMARY:EWC · 24 Stunden von Le Mans (Motorrad)
+LOCATION:Le Mans
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 1 · Le Mans — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260607
+TRANSP:TRANSPARENT
+SUMMARY:EWC · 8 Stunden von Spa
+LOCATION:Spa-Francorchamps
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 2 · Spa-Francorchamps — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260706
+TRANSP:TRANSPARENT
+SUMMARY:EWC · 8 Stunden von Suzuka
+LOCATION:Suzuka
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 3 · Suzuka — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:EWC · Bol d'Or
+LOCATION:Paul Ricard
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 4 · Paul Ricard — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klmoto90-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:Klassiker · 8 Stunden von Suzuka
+LOCATION:Suzuka
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Suzuka — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalender.de/
+ 8h-suzuka/
+URL:https://apexkalender.de/8h-suzuka/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-ewc4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:EWC · Bol d'Or
+LOCATION:Paul Ricard
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 4 · Paul Ricard — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+END:VCALENDAR

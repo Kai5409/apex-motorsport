@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-ssp90-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:SSP · Phillip-Island-Test
+LOCATION:Phillip Island
+DESCRIPTION:APEX · Supersport-WM · Test – keine Wertung · Phillip Isla
+ nd — ganztägig\, Uhrzeiten sind nicht veröffentlicht\nZeitplan: https:
+ //apexkalender.de/supersport-wm/
+URL:https://apexkalender.de/supersport-wm/
+END:VEVENT
+END:VCALENDAR

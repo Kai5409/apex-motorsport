@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-ewc1-2027-Rennen24h@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270410T130000Z
+DTEND:20270411T130000Z
+SUMMARY:EWC · 24 Stunden von Le Mans (Motorrad) — Rennen (24h)
+LOCATION:Le Mans
+DESCRIPTION:APEX · Langstrecken-WM · Lauf 1 · Le Mans\nZeitplan und Wert
+ ung: https://apexkalender.de/motorrad-langstrecken-wm/
+URL:https://apexkalender.de/motorrad-langstrecken-wm/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Truck-EM (ohne Trainings)
+X-WR-CALDESC:Truck-EM — Rennen\, Sprints und Qualifying in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-etrc1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Misano
+LOCATION:Misano
+DESCRIPTION:APEX · Truck-EM · Lauf 1 · Misano — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck
+ -em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260608
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Slovakia Ring
+LOCATION:Slovakia Ring
+DESCRIPTION:APEX · Truck-EM · Lauf 2 · Slovakia Ring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/truck-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Truck-Grand-Prix Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Truck-EM · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /truck-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Most
+LOCATION:Most
+DESCRIPTION:APEX · Truck-EM · Lauf 4 · Most — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck-e
+ m/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Zolder
+LOCATION:Zolder
+DESCRIPTION:APEX · Truck-EM · Lauf 5 · Zolder — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck
+ -em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc6-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260928
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Le Mans
+LOCATION:Le Mans
+DESCRIPTION:APEX · Truck-EM · Lauf 6 · Le Mans — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truc
+ k-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc7-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261005
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Jarama
+LOCATION:Jarama
+DESCRIPTION:APEX · Truck-EM · Lauf 7 · Jarama — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck
+ -em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Misano
+LOCATION:Misano
+DESCRIPTION:APEX · Truck-EM · Lauf 1 · Misano — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck
+ -em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Slovakia Ring
+LOCATION:Slovakia Ring
+DESCRIPTION:APEX · Truck-EM · Lauf 2 · Slovakia Ring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/truck-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Truck-Grand-Prix Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Truck-EM · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /truck-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Most
+LOCATION:Most
+DESCRIPTION:APEX · Truck-EM · Lauf 4 · Most — ganztägig\, Sessionzeit
+ en liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck-e
+ m/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc5-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Le Mans
+LOCATION:Le Mans
+DESCRIPTION:APEX · Truck-EM · Lauf 5 · Le Mans — ganztägig\, Sessionz
+ eiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truc
+ k-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-etrc6-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Jarama
+LOCATION:Jarama
+DESCRIPTION:APEX · Truck-EM · Lauf 6 · Jarama — ganztägig\, Sessionze
+ iten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/truck
+ -em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+END:VCALENDAR

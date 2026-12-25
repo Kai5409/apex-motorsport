@@ -1,0 +1,519 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Motocross-WM (ohne Trainings)
+X-WR-CALDESC:Motocross-WM — Rennen\, Sprints und Qualifying in deutscher 
+ Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-mxgp1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260309
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Argentinien
+LOCATION:Bariloche
+DESCRIPTION:APEX · Motocross-WM · Lauf 1 · Bariloche — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260323
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Andalusien
+LOCATION:Almonte
+DESCRIPTION:APEX · Motocross-WM · Lauf 2 · Almonte — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Schweiz
+LOCATION:Frauenfeld
+DESCRIPTION:APEX · Motocross-WM · Lauf 3 · Frauenfeld — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Sardinien
+LOCATION:Riola Sardo
+DESCRIPTION:APEX · Motocross-WM · Lauf 4 · Riola Sardo — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260420
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Trentino
+LOCATION:Pietramurata
+DESCRIPTION:APEX · Motocross-WM · Lauf 5 · Pietramurata — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp6-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260525
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Frankreich
+LOCATION:Lacapelle-Marival
+DESCRIPTION:APEX · Motocross-WM · Lauf 6 · Lacapelle-Marival — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp7-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Deutschland
+LOCATION:Teutschenthal
+DESCRIPTION:APEX · Motocross-WM · Lauf 7 · Teutschenthal — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp8-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260608
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Lettland
+LOCATION:Ķegums
+DESCRIPTION:APEX · Motocross-WM · Lauf 8 · Ķegums — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp9-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260622
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Italien
+LOCATION:Montevarchi
+DESCRIPTION:APEX · Motocross-WM · Lauf 9 · Montevarchi — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp10-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Portugal
+LOCATION:Águeda
+DESCRIPTION:APEX · Motocross-WM · Lauf 10 · Águeda — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp11-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Südafrika
+LOCATION:Johannesburg
+DESCRIPTION:APEX · Motocross-WM · Lauf 11 · Johannesburg — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp12-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Großbritannien
+LOCATION:Foxhill
+DESCRIPTION:APEX · Motocross-WM · Lauf 12 · Foxhill — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp13-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Tschechien
+LOCATION:Loket
+DESCRIPTION:APEX · Motocross-WM · Lauf 13 · Loket — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/m
+ otocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp14-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Flandern
+LOCATION:Lommel
+DESCRIPTION:APEX · Motocross-WM · Lauf 14 · Lommel — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp15-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260817
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Schweden
+LOCATION:Uddevalla
+DESCRIPTION:APEX · Motocross-WM · Lauf 15 · Uddevalla — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp16-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260824
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Niederlande
+LOCATION:Arnheim
+DESCRIPTION:APEX · Motocross-WM · Lauf 16 · Arnheim — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp17-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260907
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Türkei
+LOCATION:Afyonkarahisar
+DESCRIPTION:APEX · Motocross-WM · Lauf 17 · Afyonkarahisar — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp18-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · China
+LOCATION:Schanghai
+DESCRIPTION:APEX · Motocross-WM · Lauf 18 · Schanghai — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp19-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Australien
+LOCATION:Darwin
+DESCRIPTION:APEX · Motocross-WM · Lauf 19 · Darwin — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp1-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Andalusien
+LOCATION:Almonte
+DESCRIPTION:APEX · Motocross-WM · Lauf 1 · Almonte — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp2-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Argentinien
+LOCATION:Bariloche
+DESCRIPTION:APEX · Motocross-WM · Lauf 2 · Bariloche — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Italien
+LOCATION:Montevarchi
+DESCRIPTION:APEX · Motocross-WM · Lauf 3 · Montevarchi — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp4-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Sardinien
+LOCATION:Riola Sardo
+DESCRIPTION:APEX · Motocross-WM · Lauf 4 · Riola Sardo — ganztägig\, 
+ Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender
+ .de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp5-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Extremadura
+LOCATION:Mérida
+DESCRIPTION:APEX · Motocross-WM · Lauf 5 · Mérida — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp6-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Trentino
+LOCATION:Pietramurata
+DESCRIPTION:APEX · Motocross-WM · Lauf 6 · Pietramurata — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp7-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · China
+LOCATION:Schanghai
+DESCRIPTION:APEX · Motocross-WM · Lauf 7 · Schanghai — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp8-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Portugal
+LOCATION:Águeda
+DESCRIPTION:APEX · Motocross-WM · Lauf 8 · Águeda — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp9-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Frankreich
+LOCATION:Saint-Jean-d'Angély
+DESCRIPTION:APEX · Motocross-WM · Lauf 9 · Saint-Jean-d'Angély — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp10-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Lettland
+LOCATION:Ķegums
+DESCRIPTION:APEX · Motocross-WM · Lauf 10 · Ķegums — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp11-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Deutschland
+LOCATION:Teutschenthal
+DESCRIPTION:APEX · Motocross-WM · Lauf 11 · Teutschenthal — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp12-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Großbritannien
+LOCATION:Foxhill
+DESCRIPTION:APEX · Motocross-WM · Lauf 12 · Foxhill — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp13-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Tschechien
+LOCATION:Loket
+DESCRIPTION:APEX · Motocross-WM · Lauf 13 · Loket — ganztägig\, Sessi
+ onzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/m
+ otocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp14-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Flandern
+LOCATION:Lommel
+DESCRIPTION:APEX · Motocross-WM · Lauf 14 · Lommel — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp15-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Schweden
+LOCATION:Uddevalla
+DESCRIPTION:APEX · Motocross-WM · Lauf 15 · Uddevalla — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp16-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Niederlande
+LOCATION:Arnheim
+DESCRIPTION:APEX · Motocross-WM · Lauf 16 · Arnheim — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp17-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Türkei
+LOCATION:Afyonkarahisar
+DESCRIPTION:APEX · Motocross-WM · Lauf 17 · Afyonkarahisar — ganztägi
+ g\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkale
+ nder.de/motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp18-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Ziyang (China)
+LOCATION:Ziyang
+DESCRIPTION:APEX · Motocross-WM · Lauf 18 · Ziyang — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp19-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Australien
+LOCATION:Darwin
+DESCRIPTION:APEX · Motocross-WM · Lauf 19 · Darwin — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-mxgp20-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:MXGP · Schweiz
+LOCATION:Payerne
+DESCRIPTION:APEX · Motocross-WM · Lauf 20 · Payerne — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /motocross-wm/
+URL:https://apexkalender.de/motocross-wm/
+END:VEVENT
+END:VCALENDAR

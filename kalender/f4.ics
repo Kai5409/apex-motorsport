@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · Formel 4
+X-WR-CALDESC:Formel 4 — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-f41-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Oschersleben
+LOCATION:Oschersleben
+DESCRIPTION:APEX · Formel 4 · Lauf 1 · Oschersleben — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f42-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Lausitzring
+LOCATION:Lausitzring
+DESCRIPTION:APEX · Formel 4 · Lauf 2 · Lausitzring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f43-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Nürburgring I
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Formel 4 · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f44-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Red Bull Ring
+LOCATION:Red Bull Ring
+DESCRIPTION:APEX · Formel 4 · Lauf 4 · Red Bull Ring — ganztägig\, Se
+ ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
+ e/formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f45-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Nürburgring II
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Formel 4 · Lauf 5 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f46-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Sachsenring
+LOCATION:Sachsenring
+DESCRIPTION:APEX · Formel 4 · Lauf 6 · Sachsenring — ganztägig\, Sess
+ ionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de/
+ formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-f47-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:F4 · Hockenheimring · Finale
+LOCATION:Hockenheimring
+DESCRIPTION:APEX · Formel 4 · Lauf 7 · Hockenheimring — ganztägig\, S
+ essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
+ de/formel-4/
+URL:https://apexkalender.de/formel-4/
+END:VEVENT
+END:VCALENDAR

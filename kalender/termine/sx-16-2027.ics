@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx16-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270508T160000Z
+DTEND:20270508T170000Z
+SUMMARY:Supercross · Denver — Qualifying
+LOCATION:Empower Field at Mile High
+DESCRIPTION:APEX · US-Supercross · Lauf 16 · Empower Field at Mile High\
+ nZeitplan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx16-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270508T230000Z
+DTEND:20270509T003000Z
+SUMMARY:Supercross · Denver — Vorläufe
+LOCATION:Empower Field at Mile High
+DESCRIPTION:APEX · US-Supercross · Lauf 16 · Empower Field at Mile High\
+ nZeitplan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

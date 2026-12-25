@@ -1,0 +1,595 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX · US-Supercross
+X-WR-CALDESC:US-Supercross — alle Sessions in deutscher Zeit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:apex-sx1-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270109T170000Z
+DTEND:20270109T180000Z
+SUMMARY:Supercross · Anaheim 1 — Qualifying
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 1 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx1-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270110T000000Z
+DTEND:20270110T013000Z
+SUMMARY:Supercross · Anaheim 1 — Vorläufe
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 1 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx2-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270116T170000Z
+DTEND:20270116T180000Z
+SUMMARY:Supercross · San Diego — Qualifying
+LOCATION:Snapdragon Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 2 · Snapdragon Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx2-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270117T000000Z
+DTEND:20270117T013000Z
+SUMMARY:Supercross · San Diego — Vorläufe
+LOCATION:Snapdragon Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 2 · Snapdragon Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx3-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270123T170000Z
+DTEND:20270123T180000Z
+SUMMARY:Supercross · Anaheim 2 — Qualifying
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 3 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx3-2027-Finale1@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270124T000000Z
+DTEND:20270124T003000Z
+SUMMARY:Supercross · Anaheim 2 — Finale 1
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 3 · Angel Stadium\nZeitplan und 
+ Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx4-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270130T170000Z
+DTEND:20270130T180000Z
+SUMMARY:Supercross · San Antonio — Qualifying
+LOCATION:Alamodome
+DESCRIPTION:APEX · US-Supercross · Lauf 4 · Alamodome\nZeitplan und Wert
+ ung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx4-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270131T000000Z
+DTEND:20270131T013000Z
+SUMMARY:Supercross · San Antonio — Vorläufe
+LOCATION:Alamodome
+DESCRIPTION:APEX · US-Supercross · Lauf 4 · Alamodome\nZeitplan und Wert
+ ung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx5-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270206T170000Z
+DTEND:20270206T180000Z
+SUMMARY:Supercross · Tampa — Qualifying
+LOCATION:Raymond James Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 5 · Raymond James Stadium\nZeitp
+ lan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx5-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270207T000000Z
+DTEND:20270207T013000Z
+SUMMARY:Supercross · Tampa — Vorläufe
+LOCATION:Raymond James Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 5 · Raymond James Stadium\nZeitp
+ lan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx6-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270213T170000Z
+DTEND:20270213T180000Z
+SUMMARY:Supercross · Glendale — Qualifying
+LOCATION:State Farm Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 6 · State Farm Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx6-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270214T000000Z
+DTEND:20270214T013000Z
+SUMMARY:Supercross · Glendale — Vorläufe
+LOCATION:State Farm Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 6 · State Farm Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx7-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270220T170000Z
+DTEND:20270220T180000Z
+SUMMARY:Supercross · Detroit — Qualifying
+LOCATION:Ford Field
+DESCRIPTION:APEX · US-Supercross · Lauf 7 · Ford Field\nZeitplan und Wer
+ tung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx7-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270221T000000Z
+DTEND:20270221T013000Z
+SUMMARY:Supercross · Detroit — Vorläufe
+LOCATION:Ford Field
+DESCRIPTION:APEX · US-Supercross · Lauf 7 · Ford Field\nZeitplan und Wer
+ tung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx8-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270227T170000Z
+DTEND:20270227T180000Z
+SUMMARY:Supercross · Arlington — Qualifying
+LOCATION:AT&T Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 8 · AT&T Stadium\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx8-2027-Finale1@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270228T000000Z
+DTEND:20270228T003000Z
+SUMMARY:Supercross · Arlington — Finale 1
+LOCATION:AT&T Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 8 · AT&T Stadium\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx9-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270307T000000Z
+DTEND:20270307T013000Z
+SUMMARY:Supercross · Daytona — Vorläufe
+LOCATION:Daytona
+DESCRIPTION:APEX · US-Supercross · Lauf 9 · Daytona\nZeitplan und Wertun
+ g: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx10-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270313T170000Z
+DTEND:20270313T180000Z
+SUMMARY:Supercross · Indianapolis — Qualifying
+LOCATION:Lucas Oil Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 10 · Lucas Oil Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx10-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270314T000000Z
+DTEND:20270314T013000Z
+SUMMARY:Supercross · Indianapolis — Vorläufe
+LOCATION:Lucas Oil Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 10 · Lucas Oil Stadium\nZeitplan
+  und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx11-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270320T160000Z
+DTEND:20270320T170000Z
+SUMMARY:Supercross · Seattle — Qualifying
+LOCATION:Lumen Field
+DESCRIPTION:APEX · US-Supercross · Lauf 11 · Lumen Field\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx11-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270320T230000Z
+DTEND:20270321T003000Z
+SUMMARY:Supercross · Seattle — Vorläufe
+LOCATION:Lumen Field
+DESCRIPTION:APEX · US-Supercross · Lauf 11 · Lumen Field\nZeitplan und W
+ ertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx12-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270403T160000Z
+DTEND:20270403T170000Z
+SUMMARY:Supercross · Foxborough — Qualifying
+LOCATION:Gillette Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 12 · Gillette Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx12-2027-Finale1@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270403T230000Z
+DTEND:20270403T233000Z
+SUMMARY:Supercross · Foxborough — Finale 1
+LOCATION:Gillette Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 12 · Gillette Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx13-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270410T120000Z
+DTEND:20270410T130000Z
+SUMMARY:Supercross · Baltimore — Qualifying
+LOCATION:M&T Bank Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 13 · M&T Bank Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx13-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270410T190000Z
+DTEND:20270410T203000Z
+SUMMARY:Supercross · Baltimore — Vorläufe
+LOCATION:M&T Bank Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 13 · M&T Bank Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx14-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270417T160000Z
+DTEND:20270417T170000Z
+SUMMARY:Supercross · East Rutherford — Qualifying
+LOCATION:MetLife Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 14 · MetLife Stadium\nZeitplan u
+ nd Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx14-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270417T230000Z
+DTEND:20270418T003000Z
+SUMMARY:Supercross · East Rutherford — Vorläufe
+LOCATION:MetLife Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 14 · MetLife Stadium\nZeitplan u
+ nd Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx15-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270424T160000Z
+DTEND:20270424T170000Z
+SUMMARY:Supercross · Pittsburgh — Qualifying
+LOCATION:Acrisure Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 15 · Acrisure Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx15-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270424T230000Z
+DTEND:20270425T003000Z
+SUMMARY:Supercross · Pittsburgh — Vorläufe
+LOCATION:Acrisure Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 15 · Acrisure Stadium\nZeitplan 
+ und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx16-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270508T160000Z
+DTEND:20270508T170000Z
+SUMMARY:Supercross · Denver — Qualifying
+LOCATION:Empower Field at Mile High
+DESCRIPTION:APEX · US-Supercross · Lauf 16 · Empower Field at Mile High\
+ nZeitplan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx16-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270508T230000Z
+DTEND:20270509T003000Z
+SUMMARY:Supercross · Denver — Vorläufe
+LOCATION:Empower Field at Mile High
+DESCRIPTION:APEX · US-Supercross · Lauf 16 · Empower Field at Mile High\
+ nZeitplan und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx17-2027-Qualifying@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270515T160000Z
+DTEND:20270515T170000Z
+SUMMARY:Supercross · Salt Lake City — Qualifying
+LOCATION:Rice-Eccles Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 17 · Rice-Eccles Stadium\nZeitpl
+ an und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx17-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270515T230000Z
+DTEND:20270516T003000Z
+SUMMARY:Supercross · Salt Lake City — Vorläufe
+LOCATION:Rice-Eccles Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 17 · Rice-Eccles Stadium\nZeitpl
+ an und Wertung: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx1-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260112
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Anaheim 1
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 1 · Angel Stadium — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx2-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260119
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · San Diego
+LOCATION:Snapdragon Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 2 · Snapdragon Stadium — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx3-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260126
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Anaheim 2
+LOCATION:Angel Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 3 · Angel Stadium — ganztägig
+ \, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalen
+ der.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx4-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260202
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Houston
+LOCATION:NRG Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 4 · NRG Stadium — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx5-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260209
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Glendale
+LOCATION:State Farm Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 5 · State Farm Stadium — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx6-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260216
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Seattle
+LOCATION:Lumen Field
+DESCRIPTION:APEX · US-Supercross · Lauf 6 · Lumen Field — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx7-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260223
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Arlington
+LOCATION:AT&T Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 7 · AT&T Stadium — ganztägig\
+ , Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalend
+ er.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx8-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260302
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Daytona
+LOCATION:Daytona
+DESCRIPTION:APEX · US-Supercross · Lauf 8 · Daytona — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx9-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260309
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Indianapolis
+LOCATION:Lucas Oil Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 9 · Lucas Oil Stadium — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx10-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260323
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Birmingham
+LOCATION:Protective Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 10 · Protective Stadium — ganz
+ tägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ape
+ xkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx11-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Detroit
+LOCATION:Ford Field
+DESCRIPTION:APEX · US-Supercross · Lauf 11 · Ford Field — ganztägig\,
+  Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
+ r.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx12-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260406
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · St. Louis
+LOCATION:The Dome at America's Center
+DESCRIPTION:APEX · US-Supercross · Lauf 12 · The Dome at America's Cente
+ r — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
+ ttps://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx13-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Nashville
+LOCATION:Nissan Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 13 · Nissan Stadium — ganztäg
+ ig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkal
+ ender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx14-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Cleveland
+LOCATION:Huntington Bank Field
+DESCRIPTION:APEX · US-Supercross · Lauf 14 · Huntington Bank Field — g
+ anztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://
+ apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx15-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Philadelphia
+LOCATION:Lincoln Financial Field
+DESCRIPTION:APEX · US-Supercross · Lauf 15 · Lincoln Financial Field —
+  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:
+ //apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx16-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Denver
+LOCATION:Empower Field at Mile High
+DESCRIPTION:APEX · US-Supercross · Lauf 16 · Empower Field at Mile High 
+ — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: htt
+ ps://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-sx17-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260511
+TRANSP:TRANSPARENT
+SUMMARY:Supercross · Salt Lake City
+LOCATION:Rice-Eccles Stadium
+DESCRIPTION:APEX · US-Supercross · Lauf 17 · Rice-Eccles Stadium — gan
+ ztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://ap
+ exkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-etrc3-2027-ganztag@apex-motorsport
+DTSTAMP:20261225T040217Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:Truck-EM · Truck-Grand-Prix Nürburgring
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Truck-EM · Lauf 3 · Nürburgring — ganztägig\, Ses
+ sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
+ /truck-em/
+URL:https://apexkalender.de/truck-em/
+END:VEVENT
+END:VCALENDAR

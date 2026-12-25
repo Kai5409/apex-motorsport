@@ -1,5 +1,5 @@
 {
-  "geprueft": "22.12.2026",
+  "geprueft": "25.12.2026",
   "serien": {
     "f1": {
       "tv": "Sky / WOW · RTL (5 Rennen frei)",
@@ -367,6 +367,168 @@
         "at": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für Österreich ist in den offiziellen Angaben nicht genannt.",
         "ch": "Wie in Deutschland: <b>kostenlos</b> auf YouTube (GT World). Ein Fernsehsender für die Schweiz ist in den offiziellen Angaben nicht genannt.",
         "note": "Stand: Vorschau der Serie zum Saisonfinale 2026 auf intercontinentalgtchallenge.com; Angaben für Bathurst und Suzuka 2027 noch nicht veröffentlicht."
+      }
+    },
+    "mxgp": {
+      "tv": "Eurosport · HBO Max (Stream)",
+      "saison": 2027,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>Eurosport</b> überträgt die Motocross-WM im Fernsehen, alle Rennen laufen im Stream bei <b>HBO Max</b>. Dazu bietet die Serie mit <b>MXGP-TV</b> einen eigenen kostenpflichtigen Stream an.",
+        "at": "Wie in Deutschland: <b>Eurosport</b>, alle Rennen bei <b>HBO Max</b> und kostenpflichtig bei <b>MXGP-TV</b>.",
+        "ch": "Wie in Deutschland: <b>Eurosport</b>, alle Rennen bei <b>HBO Max</b> und kostenpflichtig bei <b>MXGP-TV</b>.",
+        "note": "Grundlage ist der Vertrag der Serie mit Warner Bros. Discovery für Europa von 2026 bis 2030."
+      }
+    },
+    "idm": {
+      "tv": "Sender 2027 noch offen",
+      "saison": 2027,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Für 2027 ist noch kein Sender bekanntgegeben.",
+        "at": "Für 2027 ist noch kein Sender bekanntgegeben.",
+        "ch": "Für 2027 ist noch kein Sender bekanntgegeben.",
+        "note": "Stand: Angaben des ADAC auf adac-motorsport.de, der die Serie ab 2027 ausrichtet."
+      }
+    },
+    "ewc": {
+      "tv": "ServusTV On (frei) · Eurosport",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>ServusTV On</b> zeigt alle Rennen <b>kostenlos</b> als Livestream, im Fernsehen überträgt <b>Eurosport</b>.",
+        "at": "Wie in Deutschland: <b>kostenlos</b> als Livestream bei <b>ServusTV On</b>, im Fernsehen <b>Eurosport</b>.",
+        "ch": "Wie in Deutschland: <b>kostenlos</b> als Livestream bei <b>ServusTV On</b>, im Fernsehen <b>Eurosport</b>.",
+        "note": "Stand: Angaben von ServusTV und der Serie (fimewc.com) zur Saison 2026; die Übertragung 2027 ist noch nicht veröffentlicht.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
+      }
+    },
+    "ssp": {
+      "tv": "ServusTV On (frei)",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>ServusTV On</b> zeigt die Rennen der Supersport-WM <b>kostenlos</b> als Livestream.",
+        "at": "Wie in Deutschland: <b>kostenlos</b> als Livestream bei <b>ServusTV On</b>.",
+        "ch": "Wie in Deutschland: <b>kostenlos</b> als Livestream bei <b>ServusTV On</b>.",
+        "note": "Alle Sessions live gibt es mit dem kostenpflichtigen WorldSBK VideoPass der Serie (englischer Kommentar).",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
+      }
+    },
+    "sx": {
+      "tv": "SMX Video Pass (Stream)",
+      "saison": 2027,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Alle Rennen laufen live und auf Abruf im kostenpflichtigen Stream <b>SMX Video Pass</b> des Veranstalters, mit englischem Kommentar. Ein Fernsehsender für Deutschland ist in den offiziellen Angaben nicht genannt.",
+        "at": "Wie in Deutschland über den kostenpflichtigen <b>SMX Video Pass</b>. Ein Fernsehsender für Österreich ist in den offiziellen Angaben nicht genannt.",
+        "ch": "Wie in Deutschland über den kostenpflichtigen <b>SMX Video Pass</b>. Ein Fernsehsender für die Schweiz ist in den offiziellen Angaben nicht genannt.",
+        "note": "Der SMX Video Pass gilt nur außerhalb der USA und umfasst auch die Pro-Motocross-Rennen im Sommer und die SMX-Playoffs.",
+        "frei": {
+          "de": "bezahl",
+          "at": "bezahl",
+          "ch": "bezahl"
+        }
+      }
+    },
+    "etrc": {
+      "tv": "YouTube (frei) · Motorvision+",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Alle Rennen laufen <b>kostenlos</b> live auf dem <b>YouTube</b>-Kanal der Serie, auch mit deutschem Kommentar. Im Pay-TV nennt die Serie <b>Motorvision+</b>.",
+        "at": "Wie in Deutschland: <b>kostenlos</b> live auf <b>YouTube</b>, im Pay-TV <b>Motorvision+</b>.",
+        "ch": "Wie in Deutschland: <b>kostenlos</b> live auf <b>YouTube</b>, im Pay-TV <b>Motorvision+</b>.",
+        "note": "Stand: Angaben der Serie auf goodyearfiaetrc.com zur Saison 2026; die Übertragung 2027 ist noch nicht veröffentlicht.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
+      }
+    },
+    "tgp": {
+      "tv": "SPORT1 (6 Rennen frei)",
+      "saison": 2027,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>SPORT1</b> zeigt sechs Rennen live im <b>Free-TV</b>, zwei an jedem Wochenende, und im Livestream auf <b>sport1.de</b> und in der SPORT1-App. Laut Veranstalter werden alle Rennen live übertragen; wo die übrigen laufen, ist noch nicht bekanntgegeben.",
+        "at": "In den offiziellen Angaben ist kein Sender für Österreich genannt.",
+        "ch": "In den offiziellen Angaben ist kein Sender für die Schweiz genannt.",
+        "note": "Stand: Angaben des Hockenheimrings und des Veranstalters (truck-grand-prix.de) zur Saison 2027."
+      }
+    },
+    "f4": {
+      "tv": "Livestream geplant",
+      "saison": 2027,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Laut FIA sind Livestreams aller Rennen geplant. Wo sie laufen, ist noch nicht bekanntgegeben.",
+        "at": "Wie in Deutschland: Livestreams aller Rennen sind geplant, der Anbieter ist noch nicht bekanntgegeben.",
+        "ch": "Wie in Deutschland: Livestreams aller Rennen sind geplant, der Anbieter ist noch nicht bekanntgegeben.",
+        "note": "Stand: Ankündigung der Serie auf fia.com, die erste Saison beginnt im Mai 2027."
+      }
+    },
+    "gt4": {
+      "tv": "SPORT1 (ausgewählte Rennen frei) · Stream",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Laut ADAC zeigt <b>SPORT1</b> in der Regel das Rennen am Sonntag live im Free-TV, davor eine Zusammenfassung vom Samstag. Alle Rennen laufen live <b>kostenlos</b> im Stream auf <b>sport1.de</b>, <b>Joyn</b> und <b>ServusTV On</b> sowie auf Deutsch und Englisch auf dem <b>YouTube</b>-Kanal ADAC Motorsports, dort auch die Qualifyings.",
+        "at": "In den offiziellen Angaben ist kein Sender für Österreich genannt. Laut ADAC laufen alle Rennen <b>kostenlos</b> im Stream auf <b>ServusTV On</b> und auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
+        "ch": "In den offiziellen Angaben ist kein Sender für die Schweiz genannt. Laut ADAC laufen alle Rennen <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
+        "note": "Stand: Angaben des ADAC auf adac-motorsport.de zur Saison 2026; die Übertragung 2027 ist noch nicht veröffentlicht.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
+      }
+    },
+    "stt": {
+      "tv": "YouTube (frei)",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "Alle Rennen laufen im Rahmen des ADAC Racing Weekend <b>kostenlos</b> im Livestream auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
+        "at": "Wie in Deutschland: <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
+        "ch": "Wie in Deutschland: <b>kostenlos</b> auf dem <b>YouTube</b>-Kanal ADAC Motorsports.",
+        "note": "Stand: Angaben des ADAC zur Saison 2026. Laut Serie gehört der Livestream des ADAC Racing Weekend auch 2027 dazu.",
+        "frei": {
+          "de": "frei",
+          "at": "frei",
+          "ch": "frei"
+        }
+      }
+    },
+    "drm": {
+      "tv": "n-tv (Magazin)",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>n-tv</b> zeigt Zusammenfassungen im Magazin „PS – DRM Deutsche Rallye-Meisterschaft“. Eine Live-Übertragung ist nicht bekannt.",
+        "at": "In den offiziellen Angaben ist kein Sender für Österreich genannt.",
+        "ch": "In den offiziellen Angaben ist kein Sender für die Schweiz genannt.",
+        "note": "Stand: Angaben des ADAC auf adac-motorsport.de zur Saison 2026; die Übertragung 2027 ist noch nicht veröffentlicht."
+      }
+    },
+    "w2rc": {
+      "tv": "Eurosport · ORF (AT)",
+      "saison": 2026,
+      "geprueft": "25.12.2026",
+      "tvd": {
+        "de": "<b>Eurosport</b> überträgt europaweit. Die Senderliste der Serie nennt für Deutschland außerdem <b>Pitwalk</b> und <b>More Than Sports</b>.",
+        "at": "Die Senderliste der Serie nennt den <b>ORF</b>, dazu europaweit <b>Eurosport</b>.",
+        "ch": "In der Senderliste der Serie ist kein Schweizer Sender genannt; europaweit überträgt <b>Eurosport</b>.",
+        "note": "Stand: Senderliste auf worldrallyraidchampionship.com. Für die Dakar gelten die Angaben bei der Rallye Dakar."
       }
     }
   }

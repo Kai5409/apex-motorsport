@@ -27,7 +27,7 @@
     "moto2": {"name": "Moto2", "short": "Moto2", "seite": "moto2", "gruppe": "motorrad", "color": "#ff3f9e", "ausgeblendet": true},
     "moto3": {"name": "Moto3", "short": "Moto3", "seite": "moto3", "gruppe": "motorrad", "color": "#f7cbff", "ausgeblendet": true},
     "ssp": {"name": "Supersport-WM", "short": "SSP", "seite": "supersport-wm", "gruppe": "motorrad", "color": "#c99caf", "titel": "Supersport-WM Kalender {jahre} – WorldSSP Termine & Zeitplan", "ausgeblendet": true},
-    "sx": {"name": "US-Supercross", "lang": "AMA Supercross", "short": "Supercross", "seite": "us-supercross", "gruppe": "motorrad", "color": "#ce8fff", "titel": "US-Supercross Kalender {jahre} – AMA Supercross Termine & Zeiten", "ausgeblendet": true},
+    "sx": {"name": "US-Supercross", "lang": "AMA Supercross", "short": "Supercross", "seite": "us-supercross", "gruppe": "motorrad", "color": "#ce8fff", "titel": "US-Supercross Kalender {jahre} – AMA Supercross Termine & Zeitplan", "ausgeblendet": true},
     "wec": {"name": "WEC", "short": "WEC", "seite": "wec", "gruppe": "sportwagen", "color": "#3a86ff"},
     "elms": {"name": "European Le Mans Series", "short": "ELMS", "seite": "european-le-mans-series", "gruppe": "sportwagen", "color": "#788ba1"},
     "imsa": {"name": "IMSA", "short": "IMSA", "seite": "imsa", "gruppe": "sportwagen", "color": "#a9bcf2", "titel": "IMSA Kalender {jahre} – WeatherTech Termine und Zeitplan"},
@@ -40,7 +40,7 @@
     "gtmasters": {"name": "ADAC GT Masters", "short": "GT Masters", "seite": "adac-gt-masters", "gruppe": "sportwagen", "color": "#a0d8f8"},
     "nls": {"name": "Nürburgring Langstrecken-Serie", "short": "NLS", "seite": "nls", "gruppe": "sportwagen", "color": "#02a9f7", "titel": "NLS Kalender {jahre} – Zeitplan der Nürburgring Langstrecken-Serie"},
     "etrc": {"name": "Truck-EM", "lang": "Truck-Europameisterschaft", "short": "Truck-EM", "seite": "truck-em", "gruppe": "sportwagen", "color": "#9c97ce", "familie": "truck", "fam_label": "Europa"},
-    "tgp": {"name": "Truck-DM", "lang": "Deutsche Truck-Meisterschaft", "short": "Truck-DM", "seite": "deutsche-truck-meisterschaft", "gruppe": "sportwagen", "color": "#c0a4d8", "titel": "Truck-DM Kalender {jahre} – Deutsche Truck-Meisterschaft (TGP)", "familie": "truck", "fam_label": "Deutschland"},
+    "tgp": {"name": "Truck-DM", "lang": "Deutsche Truck-Meisterschaft", "short": "Truck-DM", "seite": "deutsche-truck-meisterschaft", "gruppe": "sportwagen", "color": "#c0a4d8", "titel": "Truck-DM Kalender {jahre} – TGP-Meisterschaft Termine & Zeitplan", "familie": "truck", "fam_label": "Deutschland"},
     "klsport": {"name": "Klassiker", "short": "Klassiker", "gruppe": "sportwagen", "color": "#e0cfa0", "klassiker": true},
     "supercup": {"name": "Porsche Supercup", "short": "Supercup", "seite": "porsche-supercup", "gruppe": "sportwagen", "color": "#8b79ae", "ausgeblendet": true},
     "carreracup": {"name": "Porsche Carrera Cup Deutschland", "short": "Carrera Cup", "seite": "porsche-carrera-cup-deutschland", "gruppe": "sportwagen", "color": "#9a73b8", "ausgeblendet": true},
@@ -48,7 +48,7 @@
     "stt": {"name": "Spezial Tourenwagen Trophy", "short": "STT", "seite": "spezial-tourenwagen-trophy", "gruppe": "sportwagen", "color": "#7aa7de", "ausgeblendet": true},
     "wrc": {"name": "WRC", "short": "WRC", "seite": "wrc", "gruppe": "rallye", "color": "#37b24d", "titel": "WRC Kalender {jahre} – Rallye-WM Termine und Zeitplan"},
     "erc": {"name": "ERC", "short": "ERC", "seite": "erc", "gruppe": "rallye", "color": "#c8ea4a"},
-    "drm": {"name": "DRM", "lang": "Deutsche Rallye-Meisterschaft", "short": "DRM", "seite": "drm", "gruppe": "rallye", "color": "#9fcd85", "titel": "DRM Kalender {jahre} – Deutsche Rallye-Meisterschaft, Termine"},
+    "drm": {"name": "DRM", "lang": "Deutsche Rallye-Meisterschaft", "short": "DRM", "seite": "drm", "gruppe": "rallye", "color": "#9fcd85", "titel": "DRM Kalender {jahre} – Deutsche Rallye-Meisterschaft Zeitplan"},
     "dakar": {"name": "Rallye Dakar", "short": "Dakar", "seite": "rallye-dakar", "gruppe": "rallye", "color": "#3fdcae"},
     "w2rc": {"name": "Rally-Raid-WM", "short": "W2RC", "seite": "rally-raid-wm", "gruppe": "rallye", "color": "#838b4b", "titel": "Rally-Raid-WM Kalender {jahre} – W2RC Termine und TV-Sender"}
   }

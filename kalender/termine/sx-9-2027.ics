@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-sx9-2027-Vorlufe@apex-motorsport
+DTSTAMP:20261225T040200Z
+DTSTART:20270307T000000Z
+DTEND:20270307T013000Z
+SUMMARY:Supercross · Daytona — Vorläufe
+LOCATION:Daytona
+DESCRIPTION:APEX · US-Supercross · Lauf 9 · Daytona\nZeitplan und Wertun
+ g: https://apexkalender.de/us-supercross/
+URL:https://apexkalender.de/us-supercross/
+END:VEVENT
+END:VCALENDAR
