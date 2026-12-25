@@ -1008,8 +1008,8 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--rule);font-si
     <h2 class="st-h">Als Nächstes in jeder Serie</h2>
     <p class="st-stand">Zeiten in MEZ/MESZ, ohne Gewähr</p>
     <ol class="st-liste">
-      <li style="--c:var(--s-dakar,#3fdcae)"><time class="st-d" datetime="2027-01-09">09.–23.01.2027</time><span class="st-e"><b>49. Rallye Dakar</b><span class="st-s"><a href="rallye-dakar/">Rallye Dakar</a> · Portugal / Marokko</span></span><span class="st-z">Zeiten folgen</span></li>
-      <li style="--c:var(--s-w2rc,#838b4b)"><time class="st-d" datetime="2027-01-09">09.–23.01.2027</time><span class="st-e"><b>49. Rallye Dakar</b><span class="st-s"><a href="rally-raid-wm/">Rally-Raid-WM</a> · Portugal / Marokko</span></span><span class="st-z">Zeiten folgen</span></li>
+      <li style="--c:var(--s-dakar,#3fdcae)"><time class="st-d" datetime="2027-01-09">09.–23.01.2027</time><span class="st-e"><b>49. Rallye Dakar</b><span class="st-s"><a href="rallye-dakar/">Rallye Dakar</a> · Portugal / Marokko</span></span><span class="st-z">ganztägig</span></li>
+      <li style="--c:var(--s-w2rc,#838b4b)"><time class="st-d" datetime="2027-01-09">09.–23.01.2027</time><span class="st-e"><b>49. Rallye Dakar</b><span class="st-s"><a href="rally-raid-wm/">Rally-Raid-WM</a> · Portugal / Marokko</span></span><span class="st-z">ganztägig</span></li>
       <li style="--c:var(--s-sx,#ce8fff)"><time class="st-d" datetime="2027-01-09">09.–10.01.2027</time><span class="st-e"><b>Anaheim 1</b><span class="st-s"><a href="us-supercross/">US-Supercross</a> · Angel Stadium</span></span><span class="st-z">Vorläufe So 10.01. <svg class="nacht" role="img" aria-label="nachts" viewBox="0 0 24 24"><title>nachts (0–6 Uhr)</title><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" fill="currentColor"/></svg>01:00</span></li>
       <li style="--c:var(--s-fe,#ff8fb8)"><time class="st-d" datetime="2027-01-16">Sa 16.01.2027</time><span class="st-e"><b>Mexiko-Stadt E-Prix</b><span class="st-s"><a href="formel-e/">Formel E</a></span></span><span class="st-z">Zeiten folgen</span></li>
       <li style="--c:var(--s-wrc,#37b24d)"><time class="st-d" datetime="2027-01-21">21.–24.01.2027</time><span class="st-e"><b>Rallye Monte-Carlo</b><span class="st-s"><a href="wrc/">WRC</a> · Gap</span></span><span class="st-z">Zeiten folgen</span></li>
@@ -1160,8 +1160,10 @@ function ladeGross(){
 /* Klassiker (12.12.2026): Seite des Rennens (Eintrag mit Seite), ohne Seite der Abschnitt Klassiker auf serien/ */
 function klGross(e){return GROSS.find(x=>!x.nur_abschnitt&&grossPasst(x,e))||null;}
 function klHref(e){const g=klGross(e);return g?ordnerHref(g.adresse+"/"):ordnerHref("serien/")+"#klassiker";}
+/* dabei: Serien, die bei derselben Veranstaltung eigene Rennen fahren (Truck-Grand-Prix: Truck-DM) – derselbe Link */
+const grossDabei=(g,e)=>Array.isArray(g.dabei)&&g.dabei.includes(e.s)&&grossPasst({...g,serie:e.s},e);
 function grossLinkHTML(e){
-  const g=GROSS.find(x=>grossPasst(x,e)); if(!g)return "";
+  const g=GROSS.find(x=>grossPasst(x,e)||grossDabei(x,e)); if(!g)return "";
   const ziel=g.nur_abschnitt?ordnerHref(((SERIES[g.serie]&&SERIES[g.serie].seite)||g.adresse)+"/")+"#rallye":ordnerHref(g.adresse+"/");
   return `<a class="calbtn ge-app" href="${ziel}">Alles zum Rennen <span aria-hidden="true">→</span></a>`;
 }
@@ -1621,6 +1623,8 @@ function isRaceName(n){return /^Rennen|^Sprint$|^Finale( \d)?$|^Power Stage/.tes
 /* Familien (serien.json → familien) und „zählt auch zu“ (Event-Feld auch: [{s, rd}]) – ein Event ist sichtbar, wenn seine Serie oder eine der auch-Serien eingeblendet ist */
 let FAMILIEN={};
 const auchListe=e=>(Array.isArray(e.auch)?e.auch:[]).filter(a=>a&&SERIES[a.s]);
+/* „zählt auch zur Langstrecken-WM (Lauf 3)“: Weltmeisterschaften mit dem Namen, sonst das Kürzel („IGTC“) – gleich in tools/seiten.mjs */
+const auchName=sk=>/-WM$/.test(SERIES[sk].name)?SERIES[sk].name:SERIES[sk].short;
 const auchVon=e=>auchListe(e).map(a=>a.s);
 const auchRd=(e,sk)=>{const a=auchListe(e).find(x=>x.s===sk);return a?a.rd:null;};
 const gehoertZu=(e,sk)=>e.s===sk||auchRd(e,sk)!=null;
@@ -1913,7 +1917,7 @@ function abstandHTML(inst){
 function onAirEintrag(e,s,breit,frei,vorn){
   const ct=s&&convTime(e,s), i=s?e.sessions.indexOf(s):null;
   const zt=vorn||(!s?evZeitraum(e,true):frei?`${ct.day} ${ct.dt}<small>${ct.t}</small>`:`${ct.day} ${ct.t}`);
-  const nm=s?`${e.name} — ${s.n}`:e.name, meta=kuerzel(e)+(s?"":istTest(e)?" · Test · ganztägig":vorn?"":" · Zeiten folgen");
+  const nm=s?`${e.name} — ${s.n}`:e.name, meta=kuerzel(e)+(s?"":istTest(e)?" · Test · ganztägig":vorn?"":OHNE_SESSIONS.includes(e.s)?" · ganztägig":" · Zeiten folgen");
   return `<a class="onair-ev${breit?" breit":""}" href="#ev=${e.s}-${e.rd}${e.sz?"-"+e.sz:""}" onclick="event.preventDefault();zuSession('${e.s}','${e.rd}','${e.sz||""}',${i})">`+
     `<span class="onair-zt">${zt}</span><span class="onair-bar" style="background:${SERIES[e.s].color}"></span>`+
     `<span class="onair-tx"><span class="nm">${nm}</span> <span class="meta">${meta}</span></span></a>`;
@@ -2160,6 +2164,8 @@ const RALLYE_GESAMT=["wrc","erc","drm"];
 /* Der Sieger (result) ist der Gesamtsieger, nicht der eines Rennens: Rallyes, Motocross-WM (Grand Prix aus zwei Rennen) und
    Triple Crown im US-Supercross (drei Finals) – Zeile „Gesamtwertung“, einzelne Rennen nur mit eigener Liste */
 const gesamtSieger=e=>RALLYE_GESAMT.includes(e.s)||e.s==="mxgp"||e.sessions.some(s=>s.n==="Finale 1");
+/* Etappenrennen ohne Sessionzeiten: „Ganztägig“ und ein Hinweis statt „Zeiten folgen“ – gleich in tools/seiten.mjs (OHNE_SESSIONS, ETAPPEN_TEXT) */
+const OHNE_SESSIONS=["dakar","w2rc"], ETAPPEN_TEXT="Etappenrennen über mehrere Tage – einzelne Startzeiten stehen hier nicht.";
 /* Rennen, die nicht im Sieger (result) stehen: Trucks mit umgekehrter Startaufstellung, Sprint der IDM – gleich in tools/pruefen.mjs */
 const OHNE_SIEGER={etrc:/^Rennen [24]$/,tgp:/^Rennen [24]$/,idm:/^Sprint$/};
 function buildSessions(e,evId,status){
@@ -2173,6 +2179,7 @@ function buildSessions(e,evId,status){
   }
   out+=grossLinkHTML(e);
   if(istTest(e)&&!hasTimes) out+=`<div class="sess-flat prov-note">Ganztägig – Uhrzeiten nicht veröffentlicht</div>`;
+  else if(OHNE_SESSIONS.includes(e.s)&&!hasTimes){ if(status!=="done"&&e.status!=="cancel") out+=`<div class="sess-flat prov-note">${ETAPPEN_TEXT}</div>`; }
   else if(e.prov) out+=`<div class="sess-flat prov-note">${hasTimes?"Weitere Sessionzeiten folgen":"Sessionzeiten folgen"}, sobald der offizielle Zeitplan vorliegt.</div>`;
   /* Ergebnislisten gibt es nur für gewertete Events mit Sieger */
   const fertig=status==="done"&&!!e.result;
@@ -2278,7 +2285,8 @@ function weZusatz(e){
   const S0=SERIES[e.s], rennen=e.sessions.filter(s=>s.t&&(isRaceName(s.n)||s.n==="Vorläufe"));
   let zeiten="";
   if(rennen.length)zeiten=rennen.map(s=>{const ct=convTime(e,s);return `<span class="we-z"><span>${esc(s.n)}</span>${ct.day} ${nachtT(ct.t)}</span>`;}).join("");
-  else if(!e.sessions.some(s=>s.t))zeiten=`<span class="we-z we-leer">${istTest(e)?"Ganztägig":"Zeiten folgen"}</span>`;
+  /* ohne Uhrzeiten: Tests und Etappenrennen ganztägig, sonst „Zeiten folgen“ – nach dem Rennen nichts */
+  else if(!e.sessions.some(s=>s.t)&&(istTest(e)||st(e)!=="done"))zeiten=`<span class="we-z we-leer">${istTest(e)||OHNE_SESSIONS.includes(e.s)?"Ganztägig":"Zeiten folgen"}</span>`;
   const seite=S0.kl?`<a class="we-link" href="${klHref(e)}">${klGross(e)?"Seite des Rennens":"Klassiker"} <span aria-hidden="true">→</span></a>`:S0.seite?`<a class="we-link" href="${ordnerHref(S0.seite+"/")}">Serienseite <span aria-hidden="true">→</span></a>`:"";
   /* Wertung nur, wenn die Saison des Events (Termindatei) für die Serie eine hat – der Verweis öffnet genau diese Saison;
      eigenständige Rennen zählen nicht zur Wertung */
@@ -2305,7 +2313,7 @@ function eventHTML(e,imBlock,von,bis){
     `<div><div class="ev" id="ev-${evId}"><div class="ev-row" onclick="toggleEv('${evId}')">`+
       `<span class="ev-bar" style="background:${auchVon(e).length?`linear-gradient(${S0.color} 0 50%,${SERIES[auchVon(e)[0]].color} 50% 100%)`:S0.color}"></span>`+
       `<span class="ev-body"><span class="ev-name">${e.name}</span>`+
-      `<span class="ev-sub">${tag}<span class="ser">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser">${SERIES[a.s].short}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
+      `<span class="ev-sub">${tag}<span class="ser">${serienName2(e.s)}</span>${auchListe(e).map(a=>` · <span class="auch">zählt auch zur <span class="ser">${auchName(a.s)}</span> (Lauf ${a.rd})</span>`).join("")}${S0.kl?"":` · ${e.sonder?`<span class="sonder">${istTest(e)?"Test":sonderText(e)}</span>`:`Lauf ${e.rd}`}`} · ${e.loc}</span>${win}${z.zeiten?`<span class="ev-zeiten-m">${z.zeiten}</span>`:""}</span>`+
       (z.zeiten?`<span class="ev-zeiten">${z.zeiten}</span>`:"")+
       `<button class="ev-teilen" aria-label="Teilen" title="Teilen" onclick="event.stopPropagation();teilen('${e.s}','${e.rd}','${e.sz||""}')">${TEILEN_SVG}</button>`+
       `<button class="ev-toggle" type="button" aria-expanded="false" aria-label="Sessions anzeigen"></button></div>`+links+
@@ -2943,6 +2951,11 @@ function saisonText(sk,j){
   return y0===y1?String(y0):y0+"/"+String(y1).slice(2);
 }
 function saisonOhne(sk,j){return "Saison "+saisonText(sk,j)+" noch ohne Wertung";}
+/* Neue Serie (Formel 4 ab 2027) vor ihrem ersten Ergebnis: „Erste Saison 2027 – Wertung nach dem ersten Rennen“, sonst leer */
+function ersteSaison(sk,J){
+  const j=Math.min(...EVENTS.filter(e=>e.s===sk&&!istTest(e)).map(e=>+e._jahr));
+  return isFinite(j)&&j>=J&&j>Math.min(...WJAHRE)&&!EVENTS.some(e=>e.s===sk&&st(e)==="done")?"Erste Saison "+saisonText(sk,j)+" – Wertung nach dem ersten Rennen":"";
+}
 /* Saison j einer Serie nach den Daten beendet: alle Termine der Termindatei beendet oder abgesagt */
 function saisonBeendet(sk,j){const ev=EVENTS.filter(e=>e.s===sk&&+e._jahr===j);return ev.length>0&&ev.every(e=>e.status==="done"||e.status==="cancel");}
 /* Stand-Zeile einer früheren Saison: „Endstand 2026 · Ort, Datum“ (Teil ab dem Datum bleibt) bzw. „Stand 2026 · …“ */
@@ -3025,7 +3038,7 @@ function renderStandings(){
     if(!(q&&q.D)&&WERTUNG_AUS_ERGEBNIS.includes(sk)){html+=ergWertungHTML(sk,J);any=true;return;}
     const spaeter=spaeterHTML(sk,J);
     if(!q||!q.D){
-      html+=stdKopf(sk,`<div class="std-tag">${q&&q.luecke?"Wertung konnte gerade nicht geladen werden":q&&q.ohne?saisonOhne(sk,J):"Wertung noch nicht gepflegt"}</div>`)+`${spaeter}</div>`;
+      html+=stdKopf(sk,`<div class="std-tag">${q&&q.luecke?"Wertung konnte gerade nicht geladen werden":q&&q.ohne?saisonOhne(sk,J):ersteSaison(sk,J)||"Wertung noch nicht gepflegt"}</div>`)+`${spaeter}</div>`;
       return;
     }
     any=true;
@@ -3381,7 +3394,7 @@ SL.naechst=()=>{
     if(rs&&!istR&&sessionInstant(e,rs).getTime()>jetzt){const cr=convTime(e,rs);html+=`<p class="sl-leise sl-rennen">${esc(rs.n)}: ${cr.day} ${nachtT(cr.t)}</p>`;}
   } else {
     const [y,mo,d]=e.d0.split("-").map(Number);
-    html+=`<p class="sl-leise sl-zeiten">${mitZeit(e).length?"Heute keine weiteren Sessions":"Zeiten folgen · "+(e.d0<=h?"läuft":tageText(slTage(wallToInstant(y,mo,d,12,0,"Europe/Berlin").getTime())))}</p>`;
+    html+=`<p class="sl-leise sl-zeiten">${mitZeit(e).length?"Heute keine weiteren Sessions":(OHNE_SESSIONS.includes(e.s)?"Ganztägig · ":"Zeiten folgen · ")+(e.d0<=h?"läuft":tageText(slTage(wallToInstant(y,mo,d,12,0,"Europe/Berlin").getTime())))}</p>`;
   }
   const danach=ks.filter(x=>x!==e&&x.d0>h).slice(0,4);   /* die nächsten vier Events, die noch nicht begonnen haben */
   if(danach.length)html+=`<p class="sl-tag">Danach</p><ul class="sl-liste">${danach.map(x=>slZeile(x)).join("")}</ul>`;

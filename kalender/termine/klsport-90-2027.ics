@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX//Motorsport-Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apex-klsport90-2027-Qualifying1@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270501T063000Z
+DTEND:20270501T073000Z
+SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers — Qualifying 1
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport90-2027-Rennen14h@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270501T153000Z
+DTEND:20270501T193000Z
+SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers — Rennen 1 (4h)
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport90-2027-Qualifying2@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270502T061500Z
+DTEND:20270502T071500Z
+SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers — Qualifying 2
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport90-2027-TopQualifying@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270502T084000Z
+DTEND:20270502T094000Z
+SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers — Top-Qualifying
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport90-2027-Rennen24h@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270502T110000Z
+DTEND:20270502T150000Z
+SUMMARY:Klassiker · ADAC 24h Nürburgring Qualifiers — Rennen 2 (4h)
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/serien/#klassiker
+URL:https://apexkalender.de/serien/#klassiker
+END:VEVENT
+END:VCALENDAR

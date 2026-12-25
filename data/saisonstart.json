@@ -519,11 +519,16 @@
       ]
     },
     "dakar": {
+      "stand": "2026-12-25",
       "neu": [
-        "Einmalig von Portugal nach Marokko statt in Saudi-Arabien: Start in Loulé, Ziel in Marrakesch.",
+        "Einmalig von Portugal nach Marokko statt in Saudi-Arabien: Start in Portimão, Ziel in Marrakesch.",
         "2028 kehrt die Rallye für ihre 50. Ausgabe nach Saudi-Arabien zurück."
       ],
       "quellen": [
+        {
+          "name": "dakar.com (Etappen)",
+          "url": "https://www.dakar.com/en/overall-route"
+        },
         {
           "name": "autoguide.com",
           "url": "https://www.autoguide.com/auto/dakar-relocates-to-portugal-and-morocco-for-2027-44641459"
@@ -539,9 +544,10 @@
       ]
     },
     "mxgp": {
+      "stand": "2026-12-25",
       "neu": [
         "20 statt 19 Grands Prix, Auftakt am 28. Februar in Almonte (Andalusien).",
-        "Zwei Rennen in China: Schanghai im Mai und Ziyang im September; Südafrika fehlt.",
+        "Zwei Rennen in China: Shanghai im Mai und Ziyang im September; Südafrika fehlt.",
         "Finale in Europa: Payerne in der Schweiz am 3. Oktober.",
         "Mit ZXMoto und Kove steigen zwei Hersteller aus China ein."
       ],
@@ -557,6 +563,7 @@
       ]
     },
     "idm": {
+      "stand": "2026-12-25",
       "neu": [
         "Der Name IDM ist zurück: Der ADAC richtet die Serie aus, die 2026 Euro Moto hieß.",
         "Drei statt zwei Superbike-Rennen: Rennen 1 schon am Samstag, am Sonntag ein Sprint und Rennen 2.",
@@ -583,6 +590,7 @@
       ]
     },
     "ewc": {
+      "stand": "2026-12-25",
       "neu": [
         "In Spa folgt auf das Acht-Stunden-Rennen am Sonntag ein zweites Rennen über sechs Stunden.",
         "Zwei Jubiläen: die 50. Ausgabe der 24 Stunden von Le Mans für Motorräder und der 90. Bol d'Or."
@@ -607,6 +615,7 @@
       ]
     },
     "ssp": {
+      "stand": "2026-12-25",
       "neu": [
         "Michelin löst Pirelli als Reifenlieferant ab.",
         "Neue Motorräder von Suzuki (GSX-R750), Triumph (Street Triple 798 RS) und ZXMOTO (820RR-R).",
@@ -628,6 +637,7 @@
       ]
     },
     "sx": {
+      "stand": "2026-12-25",
       "neu": [
         "Neu im Kalender: San Antonio, Tampa, Foxborough, Baltimore, East Rutherford und Pittsburgh.",
         "Nicht mehr dabei: Houston, Birmingham, St. Louis, Nashville, Cleveland und Philadelphia.",
@@ -649,6 +659,7 @@
       ]
     },
     "etrc": {
+      "stand": "2026-12-25",
       "neu": [
         "Sechs statt sieben Wochenenden: Zolder fehlt, ein siebter Lauf ist noch möglich.",
         "Gleicher Auftakt in Misano, Finale wieder in Jarama bei Madrid."
@@ -661,6 +672,7 @@
       ]
     },
     "tgp": {
+      "stand": "2026-12-25",
       "neu": [
         "Erstmals mit dem DMSB-Titel Deutsche Truck Racing Meisterschaft.",
         "Dieselben drei Strecken wie 2026; der Veranstalter prüft weitere Termine.",
@@ -678,6 +690,7 @@
       ]
     },
     "f4": {
+      "stand": "2026-12-25",
       "neu": [
         "Neue Serie: die erste deutsche Formel 4 seit 2022.",
         "Sieben Wochenenden mit je drei Rennen, Premiere vom 7. bis 9. Mai in Oschersleben."
@@ -698,6 +711,7 @@
       ]
     },
     "gt4": {
+      "stand": "2026-12-25",
       "neu": [
         "Neue Road-to-DTM-Wertung mit Preisen im Wert von 235.000 Euro für den Sieger.",
         "Porsche ersetzt den 718 Cayman durch den neuen 911 GT4 R.",
@@ -715,6 +729,7 @@
       ]
     },
     "stt": {
+      "stand": "2026-12-25",
       "neu": [
         "Drei statt zwei Rennen je Wochenende, dafür fünf statt sechs Wochenenden.",
         "Eigene Wertung für Sportprototypen wie LMP3-Autos.",
@@ -732,6 +747,7 @@
       ]
     },
     "drm": {
+      "stand": "2026-12-25",
       "neu": [
         "Sechs statt sieben Rallyes: Der Stemweder Berg und die Lausitz Rallye auf Schotter fehlen.",
         "Neu sind Ostwestfalen und Mosel-Eifel, das den Lauf am Mittelrhein ersetzt.",
@@ -749,6 +765,7 @@
       ]
     },
     "w2rc": {
+      "stand": "2026-12-25",
       "neu": [
         "Neuer offizieller Name: RRWC (Rally-Raid World Championship) statt W2RC.",
         "Die South African Safari Rally ersetzt die Ruta 40 in Argentinien und führt erstmals auch durch Botswana.",

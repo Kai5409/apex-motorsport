@@ -374,6 +374,7 @@
       "id": "truck-grand-prix",
       "adresse": "truck-grand-prix",
       "serie": "etrc",
+      "dabei": ["tgp"],
       "muster": { "name": "Truck-Grand-Prix Nürburgring" },
       "titel": "Truck-Grand-Prix am Nürburgring",
       "kurz": "Truck-Grand-Prix",

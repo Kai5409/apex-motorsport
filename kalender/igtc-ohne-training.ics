@@ -22,6 +22,83 @@ DESCRIPTION:APEX · Nürburgring Langstrecken-Serie · Eigenständiges Renn
 URL:https://apexkalender.de/nls/
 END:VEVENT
 BEGIN:VEVENT
+UID:apex-klsport0-2027-Qualifying1@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270527T111500Z
+DTEND:20270527T121500Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Qualifying 1
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-Qualifying2@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270527T180000Z
+DTEND:20270527T190000Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Qualifying 2
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-TopQualifying1@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270528T081500Z
+DTEND:20270528T091500Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Top-Qualifying 1
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-TopQualifying2@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270528T090500Z
+DTEND:20270528T100500Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Top-Qualifying 2
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-Qualifying3@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270528T100000Z
+DTEND:20270528T110000Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Qualifying 3
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-TopQualifying3@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270528T113500Z
+DTEND:20270528T123500Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Top-Qualifying 3
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-klsport0-2027-Rennen24h@apex-motorsport
+DTSTAMP:20261225T113100Z
+DTSTART:20270529T130000Z
+DTEND:20270530T130000Z
+SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring — Rennen (24h)
+LOCATION:Nürburgring
+DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring\nZe
+ itplan: https://apexkalender.de/24h-nuerburgring/
+URL:https://apexkalender.de/24h-nuerburgring/
+END:VEVENT
+BEGIN:VEVENT
 UID:apex-gtwc4-ganztag@apex-motorsport
 DTSTAMP:20261120T161855Z
 DTSTART;VALUE=DATE:20260625
@@ -85,19 +162,6 @@ DESCRIPTION:APEX · GT World Challenge Europe · Lauf 4 · Spa-Francorchamp
  s — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: h
  ttps://apexkalender.de/gt-world-challenge-europe/
 URL:https://apexkalender.de/gt-world-challenge-europe/
-END:VEVENT
-BEGIN:VEVENT
-UID:apex-klsport0-2027-ganztag@apex-motorsport
-DTSTAMP:20261212T171650Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270531
-TRANSP:TRANSPARENT
-SUMMARY:Klassiker · ADAC RAVENOL 24h Nürburgring
-LOCATION:Nürburgring
-DESCRIPTION:APEX · Klassiker · Eigenständiges Rennen · Nürburgring —
-  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan: https://apexkalend
- er.de/24h-nuerburgring/
-URL:https://apexkalender.de/24h-nuerburgring/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-gtwcam2-2027-ganztag@apex-motorsport

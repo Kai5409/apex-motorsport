@@ -24,11 +24,11 @@ URL:https://apexkalender.de/rallye-dakar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc2-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260323
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Rally-Raid Portugal
+SUMMARY:Rally-Raid · Rally-Raid Portugal
 LOCATION:Portugal
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 2 · Portugal — ganztägig\, Se
  ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
@@ -37,11 +37,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc3-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260530
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Desafío Ruta 40
+SUMMARY:Rally-Raid · Desafío Ruta 40
 LOCATION:Argentinien
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 3 · Argentinien — ganztägig\,
   Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalende
@@ -50,11 +50,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc4-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20261004
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Rallye du Maroc
+SUMMARY:Rally-Raid · Rallye du Maroc
 LOCATION:Marokko
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 4 · Marokko — ganztägig\, Ses
  sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de
@@ -63,11 +63,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc5-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261128
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Abu Dhabi Desert Challenge
+SUMMARY:Rally-Raid · Abu Dhabi Desert Challenge
 LOCATION:Vereinigte Arabische Emirate
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 5 · Vereinigte Arabische Emirate
   — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: ht
@@ -89,11 +89,11 @@ URL:https://apexkalender.de/rallye-dakar/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc2-2027-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270327
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Abu Dhabi Desert Challenge
+SUMMARY:Rally-Raid · Abu Dhabi Desert Challenge
 LOCATION:Vereinigte Arabische Emirate
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 2 · Vereinigte Arabische Emirate
   — ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: ht
@@ -102,11 +102,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc3-2027-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270620
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · South African Safari Rally
+SUMMARY:Rally-Raid · South African Safari Rally
 LOCATION:Südafrika und Botswana
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 3 · Südafrika und Botswana — 
  ganztägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https:/
@@ -115,11 +115,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc4-2027-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Rally-Raid Portugal
+SUMMARY:Rally-Raid · Rally-Raid Portugal
 LOCATION:Portugal
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 4 · Portugal — ganztägig\, Se
  ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
@@ -128,11 +128,11 @@ URL:https://apexkalender.de/rally-raid-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-w2rc5-2027-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271030
 TRANSP:TRANSPARENT
-SUMMARY:W2RC · Rallye du Maroc
+SUMMARY:Rally-Raid · Rallye du Maroc
 LOCATION:Marokko
 DESCRIPTION:APEX · Rally-Raid-WM · Lauf 5 · Marokko — ganztägig\, Ses
  sionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.de

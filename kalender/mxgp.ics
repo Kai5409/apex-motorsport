@@ -231,15 +231,15 @@ URL:https://apexkalender.de/motocross-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mxgp18-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260914
 TRANSP:TRANSPARENT
 SUMMARY:MXGP · China
-LOCATION:Schanghai
-DESCRIPTION:APEX · Motocross-WM · Lauf 18 · Schanghai — ganztägig\, S
- essionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.
- de/motocross-wm/
+LOCATION:Shanghai-Fengxian
+DESCRIPTION:APEX · Motocross-WM · Lauf 18 · Shanghai-Fengxian — ganzt
+ ägig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apex
+ kalender.de/motocross-wm/
 URL:https://apexkalender.de/motocross-wm/
 END:VEVENT
 BEGIN:VEVENT
@@ -335,15 +335,15 @@ URL:https://apexkalender.de/motocross-wm/
 END:VEVENT
 BEGIN:VEVENT
 UID:apex-mxgp7-2027-ganztag@apex-motorsport
-DTSTAMP:20261225T040217Z
+DTSTAMP:20261225T113144Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:MXGP · China
-LOCATION:Schanghai
-DESCRIPTION:APEX · Motocross-WM · Lauf 7 · Schanghai — ganztägig\, Se
- ssionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexkalender.d
- e/motocross-wm/
+LOCATION:Shanghai-Fengxian
+DESCRIPTION:APEX · Motocross-WM · Lauf 7 · Shanghai-Fengxian — ganztä
+ gig\, Sessionzeiten liegen nicht vor\nZeitplan und Wertung: https://apexka
+ lender.de/motocross-wm/
 URL:https://apexkalender.de/motocross-wm/
 END:VEVENT
 BEGIN:VEVENT

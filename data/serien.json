@@ -21,7 +21,7 @@
     "mgp": {"name": "MotoGP", "short": "MotoGP", "seite": "motogp", "gruppe": "motorrad", "color": "#e172db"},
     "wsbk": {"name": "Superbike-WM", "short": "WSBK", "seite": "superbike-wm", "gruppe": "motorrad", "color": "#9b82ff", "titel": "Superbike-WM Kalender {jahre} – WorldSBK Termine & Zeitplan"},
     "mxgp": {"name": "Motocross-WM", "short": "MXGP", "seite": "motocross-wm", "gruppe": "motorrad", "color": "#f20dad", "titel": "Motocross-WM Kalender {jahre} – MXGP Termine & Zeitplan"},
-    "idm": {"name": "IDM", "short": "IDM", "seite": "idm", "gruppe": "motorrad", "color": "#c144f9", "titel": "IDM Kalender {jahre} – Superbike-Meisterschaft Termine & Zeitplan"},
+    "idm": {"name": "IDM", "lang": "Internationale Deutsche Motorradmeisterschaft", "short": "IDM", "seite": "idm", "gruppe": "motorrad", "color": "#c144f9", "titel": "IDM Kalender {jahre} – Superbike-Meisterschaft Termine & Zeitplan"},
     "ewc": {"name": "Langstrecken-WM", "lang": "Motorrad-Langstrecken-WM", "short": "EWC", "seite": "motorrad-langstrecken-wm", "gruppe": "motorrad", "color": "#b07897"},
     "klmoto": {"name": "Klassiker", "short": "Klassiker", "gruppe": "motorrad", "color": "#e0cfa0", "klassiker": true},
     "moto2": {"name": "Moto2", "short": "Moto2", "seite": "moto2", "gruppe": "motorrad", "color": "#ff3f9e", "ausgeblendet": true},
@@ -50,6 +50,6 @@
     "erc": {"name": "ERC", "short": "ERC", "seite": "erc", "gruppe": "rallye", "color": "#c8ea4a"},
     "drm": {"name": "DRM", "lang": "Deutsche Rallye-Meisterschaft", "short": "DRM", "seite": "drm", "gruppe": "rallye", "color": "#9fcd85", "titel": "DRM Kalender {jahre} – Deutsche Rallye-Meisterschaft Zeitplan"},
     "dakar": {"name": "Rallye Dakar", "short": "Dakar", "seite": "rallye-dakar", "gruppe": "rallye", "color": "#3fdcae"},
-    "w2rc": {"name": "Rally-Raid-WM", "short": "W2RC", "seite": "rally-raid-wm", "gruppe": "rallye", "color": "#838b4b", "titel": "Rally-Raid-WM Kalender {jahre} – W2RC Termine und TV-Sender"}
+    "w2rc": {"name": "Rally-Raid-WM", "short": "Rally-Raid", "seite": "rally-raid-wm", "gruppe": "rallye", "color": "#838b4b", "titel": "Rally-Raid-WM Kalender {jahre} – W2RC Termine und TV-Sender"}
   }
 }
