@@ -1038,7 +1038,7 @@ function navigation(o){
         if (!z) { z = { v, d0, d1, ev: [] }; m.set(k, z); } z.d0 = d0 < z.d0 ? d0 : z.d0; z.d1 = d1 > z.d1 ? d1 : z.d1; z.ev.push({ s: sk, n, auch: Array.isArray(auch) ? auch.filter((x) => S[x]) : [] }); });
       return [...m.values()].map((z) => {
         const serien = [...new Set(z.ev.flatMap((e) => [e.s].concat(e.auch)))].sort((a, b) => (S[a].aus - S[b].aus) || (SK.indexOf(a) - SK.indexOf(b)));
-        const haupt = serien[0], namen = z.ev.filter((e) => e.s === haupt).map((e) => e.n);
+        const haupt = serien[0], namen = z.ev.filter((e) => e.s === haupt || e.auch.includes(haupt)).map((e) => e.n);
         let name = namen[0]; if (namen.length > 1) { name = namen[0].replace(/\s+I{1,3}$/, "") + " · " + namen.length + " Rennen"; }
         return { v: z.v, d0: z.d0, d1: z.d1, serien, haupt, name };
       }).sort((a, b) => (a.d0 < b.d0 ? -1 : 1)); })();
