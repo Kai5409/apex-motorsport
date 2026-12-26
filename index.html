@@ -3177,7 +3177,7 @@ const slStil=sk=>`--c:${slFarbe(sk)};--ct:${schriftFarbe(slFarbe(sk))}`;
 const slKopf=(t,rechts)=>`<h2 class="sl-k">${t}${rechts?`<small>${rechts}</small>`:""}</h2>`;
 /* Eintrag einer Liste (Datum, Kürzel, Name) – Link zum Event in der Zeitleiste */
 function slZeile(e,zusatz){
-  return `<li style="${slStil(e.s)}"><a href="${evHref(e)}" data-ev="${evKey(e)}"><span class="sl-d">${evZeitraum(e)}</span>`+
+  return `<li style="${slStil(e.s)}"><a href="${evHref(e)}" data-ev="${evKey(e)}"><span class="sl-d">${evZeitraum(e,true)}</span>`+
     `<span class="sl-ln"><small>${esc(kuerzel(e))}${zusatz?" · "+zusatz:""}</small>${esc(e.name)}</span></a></li>`;
 }
 
