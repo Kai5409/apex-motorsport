@@ -498,32 +498,63 @@ function navigation(o){
     const l = D && D.linien ? D.linien.find((x) => x.key === ev.detail) : null;
     if (l && l !== linie) { linie = l; zeichnen(); }
   });
+  /* Lange Saisons (linie.m, gleiche Regel wie die Monatsüberschriften der Liste): Die Linie ist an jedem Monatswechsel unterbrochen,
+     unten stehen die Monate (Tippen springt zum Monat in der Liste), und Termine desselben Wochenendes (Punkt[6]) hängen untereinander */
   function zeichnen() {
     const svg = $("#linesvg"); if (!svg || !linie) return;
+    const E = linie.ev, n = E.length, ni = E.findIndex((x) => x[0] === NEXT), mon = !!linie.m;
+    /* Spalten: je Wochenende eine, das nächste Rennen steht darin oben; neu = erste Spalte eines Monats */
+    const SP = [];
+    E.forEach((x, i) => { if (mon && x[6] && SP.length) SP[SP.length - 1].i.push(i); else SP.push({ i: [i], neu: mon && i > 0 && x[4] !== E[i - 1][4] }); });
+    SP.forEach((s) => { if (s.i.includes(ni)) s.i = [ni].concat(s.i.filter((i) => i !== ni)); });
     /* top: Platz über dem Scheitelpunkt für den Ortsnamen (steht über dem Ring, ohne ihn zu berühren) */
-    const W = svg.clientWidth || 600, H = 118, padX = 10, top = 34, bot = 94, E = linie.ev, n = E.length;
-    const ni = E.findIndex((x) => x[0] === NEXT);
+    const W = svg.clientWidth || 600, H = 118, padX = 10, top = 34, BRUCH = 1.9;
+    /* Abstände: am Monatswechsel fast doppelt, ebenso neben dem Ring des nächsten Rennens (dort mindestens 19,5 px, sonst berührt er den Nachbarn) */
+    const istN = (s) => mon && ni >= 0 && s.i[0] === ni, platz = W - 2 * padX;
+    let teile = 0, ringe = 0; SP.forEach((s, k) => { if (!k) return; s.ring = istN(s) || istN(SP[k - 1]); if (s.ring) ringe++; else teile += s.neu ? BRUCH : 1; });
+    let eins = platz / Math.max(1, teile + ringe * BRUCH); const neben = Math.max(eins * BRUCH, 19.5); if (ringe) eins = teile ? (platz - ringe * neben) / teile : eins;
+    let xk = padX; SP.forEach((s, k) => { if (k) xk += s.ring ? neben : (s.neu ? BRUCH : 1) * eins; s.x = xk; });
+    const pr = mon ? Math.max(2.6, Math.min(4.5, (eins - 1.2) / 2 - 0.75)) : 4.5, unter = 2 * pr + 2.4;
+    const xs = [], dy = []; let xa = null;
+    SP.forEach((s) => { s.i.forEach((i, k) => { xs[i] = s.x; dy[i] = k ? (s.i[0] === ni ? 15.5 + pr + (k - 1) * unter : k * unter) : 0; }); });
     const lastDone = E.reduce((a, x, i) => (x[2] === "d" ? i : a), -1);
-    const xs = E.map((_, i) => padX + (i * (W - 2 * padX)) / Math.max(1, n - 1));
-    const xa = ni >= 0 ? xs[ni] : xs[Math.max(0, lastDone)];
-    const y = (x) => { const span = x <= xa ? xa - padX : W - padX - xa; const r = span ? Math.abs(x - xa) / span : 0; return top + (bot - top) * Math.pow(r, 1.7); };
-    let p = "", pd = "";
-    for (let x = padX; x <= W - padX; x += 4) p += (p ? "L" : "M") + x.toFixed(1) + "," + y(x).toFixed(1);
-    if (lastDone >= 0) for (let x = padX; x <= xs[lastDone]; x += 4) pd += (pd ? "L" : "M") + x.toFixed(1) + "," + y(x).toFixed(1);
+    xa = ni >= 0 ? xs[ni] : xs[Math.max(0, lastDone)];
+    /* fall: 0 am nächsten Rennen, 1 am Rand. Hängen Punkte untereinander, fällt die Kurve nur so weit, dass alle über den Monaten bleiben */
+    const fall = (x) => { const span = x <= xa ? xa - padX : W - padX - xa; return span ? Math.pow(Math.min(1, Math.abs(x - xa) / span), 1.7) : 0; };
+    const tiefe = Math.min(H - 24 - top, ...xs.map((x, i) => (H - 24 - top - dy[i]) / Math.max(0.01, fall(x)))), y = (x) => top + tiefe * fall(x);
+    /* Stücke der Linie: je Monat eines (mit etwas Überstand), ohne Gliederung ein durchgehendes */
+    const rand = mon ? Math.min(7, eins * BRUCH * 0.26) : 0, ST = [];
+    SP.forEach((s, k) => { if (!k || s.neu) ST.push({ a: s.x, b: s.x, m: E[s.i[0]][4] }); ST[ST.length - 1].b = s.x; });
+    const weg = (a, b) => { let p = ""; for (let x = a; x < b + 4; x += 4) { const z = Math.min(x, b); p += (p ? "L" : "M") + z.toFixed(1) + "," + y(z).toFixed(1); } return p; };
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    let h = `<path class="track" d="${p}"/>` + (pd ? `<path class="done-track" d="${pd}"/>` : "");
+    let h = "";
+    ST.forEach((s) => { h += `<path class="track" d="${weg(Math.max(2, s.a - rand), Math.min(W - 2, s.b + rand))}"/>`; });
+    if (lastDone >= 0) ST.filter((s) => s.a <= xs[lastDone]).forEach((s) => { h += `<path class="done-track" d="${weg(s.a, Math.min(s.b, xs[lastDone]) + 0.1)}"/>`; });
+    /* Trefferfläche: höchstens bis zur Mitte zum Nachbarn, sonst träfe der Finger bei dichten Punkten den falschen */
+    const ziel = mon ? Math.max(6, Math.min(14, eins * 0.8)) : 14;
     E.forEach((x, i) => {
-      const cx = xs[i], cy = y(cx);
+      const cx = +xs[i].toFixed(1), cy = +(y(xs[i]) + dy[i]).toFixed(1);
       let c;
       if (i === ni) c = `<circle class="halo" cx="${cx}" cy="${cy}" r="13" fill="none" stroke="var(--gold-fl)" stroke-width="2.5"/><circle class="core" cx="${cx}" cy="${cy}" r="5" fill="var(--gold-fl)"/>`;
-      else if (x[2] === "c") c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="var(--bg)" stroke="var(--faint)" stroke-width="1.5"/><line x1="${cx - 5}" y1="${cy + 5}" x2="${cx + 5}" y2="${cy - 5}" stroke="var(--faint)" stroke-width="1.5"/>`;
-      else if (x[2] === "d") c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="${x[5] || "var(--serie)"}"/>`;
-      else c = `<circle class="core" cx="${cx}" cy="${cy}" r="4.5" fill="var(--bg)" stroke="${x[5] || "var(--paper)"}" stroke-width="1.5"/>`;
-      h += `<g class="dot" tabindex="0" role="button" data-i="${i}" aria-label="${esc(x[1])}"><circle cx="${cx}" cy="${cy}" r="14" fill="transparent"/>${c}<circle class="fring" cx="${cx}" cy="${cy}" r="${i === ni ? 18 : 11}"/></g>`;
+      else if (x[2] === "c") c = `<circle class="core" cx="${cx}" cy="${cy}" r="${pr}" fill="var(--bg)" stroke="var(--faint)" stroke-width="1.5"/><line x1="${cx - 5}" y1="${cy + 5}" x2="${cx + 5}" y2="${cy - 5}" stroke="var(--faint)" stroke-width="1.5"/>`;
+      else if (x[2] === "d") c = `<circle class="core" cx="${cx}" cy="${cy}" r="${pr}" fill="${x[5] || "var(--serie)"}"/>`;
+      else c = `<circle class="core" cx="${cx}" cy="${cy}" r="${pr}" fill="var(--bg)" stroke="${x[5] || "var(--paper)"}" stroke-width="1.5"/>`;
+      h += `<g class="dot" tabindex="0" role="button" data-i="${i}" aria-label="${esc(x[1])}"><circle cx="${cx}" cy="${cy}" r="${ziel}" fill="transparent"/>${c}<circle class="fring" cx="${cx}" cy="${cy}" r="${i === ni ? 18 : 11}"/></g>`;
     });
     if (ni >= 0) h += `<text class="lbl gold" id="linelbl" x="${xs[ni]}" y="${top - 21}" text-anchor="middle">${esc(E[ni][3])}</text>`;
-    h += `<text class="lbl" x="${xs[0]}" y="${H - 4}" text-anchor="start">${esc(E[0][4])}</text>`;
-    h += `<text class="lbl" x="${xs[n - 1]}" y="${H - 4}" text-anchor="end">${esc(E[n - 1][4])}</text>`;
+    if (mon) {
+      /* Monate mittig unter ihren Stücken, Nachbarn mindestens 27 px auseinander (sonst rücken beide ein wenig) */
+      const p = ST.map((s) => (s.a + s.b) / 2), z = p.length - 1;
+      for (let k = 0; k < 40; k++) { p[0] = Math.max(11, p[0]); p[z] = Math.min(W - 11, p[z]); for (let i = 1; i <= z; i++) { const f = 27 - p[i] + p[i - 1]; if (f > 0.1) { p[i - 1] -= f / 2; p[i] += f / 2; } } }
+      ST.forEach((s, i) => {
+        const a = i ? (p[i - 1] + p[i]) / 2 : 0, b = i < z ? (p[i] + p[i + 1]) / 2 : W;
+        const lang = new Date(linie.m[i] + "-01T12:00:00Z").toLocaleDateString("de-DE", { month: "long", timeZone: "UTC" });
+        h += `<a class="lmon" href="#m-${linie.m[i]}" aria-label="Zum ${lang} springen"><rect x="${a.toFixed(1)}" y="${H - 20}" width="${(b - a).toFixed(1)}" height="26" fill="transparent"/><text class="lbl" x="${p[i].toFixed(1)}" y="${H - 4}" text-anchor="middle">${esc(s.m)}</text></a>`;
+      });
+    } else {
+      h += `<text class="lbl" x="${xs[0]}" y="${H - 4}" text-anchor="start">${esc(E[0][4])}</text>`;
+      h += `<text class="lbl" x="${xs[n - 1]}" y="${H - 4}" text-anchor="end">${esc(E[n - 1][4])}</text>`;
+    }
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("aria-label", linie.aria); svg.innerHTML = h;
     /* Ortsname: Unterkante 4 px über dem Ring (Radius 13 + halbe Linienstärke), am Rand ganz im Bild */
     const lbl = $("#linelbl", svg);
