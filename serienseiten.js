@@ -498,7 +498,7 @@ function navigation(o){
     const l = D && D.linien ? D.linien.find((x) => x.key === ev.detail) : null;
     if (l && l !== linie) { linie = l; zeichnen(); }
   });
-  /* Lange Saisons (linie.m, gleiche Regel wie die Monatsüberschriften der Liste): Die Linie ist an jedem Monatswechsel unterbrochen,
+  /* Lange Saisons (linie.m, gleiche Regel wie die Monatsüberschriften der Liste): Die Linie läuft durch, am Monatswechsel ist der Abstand größer,
      unten stehen die Monate (Tippen springt zum Monat in der Liste), und Termine desselben Wochenendes (Punkt[6]) hängen untereinander */
   function zeichnen() {
     const svg = $("#linesvg"); if (!svg || !linie) return;
@@ -520,16 +520,15 @@ function navigation(o){
     const lastDone = E.reduce((a, x, i) => (x[2] === "d" ? i : a), -1);
     xa = ni >= 0 ? xs[ni] : xs[Math.max(0, lastDone)];
     /* fall: 0 am nächsten Rennen, 1 am Rand. Hängen Punkte untereinander, fällt die Kurve nur so weit, dass alle über den Monaten bleiben */
-    const fall = (x) => { const span = x <= xa ? xa - padX : W - padX - xa; return span ? Math.pow(Math.min(1, Math.abs(x - xa) / span), 1.7) : 0; };
+    const fall = (x) => { const span = x <= xa ? xa - padX : W - padX - xa; return span > 1 ? Math.pow(Math.min(1, Math.abs(x - xa) / span), 1.7) : 0; };
     const tiefe = Math.min(H - 24 - top, ...xs.map((x, i) => (H - 24 - top - dy[i]) / Math.max(0.01, fall(x)))), y = (x) => top + tiefe * fall(x);
-    /* Stücke der Linie: je Monat eines (mit etwas Überstand), ohne Gliederung ein durchgehendes */
-    const rand = mon ? Math.min(7, eins * BRUCH * 0.26) : 0, ST = [];
+    /* Monate: von der ersten bis zur letzten Spalte, für die Beschriftung darunter */
+    const ST = [];
     SP.forEach((s, k) => { if (!k || s.neu) ST.push({ a: s.x, b: s.x, m: E[s.i[0]][4] }); ST[ST.length - 1].b = s.x; });
     const weg = (a, b) => { let p = ""; for (let x = a; x < b + 4; x += 4) { const z = Math.min(x, b); p += (p ? "L" : "M") + z.toFixed(1) + "," + y(z).toFixed(1); } return p; };
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    let h = "";
-    ST.forEach((s) => { h += `<path class="track" d="${weg(Math.max(2, s.a - rand), Math.min(W - 2, s.b + rand))}"/>`; });
-    if (lastDone >= 0) ST.filter((s) => s.a <= xs[lastDone]).forEach((s) => { h += `<path class="done-track" d="${weg(s.a, Math.min(s.b, xs[lastDone]) + 0.1)}"/>`; });
+    /* Die Linie selbst läuft immer durch: Mit einer Lücke je Monat blieben bei wenigen Wochenenden nur einzelne Punkte übrig */
+    let h = `<path class="track" d="${weg(xs[0], xs[n - 1])}"/>` + (lastDone >= 0 ? `<path class="done-track" d="${weg(xs[0], xs[lastDone])}"/>` : "");
     /* Trefferfläche: höchstens bis zur Mitte zum Nachbarn, sonst träfe der Finger bei dichten Punkten den falschen */
     const ziel = mon ? Math.max(6, Math.min(14, eins * 0.8)) : 14;
     E.forEach((x, i) => {
