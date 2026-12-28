@@ -295,7 +295,7 @@
       {"n": "Qualifying", "day": "Sa", "t": "19:00"},
       {"n": "Rennen", "day": "So", "t": "17:00"}
     ]},
-  {"s": "f1", "rd": 23, "name": "Großer Preis von Abu Dhabi", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "done", "result": "Max Verstappen (Red Bull)", "vorlaeufig": true,
+  {"s": "f1", "rd": 23, "name": "Großer Preis von Abu Dhabi", "loc": "Yas Marina", "d0": "2026-12-04", "d1": "2026-12-06", "status": "done", "result": "Max Verstappen (Red Bull)",
     "sessions": [
       {"n": "FP1", "day": "Fr", "t": "10:30"},
       {"n": "FP2", "day": "Fr", "t": "14:00"},
