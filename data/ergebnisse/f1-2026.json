@@ -612,7 +612,7 @@
     ]}
   ],
   "f1-23": [
-    {"n": "Rennen", "quelle": "formula1.com · en.wikipedia.org", "vorlaeufig": true, "zeilen": [
+    {"n": "Rennen", "quelle": "formula1.com · en.wikipedia.org", "zeilen": [
       [1, "Max Verstappen", "Red Bull"],
       [2, "Oscar Piastri", "McLaren"],
       [3, "Kimi Antonelli", "Mercedes"],

@@ -1,4 +1,5 @@
 {
+  "datenstand": "2026-12-28",
   "gruppen": {
     "formel": {"name": "Formel", "short": "Formel", "farben": ["#ff3000", "#ff8fb8", "#ffc93c", "#e2477c", "#ffb070", "#d9875e", "#fd8c7b", "#e0cfa0"], "farben_hell": ["#ff3000", "#d56a93", "#af860a", "#e2477c", "#c67b3a", "#c8784f", "#d86b5c", "#9a8a5d"]},
     "motorrad": {"name": "Motorrad", "short": "Motorrad", "farben": ["#e172db", "#9b82ff", "#ff3f9e", "#f7cbff", "#f20dad", "#c144f9", "#b07897", "#c99caf", "#ce8fff", "#e0cfa0"], "farben_hell": ["#d062ca", "#9279f5", "#fb3b9b", "#a77faf", "#f20dad", "#c144f9", "#b07897", "#ac8193", "#b071df", "#9a8a5d"]},
